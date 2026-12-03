@@ -1,0 +1,110 @@
+[
+  {
+    "file": "01_sheet.kicad_sch",
+    "title": "Charger - implementation OPEN [1]"
+  },
+  {
+    "file": "02_sheet.kicad_sch",
+    "title": "Charger - implementation OPEN [2]"
+  },
+  {
+    "file": "03_sheet.kicad_sch",
+    "title": "USB input - qualification OPEN [1]"
+  },
+  {
+    "file": "04_sheet.kicad_sch",
+    "title": "USB input - qualification OPEN [2]"
+  },
+  {
+    "file": "05_sheet.kicad_sch",
+    "title": "Main cutoff and local edge arm [1]"
+  },
+  {
+    "file": "06_sheet.kicad_sch",
+    "title": "Main cutoff and local edge arm [2]"
+  },
+  {
+    "file": "07_sheet.kicad_sch",
+    "title": "Power ports and CC candidate"
+  },
+  {
+    "file": "08_sheet.kicad_sch",
+    "title": "Switch receiver and filter"
+  },
+  {
+    "file": "09_sheet.kicad_sch",
+    "title": "REMOTE switch - permanent EOL"
+  },
+  {
+    "file": "10_sheet.kicad_sch",
+    "title": "OFF-seen and run health"
+  },
+  {
+    "file": "11_sheet.kicad_sch",
+    "title": "Run enable and raw USB veto"
+  },
+  {
+    "file": "12_sheet.kicad_sch",
+    "title": "REMOTE PACK energized health [1]"
+  },
+  {
+    "file": "13_sheet.kicad_sch",
+    "title": "REMOTE PACK energized health [2]"
+  },
+  {
+    "file": "14_sheet.kicad_sch",
+    "title": "REMOTE CORE energized health [1]"
+  },
+  {
+    "file": "15_sheet.kicad_sch",
+    "title": "REMOTE CORE energized health [2]"
+  },
+  {
+    "file": "16_sheet.kicad_sch",
+    "title": "Charge CE candidate - controller OPEN"
+  },
+  {
+    "file": "17_sheet.kicad_sch",
+    "title": "Ratiometric window comparators [1]"
+  },
+  {
+    "file": "18_sheet.kicad_sch",
+    "title": "Ratiometric window comparators [2]"
+  },
+  {
+    "file": "19_sheet.kicad_sch",
+    "title": "Fault recovery requalification"
+  },
+  {
+    "file": "20_sheet.kicad_sch",
+    "title": "CSQ1 isolated auxiliary MUX (RC1)"
+  },
+  {
+    "file": "21_sheet.kicad_sch",
+    "title": "CSQ1 LTC2937 6-channel sequencer and monitors [1]"
+  },
+  {
+    "file": "22_sheet.kicad_sch",
+    "title": "CSQ1 LTC2937 6-channel sequencer and monitors [2]"
+  },
+  {
+    "file": "23_sheet.kicad_sch",
+    "title": "CSQ1 independent CC source qualifier"
+  },
+  {
+    "file": "24_sheet.kicad_sch",
+    "title": "CSQ1 dual-path battery qual and external health cutoff"
+  },
+  {
+    "file": "25_sheet.kicad_sch",
+    "title": "CSQ1 local-confirm arm latch and independent enable gates [1]"
+  },
+  {
+    "file": "26_sheet.kicad_sch",
+    "title": "CSQ1 local-confirm arm latch and independent enable gates [2]"
+  },
+  {
+    "file": "27_sheet.kicad_sch",
+    "title": "Normal-wiring boundary assumptions"
+  }
+]

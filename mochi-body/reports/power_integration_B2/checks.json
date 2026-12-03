@@ -1,0 +1,3389 @@
+{
+  "status": "CHECKS_PASS_DESIGN_OPEN",
+  "checks": [
+    {
+      "check": "parameter hash current",
+      "passed": true
+    },
+    {
+      "check": "ERC evidence points at current integration",
+      "passed": true
+    },
+    {
+      "check": "source preserved electronics/power_network_B24.json",
+      "passed": true
+    },
+    {
+      "check": "source preserved electronics/charge_monitor_B2.json",
+      "passed": true
+    },
+    {
+      "check": "source preserved electronics/charge_session_B2.json",
+      "passed": true
+    },
+    {
+      "check": "baseline pin connections retained",
+      "passed": true
+    },
+    {
+      "check": "logical subcircuit boundary symbols removed",
+      "passed": true
+    },
+    {
+      "check": "physical charge release DNP",
+      "passed": true
+    },
+    {
+      "check": "pin fixture source TLV6700DDCR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM1",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM3",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM4",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM2",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS1",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS2",
+      "passed": true
+    },
+    {
+      "check": "pin fixture source TPS3808G30DBVR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM5",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS6",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS7",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS8",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP7",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP8",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP9",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP10",
+      "passed": true
+    },
+    {
+      "check": "pin fixture source SN74LVC1G74DCUR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS11",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP3",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP4",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP5",
+      "passed": true
+    },
+    {
+      "check": "pin fixture source SN74LVC2G08DCUR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS5",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS10",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS12",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP1",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP2",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP6",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP11",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP12",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP13",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP19",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP20",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP21",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP22",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP25",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP26",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP27",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP28",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP29",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP30",
+      "passed": true
+    },
+    {
+      "check": "pin fixture source SN74LVC2G32DCUR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS3",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP16",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP17",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP18",
+      "passed": true
+    },
+    {
+      "check": "pin fixture source SN74LVC2G00DCUR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS9",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP24",
+      "passed": true
+    },
+    {
+      "check": "pin fixture source SN74LVC2G14DBVR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCS4",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP14",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP15",
+      "passed": true
+    },
+    {
+      "check": "package pins UIP23",
+      "passed": true
+    },
+    {
+      "check": "native connectivity_match",
+      "passed": true
+    },
+    {
+      "check": "native instances_match",
+      "passed": true
+    },
+    {
+      "check": "native explicit_no_connects_match",
+      "passed": true
+    },
+    {
+      "check": "native exclusions_and_ignored_checks_empty",
+      "passed": true
+    },
+    {
+      "check": "native ERC zero errors",
+      "passed": true
+    },
+    {
+      "check": "all native DNP properties preserved",
+      "passed": true
+    },
+    {
+      "check": "one actual gate driver INPUT_ALLOW_HW",
+      "passed": true
+    },
+    {
+      "check": "one actual gate driver CHARGE_PATH_ALLOW_HW",
+      "passed": true
+    },
+    {
+      "check": "one actual gate driver CHARGE_CE_ALLOW_HW",
+      "passed": true
+    },
+    {
+      "check": "one actual gate driver CS_HEALTH_OK",
+      "passed": true
+    },
+    {
+      "check": "three latched requests clear only on local OFF or AON reset",
+      "passed": true
+    },
+    {
+      "check": "no request asynchronously erased by health/permit",
+      "passed": true
+    },
+    {
+      "check": "fixed current budget below minimum accepted Rp",
+      "passed": true
+    },
+    {
+      "check": "specific health wire has second trip path",
+      "passed": true
+    },
+    {
+      "check": "all fixed-delay CT modes preserved UCM5",
+      "passed": true
+    },
+    {
+      "check": "all fixed-delay CT modes preserved UCS6",
+      "passed": true
+    },
+    {
+      "check": "all fixed-delay CT modes preserved UCS7",
+      "passed": true
+    },
+    {
+      "check": "all fixed-delay CT modes preserved UIP7",
+      "passed": true
+    },
+    {
+      "check": "all fixed-delay CT modes preserved UIP8",
+      "passed": true
+    },
+    {
+      "check": "historical invalid CT value explicitly rejected",
+      "passed": true
+    },
+    {
+      "check": "timeout table reference retained at 180nF",
+      "passed": true
+    },
+    {
+      "check": "actual qualification CT resistor UIP7",
+      "passed": true
+    },
+    {
+      "check": "actual qualification CT resistor UIP8",
+      "passed": true
+    },
+    {
+      "check": "actual timeout capacitor UIP9",
+      "passed": true
+    },
+    {
+      "check": "actual timeout capacitor UIP10",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout CM_SOURCE_STATIC_OK",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout CM_PROTECTED_READY",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout CM_CHARGER_READY",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout CM_SOURCE_QUALIFIED",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout CS_LOW_VOLTAGES",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout CS_QUIET_STAGE1",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout CS_QUIET_QUALIFIED",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout CS_AON_READY",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout IP_PROTECTED_QUALIFIED",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout IP_CHARGER_QUALIFIED",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout IP_INPUT_TIMEOUT",
+      "passed": true
+    },
+    {
+      "check": "conditional pullup fanout IP_PATH_TIMEOUT",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 0",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 1",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 2",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 3",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 4",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 5",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 6",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 7",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 8",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 9",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 10",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 11",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 12",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 13",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 14",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 15",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 16",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 17",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 18",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 19",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 20",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 21",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 22",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 23",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 24",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 25",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 26",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 27",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 28",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 29",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 30",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 31",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 32",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 33",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 34",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 35",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 36",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 37",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 38",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 39",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 40",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 41",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 42",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 43",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 44",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 45",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 46",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 47",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 48",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 49",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 50",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 51",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 52",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 53",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 54",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 55",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 56",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 57",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 58",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 59",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 60",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 61",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 62",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 63",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 64",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 65",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 66",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 67",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 68",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 69",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 70",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 71",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 72",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 73",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 74",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 75",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 76",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 77",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 78",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 79",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 80",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 81",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 82",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 83",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 84",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 85",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 86",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 87",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 88",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 89",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 90",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 91",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 92",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 93",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 94",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 95",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 96",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 97",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 98",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 99",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 100",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 101",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 102",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 103",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 104",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 105",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 106",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 107",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 108",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 109",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 110",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 111",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 112",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 113",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 114",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 115",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 116",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 117",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 118",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 119",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 120",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 121",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 122",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 123",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 124",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 125",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 126",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 127",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 128",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 129",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 130",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 131",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 132",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 133",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 134",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 135",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 136",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 137",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 138",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 139",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 140",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 141",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 142",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 143",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 144",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 145",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 146",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 147",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 148",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 149",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 150",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 151",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 152",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 153",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 154",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 155",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 156",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 157",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 158",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 159",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 160",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 161",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 162",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 163",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 164",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 165",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 166",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 167",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 168",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 169",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 170",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 171",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 172",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 173",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 174",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 175",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 176",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 177",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 178",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 179",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 180",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 181",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 182",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 183",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 184",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 185",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 186",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 187",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 188",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 189",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 190",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 191",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 192",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 193",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 194",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 195",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 196",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 197",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 198",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 199",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 200",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 201",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 202",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 203",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 204",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 205",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 206",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 207",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 208",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 209",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 210",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 211",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 212",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 213",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 214",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 215",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 216",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 217",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 218",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 219",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 220",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 221",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 222",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 223",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 224",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 225",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 226",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 227",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 228",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 229",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 230",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 231",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 232",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 233",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 234",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 235",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 236",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 237",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 238",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 239",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 240",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 241",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 242",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 243",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 244",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 245",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 246",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 247",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 248",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 249",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 250",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 251",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 252",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 253",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 254",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 255",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 256",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 257",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 258",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 259",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 260",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 261",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 262",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 263",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 264",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 265",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 266",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 267",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 268",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 269",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 270",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 271",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 272",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 273",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 274",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 275",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 276",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 277",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 278",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 279",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 280",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 281",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 282",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 283",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 284",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 285",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 286",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 287",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 288",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 289",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 290",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 291",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 292",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 293",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 294",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 295",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 296",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 297",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 298",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 299",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 300",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 301",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 302",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 303",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 304",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 305",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 306",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 307",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 308",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 309",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 310",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 311",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 312",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 313",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 314",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 315",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 316",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 317",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 318",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 319",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 320",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 321",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 322",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 323",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 324",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 325",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 326",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 327",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 328",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 329",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 330",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 331",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 332",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 333",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 334",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 335",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 336",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 337",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 338",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 339",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 340",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 341",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 342",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 343",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 344",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 345",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 346",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 347",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 348",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 349",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 350",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 351",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 352",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 353",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 354",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 355",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 356",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 357",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 358",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 359",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 360",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 361",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 362",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 363",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 364",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 365",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 366",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 367",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 368",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 369",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 370",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 371",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 372",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 373",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 374",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 375",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 376",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 377",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 378",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 379",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 380",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 381",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 382",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 383",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 384",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 385",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 386",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 387",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 388",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 389",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 390",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 391",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 392",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 393",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 394",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 395",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 396",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 397",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 398",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 399",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 400",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 401",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 402",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 403",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 404",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 405",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 406",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 407",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 408",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 409",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 410",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 411",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 412",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 413",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 414",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 415",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 416",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 417",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 418",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 419",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 420",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 421",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 422",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 423",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 424",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 425",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 426",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 427",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 428",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 429",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 430",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 431",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 432",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 433",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 434",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 435",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 436",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 437",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 438",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 439",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 440",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 441",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 442",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 443",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 444",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 445",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 446",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 447",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 448",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 449",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 450",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 451",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 452",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 453",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 454",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 455",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 456",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 457",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 458",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 459",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 460",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 461",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 462",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 463",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 464",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 465",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 466",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 467",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 468",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 469",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 470",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 471",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 472",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 473",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 474",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 475",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 476",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 477",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 478",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 479",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 480",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 481",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 482",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 483",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 484",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 485",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 486",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 487",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 488",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 489",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 490",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 491",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 492",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 493",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 494",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 495",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 496",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 497",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 498",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 499",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 500",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 501",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 502",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 503",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 504",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 505",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 506",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 507",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 508",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 509",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 510",
+      "passed": true
+    },
+    {
+      "check": "permission cut-set 511",
+      "passed": true
+    },
+    {
+      "check": "scenario as-built DNP prevents every enable",
+      "passed": true
+    },
+    {
+      "check": "scenario test-only release fixture reaches charge",
+      "passed": true
+    },
+    {
+      "check": "scenario all nominal rows preserve enable order",
+      "passed": true
+    },
+    {
+      "check": "scenario 3A to 1.5A stays permitted under explicit fixed-budget policy",
+      "passed": true
+    },
+    {
+      "check": "scenario default_Rp stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario raw_overvoltage stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario raw_drop stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario UV_RUN_OK_N stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario PACK_TEMP_OK_N stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario CORE_TEMP_OK_N stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario SW_LOOP_OK_N stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario INPUT_OVP_FLT_N stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario INPUT_ILIM_FLT_N stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario protected_rail_loss stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario charger_rail_loss stops, preserves request and locks on recovery",
+      "passed": true
+    },
+    {
+      "check": "scenario specific CS_HEALTH_OK stuck-high case stopped by second path",
+      "passed": true
+    },
+    {
+      "check": "scenario protected stall times out and remains latched",
+      "passed": true
+    },
+    {
+      "check": "scenario charger stall times out and remains latched",
+      "passed": true
+    },
+    {
+      "check": "scenario voltage loss and return with local switch held ON never rearm",
+      "passed": true
+    },
+    {
+      "check": "scenario intentional quiet OFF-to-ON recovery allows a fresh session",
+      "passed": true
+    },
+    {
+      "check": "scenario battery domain brownout and return cannot restart",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 1",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 2",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 3",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 4",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 5",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 6",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 7",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 8",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 9",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 10",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 11",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 12",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 13",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 14",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 15",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 16",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 17",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 18",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 19",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 20",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 21",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 22",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 23",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 24",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 25",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 26",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 27",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 28",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 29",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 30",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 31",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 32",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 33",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 34",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 35",
+      "passed": true
+    },
+    {
+      "check": "revised declared timing corner reaches charge 36",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 1",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 2",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 3",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 4",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 5",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 6",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 7",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 8",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 9",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 10",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 11",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 12",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 13",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 14",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 15",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 16",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 17",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 18",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 19",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 20",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 21",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 22",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 23",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 24",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 25",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 26",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 27",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 28",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 29",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 30",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 31",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 32",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 33",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 34",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 35",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 36",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 37",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 38",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 39",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 40",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 41",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 42",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 43",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 44",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 45",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 46",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 47",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 48",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 49",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 50",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 51",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 52",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 53",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 54",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 55",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 56",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 57",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 58",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 59",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 60",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 61",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 62",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 63",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 64",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 65",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 66",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 67",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 68",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 69",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 70",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 71",
+      "passed": true
+    },
+    {
+      "check": "stalled timing corner inhibits 72",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "native": {
+    "version": "10.0.8",
+    "instances": 302,
+    "named_nets": 187,
+    "connectivity_match": true,
+    "instances_match": true,
+    "explicit_no_connects_match": true,
+    "explicit_no_connect_count": 43,
+    "erc_errors": 0,
+    "erc_warnings": 4,
+    "exclusions_and_ignored_checks_empty": true,
+    "network_sha256": "0590d5cd04b2ac1274109f6f078fddf8932cb85208d98ade93e78cd5b46a27c3",
+    "named_nets_compared": 187,
+    "components_compared": 302,
+    "status": "CONNECTIVITY_PASS_DESIGN_OPEN",
+    "native_project_files": [
+      {
+        "file": "electronics/kicad_power_integration_B2/01_sheet.kicad_sch",
+        "sha256": "bacd29af2d76c394ca5e614c719a9b2ca84914563e25c06635b30611517939d4"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/02_sheet.kicad_sch",
+        "sha256": "f8ad3618aebdb122dc45351986b9a9b3d306608bce6bc661e9c1dd26a4affa34"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/03_sheet.kicad_sch",
+        "sha256": "c76d08cab5c36643dedb4948d902701228238cd536502b20ca669e94edd2a325"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/04_sheet.kicad_sch",
+        "sha256": "1cbf99e4e7bf0b97bd15a49fc0db58bd7d102f096a5f2f21717018d9f79ce97e"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/05_sheet.kicad_sch",
+        "sha256": "6603ebcfdc72f466004950fc9c113be37da2dc50cd761cfb256b9426065ad246"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/06_sheet.kicad_sch",
+        "sha256": "bc39f28e702d8d5efecbce895f83960cb1db228deb1bbb7d91194b68e7a6aad7"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/07_sheet.kicad_sch",
+        "sha256": "daf73c0e4e616d5628ba4ab3bea20f56e290bc90803c641d523bad9287e355bb"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/08_sheet.kicad_sch",
+        "sha256": "b063bc9e0ede61ac5f7190f0e417acce011772989a09e84c83b87e080de5ae43"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/09_sheet.kicad_sch",
+        "sha256": "3ece881a9e439175ccba20ce158810e639c5d9d50881aba7e0d8aa79e37eedbb"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/10_sheet.kicad_sch",
+        "sha256": "c432dbfeaffd993f7cd8be36912089dca153864cb89350fb3f09aeb89af146dc"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/11_sheet.kicad_sch",
+        "sha256": "eac2390cded8ff30f59576933fad61bc3caf2f7f34db6c9f05c906ceaddc892c"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/12_sheet.kicad_sch",
+        "sha256": "a7f449cb63b4c982b07fd4c7dec6e43b8e09eae610c3060b83f2594391b4cd1f"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/13_sheet.kicad_sch",
+        "sha256": "5396b96ecbe741c7288a2a00ce5710c1696c6f499f4da8ada709bf5e2f31bbd2"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/14_sheet.kicad_sch",
+        "sha256": "fff7b455aa002987f47ce7b54ac5f34c52d310232692951ccad4ca4138d4e584"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/15_sheet.kicad_sch",
+        "sha256": "45e0c7aa20fdefde572bb64c082ae9d29e3f21b823ec462a415416fda7acad5f"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/16_sheet.kicad_sch",
+        "sha256": "5b3e4dd8ce96f78ea7e0fad56785e62e640a1c091c895e58ecb1440fe9b40add"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/17_sheet.kicad_sch",
+        "sha256": "7988c35d005075f412d68fcde0aa80607f57ac8ed3cd360c3b34a99915afb798"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/18_sheet.kicad_sch",
+        "sha256": "e70d30fb45c8289bbaed614e740285841e9a20fcd375cb273fe080660844c38d"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/19_sheet.kicad_sch",
+        "sha256": "cf716ae5e1974774ec4d4f273a44ba864322b0a644b3911852c64a0e68578f72"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/20_sheet.kicad_sch",
+        "sha256": "fbf5c1a90107364e2c3b45fcf3deca38187ec9fd85bfa964888a949edf96d0c0"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/21_sheet.kicad_sch",
+        "sha256": "b73bc7bf7740e0363b2c4f2aac30e97a98efccedd6da84f99151b852ce597fd4"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/22_sheet.kicad_sch",
+        "sha256": "1dd8098da53bbd16b267f6df005ae1d4d2e321cda373b598f7ccabe838ce4901"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/23_sheet.kicad_sch",
+        "sha256": "0fa42da65d44eefbff30831473e69b4ff8189691ee517ab4f861f5c56b33a5ad"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/24_sheet.kicad_sch",
+        "sha256": "aafeb3bc91ebcde7c5aaa83379f1461ced60aaaaa07c091c64cd3b73d751a1c2"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/25_sheet.kicad_sch",
+        "sha256": "5417dd8960d62b9988bbd1a1d167461eeb9dacf513febf43dbab88d33e5e5a03"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/26_sheet.kicad_sch",
+        "sha256": "ed0fda4a9710511c1967dda3e4616b4bca7f28ef414f42bae53230ae6016bea3"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/27_sheet.kicad_sch",
+        "sha256": "156c450ed4d26746c44681719ae564170a0f973221ab4fcdb3286ef79f9239f7"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/28_sheet.kicad_sch",
+        "sha256": "4693d08145d90fd5f2c6009f3235929be8deded740ed50fdfab6b3d9f050250e"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/29_sheet.kicad_sch",
+        "sha256": "c059fec7d39ec1baaf1b753a8d323089765be972530fffd47d9b1decde96af75"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/30_sheet.kicad_sch",
+        "sha256": "fb65bdc0c24b24dcc778eb9c1da30eb28ec562fef912009b7ac4b17ffc79fcaa"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/31_sheet.kicad_sch",
+        "sha256": "f82a9a4c5e601d80b3cfc52783f799797614f7d79a83c0ae96e454da1eafef6f"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/32_sheet.kicad_sch",
+        "sha256": "767d2431f0f7e8d9cf4892a0454166e2debf2cc063bc1946d0165c3dce39b999"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/33_sheet.kicad_sch",
+        "sha256": "18f8c6a905df0116a59358d5130d0df2287de5a9ce38aaf95a2547c1a2a2cd04"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/34_sheet.kicad_sch",
+        "sha256": "97ddcef98298c7f2d18c50746cf4341d0c4286fbd80de3769d4102972bda2a0c"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/35_sheet.kicad_sch",
+        "sha256": "9d2370037616eec59b531fa96f9171c96404c41e31ab922c35f12690c2f5e682"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/36_sheet.kicad_sch",
+        "sha256": "caa37fdb8a43ed99742547e1cff3bf2118b28a40786328eccd7740639713291f"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/37_sheet.kicad_sch",
+        "sha256": "94e68de8d2c6f19640f977ba74a5bfb610a14a1e0d1009b4db2ba4521cef12e1"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/38_sheet.kicad_sch",
+        "sha256": "4df5b1d980809e0cb94c3a3ca1aa78a42aac3c3cbd1912f8dd9435057677e359"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/Mochi_IP1.kicad_sym",
+        "sha256": "01ea743a2c0225eee7bc75e72d36c9c4f0d15d0577539e4688775ba2d45dc285"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_pro",
+        "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+      },
+      {
+        "file": "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_sch",
+        "sha256": "f1f4794a5a70ec7ec328280d5006f506a6817a4739a8f43bbc68abfc2d65656e"
+      }
+    ],
+    "declared_dnp_instances": [
+      "R39",
+      "RIP1"
+    ],
+    "native_dnp_instances": [
+      "R39",
+      "RIP1"
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "as-built DNP prevents every enable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test-only release fixture reaches charge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all nominal rows preserve enable order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "3A to 1.5A stays permitted under explicit fixed-budget policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "default_Rp stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_overvoltage stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_drop stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "UV_RUN_OK_N stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PACK_TEMP_OK_N stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CORE_TEMP_OK_N stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SW_LOOP_OK_N stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "INPUT_OVP_FLT_N stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "INPUT_ILIM_FLT_N stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "protected_rail_loss stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "charger_rail_loss stops, preserves request and locks on recovery",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "specific CS_HEALTH_OK stuck-high case stopped by second path",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "protected stall times out and remains latched",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "charger stall times out and remains latched",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "voltage loss and return with local switch held ON never rearm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "intentional quiet OFF-to-ON recovery allows a fresh session",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "battery domain brownout and return cannot restart",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "conditional_input_budget_A": 0.7908000000000001,
+  "permission_combinations": 512,
+  "source_fault_scenarios": 11,
+  "timing_corners": 36,
+  "false_timeout_or_no_charge_cases": 0,
+  "stalled_timing_corners": 72,
+  "pullup_screening": [
+    {
+      "net": "CM_SOURCE_STATIC_OK",
+      "pullup_ohm": 10000,
+      "inputs": 2,
+      "open_drains": 4,
+      "conditional_high_min_V": 2.887888,
+      "passed": true
+    },
+    {
+      "net": "CM_PROTECTED_READY",
+      "pullup_ohm": 10000,
+      "inputs": 2,
+      "open_drains": 2,
+      "conditional_high_min_V": 2.893894,
+      "passed": true
+    },
+    {
+      "net": "CM_CHARGER_READY",
+      "pullup_ohm": 10000,
+      "inputs": 2,
+      "open_drains": 2,
+      "conditional_high_min_V": 2.893894,
+      "passed": true
+    },
+    {
+      "net": "CM_SOURCE_QUALIFIED",
+      "pullup_ohm": 10000,
+      "inputs": 1,
+      "open_drains": 1,
+      "conditional_high_min_V": 2.946947,
+      "passed": true
+    },
+    {
+      "net": "CS_LOW_VOLTAGES",
+      "pullup_ohm": 100000,
+      "inputs": 1,
+      "open_drains": 4,
+      "conditional_high_min_V": 2.3793800000000003,
+      "passed": true
+    },
+    {
+      "net": "CS_QUIET_STAGE1",
+      "pullup_ohm": 100000,
+      "inputs": 1,
+      "open_drains": 1,
+      "conditional_high_min_V": 2.4694700000000003,
+      "passed": true
+    },
+    {
+      "net": "CS_QUIET_QUALIFIED",
+      "pullup_ohm": 100000,
+      "inputs": 1,
+      "open_drains": 1,
+      "conditional_high_min_V": 2.4694700000000003,
+      "passed": true
+    },
+    {
+      "net": "CS_AON_READY",
+      "pullup_ohm": 10000,
+      "inputs": 3,
+      "open_drains": 1,
+      "conditional_high_min_V": 2.846847,
+      "passed": true
+    },
+    {
+      "net": "IP_PROTECTED_QUALIFIED",
+      "pullup_ohm": 10000,
+      "inputs": 1,
+      "open_drains": 1,
+      "conditional_high_min_V": 2.94647,
+      "passed": true
+    },
+    {
+      "net": "IP_CHARGER_QUALIFIED",
+      "pullup_ohm": 10000,
+      "inputs": 1,
+      "open_drains": 1,
+      "conditional_high_min_V": 2.94647,
+      "passed": true
+    },
+    {
+      "net": "IP_INPUT_TIMEOUT",
+      "pullup_ohm": 10000,
+      "inputs": 1,
+      "open_drains": 1,
+      "conditional_high_min_V": 2.94647,
+      "passed": true
+    },
+    {
+      "net": "IP_PATH_TIMEOUT",
+      "pullup_ohm": 10000,
+      "inputs": 1,
+      "open_drains": 1,
+      "conditional_high_min_V": 2.94647,
+      "passed": true
+    }
+  ],
+  "unresolved_common_faults": [
+    {
+      "fault": "Both shared-input health aggregation outputs falsely high during pack temperature fault",
+      "charge_ce_enabled_in_ideal_model": true,
+      "status": "UNRESOLVED_COMMON_FAULT"
+    }
+  ],
+  "simulation_step_ms": 10,
+  "main_power_integrated": true,
+  "as_built_charge_release": "DNP",
+  "physical_hardware_built": false,
+  "safety_approval": false,
+  "scope": "Pin-network integration and ideal control graph; physical sense outputs and rail behavior are declared fixture assumptions",
+  "limits": [
+    "Pin-network integration and ideal gate/timer analysis are not physical hardware, SPICE, asynchronous timing or safety approval.",
+    "RIP1 charge authorization link and legacy R39 run link remain DNP; actual declared build cannot operate or charge.",
+    "A second aggregation path handles the specific CS_HEALTH_OK wire stuck-high counterexample under truthful upstream inputs; shared sensors/gates/common faults remain unqualified.",
+    "CM1 false-normal divider/CC cases, remote thermal IC stuck-normal, alternative returns, actual pack NTC/PCM and battery recovery remain open.",
+    "Fixed minimum-grant policy and local acknowledgment are explicit candidate changes from historical B2.4; old host tests do not validate this circuit's policy.",
+    "Timer table bounds and capacitance sweeps are conditional; actual bias/temperature/leakage, output loading, startup and propagation remain unqualified.",
+    "PCB area, IC count, passive MPNs, ESD/TVS, I2C isolation, host branches and mechanical/thermal fit are not closed."
+  ]
+}

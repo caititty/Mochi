@@ -1,0 +1,221 @@
+{
+  "revision": "B2.1",
+  "checked_date": "2026-11-28",
+  "release_status": "CONDITIONAL_RESEARCH_NOT_FROZEN",
+  "selection": {
+    "battery": {
+      "preferred_candidate": "LiPol LP954896, drawing 3 / FD_2532_70 / 2019-10-25",
+      "source_ids": [
+        "B201",
+        "B202"
+      ],
+      "nominal_body_mm": [
+        96,
+        48,
+        9.5
+      ],
+      "body_tolerance_plus_mm": [
+        1,
+        0.5,
+        0.3
+      ],
+      "body_tolerance_minus_mm": [
+        1,
+        0.5,
+        0.3
+      ],
+      "pcm": true,
+      "ntc_R25_ohm": 10000,
+      "ntc_R25_tolerance_fraction": 0.01,
+      "ntc_B_K": 3380,
+      "ntc_B_tolerance_fraction": null,
+      "capacity_min_mAh": 5000,
+      "nominal_voltage_V": 3.7,
+      "max_continuous_discharge_A": 3.0,
+      "permitted_pulse_discharge_A": null,
+      "max_charge_current_pdf_A": 2.5,
+      "max_charge_current_web_alternate_A": 2.0,
+      "design_comparison_ceiling_A": 2.0,
+      "charge_temperature_C": [
+        0,
+        45
+      ],
+      "wire_length_mm": 50,
+      "wire_length_tolerance_mm": 3,
+      "connector": null,
+      "drawing_wire": "AWG24 UL1007",
+      "product_page_wire": "AWG26 UL1571",
+      "swelling_allowance_mm": null,
+      "blockers": [
+        "wire revision conflict",
+        "charge-current listing conflict",
+        "B tolerance and R-T table missing",
+        "PCM resume value below detection value in drawing; needs erratum",
+        "swelling/aged maximum and pulse curve missing",
+        "actual procurement revision/quote unconfirmed",
+        "NTC internal return/reference node and B temperature interval not specified"
+      ]
+    },
+    "charger": {
+      "preferred_ic_candidate": "BQ25895RTWR",
+      "alternative_ic": "BQ25606RGER",
+      "assembled_module": null,
+      "complete_schematic": false,
+      "pcb_layout": false,
+      "gpio_assignments": null,
+      "decision": "Retain BQ25895 for further TS/host-off review; do not freeze an unverified USB-C module. BQ25606 is an autonomous alternative with a wider native temperature window."
+    },
+    "usb_c": {
+      "connector_candidate": "GCT USB4105-GF-A, standard 0.95mm shell stakes",
+      "drawing_revision": "B4 / 2023-12-18",
+      "source_ids": [
+        "B220"
+      ],
+      "known_drawing_mm": {
+        "shell_width": 8.94,
+        "shell_depth": 7.35,
+        "above_pcb_height": 3.31,
+        "stake_below_pcb": 0.95
+      },
+      "board": null,
+      "cc_controller_candidate": "TUSB320LAI",
+      "role": "UFP sink only, no PD high voltage request",
+      "charging_current_grant": null,
+      "external_Rd_with_controller": false,
+      "note": "TUSB320 internal Rd; do not parallel external 5.1k with internal Rd. Connector rating does not grant USB current."
+    },
+    "power_safety": {
+      "input_efuse_candidate": "TPS25947 family, suffix and ILIM resistor not frozen",
+      "hardware_thermal_switch_candidate": "TMP390A2, final set resistors and attachment not frozen",
+      "telemetry_sensor_candidate": "TMP117 WSON family, not an existing breakout size",
+      "selected_trip_temperatures_C": null,
+      "fuse_current_A": null,
+      "wire_current_rating_A": null,
+      "local_hardware_inhibit_required": true,
+      "main_load_off_while_charging": "candidate V1 policy; not implemented",
+      "lte_installed_v1": false
+    }
+  },
+  "ntc_analysis": {
+    "model": "single beta equation; not a manufacturer R-T table or calibrated temperature prediction",
+    "reference_temperature_C": 25,
+    "divider_resistor_tolerance_fraction": 0.01,
+    "B_sensitivity_fractions": [
+      0,
+      0.01,
+      0.03,
+      0.05
+    ],
+    "networks": [
+      {
+        "id": "BQ25895_reference_103AT",
+        "charger": "BQ25895",
+        "top_ohm": 5230,
+        "bottom_ohm": 30100,
+        "origin": "TI reference example for 103AT; comparison only, not matched to B3380"
+      },
+      {
+        "id": "BQ25895_B3380_2_to_42",
+        "charger": "BQ25895",
+        "top_ohm": 5970,
+        "bottom_ohm": 44700,
+        "origin": "project-selected E96 candidate values, not a released circuit"
+      },
+      {
+        "id": "BQ25606_reference_103AT",
+        "charger": "BQ25606",
+        "top_ohm": 5230,
+        "bottom_ohm": 30900,
+        "origin": "TI reference example, comparison only"
+      },
+      {
+        "id": "BQ25606_B3380_0_to_45",
+        "charger": "BQ25606",
+        "top_ohm": 9310,
+        "bottom_ohm": 255000,
+        "origin": "project candidate near nominal 0/45 solution, not a released circuit"
+      }
+    ],
+    "comparators": {
+      "BQ25895": {
+        "cold_stop": [
+          0.7275,
+          0.7325,
+          0.7375
+        ],
+        "hot_start": [
+          0.4775,
+          0.4825,
+          0.4875
+        ],
+        "hot_stop": [
+          0.4425,
+          0.4475,
+          0.4525
+        ]
+      },
+      "BQ25606": {
+        "cold_stop": [
+          0.724,
+          0.733,
+          0.742
+        ],
+        "hot_stop": [
+          0.337,
+          0.342,
+          0.351
+        ],
+        "warm_derate": [
+          0.438,
+          0.447,
+          0.458
+        ]
+      }
+    }
+  },
+  "current_analysis": {
+    "vcell_scenarios_V": [
+      3,
+      3.3,
+      3.7,
+      4.2
+    ],
+    "host_5V_scenarios_A": [
+      0.5,
+      1,
+      1.6
+    ],
+    "efficiency_scenarios": [
+      0.8,
+      0.85,
+      0.95
+    ],
+    "lte_supply_requirement_A": {
+      "none": 0,
+      "LTE_only": 2,
+      "GSM_capable": 3
+    },
+    "lte_voltage_V": 3.8,
+    "extra_direct_load_W": 0,
+    "note": "Host current and efficiency are pressure assumptions. LTE values are supply-capability requirements, not average measured current. Direct-load term is zero only for the declared all-host-on-5V budget."
+  },
+  "charging_analysis": {
+    "bq25895_power_on_ICHG_A": 2.048,
+    "project_host_ICHG_target_A": 0.512,
+    "bq25606_RICHG_candidate_ohm": 1100,
+    "bq25606_I_with_1100_ohm_A": [
+      0.516,
+      0.615,
+      0.715
+    ],
+    "resistor_tolerance_fraction": 0.01,
+    "input_cap_scenarios_A": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "input_voltage_upper_scenario_V": 5.5,
+    "conversion_efficiency_for_power_upper_bound": 1,
+    "note": "Input-cap numbers are study scenarios, not USB current grants or selected eFuse settings. Use ideal efficiency only for an upper power bound; actual stability and overshoot remain unverified."
+  }
+}

@@ -1,0 +1,5 @@
+state,VCCA_V,VCCB_V,OE_V,vcca_le_vccb,bq_pin_within_7V_max,high_z_isolated
+HOST_RUNNING_NOMINAL,3.3,5.0,3.3,True,True,False
+HOST_OFF_V1_CHARGING,0.0,0.0,0.0,True,True,True
+HOST_5V_UP_BEFORE_3V3,0.0,5.0,0.0,True,True,True
+HOST_3V3_AT_3p6V_MAX_VS_5V_MIN_4p75V,3.6,4.75,3.6,True,True,False

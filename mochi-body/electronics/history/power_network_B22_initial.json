@@ -1,0 +1,1079 @@
+{
+  "revision": "B2.2",
+  "release_status": "INCOMPLETE_PIN_NETWORK_NOT_FOR_WIRING",
+  "date": "2026-11-28",
+  "components": [
+    {
+      "ref": "U1",
+      "part": "BQ25895RTWR",
+      "source_ids": [
+        "B209"
+      ],
+      "pins": {
+        "1": "CHG_IN",
+        "2": null,
+        "3": null,
+        "4": "CHG_STAT_N",
+        "5": "CHG_SCL_ISOLATED",
+        "6": "CHG_SDA_ISOLATED",
+        "7": "CHG_INT_N",
+        "8": "GND",
+        "9": "CHG_CE_N",
+        "10": "CHG_ILIM",
+        "11": "NTC_TS",
+        "12": null,
+        "13": "VBAT_PROT",
+        "14": "VBAT_PROT",
+        "15": "SYS_BQ",
+        "16": "SYS_BQ",
+        "17": "GND",
+        "18": "GND",
+        "19": "CHG_SW",
+        "20": "CHG_SW",
+        "21": "CHG_BOOT",
+        "22": "REGN",
+        "23": "CHG_PMID",
+        "24": null,
+        "25": "GND"
+      },
+      "role": "charger",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "pin_names": {
+        "1": "VBUS",
+        "2": "D+",
+        "3": "D-",
+        "4": "STAT",
+        "5": "SCL",
+        "6": "SDA",
+        "7": "INT",
+        "8": "OTG",
+        "9": "CE",
+        "10": "ILIM",
+        "11": "TS",
+        "12": "QON",
+        "13": "BAT",
+        "14": "BAT",
+        "15": "SYS",
+        "16": "SYS",
+        "17": "PGND",
+        "18": "PGND",
+        "19": "SW",
+        "20": "SW",
+        "21": "BTST",
+        "22": "REGN",
+        "23": "PMID",
+        "24": "DSEL",
+        "25": "EP"
+      },
+      "note": "D+/D- intentionally not connected to external USB; autonomous DPDM behavior remains to be bench-verified. OTG pin held low. All main hosts isolated from charger I2C when off."
+    },
+    {
+      "ref": "U2",
+      "part": "TPS259470LRPWR",
+      "source_ids": [
+        "B212"
+      ],
+      "pins": {
+        "1": "INPUT_ALLOW_HW",
+        "2": "VBUS_OVLO",
+        "3": null,
+        "4": "INPUT_OVP_FLT_N",
+        "5": "VBUS_RAW",
+        "6": "VBUS_PROTECTED",
+        "7": "INPUT_DVDT",
+        "8": "GND",
+        "9": "INPUT_ILM",
+        "10": null
+      },
+      "role": "input_ovp_efuse",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "Latch-off variant. ITIMER left open for fastest response, not tied to ground."
+    },
+    {
+      "ref": "U3",
+      "part": "TPS2553DBVR",
+      "source_ids": [
+        "B224"
+      ],
+      "pins": {
+        "1": "VBUS_PROTECTED",
+        "2": "GND",
+        "3": "CHARGE_ALLOW_HW",
+        "4": "INPUT_ILIM_FLT_N",
+        "5": "USB_ILIM",
+        "6": "CHG_IN"
+      },
+      "role": "input_precision_limit",
+      "selection_status": "CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "U4",
+      "part": "TPS259470LRPWR",
+      "source_ids": [
+        "B212"
+      ],
+      "pins": {
+        "1": "RUN_ALLOW_HW",
+        "2": "SYS_OVLO",
+        "3": null,
+        "4": "MAIN_FLT_N",
+        "5": "SYS_BQ",
+        "6": "MAIN_BAT_LEVEL",
+        "7": "MAIN_DVDT",
+        "8": "GND",
+        "9": "MAIN_ILM",
+        "10": null
+      },
+      "role": "main_physical_disconnect",
+      "selection_status": "CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "U5",
+      "part": "TLV70433DBVR",
+      "source_ids": [
+        "B228"
+      ],
+      "pins": {
+        "1": "GND",
+        "2": "VBUS_RAW",
+        "3": "VUSB_3V3",
+        "4": null,
+        "5": null
+      },
+      "role": "usb_control_supply",
+      "selection_status": "CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "U6",
+      "part": "TUSB320LAIRWBR",
+      "source_ids": [
+        "B211"
+      ],
+      "pins": {
+        "1": "CC1_PROTECTED",
+        "2": "CC2_PROTECTED",
+        "3": "GND",
+        "4": "VBUS_DETECT",
+        "5": null,
+        "6": null,
+        "7": "CC_OUT1_N",
+        "8": "CC_OUT2_N",
+        "9": null,
+        "10": "GND",
+        "11": "GND",
+        "12": "VUSB_3V3"
+      },
+      "role": "cc_sink_controller",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "PORT=GND, ADDR=open selects GPIO mode, EN_N=GND. OUT1 low only for attached 1.5A or 3A; OUT2 is not sufficient alone. Exact RWBR suffix pending order-page check."
+    },
+    {
+      "ref": "U7",
+      "part": "TPS3808G01DBVR",
+      "source_ids": [
+        "B225"
+      ],
+      "pins": {
+        "1": "UV_RUN_OK_N",
+        "2": "GND",
+        "3": "UV_RUN_SENSE",
+        "4": null,
+        "5": "VBAT_PROT",
+        "6": "VBAT_PROT"
+      },
+      "role": "run_undervoltage",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "CT left open: datasheet nominal 20ms reset delay. MR pin high; no remote reset wire."
+    },
+    {
+      "ref": "U8",
+      "part": "TMP390A2DRLR",
+      "source_ids": [
+        "B213"
+      ],
+      "pins": {
+        "1": "PACK_HOT_SET",
+        "2": "GND",
+        "3": "PACK_COLD_SET",
+        "4": "PACK_TEMP_OK_N",
+        "5": "VBAT_PROT",
+        "6": "PACK_TEMP_OK_N"
+      },
+      "role": "pack_hardware_thermal",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "Evaluation-only 42C hot / 5C cold, 5C hysteresis. Values do not include attachment or cell/internal temperature error."
+    },
+    {
+      "ref": "U9",
+      "part": "TMP390A2DRLR",
+      "source_ids": [
+        "B213"
+      ],
+      "pins": {
+        "1": "CORE_HOT_SET",
+        "2": "GND",
+        "3": "CORE_COLD_SET",
+        "4": "CORE_TEMP_OK_N",
+        "5": "VBAT_PROT",
+        "6": "CORE_TEMP_OK_N"
+      },
+      "role": "core_hardware_thermal",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "Evaluation-only 48C hot / -5C cold, 5C hysteresis; not an approved surface-temperature limit."
+    },
+    {
+      "ref": "U10",
+      "part": "SN74LVC1G74DCUR",
+      "source_ids": [
+        "B226"
+      ],
+      "pins": {
+        "1": "LOCAL_ON_DEBOUNCED",
+        "2": "VBAT_PROT",
+        "3": "RUN_ARMED",
+        "4": "GND",
+        "5": null,
+        "6": "RUN_CLEAR_N_HW",
+        "7": "VBAT_PROT",
+        "8": "VBAT_PROT"
+      },
+      "role": "local_run_arm_latch",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "CLR has priority over local CLK. PRE and D held high. Local switch and healthy logic require complete implementation/validation."
+    },
+    {
+      "ref": "J1",
+      "part": "GCT USB4105-GF-A",
+      "source_ids": [
+        "B220"
+      ],
+      "pins": {
+        "A1": "GND",
+        "A4": "VBUS_RAW",
+        "A5": "CC1_RAW",
+        "A6": null,
+        "A7": null,
+        "A8": null,
+        "A9": "VBUS_RAW",
+        "A12": "GND",
+        "B1": "GND",
+        "B4": "VBUS_RAW",
+        "B5": "CC2_RAW",
+        "B6": null,
+        "B7": null,
+        "B8": null,
+        "B9": "VBUS_RAW",
+        "B12": "GND",
+        "SHIELD": "CHASSIS_TBD"
+      },
+      "role": "usb_connector",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "Charge-only external port. D+/D- not connected to devboard or charger. No PD high voltage negotiation."
+    },
+    {
+      "ref": "JBAT",
+      "part": null,
+      "source_ids": [
+        "B201"
+      ],
+      "pins": {
+        "P+": "VBAT_PROT",
+        "P-": "GND",
+        "NTC": "NTC_TS"
+      },
+      "role": "battery_interface",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "Conceptual names only, no connector pin order released. NTC return node must be confirmed with supplier."
+    },
+    {
+      "ref": "JBOOST",
+      "part": "Pololu U3V70F5 #2891",
+      "source_ids": [
+        "S09"
+      ],
+      "pins": {
+        "VIN": "MAIN_BAT_LEVEL",
+        "GND": "GND",
+        "VOUT": "MAIN_5V",
+        "EN": "BOOST_ALLOW_HW"
+      },
+      "role": "boost_module_interface",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "Names are logical module terminals, not a numbered/positioned footprint. Delivered 5V must be checked against SG90 voltage tolerance."
+    },
+    {
+      "ref": "R1",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "REGN",
+        "2": "NTC_TS"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 5970,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE",
+      "origin_note": "B2 project B3380 candidate, not supplier-qualified"
+    },
+    {
+      "ref": "R2",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "NTC_TS",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 44700,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R3",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "CHG_ILIM",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 487,
+      "tolerance_fraction": 0.01,
+      "origin": "B209 KILIM 320/355/390 A-ohm range; EN_ILIM remains software-writable"
+    },
+    {
+      "ref": "R4",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "INPUT_ILM",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 3320,
+      "tolerance_fraction": 0.01,
+      "origin": "B212 table: 0.850/1.007/1.150A at nominal R, table conditions"
+    },
+    {
+      "ref": "R5",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "USB_ILIM",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 37400,
+      "tolerance_fraction": 0.01,
+      "origin": "B224 Table9-2 includes 1% resistor: 0.6302/0.6960/0.7708A"
+    },
+    {
+      "ref": "R6",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "MAIN_ILM",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 1650,
+      "tolerance_fraction": 0.01,
+      "origin": "B212 table: 1.800/2.028/2.200A at nominal R, table conditions"
+    },
+    {
+      "ref": "R7",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBUS_RAW",
+        "2": "VBUS_OVLO"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 357000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R8",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBUS_OVLO",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R9",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "SYS_BQ",
+        "2": "SYS_OVLO"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 357000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R10",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "SYS_OVLO",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R11",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "UV_RUN_SENSE"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 66500,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R12",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "UV_RUN_SENSE",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R13",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "PACK_HOT_SET",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 2490,
+      "tolerance_fraction": 0.01,
+      "origin": "B213 Table7-1 42C"
+    },
+    {
+      "ref": "R14",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "PACK_COLD_SET",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 18700,
+      "tolerance_fraction": 0.01,
+      "origin": "B213 Table7-2 5C / 5C hysteresis"
+    },
+    {
+      "ref": "R15",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "CORE_HOT_SET",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 3830,
+      "tolerance_fraction": 0.01,
+      "origin": "B213 Table7-1 48C"
+    },
+    {
+      "ref": "R16",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "CORE_COLD_SET",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 24900,
+      "tolerance_fraction": 0.01,
+      "origin": "B213 Table7-2 -5C / 5C hysteresis"
+    },
+    {
+      "ref": "R17",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBUS_RAW",
+        "2": "VBUS_DETECT"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 887000,
+      "tolerance_fraction": 0.01,
+      "origin": "B211 VBUS_DET recommended resistor range and nominal"
+    },
+    {
+      "ref": "R18",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "CC_OUT1_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R19",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "CC_OUT2_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R20",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "CHG_STAT_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R21",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "CHG_INT_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R22",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "CHG_CE_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R23",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "INPUT_OVP_FLT_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R24",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "INPUT_ILIM_FLT_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R25",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "UV_RUN_OK_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R26",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "PACK_TEMP_OK_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R27",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "CORE_TEMP_OK_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R28",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "MAIN_FLT_N"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R29",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "INPUT_ALLOW_HW",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R30",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "CHARGE_ALLOW_HW",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R31",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "RUN_ALLOW_HW",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "R32",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "BOOST_ALLOW_HW",
+        "2": "GND"
+      },
+      "role": "resistor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_VALUE"
+    },
+    {
+      "ref": "C1",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "CHG_IN",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-06,
+      "voltage_rating_V": 25,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C2",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "CHG_PMID",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-05,
+      "voltage_rating_V": 25,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C3",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "REGN",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 4.7e-06,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C4",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "CHG_BOOT",
+        "2": "CHG_SW"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 4.7e-08,
+      "voltage_rating_V": 25,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C5",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-05,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C6",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "SYS_BQ",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-05,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C7",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "SYS_BQ",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-05,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C8",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VBUS_RAW",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-06,
+      "voltage_rating_V": 25,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C9",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-06,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C10",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-07,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C11",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "UV_RUN_SENSE",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-09,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_VALUE",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C12",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "INPUT_DVDT",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-09,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_SLEW_PLACEHOLDER_PENDING_INRUSH_CALCULATION",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "C13",
+      "part": null,
+      "source_ids": [],
+      "pins": {
+        "1": "MAIN_DVDT",
+        "2": "GND"
+      },
+      "role": "capacitor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-09,
+      "voltage_rating_V": 10,
+      "origin": "PROJECT_SLEW_PLACEHOLDER_PENDING_INRUSH_CALCULATION",
+      "dielectric_and_effective_capacitance": "MPN/DC bias/temperature not selected"
+    },
+    {
+      "ref": "L1",
+      "part": "IHLP2525CZER2R2M01",
+      "source_ids": [
+        "B210"
+      ],
+      "pins": {
+        "1": "CHG_SW",
+        "2": "SYS_BQ"
+      },
+      "role": "charger_inductor",
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_H": 2.2e-06,
+      "note": "TI EVM reference candidate; saturation/RMS/DCR, footprint and chosen operating point still require vendor-detail matching."
+    }
+  ],
+  "unresolved_blocks": [
+    {
+      "id": "HW_LOGIC",
+      "ports": [
+        "INPUT_ALLOW_HW",
+        "CHARGE_ALLOW_HW",
+        "RUN_ALLOW_HW",
+        "BOOST_ALLOW_HW",
+        "RUN_CLEAR_N_HW",
+        "LOCAL_ON_DEBOUNCED"
+      ],
+      "state": "NOT_IMPLEMENTED",
+      "default": "all enables pulled down; latch clear implementation must be completed before hardware use"
+    },
+    {
+      "id": "CC_ESD",
+      "ports": [
+        "CC1_RAW",
+        "CC1_PROTECTED",
+        "CC2_RAW",
+        "CC2_PROTECTED"
+      ],
+      "state": "PART_AND_COORDINATION_NOT_SELECTED"
+    },
+    {
+      "id": "VBUS_TVS",
+      "ports": [
+        "VBUS_RAW",
+        "GND"
+      ],
+      "state": "PART_AND_COORDINATION_NOT_SELECTED"
+    },
+    {
+      "id": "I2C_ISOLATION",
+      "ports": [
+        "CHG_SCL_ISOLATED",
+        "CHG_SDA_ISOLATED"
+      ],
+      "state": "PART_AND_BACKPOWER_PATH_NOT_SELECTED"
+    },
+    {
+      "id": "SHIELD_TERMINATION",
+      "ports": [
+        "CHASSIS_TBD"
+      ],
+      "state": "EMI_ESD_CONNECTION_NOT_SELECTED"
+    }
+  ],
+  "source_policy": {
+    "usb_role": "sink only",
+    "accepted_cc_A": [
+      1.5,
+      3.0
+    ],
+    "unknown_or_default": "charging disabled; USB-A/BC1.2 path not qualified",
+    "main_while_usb_present": false,
+    "usb_qualification_ms_nominal_model": 300
+  },
+  "logical_gate_contract": {
+    "RUN_ALLOW_HW": "local_switch_on AND RUN_ARMED AND run_voltage_ok AND thermals_ok AND no_hardware_fault AND USB_absent",
+    "CHARGE_ALLOW_HW": "source_qualified AND pack_present AND thermals_ok AND no_charge_session_trip",
+    "INPUT_ALLOW_HW": "source_qualified AND no_charge_session_trip",
+    "RUN_CLEAR_N_HW": "run_voltage_ok AND thermals_ok AND no_hardware_fault AND USB_absent",
+    "BOOST_ALLOW_HW": "RUN_ALLOW_HW"
+  },
+  "power_paths": [
+    {
+      "from": "VBUS_RAW",
+      "to": "VBUS_PROTECTED",
+      "via": "U2",
+      "gate": "INPUT_ALLOW_HW"
+    },
+    {
+      "from": "VBUS_PROTECTED",
+      "to": "CHG_IN",
+      "via": "U3",
+      "gate": "CHARGE_ALLOW_HW"
+    },
+    {
+      "from": "CHG_IN",
+      "to": "SYS_BQ",
+      "via": "U1",
+      "gate": "charger_internal_powerpath"
+    },
+    {
+      "from": "VBAT_PROT",
+      "to": "SYS_BQ",
+      "via": "U1",
+      "gate": "charger_internal_BATFET"
+    },
+    {
+      "from": "SYS_BQ",
+      "to": "MAIN_BAT_LEVEL",
+      "via": "U4",
+      "gate": "RUN_ALLOW_HW"
+    },
+    {
+      "from": "MAIN_BAT_LEVEL",
+      "to": "MAIN_5V",
+      "via": "JBOOST",
+      "gate": "BOOST_ALLOW_HW"
+    }
+  ],
+  "review_approved": false,
+  "manufacturing_release": false,
+  "hardware_implemented": false,
+  "erc_executed": false,
+  "analog_simulation_executed": false,
+  "known_limitations": [
+    "Hardware permission/debounce/session-latch/thermal-harness continuity not yet implemented: no enable is released.",
+    "Passive exact MPN, DC bias derating, power ratings/footprints and all protection transients remain open.",
+    "Thermal switch sample period and sensor/attachment lag are not modeled by host behavior tests.",
+    "No power path through native ESP32 devboard USB is qualified; external port is charge-only.",
+    "Default main and charge states are OFF. Circuit is not a complete board schematic until unresolved blocks are closed."
+  ]
+}

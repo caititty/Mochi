@@ -1,0 +1,4213 @@
+{
+  "revision": "PS2",
+  "date": "2026-11-30",
+  "status": "CHECKS_PASS_DESIGN_OPEN",
+  "checks": [
+    {
+      "check": "native KiCad connectivity/instances/NC/exclusions clean",
+      "passed": true
+    },
+    {
+      "check": "ERC reaches 1 retained RRC4 error and 0 warnings (CHASSIS_TBD resolved)",
+      "passed": true
+    },
+    {
+      "check": "all 4 native DNP links preserved (R39, RIP1, RRC4, RRC5)",
+      "passed": true
+    },
+    {
+      "check": "12V-standoff TVS surge clamp <=19.9V stays below TPS259470 (23V), TLV704 (24V) & LTC2937 V1 (6V)",
+      "passed": true
+    },
+    {
+      "check": "sustained 20V USB-PD caution explicitly retained (not hidden)",
+      "passed": true
+    },
+    {
+      "check": "all 25 CSQ1 behavioral/counterexample scenarios pass with zero regression on PS2",
+      "passed": true
+    }
+  ],
+  "native": {
+    "version": "10.0.8",
+    "instances": 256,
+    "named_nets": 162,
+    "connectivity_match": true,
+    "instances_match": true,
+    "explicit_no_connects_match": true,
+    "explicit_no_connect_count": 45,
+    "erc_errors": 1,
+    "erc_warnings": 0,
+    "exclusions_and_ignored_checks_empty": true,
+    "libpins": {
+      "C10_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C11_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C12_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C13_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C14_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C15_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C16_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C17_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C18_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C19_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C20_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C21_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C22_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C23_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C24_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C25_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C26_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C27_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C28_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C29_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C30_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C31_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C32_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C33_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C34_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C35_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C36_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C37_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C38_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C39_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C3_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C40_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C41_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C42_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C4_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C5_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C6_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C7_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C8_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "C9_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CAUX1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ10_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ11_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ12_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ13_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ14_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ15_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ16_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ17_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ3_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ4_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ5_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ6_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ7_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ8_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CCSQ9_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CHOST1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CHOST2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CHOST3_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CISO1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CISO2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CRC1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CRC2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CRC3_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "CSHD1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "D1_device": {
+        "1": [
+          "IO1",
+          "passive"
+        ],
+        "2": [
+          "IO2",
+          "passive"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ]
+      },
+      "DTVS1_device": {
+        "1": [
+          "K",
+          "passive"
+        ],
+        "2": [
+          "A",
+          "passive"
+        ]
+      },
+      "J1_device": {
+        "A1": [
+          "A1",
+          "passive"
+        ],
+        "A4": [
+          "A4",
+          "passive"
+        ],
+        "A5": [
+          "A5",
+          "passive"
+        ],
+        "A6": [
+          "A6",
+          "passive"
+        ],
+        "A7": [
+          "A7",
+          "passive"
+        ],
+        "A8": [
+          "A8",
+          "passive"
+        ],
+        "A9": [
+          "A9",
+          "passive"
+        ],
+        "A12": [
+          "A12",
+          "passive"
+        ],
+        "B1": [
+          "B1",
+          "passive"
+        ],
+        "B4": [
+          "B4",
+          "passive"
+        ],
+        "B5": [
+          "B5",
+          "passive"
+        ],
+        "B6": [
+          "B6",
+          "passive"
+        ],
+        "B7": [
+          "B7",
+          "passive"
+        ],
+        "B8": [
+          "B8",
+          "passive"
+        ],
+        "B9": [
+          "B9",
+          "passive"
+        ],
+        "B12": [
+          "B12",
+          "passive"
+        ],
+        "SHIELD": [
+          "SHIELD",
+          "passive"
+        ]
+      },
+      "J2_device": {
+        "NTC": [
+          "NTC",
+          "passive"
+        ],
+        "P+": [
+          "P+",
+          "passive"
+        ],
+        "P-": [
+          "P-",
+          "passive"
+        ]
+      },
+      "J3_device": {
+        "EN": [
+          "EN",
+          "input"
+        ],
+        "GND": [
+          "GND",
+          "power_in"
+        ],
+        "VIN": [
+          "VIN",
+          "power_in"
+        ],
+        "VOUT": [
+          "VOUT",
+          "power_out"
+        ]
+      },
+      "J4_device": {
+        "1": [
+          "sense",
+          "passive"
+        ],
+        "2": [
+          "return",
+          "passive"
+        ]
+      },
+      "J_HOST_AUDIO_device": {
+        "1": [
+          "5V_IN",
+          "power_in"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ]
+      },
+      "J_HOST_MCU_device": {
+        "1": [
+          "5V_IN",
+          "power_in"
+        ],
+        "2": [
+          "3V3_OUT",
+          "power_out"
+        ],
+        "3": [
+          "SDA",
+          "bidirectional"
+        ],
+        "4": [
+          "SCL",
+          "bidirectional"
+        ],
+        "5": [
+          "GND",
+          "power_in"
+        ]
+      },
+      "J_HOST_SERVO_device": {
+        "1": [
+          "5V_IN",
+          "power_in"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ]
+      },
+      "L1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "Q1_device": {
+        "1": [
+          "B",
+          "passive"
+        ],
+        "2": [
+          "E",
+          "passive"
+        ],
+        "3": [
+          "C",
+          "passive"
+        ]
+      },
+      "Q2_device": {
+        "1": [
+          "B",
+          "passive"
+        ],
+        "2": [
+          "E",
+          "passive"
+        ],
+        "3": [
+          "C",
+          "passive"
+        ]
+      },
+      "Q3_device": {
+        "1": [
+          "B",
+          "passive"
+        ],
+        "2": [
+          "E",
+          "passive"
+        ],
+        "3": [
+          "C",
+          "passive"
+        ]
+      },
+      "R10_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R11_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R12_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R13_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R14_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R15_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R16_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R17_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R18_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R19_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R20_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R21_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R22_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R23_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R24_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R25_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R26_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R27_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R28_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R29_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R30_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R31_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R32_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R33_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R34_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R35_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R37_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R38_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R39_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R3_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R40_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R41_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R42_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R43_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R44_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R45_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R46_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R47_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R48_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R49_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R4_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R50_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R51_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R52_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R53_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R54_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R55_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R56_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R57_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R58_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R59_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R5_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R60_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R61_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R62_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R63_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R64_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R65_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R66_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R67_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R68_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R6_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R7_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R8_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "R9_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RAUX1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RAUX2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ10_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ11_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ12_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ13_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ14_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ15_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ16_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ17_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ18_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ19_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ20_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ21_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ22_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ23_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ24_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ25_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ26_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ3_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ4_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ5_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ6_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ7_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ8_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RCSQ9_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RHOST1_FLT_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RHOST1_ILIM_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RHOST2_FLT_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RHOST2_ILIM_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RHOST3_FLT_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RHOST3_ILIM_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RIP1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RISO1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RRC1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RRC2_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RRC3_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RRC4_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RRC5_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "RSHD1_device": {
+        "1": [
+          "1",
+          "passive"
+        ],
+        "2": [
+          "2",
+          "passive"
+        ]
+      },
+      "SW1_device": {
+        "1": [
+          "contact",
+          "passive"
+        ],
+        "2": [
+          "return",
+          "passive"
+        ]
+      },
+      "U10_device": {
+        "1": [
+          "CLK",
+          "input"
+        ],
+        "2": [
+          "D",
+          "input"
+        ],
+        "3": [
+          "Q_N",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "Q",
+          "output"
+        ],
+        "6": [
+          "CLR_N",
+          "input"
+        ],
+        "7": [
+          "PRE_N",
+          "input"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U11_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U12_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U13_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "2A",
+          "input"
+        ],
+        "4": [
+          "2Y",
+          "output"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ],
+        "6": [
+          "1Y",
+          "output"
+        ]
+      },
+      "U14_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U15_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U16_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U17_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U18_device": {
+        "1": [
+          "NC",
+          "no_connect"
+        ],
+        "2": [
+          "A",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "Y",
+          "output"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U19_device": {
+        "1": [
+          "NC",
+          "no_connect"
+        ],
+        "2": [
+          "A",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "Y",
+          "output"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U1_device": {
+        "1": [
+          "VBUS",
+          "power_in"
+        ],
+        "2": [
+          "D+",
+          "bidirectional"
+        ],
+        "3": [
+          "D-",
+          "bidirectional"
+        ],
+        "4": [
+          "STAT",
+          "open_collector"
+        ],
+        "5": [
+          "SCL",
+          "input"
+        ],
+        "6": [
+          "SDA",
+          "bidirectional"
+        ],
+        "7": [
+          "INT",
+          "open_collector"
+        ],
+        "8": [
+          "OTG",
+          "input"
+        ],
+        "9": [
+          "CE",
+          "input"
+        ],
+        "10": [
+          "ILIM",
+          "passive"
+        ],
+        "11": [
+          "TS",
+          "passive"
+        ],
+        "12": [
+          "QON",
+          "input"
+        ],
+        "13": [
+          "BAT",
+          "power_in"
+        ],
+        "14": [
+          "BAT",
+          "power_in"
+        ],
+        "15": [
+          "SYS",
+          "power_out"
+        ],
+        "16": [
+          "SYS",
+          "passive"
+        ],
+        "17": [
+          "PGND",
+          "power_in"
+        ],
+        "18": [
+          "PGND",
+          "power_in"
+        ],
+        "19": [
+          "SW",
+          "power_out"
+        ],
+        "20": [
+          "SW",
+          "passive"
+        ],
+        "21": [
+          "BTST",
+          "passive"
+        ],
+        "22": [
+          "REGN",
+          "power_out"
+        ],
+        "23": [
+          "PMID",
+          "power_out"
+        ],
+        "24": [
+          "DSEL",
+          "open_collector"
+        ],
+        "25": [
+          "EP",
+          "power_in"
+        ]
+      },
+      "U20_device": {
+        "1": [
+          "OUT_A",
+          "open_collector"
+        ],
+        "2": [
+          "IN_A_N",
+          "input"
+        ],
+        "3": [
+          "IN_A_P",
+          "input"
+        ],
+        "4": [
+          "VCC",
+          "power_in"
+        ],
+        "5": [
+          "IN_B_P",
+          "input"
+        ],
+        "6": [
+          "IN_B_N",
+          "input"
+        ],
+        "7": [
+          "OUT_B",
+          "open_collector"
+        ],
+        "8": [
+          "OUT_C",
+          "open_collector"
+        ],
+        "9": [
+          "IN_C_N",
+          "input"
+        ],
+        "10": [
+          "IN_C_P",
+          "input"
+        ],
+        "11": [
+          "VEE",
+          "power_in"
+        ],
+        "12": [
+          "IN_D_P",
+          "input"
+        ],
+        "13": [
+          "IN_D_N",
+          "input"
+        ],
+        "14": [
+          "OUT_D",
+          "open_collector"
+        ]
+      },
+      "U21_device": {
+        "1": [
+          "OUT_A",
+          "open_collector"
+        ],
+        "2": [
+          "IN_A_N",
+          "input"
+        ],
+        "3": [
+          "IN_A_P",
+          "input"
+        ],
+        "4": [
+          "VCC",
+          "power_in"
+        ],
+        "5": [
+          "IN_B_P",
+          "input"
+        ],
+        "6": [
+          "IN_B_N",
+          "input"
+        ],
+        "7": [
+          "OUT_B",
+          "open_collector"
+        ],
+        "8": [
+          "OUT_C",
+          "open_collector"
+        ],
+        "9": [
+          "IN_C_N",
+          "input"
+        ],
+        "10": [
+          "IN_C_P",
+          "input"
+        ],
+        "11": [
+          "VEE",
+          "power_in"
+        ],
+        "12": [
+          "IN_D_P",
+          "input"
+        ],
+        "13": [
+          "IN_D_N",
+          "input"
+        ],
+        "14": [
+          "OUT_D",
+          "open_collector"
+        ]
+      },
+      "U22_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U23_device": {
+        "1": [
+          "NC",
+          "no_connect"
+        ],
+        "2": [
+          "A",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "Y",
+          "output"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U24_device": {
+        "1": [
+          "NC",
+          "no_connect"
+        ],
+        "2": [
+          "A",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "Y",
+          "output"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U25_device": {
+        "1": [
+          "NC",
+          "no_connect"
+        ],
+        "2": [
+          "A",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "Y",
+          "output"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U26_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U27_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U28_device": {
+        "1": [
+          "RESET_N",
+          "open_collector"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "MR_N",
+          "input"
+        ],
+        "4": [
+          "CT",
+          "input"
+        ],
+        "5": [
+          "SENSE",
+          "input"
+        ],
+        "6": [
+          "VDD",
+          "power_in"
+        ]
+      },
+      "U29_device": {
+        "1": [
+          "RESET_N",
+          "open_collector"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "MR_N",
+          "input"
+        ],
+        "4": [
+          "CT",
+          "input"
+        ],
+        "5": [
+          "SENSE",
+          "input"
+        ],
+        "6": [
+          "VDD",
+          "power_in"
+        ]
+      },
+      "U2_device": {
+        "1": [
+          "EN/UVLO",
+          "input"
+        ],
+        "2": [
+          "OVLO",
+          "input"
+        ],
+        "3": [
+          "AUXOFF",
+          "open_collector"
+        ],
+        "4": [
+          "FLT",
+          "open_collector"
+        ],
+        "5": [
+          "IN",
+          "power_in"
+        ],
+        "6": [
+          "OUT",
+          "power_out"
+        ],
+        "7": [
+          "dVdt",
+          "passive"
+        ],
+        "8": [
+          "GND",
+          "power_in"
+        ],
+        "9": [
+          "ILM",
+          "passive"
+        ],
+        "10": [
+          "ITIMER",
+          "passive"
+        ]
+      },
+      "U30_device": {
+        "1": [
+          "RESET_N",
+          "open_collector"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "MR_N",
+          "input"
+        ],
+        "4": [
+          "CT",
+          "input"
+        ],
+        "5": [
+          "SENSE",
+          "input"
+        ],
+        "6": [
+          "VDD",
+          "power_in"
+        ]
+      },
+      "U31_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U32_device": {
+        "1": [
+          "NC",
+          "no_connect"
+        ],
+        "2": [
+          "A",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "Y",
+          "open_collector"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "U3_device": {
+        "1": [
+          "IN",
+          "power_in"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "EN",
+          "input"
+        ],
+        "4": [
+          "FAULT",
+          "open_collector"
+        ],
+        "5": [
+          "ILIM",
+          "passive"
+        ],
+        "6": [
+          "OUT",
+          "power_out"
+        ]
+      },
+      "U4_device": {
+        "1": [
+          "EN/UVLO",
+          "input"
+        ],
+        "2": [
+          "OVLO",
+          "input"
+        ],
+        "3": [
+          "AUXOFF",
+          "open_collector"
+        ],
+        "4": [
+          "FLT",
+          "open_collector"
+        ],
+        "5": [
+          "IN",
+          "power_in"
+        ],
+        "6": [
+          "OUT",
+          "power_out"
+        ],
+        "7": [
+          "dVdt",
+          "passive"
+        ],
+        "8": [
+          "GND",
+          "power_in"
+        ],
+        "9": [
+          "ILM",
+          "passive"
+        ],
+        "10": [
+          "ITIMER",
+          "passive"
+        ]
+      },
+      "U5_device": {
+        "1": [
+          "GND",
+          "power_in"
+        ],
+        "2": [
+          "IN",
+          "power_in"
+        ],
+        "3": [
+          "OUT",
+          "power_out"
+        ],
+        "4": [
+          "NC",
+          "no_connect"
+        ],
+        "5": [
+          "NC",
+          "no_connect"
+        ]
+      },
+      "U6_device": {
+        "1": [
+          "CC1",
+          "bidirectional"
+        ],
+        "2": [
+          "CC2",
+          "bidirectional"
+        ],
+        "3": [
+          "PORT",
+          "input"
+        ],
+        "4": [
+          "VBUS_DET",
+          "input"
+        ],
+        "5": [
+          "ADDR",
+          "input"
+        ],
+        "6": [
+          "OUT3",
+          "open_collector"
+        ],
+        "7": [
+          "OUT1",
+          "open_collector"
+        ],
+        "8": [
+          "OUT2",
+          "open_collector"
+        ],
+        "9": [
+          "ID",
+          "open_collector"
+        ],
+        "10": [
+          "GND",
+          "power_in"
+        ],
+        "11": [
+          "EN_N",
+          "input"
+        ],
+        "12": [
+          "VDD",
+          "power_in"
+        ]
+      },
+      "U7_device": {
+        "1": [
+          "RESET_N",
+          "open_collector"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "MR_N",
+          "input"
+        ],
+        "4": [
+          "CT",
+          "passive"
+        ],
+        "5": [
+          "SENSE",
+          "input"
+        ],
+        "6": [
+          "VDD",
+          "power_in"
+        ]
+      },
+      "U8_device": {
+        "1": [
+          "SETA",
+          "passive"
+        ],
+        "2": [
+          "SETB",
+          "passive"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "OUTB",
+          "open_collector"
+        ],
+        "5": [
+          "VDD",
+          "power_in"
+        ],
+        "6": [
+          "OUTA",
+          "open_collector"
+        ]
+      },
+      "U9_device": {
+        "1": [
+          "SETA",
+          "passive"
+        ],
+        "2": [
+          "SETB",
+          "passive"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "OUTB",
+          "open_collector"
+        ],
+        "5": [
+          "VDD",
+          "power_in"
+        ],
+        "6": [
+          "OUTA",
+          "open_collector"
+        ]
+      },
+      "UAUX1_device": {
+        "1": [
+          "GND",
+          "power_in"
+        ],
+        "2": [
+          "IN",
+          "power_in"
+        ],
+        "3": [
+          "OUT",
+          "power_out"
+        ],
+        "4": [
+          "NC1",
+          "no_connect"
+        ],
+        "5": [
+          "NC2",
+          "no_connect"
+        ]
+      },
+      "UAUX2_device": {
+        "1": [
+          "IN",
+          "power_in"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "EN",
+          "input"
+        ],
+        "4": [
+          "FAULT",
+          "open_collector"
+        ],
+        "5": [
+          "ILIM",
+          "passive"
+        ],
+        "6": [
+          "OUT",
+          "power_out"
+        ]
+      },
+      "UCSQ10_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ11_device": {
+        "1": [
+          "CLK",
+          "input"
+        ],
+        "2": [
+          "D",
+          "input"
+        ],
+        "3": [
+          "Q_N",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "Q",
+          "output"
+        ],
+        "6": [
+          "CLR_N",
+          "input"
+        ],
+        "7": [
+          "PRE_N",
+          "input"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ12_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ13_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ14_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ15_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ16_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ1_device": {
+        "1": [
+          "OUTA",
+          "open_collector"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "INA+",
+          "input"
+        ],
+        "4": [
+          "INB-",
+          "input"
+        ],
+        "5": [
+          "VDD",
+          "power_in"
+        ],
+        "6": [
+          "OUTB",
+          "open_collector"
+        ]
+      },
+      "UCSQ2_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ3_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ4_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ5_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ6_device": {
+        "1": [
+          "NC",
+          "no_connect"
+        ],
+        "2": [
+          "A",
+          "input"
+        ],
+        "3": [
+          "GND",
+          "power_in"
+        ],
+        "4": [
+          "Y",
+          "open_collector"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UCSQ7_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "2A",
+          "input"
+        ],
+        "4": [
+          "2Y",
+          "output"
+        ],
+        "5": [
+          "VCC",
+          "power_in"
+        ],
+        "6": [
+          "1Y",
+          "output"
+        ]
+      },
+      "UCSQ8_device": {
+        "1": [
+          "RESET",
+          "open_collector"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "MR",
+          "input"
+        ],
+        "4": [
+          "CT",
+          "passive"
+        ],
+        "5": [
+          "SENSE",
+          "input"
+        ],
+        "6": [
+          "VDD",
+          "power_in"
+        ]
+      },
+      "UCSQ9_device": {
+        "1": [
+          "1A",
+          "input"
+        ],
+        "2": [
+          "1B",
+          "input"
+        ],
+        "3": [
+          "2Y",
+          "output"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "2A",
+          "input"
+        ],
+        "6": [
+          "2B",
+          "input"
+        ],
+        "7": [
+          "1Y",
+          "output"
+        ],
+        "8": [
+          "VCC",
+          "power_in"
+        ]
+      },
+      "UHOST1_device": {
+        "1": [
+          "IN",
+          "power_in"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "EN",
+          "input"
+        ],
+        "4": [
+          "FAULT",
+          "open_collector"
+        ],
+        "5": [
+          "ILIM",
+          "passive"
+        ],
+        "6": [
+          "OUT",
+          "power_out"
+        ]
+      },
+      "UHOST2_device": {
+        "1": [
+          "IN",
+          "power_in"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "EN",
+          "input"
+        ],
+        "4": [
+          "FAULT",
+          "open_collector"
+        ],
+        "5": [
+          "ILIM",
+          "passive"
+        ],
+        "6": [
+          "OUT",
+          "power_out"
+        ]
+      },
+      "UHOST3_device": {
+        "1": [
+          "IN",
+          "power_in"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "EN",
+          "input"
+        ],
+        "4": [
+          "FAULT",
+          "open_collector"
+        ],
+        "5": [
+          "ILIM",
+          "passive"
+        ],
+        "6": [
+          "OUT",
+          "power_out"
+        ]
+      },
+      "UISO1_device": {
+        "1": [
+          "SDA_B",
+          "bidirectional"
+        ],
+        "2": [
+          "GND",
+          "power_in"
+        ],
+        "3": [
+          "VCCA",
+          "power_in"
+        ],
+        "4": [
+          "SDA_A",
+          "bidirectional"
+        ],
+        "5": [
+          "SCL_A",
+          "bidirectional"
+        ],
+        "6": [
+          "OE",
+          "input"
+        ],
+        "7": [
+          "VCCB",
+          "power_in"
+        ],
+        "8": [
+          "SCL_B",
+          "bidirectional"
+        ]
+      },
+      "UL1_device": {
+        "1": [
+          "MARGB",
+          "input"
+        ],
+        "2": [
+          "VPWR",
+          "power_in"
+        ],
+        "3": [
+          "VDD",
+          "power_in"
+        ],
+        "4": [
+          "GND",
+          "power_in"
+        ],
+        "5": [
+          "ON",
+          "input"
+        ],
+        "6": [
+          "ASEL1",
+          "input"
+        ],
+        "7": [
+          "ASEL2",
+          "input"
+        ],
+        "8": [
+          "ASEL3",
+          "input"
+        ],
+        "9": [
+          "EN1",
+          "open_collector"
+        ],
+        "10": [
+          "EN2",
+          "open_collector"
+        ],
+        "11": [
+          "EN3",
+          "open_collector"
+        ],
+        "12": [
+          "EN4",
+          "open_collector"
+        ],
+        "13": [
+          "EN5",
+          "open_collector"
+        ],
+        "14": [
+          "EN6",
+          "open_collector"
+        ],
+        "15": [
+          "ALERTB",
+          "open_collector"
+        ],
+        "16": [
+          "FAULTB",
+          "open_collector"
+        ],
+        "17": [
+          "RSTB",
+          "open_collector"
+        ],
+        "18": [
+          "SDA",
+          "bidirectional"
+        ],
+        "19": [
+          "SCL",
+          "input"
+        ],
+        "20": [
+          "SPCLK",
+          "bidirectional"
+        ],
+        "21": [
+          "SHARE_CLK",
+          "open_collector"
+        ],
+        "22": [
+          "WP",
+          "input"
+        ],
+        "23": [
+          "V6",
+          "input"
+        ],
+        "24": [
+          "V5",
+          "input"
+        ],
+        "25": [
+          "V4",
+          "input"
+        ],
+        "26": [
+          "V3",
+          "input"
+        ],
+        "27": [
+          "V2",
+          "input"
+        ],
+        "28": [
+          "V1",
+          "input"
+        ],
+        "29": [
+          "EP",
+          "passive"
+        ]
+      },
+      "URC1_device": {
+        "1": [
+          "GND",
+          "power_in"
+        ],
+        "2": [
+          "VOUT",
+          "power_out"
+        ],
+        "3": [
+          "VIN1",
+          "power_in"
+        ],
+        "4": [
+          "PR1",
+          "input"
+        ],
+        "5": [
+          "MODE",
+          "input"
+        ],
+        "6": [
+          "VIN2",
+          "power_in"
+        ],
+        "7": [
+          "VOUT",
+          "passive"
+        ],
+        "8": [
+          "ST",
+          "open_collector"
+        ]
+      },
+      "W1_device": {
+        "1": [
+          "board",
+          "passive"
+        ],
+        "2": [
+          "remote",
+          "passive"
+        ]
+      },
+      "W2_device": {
+        "1": [
+          "board",
+          "passive"
+        ],
+        "2": [
+          "remote",
+          "passive"
+        ]
+      },
+      "W3_device": {
+        "1": [
+          "board",
+          "passive"
+        ],
+        "2": [
+          "remote",
+          "passive"
+        ]
+      },
+      "W4_device": {
+        "1": [
+          "board",
+          "passive"
+        ],
+        "2": [
+          "remote",
+          "passive"
+        ]
+      },
+      "W5_device": {
+        "1": [
+          "board",
+          "passive"
+        ],
+        "2": [
+          "remote",
+          "passive"
+        ]
+      },
+      "W6_device": {
+        "1": [
+          "board",
+          "passive"
+        ],
+        "2": [
+          "remote",
+          "passive"
+        ]
+      },
+      "W7_device": {
+        "1": [
+          "board",
+          "passive"
+        ],
+        "2": [
+          "remote",
+          "passive"
+        ]
+      },
+      "W8_device": {
+        "1": [
+          "board",
+          "passive"
+        ],
+        "2": [
+          "remote",
+          "passive"
+        ]
+      }
+    },
+    "network_sha256": "6d5fde68fb8586f9a10183c500c4c4718a9a3dcad116d1f3120f55a685817c31",
+    "native_project_files": [
+      {
+        "file": "electronics/kicad_power_system_v2_B2/01_sheet.kicad_sch",
+        "sha256": "5a4927666af838328cd1cbf3df0cc59ba370b201e4eedd46682337efbf13f786"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/02_sheet.kicad_sch",
+        "sha256": "1060598ef87ad68828fe8204c03c80d29d2cbb8dc2b4bae94720591c56f2ea88"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/03_sheet.kicad_sch",
+        "sha256": "3f910e7afeb1d95608a0be03c3e2f02d15abcd2be8dae0d632e90d451a2c82f3"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/04_sheet.kicad_sch",
+        "sha256": "82ccd8bfcc67cdd7587f79c345a2e5c30786c9d9f32ec9025567ba3999f86833"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/05_sheet.kicad_sch",
+        "sha256": "d77211cb9af8fcd224b5418efd523926566ef6d5586d779a335bdee9e383212f"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/06_sheet.kicad_sch",
+        "sha256": "49b7bcc1704a868c0ffcb4c5b896c287d41e3e4c291106490edf44f916a24fc8"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/07_sheet.kicad_sch",
+        "sha256": "40eb13265966b4bbae847a2f5d8f8e81f36826e36e4e5a1a87b51ad3c0ee6978"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/08_sheet.kicad_sch",
+        "sha256": "12c942dacc7bc9c50494dbee6ac0dadd9cce448ccad8d553795ecfb2e7ce408a"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/09_sheet.kicad_sch",
+        "sha256": "7ef50be82e0bc4f014015f5a64dd907e237147293b7f8e462226ca8f1edd5bc4"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/10_sheet.kicad_sch",
+        "sha256": "3aa605417e8e54e87b04fc86a78b369e2229c7ef09c3ba48c2d4ec6ff5a85855"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/11_sheet.kicad_sch",
+        "sha256": "d4acbfa1de7ffd090af2df42dcb7ee2d839c843682f97b12616c1cc4cd2d9cd6"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/12_sheet.kicad_sch",
+        "sha256": "a7d1baf78e0fadb117fe70627e3fa9ed59a6dcea1b94b32d70a55a9b3c183f14"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/13_sheet.kicad_sch",
+        "sha256": "80e74cd323c2f17f0b5282e88a818c3d0a0684a9ca57813d4bc676c61365be38"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/14_sheet.kicad_sch",
+        "sha256": "47b298564a32b02cd2eeae4a916d8cfb5e887da3622ed4e37384150c69a26605"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/15_sheet.kicad_sch",
+        "sha256": "e74d4dce6595bdf274c474e4501496396bac880c1a837d87ae1a5eb8c1355cb8"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/16_sheet.kicad_sch",
+        "sha256": "b58bf758eeff1cf08822aec4a3e4fbf29fdcee8815d5c458bed3262635d7c3b7"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/17_sheet.kicad_sch",
+        "sha256": "fc441dc6033a04ad04e4f83df22c306fe0e1dda901dc33a90a88bf2d08409875"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/18_sheet.kicad_sch",
+        "sha256": "0ecbb080d0d7b1bc865e3e4c5c16cd1cbaab89864cc9d15e07c8fa8d6014a084"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/19_sheet.kicad_sch",
+        "sha256": "4f352f5ce49960d547bd8ae41a4142785f5693fc841d25e82bf6ebc0b3debaba"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/20_sheet.kicad_sch",
+        "sha256": "b1a7aa17e4af2d706b8778f86f50eeff6b8e9e186cdf56f6b713430c802dac57"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/21_sheet.kicad_sch",
+        "sha256": "3c87972180122b61383886736887a5313e84af185e697a679bd5283ed3028907"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/22_sheet.kicad_sch",
+        "sha256": "f5547f254f47584ed8cc06033778044995bdde69ea8d69c120b897289f9dc346"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/23_sheet.kicad_sch",
+        "sha256": "7cef50edd031aeb0fc03732da0b7c774e1010f1f2295543bf1412d217ceafdf4"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/24_sheet.kicad_sch",
+        "sha256": "c40d741bc484ca084d4369dea7f2902f39ee5f1741af4bf333abc0134242a9d1"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/25_sheet.kicad_sch",
+        "sha256": "d4bcb24b00105794fb8dadbc2605333c80cf46d5390d9fc3ad63ac9a09706f33"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/26_sheet.kicad_sch",
+        "sha256": "929a9cfb0d815616c0abc32bc9435fee0a35615aa7752900f9def9ca1bcc7e9c"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/27_sheet.kicad_sch",
+        "sha256": "55785d2ac95cee82f420ec4df2e3c3b3285ee830d406c4049efeaf630863310b"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/28_sheet.kicad_sch",
+        "sha256": "04fdcc0fb7cab6be60e69110b032b65072cde311075cc124bc710e8819197128"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/29_sheet.kicad_sch",
+        "sha256": "46da7e41f26516e094ee491d76c0f32474208772afac7cabac3f7a0d31c9374b"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/30_sheet.kicad_sch",
+        "sha256": "3d480bb6b2e6e8ea5465ffc2cc7720df6e493c782dc634c8e7d3ee704fc20450"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/31_sheet.kicad_sch",
+        "sha256": "202e56d66d4cd29cd3624b241eadef7aabacd1b675ed1199a420e821d5c12e60"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/32_sheet.kicad_sch",
+        "sha256": "9d71b9695251383bcc6f5233167f894567c45a269e9e3f59eabecc497fe988e2"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/Mochi_PS2.kicad_sym",
+        "sha256": "74f9783b915fe683d3a3aeb7aaec7e968d45e0b54679bb667aad7530948b91b6"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_prl",
+        "sha256": "133b442b4c21108a4862be60fd9c3d8fe43411e3cd15aee63d7551438e33e1ae"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_pro",
+        "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_sch",
+        "sha256": "c07f47a4dc466b74abc0e50dba06a500e2bf5cc55b4698f5ca21860b822e8424"
+      },
+      {
+        "file": "electronics/kicad_power_system_v2_B2/sym-lib-table",
+        "sha256": "d9ea18306f900fb2413463b5fd18a9dcf0812c842407a503a6676c53efab8ab5"
+      }
+    ]
+  },
+  "IC_count": 56,
+  "current_main_power_revision": "IP1",
+  "safety_approval": false,
+  "manufacturing_release": false,
+  "retained_gaps": [
+    "PS2 is an isolated convergence candidate; IP1 remains the current B2 main power pointer and R39/RIP1/RRC4/RRC5 remain DNP.",
+    "Exact TVS diode MPN/archive PDF, sustained 20V USB-PD abuse fuse coordination, and IEC 61000-4-2 port ESD discharge tests remain open (B2/B7).",
+    "Off-state single-TMP390 failed-normal hardware self-test, TLV704 4.48V/35C/150mA dropout, LP954896 pack recovery evidence, LTC2937 bench EEPROM programming, and B7 physical tests remain open."
+  ]
+}

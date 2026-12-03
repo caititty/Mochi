@@ -1,0 +1,125 @@
+{
+  "checked_at": "2026-11-28T13:44:19.812186+08:00",
+  "files": [
+    {
+      "id": "B224",
+      "title": "TPS2553 input current limit switch",
+      "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+      "file": "research/b22/sources/tps2553.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 2470936,
+      "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e"
+    },
+    {
+      "id": "B225",
+      "title": "TPS3808 supervisory reset",
+      "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+      "file": "research/b22/sources/tps3808.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 2044617,
+      "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83"
+    },
+    {
+      "id": "B226",
+      "title": "SN74LVC1G74 hardware arm latch",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
+      "file": "research/b22/sources/sn74lvc1g74.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 1427201,
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a"
+    },
+    {
+      "id": "B227",
+      "title": "SN74LVC1G17 switch Schmitt buffer",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+      "file": "research/b22/sources/sn74lvc1g17.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 3016272,
+      "sha256": "ade19853307838593bd60d27ae4f6a026fc8a52935de8d5f487457b8214e050f"
+    },
+    {
+      "id": "B228",
+      "title": "TLV704 high input voltage CC-domain LDO",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv704.pdf",
+      "file": "research/b22/sources/tlv704.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 6697113,
+      "sha256": "4e3d09609c7cbe65cc991e6fd37e3ab07b0a2bbd0fedfd6c913e51541dfa7158"
+    },
+    {
+      "id": "B229",
+      "title": "SN74LVC2G08 hardware AND gate",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf",
+      "file": "research/b22/sources/sn74lvc2g08.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 784167,
+      "sha256": "75dff6a7b9ba988865b776e0f7c5dd2855f13f64f05bfcda3b1baec886007199"
+    },
+    {
+      "id": "B230",
+      "title": "SN74LVC2G32 hardware OR gate",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g32.pdf",
+      "file": "research/b22/sources/sn74lvc2g32.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 771819,
+      "sha256": "6a22b3c7445d250e3e9e4f335e5bc9cff1aee0b3d3a1184a9a4a62f32b48f71c"
+    },
+    {
+      "id": "B231",
+      "title": "SN74LVC2G14 Schmitt inverter",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf",
+      "file": "research/b22/sources/sn74lvc2g14.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 1393950,
+      "sha256": "a38d473910e6ebc719730b0d8f3ec71672daa02bc51cf0eb4e74b8067974068b"
+    },
+    {
+      "id": "B232",
+      "title": "TI SN74LVC1G06",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf",
+      "file": "research/b22/sources/sn74lvc1g06.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 2771559,
+      "sha256": "cd5a6836d22be6b78edced8422d4b903db2c7b8abbfe7cf45d76e14bbe63a275"
+    },
+    {
+      "id": "B233",
+      "title": "TI SN74LVC1G11",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf",
+      "file": "research/b22/sources/sn74lvc1g11.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 2407008,
+      "sha256": "05464c6cc1df6867150f87b4ce274f41f34e1f7135fc81174f5b9cef70e3d561"
+    },
+    {
+      "id": "B234",
+      "title": "Pololu U3V70F5 enable bias and output accuracy",
+      "url": "https://www.pololu.com/product/2891",
+      "file": "research/b22/sources/Pololu_2891.html",
+      "kind": "html",
+      "status": "ARCHIVED",
+      "bytes": 73944,
+      "sha256": "4d531661a5d703afd1a314c7a8ae7438adf25bb4b3804504163518e88b0bdd40"
+    }
+  ]
+}

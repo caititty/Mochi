@@ -1,0 +1,747 @@
+[
+  {
+    "id": "S01",
+    "title": "Espressif ESP32-S3-WROOM-1 datasheet",
+    "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+    "evidence": "Manufacturer PDF, archived; module dimensions/order code; see model selection and mechanical drawing",
+    "verified_facts": [
+      "N16R8 is 16 MB Flash + 8 MB PSRAM; this is a module option, not a unique development-board outline.",
+      "Module outline 18x25.5x3.1 mm; no mounting screw holes on the bare module."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S02",
+    "title": "Waveshare ESP32-S3-DEV-KIT documentation",
+    "url": "https://docs.waveshare.com/ESP32-S3-DEV-KIT-N8R8",
+    "evidence": "Manufacturer documentation and dimension image, image archived",
+    "verified_facts": [
+      "N16R8 board SKU 28409 is listed in the family comparison.",
+      "Dimension image: 63.30x25.40 mm, corner centre offsets 1.80 mm, transverse centre span 21.80 mm. PCB thickness/height and hole diameters not frozen."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S03",
+    "title": "EastRising ER-TFTM024IPS-3",
+    "url": "https://www.buydisplay.com/download/manual/ER-TFTM024IPS-3_Datasheet.pdf",
+    "evidence": "Manufacturer PDF archived; p6 specification, p7 mechanical variant, p13 electrical table",
+    "verified_facts": [
+      "IPS, ST7789, 240x320; PCB 56.00x72.70 mm; active area 36.72x48.96 mm.",
+      "Module current 85 mA typical/100 mA maximum at listed 3.3 V or 5 V conditions; backlight setting and test configuration must be confirmed.",
+      "Drawings show touch/connection variants. No-touch ordering, connector population, stack and holes remain to be matched."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S04",
+    "title": "TDK InvenSense INMP441",
+    "url": "https://product.tdk.com/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/inmp441.pdf",
+    "evidence": "Manufacturer datasheet via web; local download not yet obtained",
+    "verified_facts": [
+      "IC nominal 4.72x3.76x1.00 mm, bottom sound port; these are not breakout-board dimensions.",
+      "At 3.3 V: normal current 2.2 mA typical, 2.5 mA maximum. At 1.8 V: 1.4/1.6 mA. Do not budget 1.4 mA for 3.3 V."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S05",
+    "title": "Adafruit MAX98357A breakout #3006",
+    "url": "https://www.adafruit.com/product/3006",
+    "evidence": "Manufacturer product page read; PCB CAD linked from guide",
+    "verified_facts": [
+      "Listed product outline 19.4x17.8x3.0 mm; June 2024 revision added a terminal block, so 3.0 mm must not be assumed to include current populated terminal height.",
+      "5 V output rating 1.8 W into 8 ohm at 10% THD; this is output power, not board heat."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S06",
+    "title": "Same Sky CMS-28588N-L152",
+    "url": "https://www.sameskydevices.com/product/resource/cms-28588n-l152.pdf",
+    "evidence": "Manufacturer PDF archived; p1 ratings, p2 mechanical drawing visually reviewed",
+    "verified_facts": [
+      "Round 28 +/-0.2 mm, depth 5.5 +/-0.2 mm, 8 ohm, rated 2 W.",
+      "L152 drawing has 152 +/-5 mm leads. Connector variants differ; no screw holes inferred from drawing circles."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S07",
+    "title": "TowerPro SG90 Analog",
+    "url": "https://towerpro.com.tw/product/sg90-analog/",
+    "evidence": "Manufacturer product page, no certified stall-current or complete mounting drawing found",
+    "verified_facts": [
+      "Body 23x12.2x29 mm, nominal supply 4.8 V, mass 9 g; 25 cm lead.",
+      "Stall torque 1.8 kgf cm at 4.8 V. Page has conflicting 0.12 and 0.1 s/60deg figures. Travel, spline, tabs, hole centres and stall current need exact-unit confirmation."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S08",
+    "title": "DNK806090 5000mAh battery with PCM",
+    "url": "https://www.dnkpower.com/wp-content/uploads/2023/11/DNK806090-3.7V-5000mAh-Lipo-Battery-Specification.pdf",
+    "evidence": "Manufacturer PDF read through web; local download returned non-PDF and was discarded",
+    "verified_facts": [
+      "1S 3.7 V 5000 mAh, 4.2 V charging, PCM, nominal 92x60x8 mm. NTC is not confirmed by this sheet.",
+      "Recommended charge 0.2C, maximum 0.5C; charge temperature 0-45 C. These apply to this candidate only, not to an unidentified pack."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S09",
+    "title": "Pololu U3V70F5 #2891",
+    "url": "https://www.pololu.com/product/2891",
+    "evidence": "Manufacturer product page read; purchase-ready candidate, thermal performance in plush remains unknown",
+    "verified_facts": [
+      "Input 2.9-5 V, output 5 V; 40.6x15.2x4.6 mm excluding headers/terminal blocks; two M2-class mounting holes.",
+      "Typical efficiency 80-95% depends on conditions. 10 A is switch input-current limit, not a 5 V output guarantee."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S10",
+    "title": "Adafruit MAX17048 #5580",
+    "url": "https://www.adafruit.com/product/5580",
+    "evidence": "Manufacturer product page and open PCB repository",
+    "verified_facts": [
+      "Listed populated outline 25.7x20.3x7.2 mm; I2C fuel gauge; not a PCM or hardware overcurrent protector."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S11",
+    "title": "Espressif ESP32-S3 PCB layout guidelines",
+    "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html",
+    "evidence": "Manufacturer documentation, module positioning section",
+    "verified_facts": [
+      "Recommends at least 15 mm antenna clearance in all directions inside housing and final throughput/range testing."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S12",
+    "title": "Tontek TTP223-BA6 V2.1",
+    "url": "https://www.tontek.com.tw/uploads/product/243/TTP223-BA6_V2.1_EN.pdf",
+    "evidence": "Manufacturer PDF archived; IC only",
+    "verified_facts": [
+      "Operating range 2.0-5.5 V; low-power no-load current 1.5 uA typical, 3 uA max at 3 V. Module LEDs can dominate.",
+      "Cover thickness/electrode/lead capacitance affect sensitivity; performance through plush is unverified."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S13",
+    "title": "TI BQ25895",
+    "url": "https://www.ti.com/product/BQ25895",
+    "evidence": "Manufacturer product page and archived datasheet; IC candidate only",
+    "verified_facts": [
+      "1S switch-mode buck charger with thermistor sensing, I2C and power path. 5 A capability is not this project's selected charge current.",
+      "No assembled USB-C board was selected. Need schematic, real TS/NTC circuit, input default, watchdog, host-off behavior and CC handling review."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S14",
+    "title": "Analog Devices MAX98357A/B datasheet",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/max98357a-max98357b.pdf",
+    "evidence": "Manufacturer PDF through web; separate from breakout-board geometry",
+    "verified_facts": [
+      "2.4 mA quiescent typical; 92% efficiency at 8 ohm/1 W test condition. I2S for A, left-justified for B; BTL output must not be tied to ground."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "S15",
+    "title": "CadQuery import/export documentation",
+    "url": "https://cadquery.readthedocs.io/en/latest/importexport.html",
+    "evidence": "Official tool documentation",
+    "verified_facts": [
+      "CadQuery Python is editable parametric source; STEP is geometry interchange and does not preserve the script's parametric history."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W01",
+    "title": "Quectel EC200U product family",
+    "url": "https://www.quectel.com/product/lte-ec200u-series/",
+    "evidence": "Official manufacturer family page; regional SKU remains open",
+    "verified_facts": [
+      "Cat.1 bis family; no independent BLE/Wi-Fi module is added to Mochi."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W02",
+    "title": "Quectel EC200U Hardware Design V1.3 CN",
+    "url": "https://images.quectel.com/python/2023/04/Quectel_EC200U%E7%B3%BB%E5%88%97_%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E6%89%8B%E5%86%8C_V1.3.pdf",
+    "evidence": "Official PDF archived; printed pp14,35-40,45,70,83-85; archive manifest includes SHA-256",
+    "verified_facts": [
+      "Module 28x31x2.4 mm nominal; tolerances +/-0.15,+/-0.15,+/-0.2 mm. LCC/LGA, no mounting screws.",
+      "VBAT 3.3-4.3V, nominal 3.8V. Section5.2: supply capability >=2A for LTE-only, >=3A for GSM-capable version.",
+      "Main UART 1.8V; PWRKEY requires its own open-drain/domain review. Recommended 3mm repair spacing to neighbours.",
+      "Regional/firmware-specific current, bands and boot/shutdown must be matched before selection."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W03",
+    "title": "ESP-IDF Unified Provisioning",
+    "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/provisioning/provisioning.html",
+    "evidence": "Official docs resolved to v6.1.1; inspected 2026-11-27",
+    "verified_facts": [
+      "Security2 uses SRP6a and AES-GCM; credential bootstrap and phone SDK integration not implemented."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W04",
+    "title": "ESP-IDF6.0 provisioning migration",
+    "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/migration-guides/release-6.x/6.0/provisioning.html",
+    "evidence": "Official migration guide",
+    "verified_facts": [
+      "wifi_provisioning moved out of IDF and renamed network_provisioning, with API changes."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W05",
+    "title": "ESP-IDF protocomm",
+    "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32s3/api-reference/provisioning/protocomm.html",
+    "evidence": "Official API docs",
+    "verified_facts": [
+      "Application-level secure sessions; do not confuse them with BLE bonding or ownership."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W06",
+    "title": "ESP-IDF NimBLE APIs",
+    "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/bluetooth/nimble/index.html",
+    "evidence": "Official host API documentation",
+    "verified_facts": [
+      "Reference for persistent management GATT; target build and real BLE tests outstanding."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W07",
+    "title": "ESP32-S3 RF coexistence",
+    "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-guides/coexist.html",
+    "evidence": "Official RF coexistence guide",
+    "verified_facts": [
+      "Wi-Fi/BLE share the radio; concurrent operation is scheduled and does not guarantee voice latency."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W08",
+    "title": "ESP WebSocket Client",
+    "url": "https://docs.espressif.com/projects/esp-protocols/esp_websocket_client/docs/latest/index.html",
+    "evidence": "Official ESP-Protocols API",
+    "verified_facts": [
+      "WSS/TLS support; certificate/hostname validation and explicit reconnection policy required."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W09",
+    "title": "Espressif esp_modem",
+    "url": "https://components.espressif.com/components/espressif/esp_modem",
+    "evidence": "Official component registry; v2.1.0 observed",
+    "verified_facts": [
+      "AT/PPP component with hardware flow-control examples. EC200U-specific DCE/firmware support is not assumed."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "W10",
+    "title": "Wokwi ESP32 Simulation",
+    "url": "https://docs.wokwi.com/guides/esp32",
+    "evidence": "Official supported-peripheral table",
+    "verified_facts": [
+      "Wi-Fi supported in simulator, Bluetooth marked not implemented; this cannot certify BLE or LTE radio behavior."
+    ],
+    "checked_date": "2026-11-27"
+  },
+  {
+    "id": "B201",
+    "title": "LiPol LP954896 published pack drawing",
+    "url": "https://www.lipolbattery.com/LiPo-Battery-Datahseet/LiPo_Battery_LP954896_3.7V_5000mAh.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/LP954896.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B202",
+    "title": "LiPol LP954896 product page",
+    "url": "https://www.lipoly-battery.com/lipoly-battery-lp954896-3-7v-5000mah-18-5wh-with-pcm-10k-ntc/",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/LP954896_product.html",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B203",
+    "title": "Waveshare DEV-KIT official mechanical archive",
+    "url": "https://files.waveshare.com/wiki/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-N8R8_20260110.zip",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/waveshare_mechanical.zip",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B204",
+    "title": "Waveshare DEV-KIT schematic",
+    "url": "https://files.waveshare.com/wiki/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-N8R8-schematic.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/waveshare_schematic.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B205",
+    "title": "Adafruit MAX98357A mono PCB",
+    "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/master/Adafruit%20MAX98357%20Breakout.brd",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/MAX98357A_mono.brd",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B206",
+    "title": "Adafruit MAX17048 PCB",
+    "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX17048-PCB/main/Adafruit-MAX17048-STEMMA.brd",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/MAX17048.brd",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B207",
+    "title": "Adafruit MAX98357A vendor STEP",
+    "url": "https://raw.githubusercontent.com/adafruit/Adafruit_CAD_Parts/main/3006%20MAX98357/3006%20MAX98357.step",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/MAX98357A_vendor.step",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B208",
+    "title": "Adafruit MAX17048 vendor STEP",
+    "url": "https://raw.githubusercontent.com/adafruit/Adafruit_CAD_Parts/main/5580%20MAX17048/5580%20MAX17048.step",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/MAX17048_vendor.step",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B209",
+    "title": "TI BQ25895 datasheet",
+    "url": "https://www.ti.com/lit/ds/symlink/bq25895.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/bq25895.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B210",
+    "title": "TI BQ25895 EVM schematic and board reference",
+    "url": "https://www.ti.com/lit/ug/sluuba2b/sluuba2b.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/bq25895_evm.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B211",
+    "title": "TI TUSB320LAI CC controller",
+    "url": "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/tusb320lai.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B212",
+    "title": "TI TPS25947 eFuse",
+    "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/tps25947.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B213",
+    "title": "TI TMP390 hardware thermal switch",
+    "url": "https://www.ti.com/lit/ds/symlink/tmp390.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/tmp390.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B214",
+    "title": "Adafruit MAX98357 PCB license",
+    "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/master/license.txt",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/MAX98357_license.txt",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B215",
+    "title": "Adafruit MAX98357 attribution",
+    "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/master/README.md",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/MAX98357_README.md",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B216",
+    "title": "Adafruit MAX17048 PCB license",
+    "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX17048-PCB/main/license.txt",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/MAX17048_license.txt",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B217",
+    "title": "Adafruit MAX17048 attribution",
+    "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX17048-PCB/main/README.md",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/MAX17048_README.md",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B218",
+    "title": "GlobTek alternate 5000mAh protected pack",
+    "url": "https://spec.globtek.info/spec/pdf/BL5000C21701S1PFTM104IBC1NN",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/globtek_5000.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B219",
+    "title": "TI BQ25606 autonomous charger candidate",
+    "url": "https://www.ti.com/lit/ds/symlink/bq25606.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/bq25606.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B220",
+    "title": "GCT USB4105 manufacturer drawing",
+    "url": "https://gct.co/files/drawings/usb4105.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/usb4105.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B221",
+    "title": "DFRobot DFR0030 manufacturer wiki",
+    "url": "https://wiki.dfrobot.com/dfr0030/",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/DFR0030.html",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B222",
+    "title": "TI TMP117 telemetry sensor candidate",
+    "url": "https://www.ti.com/lit/ds/symlink/tmp117.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/tmp117.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B223",
+    "title": "DFRobot DFR0030 TTP223 schematic",
+    "url": "https://dfimg.dfrobot.com/wiki/17370/DFR0030_capacitive-touch-sensor_schematics_V1.0.pdf",
+    "evidence": "Public manufacturer document; archive/hash in research/b2/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b2/sources/DFR0030_schematic.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B224",
+    "title": "TPS2553 input current limit switch",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/tps2553.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B225",
+    "title": "TPS3808 supervisory reset",
+    "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/tps3808.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B226",
+    "title": "SN74LVC1G74 hardware arm latch",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/sn74lvc1g74.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B227",
+    "title": "SN74LVC1G17 switch Schmitt buffer",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/sn74lvc1g17.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B228",
+    "title": "TLV704 high input voltage CC-domain LDO",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv704.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/tlv704.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B229",
+    "title": "SN74LVC2G08 hardware AND gate",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/sn74lvc2g08.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B230",
+    "title": "SN74LVC2G32 hardware OR gate",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g32.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/sn74lvc2g32.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B231",
+    "title": "SN74LVC2G14 Schmitt inverter",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/sn74lvc2g14.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B232",
+    "title": "TI SN74LVC1G06",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/sn74lvc1g06.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B233",
+    "title": "TI SN74LVC1G11",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/sn74lvc1g11.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B234",
+    "title": "Pololu U3V70F5 enable bias and output accuracy",
+    "url": "https://www.pololu.com/product/2891",
+    "evidence": "Manufacturer archive and hash in research/b22/download_manifest.json",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b22/sources/Pololu_2891.html",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B235",
+    "title": "TI dual NAND gate",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g00.pdf",
+    "evidence": "Manufacturer archive and hash in research/b23/download_manifest.json; use does not imply final selection",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b23/sources/sn74lvc2g00.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B236",
+    "title": "TI powered-off I2C translator",
+    "url": "https://www.ti.com/lit/ds/symlink/tca9406.pdf",
+    "evidence": "Manufacturer archive and hash in research/b23/download_manifest.json; use does not imply final selection",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b23/sources/tca9406.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B237",
+    "title": "onsemi USB presence NPN candidate",
+    "url": "https://www.onsemi.com/pdf/datasheet/mmbt3904lt1-d.pdf",
+    "evidence": "Manufacturer archive and hash in research/b23/download_manifest.json; use does not imply final selection",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b23/sources/mmbt3904.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B238",
+    "title": "TI CC shunt ESD candidate",
+    "url": "https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf",
+    "evidence": "Manufacturer archive and hash in research/b23/download_manifest.json; use does not imply final selection",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b23/sources/tpd2e2u06.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B239",
+    "title": "TI TLV1704 quad rail-to-rail comparator",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv1704.pdf",
+    "evidence": "Manufacturer archive/hash in research/b23b/download_manifest.json; B239 evaluated but not selected, B240 candidate only",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b23b/sources/tlv1704.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "B240",
+    "title": "TI TLV703x/TLV704x nanopower comparators",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv7044.pdf",
+    "evidence": "Manufacturer archive/hash in research/b23b/download_manifest.json; B239 evaluated but not selected, B240 candidate only",
+    "verified_facts": [],
+    "checked_date": "2026-11-28",
+    "local_file": "research/b23b/sources/tlv7044.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "BC01",
+    "title": "Pololu U3V70x dimension diagram",
+    "url": "https://www.pololu.com/file/0J1560/step-up-voltage-regulator-u3v70x-dimensions.pdf",
+    "evidence": "Archived technical document/hash in research/b2_completion/download_manifest.json. BC04 is manufacturer-authored but hosted by a TI forum user; not current order confirmation.",
+    "verified_facts": [],
+    "checked_date": "2026-11-29",
+    "local_file": "research/b2_completion/sources/pololu_dimensions.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "BC02",
+    "title": "Pololu U3V70x family STEP",
+    "url": "https://www.pololu.com/file/0J1561/step-up-voltage-regulator-u3v70x.step",
+    "evidence": "Archived technical document/hash in research/b2_completion/download_manifest.json. BC04 is manufacturer-authored but hosted by a TI forum user; not current order confirmation.",
+    "verified_facts": [],
+    "checked_date": "2026-11-29",
+    "local_file": "research/b2_completion/sources/pololu_family.step",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "BC03",
+    "title": "Pololu U3V70x drill guide",
+    "url": "https://www.pololu.com/file/0J1559/reg21a-drill.dxf",
+    "evidence": "Archived technical document/hash in research/b2_completion/download_manifest.json. BC04 is manufacturer-authored but hosted by a TI forum user; not current order confirmation.",
+    "verified_facts": [],
+    "checked_date": "2026-11-29",
+    "local_file": "research/b2_completion/sources/pololu_drill.dxf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "BC04",
+    "title": "Huawen INP905590P5000D1 pack sheet hosted on TI forum",
+    "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/196/LiPo-905590P5000_2D002D002D00_0611-2020.pdf",
+    "evidence": "Archived technical document/hash in research/b2_completion/download_manifest.json. BC04 is manufacturer-authored but hosted by a TI forum user; not current order confirmation.",
+    "verified_facts": [],
+    "checked_date": "2026-11-29",
+    "local_file": "research/b2_completion/sources/huawen_5000.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "BM01",
+    "title": "TI TLV6700 precision window comparator, Rev B",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv6700.pdf",
+    "evidence": "Official TI document; archive/hash in research/charge_monitor_B2/download_manifest.json; circuit is a disconnected candidate",
+    "verified_facts": [],
+    "checked_date": "2026-11-29",
+    "local_file": "research/charge_monitor_B2/sources/tlv6700.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "BR01",
+    "title": "TI TPS2116 Rev A",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2116.pdf",
+    "evidence": "Official manufacturer PDF, complete range-download archive/SHA256 in research/recovery_B2/download_manifest.json; RC1 supply is standalone, sequencers are unselected alternatives",
+    "verified_facts": [],
+    "checked_date": "2026-11-29",
+    "local_file": "research/recovery_B2/sources/tps2116.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "BR02",
+    "title": "ADI LTC2937 Rev B",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC2937.pdf",
+    "evidence": "Official manufacturer PDF, complete range-download archive/SHA256 in research/recovery_B2/download_manifest.json; RC1 supply is standalone, sequencers are unselected alternatives",
+    "verified_facts": [],
+    "checked_date": "2026-11-29",
+    "local_file": "research/recovery_B2/sources/LTC2937.pdf",
+    "archive_status": "ARCHIVED"
+  },
+  {
+    "id": "BR03",
+    "title": "TI TPS38700 Rev B",
+    "url": "https://www.ti.com/lit/ds/symlink/tps38700.pdf",
+    "evidence": "Official manufacturer PDF, complete range-download archive/SHA256 in research/recovery_B2/download_manifest.json; RC1 supply is standalone, sequencers are unselected alternatives",
+    "verified_facts": [],
+    "checked_date": "2026-11-29",
+    "local_file": "research/recovery_B2/sources/tps38700.pdf",
+    "archive_status": "ARCHIVED"
+  }
+]

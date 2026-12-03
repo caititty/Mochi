@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-28",
+  "authorization": "User explicitly approved Body-only test dependencies in this conversation.",
+  "environment": "/Users/kkie/toyPrograms/Mochi/mochi-body/.venv",
+  "installed_versions": {
+    "jsonschema": "4.26.0",
+    "attrs": "26.1.0",
+    "jsonschema-specifications": "2025.9.1",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "typing-extensions": "4.16.0"
+  },
+  "changes_scope": "Body .venv and .cache/uv only; no system or Brain installation"
+}

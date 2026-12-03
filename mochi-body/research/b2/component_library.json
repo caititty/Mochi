@@ -1,0 +1,474 @@
+{
+  "status": "SOURCE_LIBRARY_NOT_ASSEMBLY_APPROVAL",
+  "units": "mm",
+  "files": [
+    {
+      "name": "mcu_family_vendor",
+      "source": "research/b2/sources/waveshare_mechanical/devkit_vendor.step",
+      "source_sha256": "9bcedd033637555746d4ba873864da52edab18520b62c7f764d523d8fd3e75b4",
+      "source_bbox": {
+        "min_mm": [
+          -0.01034288000011179,
+          -0.2888432504061102,
+          -10.099999340000009
+        ],
+        "size_mm": [
+          25.42068576000247,
+          63.59955229040623,
+          13.349521244501236
+        ]
+      }
+    },
+    {
+      "name": "amp_vendor_revision_unmatched",
+      "source": "research/b2/sources/MAX98357A_vendor.step",
+      "source_sha256": "bdc3c4c3dcbb7402eb73427a87efb1fe99a8b674fa7217ac56fc2315b027ec93",
+      "source_bbox": {
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          17.78,
+          19.05,
+          2.5701
+        ]
+      }
+    },
+    {
+      "name": "fuel_gauge_vendor",
+      "source": "research/b2/sources/MAX17048_vendor.step",
+      "source_sha256": "acc003d40a01eeeb7e5f63c9f6da4e4e87a5113dcc4a02990f2f26b7df2e7971",
+      "source_bbox": {
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          25.400000000000002,
+          20.32,
+          6.37
+        ]
+      }
+    }
+  ],
+  "boards": {
+    "mcu_family": {
+      "pcb_size_mm": [
+        63.3,
+        25.4,
+        1.6
+      ],
+      "hole_xy_mm": [
+        [
+          1.8,
+          1.8
+        ],
+        [
+          1.8,
+          23.6
+        ],
+        [
+          61.5,
+          1.8
+        ],
+        [
+          61.5,
+          23.6
+        ]
+      ],
+      "hole_diameter_mm": 2,
+      "source": "B203 mechanical drawing, visually reviewed"
+    },
+    "amp": {
+      "coordinates": "original Eagle board coordinates, mm",
+      "outline_wires": [
+        {
+          "x1": "0",
+          "y1": "2.54",
+          "x2": "0",
+          "y2": "16.51",
+          "width": "0",
+          "layer": "20"
+        },
+        {
+          "x1": "0",
+          "y1": "16.51",
+          "x2": "2.54",
+          "y2": "19.05",
+          "width": "0",
+          "layer": "20",
+          "curve": "-90"
+        },
+        {
+          "x1": "2.54",
+          "y1": "19.05",
+          "x2": "15.24",
+          "y2": "19.05",
+          "width": "0",
+          "layer": "20"
+        },
+        {
+          "x1": "15.24",
+          "y1": "19.05",
+          "x2": "17.78",
+          "y2": "16.51",
+          "width": "0",
+          "layer": "20",
+          "curve": "-90"
+        },
+        {
+          "x1": "17.78",
+          "y1": "16.51",
+          "x2": "17.78",
+          "y2": "2.54",
+          "width": "0",
+          "layer": "20"
+        },
+        {
+          "x1": "17.78",
+          "y1": "2.54",
+          "x2": "15.24",
+          "y2": "0",
+          "width": "0",
+          "layer": "20",
+          "curve": "-90"
+        },
+        {
+          "x1": "15.24",
+          "y1": "0",
+          "x2": "2.54",
+          "y2": "0",
+          "width": "0",
+          "layer": "20"
+        },
+        {
+          "x1": "2.54",
+          "y1": "0",
+          "x2": "0",
+          "y2": "2.54",
+          "width": "0",
+          "layer": "20",
+          "curve": "-90"
+        }
+      ],
+      "outline_endpoint_bbox_mm": [
+        0.0,
+        0.0,
+        17.78,
+        19.05
+      ],
+      "mechanical_holes": [],
+      "connector_elements": [
+        {
+          "name": "X1",
+          "library": "microbuilder",
+          "package": "TERMBLOCK_1X2-3.5MM",
+          "value": "",
+          "x": "8.89",
+          "y": "15.494",
+          "smashed": "yes",
+          "rot": "R180"
+        },
+        {
+          "name": "JP1",
+          "library": "microbuilder",
+          "package": "1X07_ROUND_76",
+          "value": "",
+          "x": "8.89",
+          "y": "2.54",
+          "smashed": "yes",
+          "rot": "R180"
+        }
+      ],
+      "note": "Rounded outline corner arcs remain in source; no signal pads mislabelled as screw holes."
+    },
+    "fuel_gauge": {
+      "coordinates": "original Eagle board coordinates, mm",
+      "outline_wires": [
+        {
+          "x1": "0",
+          "y1": "17.78",
+          "x2": "0",
+          "y2": "2.54",
+          "width": "0",
+          "layer": "20"
+        },
+        {
+          "x1": "0",
+          "y1": "2.54",
+          "x2": "2.54",
+          "y2": "0",
+          "width": "0",
+          "layer": "20",
+          "curve": "90"
+        },
+        {
+          "x1": "2.54",
+          "y1": "0",
+          "x2": "22.86",
+          "y2": "0",
+          "width": "0",
+          "layer": "20"
+        },
+        {
+          "x1": "22.86",
+          "y1": "0",
+          "x2": "25.4",
+          "y2": "2.54",
+          "width": "0",
+          "layer": "20",
+          "curve": "90"
+        },
+        {
+          "x1": "25.4",
+          "y1": "2.54",
+          "x2": "25.4",
+          "y2": "17.78",
+          "width": "0",
+          "layer": "20"
+        },
+        {
+          "x1": "25.4",
+          "y1": "17.78",
+          "x2": "22.86",
+          "y2": "20.32",
+          "width": "0",
+          "layer": "20",
+          "curve": "90"
+        },
+        {
+          "x1": "22.86",
+          "y1": "20.32",
+          "x2": "2.54",
+          "y2": "20.32",
+          "width": "0",
+          "layer": "20"
+        },
+        {
+          "x1": "2.54",
+          "y1": "20.32",
+          "x2": "0",
+          "y2": "17.78",
+          "width": "0",
+          "layer": "20",
+          "curve": "90"
+        }
+      ],
+      "outline_endpoint_bbox_mm": [
+        0.0,
+        0.0,
+        25.4,
+        20.32
+      ],
+      "mechanical_holes": [
+        {
+          "x": 2.54,
+          "y": 17.78,
+          "drill": 2.54
+        },
+        {
+          "x": 22.86,
+          "y": 17.78,
+          "drill": 2.54
+        }
+      ],
+      "connector_elements": [
+        {
+          "name": "JP1",
+          "library": "microbuilder",
+          "package": "1X06_ROUND_70",
+          "value": "",
+          "x": "12.7",
+          "y": "2.54",
+          "smashed": "yes"
+        },
+        {
+          "name": "X1",
+          "library": "adafruit_electromech",
+          "package": "JSTPH2_BATT",
+          "value": "JST 2 PH",
+          "x": "17.018",
+          "y": "16.764",
+          "smashed": "yes"
+        },
+        {
+          "name": "X2",
+          "library": "adafruit_electromech",
+          "package": "JSTPH2_BATT",
+          "value": "JST 2 PH",
+          "x": "8.382",
+          "y": "16.764",
+          "smashed": "yes"
+        },
+        {
+          "name": "X3",
+          "library": "adafruit_sensor",
+          "package": "TDFN8_2X2MM",
+          "value": "MAX17048/T",
+          "x": "12.7",
+          "y": "8.509",
+          "smashed": "yes"
+        },
+        {
+          "name": "JP2",
+          "library": "microbuilder",
+          "package": "1X02_ROUND",
+          "value": "",
+          "x": "12.7",
+          "y": "11.43",
+          "smashed": "yes"
+        }
+      ],
+      "note": "Rounded outline corner arcs remain in source; no signal pads mislabelled as screw holes."
+    }
+  },
+  "exports": [
+    {
+      "name": "mcu_family_vendor",
+      "file": "output/cad/components_B2/mcu_family_vendor.step",
+      "source_ids": [
+        "B203"
+      ],
+      "bbox": {
+        "min_mm": [
+          -0.010342880000119964,
+          -0.2888432504061142,
+          -10.099999340000007
+        ],
+        "size_mm": [
+          25.420685760002478,
+          63.599552290406244,
+          13.349521244501222
+        ]
+      },
+      "solids": 419,
+      "valid_after_import": true,
+      "bbox_roundtrip_error_mm": 1.4210854715202004e-14,
+      "sha256": "4bfc84ef20496d63398b4a2ab8281da793e091ee07c0a48bfc371c73b866bb47",
+      "limitation": "vendor geometry; supplier/order revision match still required"
+    },
+    {
+      "name": "amp_vendor_revision_unmatched",
+      "file": "output/cad/components_B2/amp_vendor_revision_unmatched.step",
+      "source_ids": [
+        "B207"
+      ],
+      "bbox": {
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          17.78,
+          19.05,
+          2.5701
+        ]
+      },
+      "solids": 17,
+      "valid_after_import": true,
+      "bbox_roundtrip_error_mm": 0.0,
+      "sha256": "fe0ca4711eaef2cc24b488ac680741e0ea6d4cac85ba54de82ff42f359f5fae5",
+      "limitation": "vendor geometry; supplier/order revision match still required"
+    },
+    {
+      "name": "fuel_gauge_vendor",
+      "file": "output/cad/components_B2/fuel_gauge_vendor.step",
+      "source_ids": [
+        "B208"
+      ],
+      "bbox": {
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          25.400000000000002,
+          20.32,
+          6.37
+        ]
+      },
+      "solids": 39,
+      "valid_after_import": true,
+      "bbox_roundtrip_error_mm": 0.0,
+      "sha256": "005b9a4000bdde5e2f0375cb2690d0e076a34da6c604fed7be3a58b691e41bb6",
+      "limitation": "vendor geometry; supplier/order revision match still required"
+    },
+    {
+      "name": "LP954896_nominal_BODY_ONLY",
+      "file": "output/cad/components_B2/LP954896_nominal_BODY_ONLY.step",
+      "source_ids": [
+        "B201"
+      ],
+      "bbox": {
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          96.0,
+          48.0,
+          9.5
+        ]
+      },
+      "solids": 1,
+      "valid_after_import": true,
+      "bbox_roundtrip_error_mm": 0.0,
+      "sha256": "e25208c4226c65fde0ead7e745f743b105c053290e60fbf36ef714a51ef94eba",
+      "limitation": "body envelope only; no growth, connector or routed wire clearance; corner form not claimed"
+    },
+    {
+      "name": "LP954896_drawing_max_BODY_ONLY",
+      "file": "output/cad/components_B2/LP954896_drawing_max_BODY_ONLY.step",
+      "source_ids": [
+        "B201"
+      ],
+      "bbox": {
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          97.0,
+          48.5,
+          9.8
+        ]
+      },
+      "solids": 1,
+      "valid_after_import": true,
+      "bbox_roundtrip_error_mm": 0.0,
+      "sha256": "de640476c84c14cab63a473b1ec513d5cef2aa6f1556be0f46b0e284585b3a17",
+      "limitation": "body envelope only; no growth, connector or routed wire clearance; corner form not claimed"
+    },
+    {
+      "name": "mcu_PCB_source_dimensions",
+      "file": "output/cad/components_B2/mcu_PCB_source_dimensions.step",
+      "source_ids": [
+        "B203"
+      ],
+      "bbox": {
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size_mm": [
+          63.3,
+          25.4,
+          1.6
+        ]
+      },
+      "solids": 1,
+      "valid_after_import": true,
+      "bbox_roundtrip_error_mm": 0.0,
+      "sha256": "4fd5e5b2bbfec362d3eecbf07c37bf63d1e5f760f30b210b671ca943dfdc42cf",
+      "limitation": "PCB and four 2mm holes from manufacturer drawing; no connector/assembly replacement"
+    }
+  ]
+}

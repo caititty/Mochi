@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "id": "BR01",
+      "title": "TI TPS2116 Rev A",
+      "url": "https://www.ti.com/lit/ds/symlink/tps2116.pdf",
+      "file": "research/recovery_B2/sources/tps2116.pdf",
+      "status": "ARCHIVED",
+      "sha256": "5babd88afb84e2e65c9c0da23b75f85758c0c730e34102a0fb746ac9573ed1d5",
+      "bytes": 2924080,
+      "checked_date": "2026-11-29"
+    },
+    {
+      "id": "BR02",
+      "title": "ADI LTC2937 Rev B",
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC2937.pdf",
+      "file": "research/recovery_B2/sources/LTC2937.pdf",
+      "status": "ARCHIVED",
+      "sha256": "1b17111e6cd0438f997646ac6e72f6f99c35bfd6eee599b544e57ec503c4b417",
+      "bytes": 2000483,
+      "checked_date": "2026-11-29"
+    },
+    {
+      "id": "BR03",
+      "title": "TI TPS38700 Rev B",
+      "url": "https://www.ti.com/lit/ds/symlink/tps38700.pdf",
+      "file": "research/recovery_B2/sources/tps38700.pdf",
+      "status": "ARCHIVED",
+      "sha256": "b7ed8c107663d54b8384256bfcdddde269d950d43815da4ed6780b6967c0496b",
+      "bytes": 4432630,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

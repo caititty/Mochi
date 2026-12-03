@@ -1,0 +1,46 @@
+{
+  "revision": "B2.3b-supervised-loop-candidate",
+  "checked_date": "2026-11-28",
+  "items": {
+    "E08": {
+      "manufacturer_part": "BQ25895RTWR IC candidate; B2.3b supervised-run front end, charge logic TBD",
+      "verified_parameters": "604Ω ILIM候选和已纠正引脚沿用；B2.3b新增运行连续性候选，不代表充电逻辑已实现",
+      "unresolved": "充电源资格、CE驱动、会话故障锁存、DPDM、关机充电及环路/隔离仍待闭合；充电输入使能下拉关闭"
+    },
+    "E13": {
+      "manufacturer_part": "TPS259470LRPWR + SN74LVC1G74DCUR + TLV7044PWR + TPS3808G30DBVR + LVC gates candidates",
+      "selection_status": "SUPERVISED_LOOPS_CONDITIONAL_NOT_RELEASED",
+      "verified_parameters": "B2.3b电阻编码开关、窗口及恢复资格候选；16类指定线缆/整板失电/温度报警场景在条件模型中撤销运行，48次恢复场景不自动重启；R39 DNP",
+      "unresolved": "半导体卡正常/单芯片掉电、阻性桥接、触点/编码电阻故障、低压电平/实际时序仍未闭合；ERC0错4警告不是安全结论",
+      "source_ids": [
+        "B212",
+        "B225",
+        "B226",
+        "B227",
+        "B229",
+        "B231",
+        "B237",
+        "B240"
+      ]
+    },
+    "E14": {
+      "manufacturer_part": "Matched pack NTC + TMP390A2DRLR remote-board energized-loop candidates",
+      "selection_status": "REMOTE_LOOP_STATIC_MODEL_CANDIDATE",
+      "verified_parameters": "包内NTC仍独立接充电TS；额外两路温控各用欠压监控+逻辑门+NPN形成有源终端；指定模块外部断线/失电在声明假设下离开窗口",
+      "unresolved": "TMP390单独失电但辅助电路仍供电、输出开路/卡正常、NPN短路可能伪装正常；动态证明测试未实现；测点热偏差与远端自热/尺寸未冻结",
+      "source_ids": [
+        "B201",
+        "B209",
+        "B213",
+        "B225",
+        "B229",
+        "B237",
+        "B240"
+      ]
+    },
+    "E15": {
+      "verified_parameters": "B2.3b定义8条诊断导体契约：开关2线、包表面温控板3线、机芯温控板3线；不含原电池NTC/其他负载线束",
+      "unresolved": "导体/连接器/开关准确MPN、额定值、布局/应力与替代回流未知；0.01/1/10Ω是压力假设，不能当成线缆规格"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "3 negative acceptance tests, not battery/electrical simulation",
+  "cases": [
+    "Changing every stage checkbox cannot bypass missing implementation/evidence",
+    "Deleting battery blocker strings cannot bypass missing required fields",
+    "Passing software and native ERC checks cannot approve unimplemented power logic"
+  ]
+}

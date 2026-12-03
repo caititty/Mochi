@@ -1,0 +1,33 @@
+{
+  "scope": "B5-FW1 C++17 host state-machine & HAL safety checks; ESP-IDF target build and Wokwi remain open",
+  "files": [
+    {
+      "file": "firmware/body/include/body_state_machine.hpp",
+      "sha256": "d40a192cc8226a5398776cbac5b4153fbc5ac124da8491c5fec234febc192a0d"
+    },
+    {
+      "file": "firmware/body/include/control_gate.hpp",
+      "sha256": "9aeffe30a9e071eccc446124245d4ea8a0a006f9976404a5a129f0063a23d3ff"
+    },
+    {
+      "file": "firmware/body/include/peripheral_hal.hpp",
+      "sha256": "57dd0e6bb786b199260f0724b6b3a89ad68de5f028e54054a9ece8a63f0a33a5"
+    },
+    {
+      "file": "firmware/body/tests/body_state_machine_checks.cpp",
+      "sha256": "49862ebf74754bf0dc91e5b177212e1ed8de320817100046edf4b553923d67ae"
+    },
+    {
+      "file": "reports/B5_firmware_core_review.md",
+      "sha256": "f9c703b01f8b5a9fc6ea403c560e2a684a2af1a2ad477234d41e60aaf34a7720"
+    },
+    {
+      "file": "reports/body_firmware_B5/checks.json",
+      "sha256": "ab05e5b3257ee42f32c1a879849090b74a40a61724148758eb1f66c21f45bb07"
+    },
+    {
+      "file": "scripts/test_body_firmware_B5.py",
+      "sha256": "476e87668c7507722c685853a903846c516e18cc6239df8a9f99b2bdcfdf6bad"
+    }
+  ]
+}

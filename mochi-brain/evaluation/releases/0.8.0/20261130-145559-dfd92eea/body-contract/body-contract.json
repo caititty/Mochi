@@ -1,0 +1,380 @@
+{
+  "passed": true,
+  "json_cases": 46,
+  "pcm_cases": 6,
+  "cases": [
+    {
+      "id": "hello.full",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "hello.no-actuators",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.cancel-false",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.cancel-numeric",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.nod",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.rest",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.duration-2001",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.duration-3000",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.duplicate-action",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.duplicate-expression",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.neutral-missing",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.duplicate-touch",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.duplicate-rate",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.pcm-no-envelope",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.output-no-envelope",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.opus-envelope",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.odd-pcm-budget",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.small-json-budget",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.lowlevel-field",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.cancel-missing",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.reject.virtual-id",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "hello.input-only",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "hello.output-only",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "status.unknown-values",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "status.dual-sensors",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "status.reject.safety_latched",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "status.reject.uptime_ms",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "status.reject.core_temperature_C",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "uplink.body-status",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "downlink.action",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "downlink.reject.lowlevel-action",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "uplink.action-result.completed",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "uplink.action-result.rejected",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "uplink.action-result.cancelled",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "uplink.action-result.timeout",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "uplink.action-result.accepted",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "uplink.action-result.running",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "downlink.cancel.turn",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "uplink.cancel-ack.turn",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "downlink.cancel.action",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "uplink.cancel-ack.action",
+      "expected": true,
+      "schema_valid": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "downlink.cancel.reject.missing-command",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "downlink.cancel.reject.null-command",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "uplink.reject.cancel-ack-invalid-uuid",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "uplink.reject.action-result-extra-reason",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "uplink.reject.action-result-no-turn",
+      "expected": false,
+      "schema_valid": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "pcm.silence-10ms",
+      "expected": true,
+      "runtime_valid": true,
+      "passed": true
+    },
+    {
+      "id": "pcm.reject.truncated",
+      "expected": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "pcm.reject.wrong-magic",
+      "expected": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "pcm.reject.wrong-version",
+      "expected": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "pcm.reject.wrong-length",
+      "expected": false,
+      "runtime_valid": false,
+      "passed": true
+    },
+    {
+      "id": "pcm.reject.reserved",
+      "expected": false,
+      "runtime_valid": false,
+      "passed": true
+    }
+  ],
+  "stateful_scenarios_executed_here": false,
+  "stateful_scenarios_in_pytest": [
+    "session.context-epoch",
+    "session.clock-rollback",
+    "session.execution-mode",
+    "session.old-identity",
+    "session.unknown-action",
+    "session.cancel-ack",
+    "session.cancel-timeout"
+  ],
+  "scope": "Specified stateless vectors only; no claim of total validator equivalence",
+  "hardware_tested": false,
+  "protocol_frozen": false,
+  "manifest_current": true,
+  "contract_revision": "sha256:524dddb46e8a98413031f38481544d4da6ffcf8696aeec02289121341cce2563"
+}

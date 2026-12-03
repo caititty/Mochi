@@ -1,0 +1,3 @@
+# Body-only JSON Schema test dependency; separate from mochi-brain.
+# Installing is not automatic; respect the user's software installation approval.
+jsonschema==4.26.0

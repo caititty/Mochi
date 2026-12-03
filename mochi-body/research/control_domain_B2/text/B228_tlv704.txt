@@ -1,0 +1,1997 @@
+                                                                                                                                                              TLV704
+                                                                                                                  SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+                          TLV704 24-V, 150-mA, 3.2-μA Quiescent Current, Low-Dropout Linear Regulator
+
+1 Features                                                                                    3 Description
+•               Input voltage range:                                                          The TLV704 low-dropout (LDO) linear voltage
+                – 2.5 V to 24 V (30 V max for new chip only)                                  regulator is a low quiescent current device that
+•               Available output voltage options:                                             offers the benefits of a wide input voltage range
+                – Fixed: 1.8 V to 5 V                                                         and low-power operation in miniaturized packaging.
+•               Output current: Up to 150 mA                                                  Thus, the TLV704 is designed for battery-powered
+•               Very low IQ: 3.4 μA at 100-mA load current                                    applications and as a power-management attachment
+•               Stable with output capacitor ≥ 0.47 μF                                        to low-power microcontrollers.
+•               Overcurrent protection                                                        The TLV704 LDO supports a low dropout of typically
+•               Package: 5-pin SOT-23 (DBV)                                                   850 mV at 100 mA of load current. The low quiescent
+•               Operating junction temperature: –40°C to +125°C                               current (3.4 μA typically) is stable over the entire
+2 Applications                                                                                range of output load current (0 mA to 150 mA). The
+                                                                                              TLV704 also features an internal soft-start to lower the
+•               Home and building automation                                                  inrush current. The built-in overcurrent limit protection
+•               Retail automation and payment                                                 helps protect the regulator in the event of a load short
+•               Grid infrastructure                                                           or fault.
+•               Medical applications
+•               Lighting applications                                                         The TLV704 is available in a 2.90-mm × 1.60-mm
+                                                                                              SOT23-5 package, which is useful for cost-effective
+                                                                                              board manufacturing.
+                                                                                                                      Package Information
+                                                                                                    PART NUMBER                PACKAGE(1)         BODY SIZE (nom)
+                                                                                              TLV704                        DBV (SOT-23, 5)      2.90 mm × 1.60 mm
+
+                                                                                              (1)    For all available packages, see the orderable addendum at
+                                                                                                     the end of the data sheet.
+                          4.5
+                                                                                                                                   TLV70433
+                           4
+                                                                                                                              IN           OUT          MCU
+                          3.5
+                                                                                                           12V      CIN              GND         COUT
+
+
+
+
+    Ground Current (A)
+                           3
+                                                                                                                    0.1µF
+                                                                                                                                                  1µF
+                          2.5                                                                           Li-Ion
+                                                                                                        Battery
+                           2                                              VOUT = 3.3V
+
+                          1.5                                                                                        Typical Application
+                           1
+
+                          0.5               -55°C      0°C        85°C          150°C
+                                            -40°C      25°C       125°C
+                           0
+                                0      30         60          90          120           150
+                                                Output Current (mA)
+    Figure 3-1. Quiescent Current vs Load Current for
+                TLV704xx (New Chip Only)
+
+
+
+
+                          An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,
+                          intellectual property matters and other important disclaimers. PRODUCTION DATA.
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                                                                   www.ti.com
+
+
+                                                                        Table of Contents
+1 Features............................................................................1   8 Application and Implementation.................................. 15
+2 Applications..................................................................... 1       8.1 Application Information............................................. 15
+3 Description.......................................................................1       8.2 Typical Application.................................................... 15
+4 Revision History.............................................................. 2          8.3 Best Design Practices...............................................19
+5 Pin Configuration and Functions...................................3                       8.4 Power Supply Recommendations.............................20
+6 Specifications.................................................................. 4        8.5 Layout....................................................................... 20
+  6.1 Absolute Maximum Ratings........................................ 4                  9 Device and Documentation Support............................21
+  6.2 ESD Ratings............................................................... 4          9.1 Device Support......................................................... 21
+  6.3 Recommended Operating Conditions.........................5                            9.2 Documentation Support............................................ 21
+  Thermal Information..........................................................5            9.3 Receiving Notification of Documentation Updates....21
+  6.4 Electrical Characteristics.............................................6              9.4 Support Resources................................................... 21
+  6.5 Typical Characteristics................................................ 7             9.5 Trademarks............................................................... 21
+7 Detailed Description......................................................12              9.6 Electrostatic Discharge Caution................................21
+  7.1 Overview................................................................... 12        9.7 Glossary....................................................................21
+  7.2 Functional Block Diagram......................................... 12                10 Mechanical, Packaging, and Orderable
+  7.3 Feature Description...................................................12              Information.................................................................... 22
+  7.4 Device Functional Modes..........................................14
+
+
+
+4 Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+
+Changes from Revision E (December 2022) to Revision F (March 2023)                                                                              Page
+• Changed fixed output options to show the range of options instead of each individually in Features section... 1
+• Corrected the abs max rating of VOUT pin for legacy chip ................................................................................ 4
+• Corrected the operating max range of VOUT pin................................................................................................ 5
+• Corrected the supported output current range from 50 mA to 150 mA..............................................................5
+• Changed Application Curves section................................................................................................................18
+
+
+Changes from Revision D (January 2015) to Revision E (December 2022)                                                                                           Page
+• Changed document title, Features, Applications, and Description sections and added M3 device information
+  to document........................................................................................................................................................ 1
+• Changed Pin Configuration and Functions section.............................................................................................3
+• Added new chip specific curves to Typical Characteristics section.................................................................... 7
+• Changed Overview section...............................................................................................................................12
+• Changed Functional Block Diagram image...................................................................................................... 12
+• Changed Feature Description section.............................................................................................................. 12
+• Deleted thermal shutdown discussion from Current Limit section.................................................................... 13
+• Changed Normal Operation section................................................................................................................. 14
+• Changed Dropout Operation section................................................................................................................ 14
+• Changed Application Information section......................................................................................................... 15
+• Added External Capacitor Requirements, Reverse Current, and Power Dissipation sub-sections to Detailed
+  Design Procedure section.................................................................................................................................15
+• Changed Input and Output Capacitor Requirements section........................................................................... 15
+• Added Reverse Current section........................................................................................................................16
+• Changed Estimating Junction Temperature section......................................................................................... 17
+• Added Best Design Practices section...............................................................................................................19
+• Changed Power Supply Recommendations section.........................................................................................20
+• Changed Layout Guidelines section................................................................................................................. 20
+• Changed Power Dissipation section: changed title and deleted last sentence from section............................ 20
+• Added M3 row to Available Options table.........................................................................................................21
+
+
+
+2       Submit Document Feedback                                                                                           Copyright © 2023 Texas Instruments Incorporated
+
+                                                                       Product Folder Links: TLV704
+                                                                                                                                                      TLV704
+www.ti.com                                                                                       SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+
+5 Pin Configuration and Functions
+
+                                                         GND                               NC
+
+
+                                                          IN            TLV704
+
+
+                                                         OUT                               NC
+
+                                         Figure 5-1. DBV Package, 5-Pin SOT-23 (Top View)
+
+                                                         Table 5-1. Pin Functions
+                      PIN
+                                                  TYPE                                                 DESCRIPTION
+         NAME                    DBV
+ GND                               1               —           Ground pin.
+                                                               Input supply pin. A capacitor with a value of 0.1 µF or larger is recommended from this pin
+ IN                                2               I
+                                                               to ground. See the Input and Output Capacitor Requirements section for more information.
+                                                               Output of the regulator. A capacitor with a value of 1 µF or larger is required from this pin to
+ OUT                               3               O
+                                                               ground.(1) See the Input and Output Capacitor Requirements section for more information.
+                                                               Not internally connected. This pin can be left open or tied to ground for improved thermal
+ NC                               4, 5             —
+                                                               performance.
+
+(1)    The nominal output capacitance must be greater than 0.47 µF. Throughout this document, the nominal derating on these capacitors is
+       50%. Make sure that the effective capacitance at the pin is greater than 0.47 µF.
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                                         Submit Document Feedback                  3
+                                                         Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                                                     www.ti.com
+
+
+6 Specifications
+6.1 Absolute Maximum Ratings
+over operating temperature range (unless otherwise noted)(1) (2)
+                                                                                                                           MIN           MAX        UNIT
+                       VIN (for legacy chip only)                                                                          –0.3              24
+    Voltage                                                                                                                                          V
+                       VIN (for new chip only)                                                                             –0.3              30
+    Voltage            VOUT (for legacy chip only)                                                                         –0.3              5.0     V
+                                                                                                                                 2 × VOUT(typ)
+                                                                                                                                  or VIN + 0.3
+    Voltage            VOUT (for fixed output new chip only)                                                               –0.3        or 5.5        V
+                                                                                                                                (whichever is
+                                                                                                                                        lower)
+    Current            Peak output current                                                                          Internally limited
+                       Junction, TJ                                                                                        –40            150
+    Temperature                                                                                                                                      °C
+                       Storage, Tstg                                                                                       –65            150
+
+(1)          Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. These are stress
+             ratings only, which do not imply functional operation of the device at these or any other conditions beyond those indicated under
+             Recommended Operating Conditions. Exposure to absolute-maximum-rated conditions for extended periods may affect device
+             reliability.
+(2)          All voltage values are with respect to network ground terminal.
+
+
+6.2 ESD Ratings
+                                                                                                                                     VALUE          UNIT
+                                            Human body model (HBM), per ANSI/ESDA/JEDEC JS-001, all pins(1)                          ±2000
+    V(ESD)        Electrostatic discharge                                                                                                             V
+                                            Charged device model (CDM), per JEDEC specification JESD22-C101, all pins(2)              ±500
+
+(1)          JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.
+(2)          JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process.
+
+
+
+
+4            Submit Document Feedback                                                                             Copyright © 2023 Texas Instruments Incorporated
+
+                                                                  Product Folder Links: TLV704
+                                                                                                                                         TLV704
+www.ti.com                                                                                     SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+
+6.3 Recommended Operating Conditions
+over operating free-air temperature range (unless otherwise noted)(1)
+                                                                                                        MIN         NOM          MAX    UNIT
+ VIN          Input supply voltage                                                                          2.5                    24    V
+ VOUT         Output voltage                                                                           1.205                        5    V
+ IOUT         Output current                                                                                 0                   150     mA
+ CIN          Input capacitor(2)                                                                             0      0.047
+              Output capacitor (for legacy chip only)                                                   0.47           1                 µF
+ COUT
+              Output capacitor (for new chip only) (3)                                                       1
+ TJ           Operating junction temperature                                                                -40                  125     °C
+
+(1)     All voltages are with respect to GND.
+(2)     An input capacitor is not required for LDO stability. However, an input capacitor with an effective value of 0.047 μF is
+        recommended to counteract the effect of source resistance and inductance, which may in some cases cause symptoms of system
+        level instability such as ringing or oscillation, especially in the presence of load transients.
+(3)     All capacitor values are assumed to derate to 50% of the nominal capacitor value. Maintain an effective output capacitance of 0.47 μF
+        minimum for the stability.
+
+
+Thermal Information
+                                                                                                  Legacy Chip         New Chip
+                                         THERMAL METRIC(1)                                       DBV (SOT-23)       DBV (SOT-23)        UNIT
+                                                                                                    5 PINS             5 PINS
+ RθJA            Junction-to-ambient thermal resistance                                              213.1              170.8           °C/W
+ RθJC(top)       Junction-to-case (top) thermal resistance                                           110.9              68.7            °C/W
+ RθJB            Junction-to-board thermal resistance                                                97.4               76.7            °C/W
+ ψJT             Junction-to-top characterization parameter                                          22.0               10.3            °C/W
+ ψJB             Junction-to-board characterization parameter                                        78.4               76.3            °C/W
+
+(1)     For more information about traditional and new thermal metrics, see the Semiconductor and IC package thermal metrics application
+        report.
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                                   Submit Document Feedback        5
+                                                                Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                                              www.ti.com
+
+
+6.4 Electrical Characteristics
+over operating junction temperature range (TJ = –40°C to 125°C), VIN = VOUT(nom) + 1 V, IOUT = 1 mA, and COUT = 1 μF
+(unless otherwise noted); typical values are at TJ = 25°C
+                        PARAMETER                                  TEST CONDITIONS                        MIN          TYP          MAX       UNIT
+    VIN                  Input voltage range (1)           TJ = 25°C                                                                   24       V
+    VOUT                 Output voltage range (1)          TJ = 25°C                                       1.2                          5       V
+    VOUT                 DC output accuracy(1)             TJ = 25°C                                        –2                          2       %
+
+                         Ground pin current (legacy        IOUT = 0 mA, TJ = 25°C                                       3.2           4.5
+                         chip) (2)                         IOUT = 100 mA, TJ = 25°C                                     3.2           5.5
+    IGND                                                                                                                                       μA
+                         Ground pin current (new chip)     IOUT = 0 mA, TJ = 25°C                                       3.2           4.1
+                         (2)
+                                                           IOUT = 100 mA, TJ = 25°C                                     3.4           4.5
+                                                           VOUT < 3.3V, 0 < IOUT < 10 mA , TJ =
+                                                                                                                         10
+                                                           25°C
+                                                           VOUT < 3.3V, 0 < IOUT < 50 mA , TJ =
+                                                                                                                         25
+                                                           25°C
+                                                           VOUT < 3.3V, 0 < IOUT < 100 mA , TJ
+                                                                                                                         33            50
+                                                           = 25°C
+    ΔVOUT (ΔIOUT)        Load regulation                                                                                                       mV
+                                                           VOUT ≥ 3.3 V, 0 < IOUT < 10 mA , TJ =
+                                                                                                                          7
+                                                           25°C
+                                                           VOUT ≥ 3.3 V, 0 < IOUT < 50 mA , TJ =
+                                                                                                                         35
+                                                           25°C
+                                                           VOUT ≥ 3.3 V, 0 < IOUT < 100 mA , TJ
+                                                                                                                         50            75
+                                                           = 25°C
+                                                           VOUT(NOM) + 1 V ≤ VIN ≤ 24 V , TJ =
+    ΔVOUT (ΔVIN)         Line regulation (1)                                                                             20            50      mV
+                                                           25°C
+                         Output current limit (legacy
+                                                                                                          160                       1000
+    ICL                  chip)                             VOUT = 0 V , TJ = 25°C                                                              mA
+                         Output current limit (new chip)                                                  160                        500
+    PSRR                 Power-supply ripple rejection     f = 100 kHz, COUT = 10 μF                                     60                    dB
+                                                           VIN = VOUT(nom) – 0.1 V, IOUT = 10
+                                                                                                                         75
+                                                           mA , TJ = 25°C
+                                                           VIN = VOUT(nom) – 0.1 V, IOUT = 50
+    VDO                  Dropout voltage                                                                                400                    mV
+                                                           mA , TJ = 25°C
+                                                           VIN = VOUT(nom) – 0.1 V, IOUT = 100
+                                                                                                                        850         1100
+                                                           mA , TJ = 25°C
+                         Operating junction
+    TJ                                                                                                    –40                        125        ℃
+                         temperature
+
+(1)        Minimum VIN = VOUT + VDO or the value shown for Input voltage in this table, whichever is greater.
+(2)        This device employs a leakage null control circuit. This circuit is active only if output current is less than pass transistor leakage
+           current. The circuit is typically active when output load is less than 5 μA, VIN is greater than 18 V, and die temperature is greater than
+           100°C.
+
+
+
+
+6          Submit Document Feedback                                                                         Copyright © 2023 Texas Instruments Incorporated
+
+                                                              Product Folder Links: TLV704
+                                                                                                                                                                                                                                 TLV704
+www.ti.com                                                                                                                                                             SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+
+6.5 Typical Characteristics
+at operating temperature TJ = 25°C, VIN = VOUT(NOM) + 1.0 V or 2.5 V (whichever is greater), IOUT = 1 mA, CIN = 1 µF, and
+COUT = 1 µF (unless otherwise noted)
+
+                                        3.4                                                                                                               3.4
+                                                                                                   VOUT = 3.3 V                                                                                                    VOUT = 3.3V
+                                       3.38                                                                                                              3.38
+                                                                                                    IOUT = 5 mA                                                                                                    IOUT = 5mA
+                                       3.36                                                                                                              3.36
+
+
+
+
+               Output Voltage (V)
+                                       3.34                                                                                                              3.34
+
+
+
+
+                                                                                                                                  Output Voltage (V)
+                                       3.32                                                                                                              3.32
+                                        3.3                                                                                                               3.3
+                                       3.28                                                                                                              3.28
+                                       3.26
+                                                                                                                                                         3.26
+                                       3.24                                                               -40°C
+                                                                                                                                                         3.24
+                                                                                                          +25°C
+                                       3.22                                                                                                                                        -55°C     0°C           85°C          150°C
+                                                                                                          +85°C                                          3.22
+                                        3.2                                                                                                                                        -40°C     25°C          125°C
+                                              4             8           12              16          20            24                                      3.2
+                                                                                                                                                                4              8        12          16             20            24
+                                                                       Input Voltage (V)                                                                                               Input Voltage (V)
+
+
+
+                                         Figure 6-1. Line Regulation for Legacy Chip                                                                            Figure 6-2. Line Regulation for New Chip
+                                       3.6                                                                                                               3.6
+                                                                                                                                                                                                               VOUT = 3.3V
+                                                                                                                                                                                                               VIN = 4.3V
+                                       3.5                                                                                                               3.5
+
+
+
+
+                 Output Voltage (V)
+                                                                                                                                    Output Voltage (V)
+                                       3.4                                                                                                               3.4
+
+                                       3.3                                                                                                               3.3
+
+                                       3.2
+                                                                                                                                                         3.2
+
+                                       3.1             -40°C
+                                                       +25°C                                                                                             3.1
+                                                       +85°C                                                                                                            -55°C       0°C        85°C         150°C
+                                        3                                                                                                                               -40°C       25°C       125°C
+                                              0           30           60           90             120        150                                          3
+                                                                                                                                                               0           30          60          90          120            150
+                                                                     Output Current (mA)                                                                                             Output Current (mA)
+
+
+
+     Figure 6-3. Load Regulation (VOUT = 3.3 V) for Legacy Chip                                                              Figure 6-4. Load Regulation (VOUT = 3.3 V) for New Chip
+                                      3.465                                                                                                              3.465
+                                                  VIN = 4.3 V                                                                                                       VIN = 4.3V                                           1mA
+                                      3.432                                                                                                              3.432                                                           80mA
+                                      3.399                                                                                                              3.399
+
+
+
+
+       Output Voltage (V)
+                                      3.366                                                                                                              3.366
+
+
+
+
+                                                                                                                             Output Voltage (V)
+                                      3.333                                                                                                              3.333
+                                                                    IOUT = 10 mA
+                                        3.3                                                                                                                3.3
+                                      3.267
+                                                                                                                                                         3.267
+                                      3.234
+                                                                             IOUT = 80 mA                                                                3.234
+                                      3.201
+                                                                                                                                                         3.201
+                                      3.168
+                                                                                                                                                         3.168
+                                      3.135
+                                              -40 -25 -10       5     20     35    50    65   80     95    110 125                                       3.135
+                                                                                                                                                             -55         -25       5       35     65        95          125      150
+                                                                Junction Temperature (°C)                                                                                          Junction Temperature (C)
+
+
+
+      Figure 6-5. Output Voltage vs Junction Temperature for                                                                 Figure 6-6. Output Voltage vs Junction Temperature for
+                           Legacy Chip                                                                                                              New Chip
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                                                                                                               Submit Document Feedback                    7
+                                                                                                          Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                                                                                                                                       www.ti.com
+
+6.5 Typical Characteristics (continued)
+at operating temperature TJ = 25°C, VIN = VOUT(NOM) + 1.0 V or 2.5 V (whichever is greater), IOUT = 1 mA, CIN = 1 µF, and
+COUT = 1 µF (unless otherwise noted)
+
+                                       120                                                                                                                120
+                                                                                                 IOUT = 10 mA                                                                                                            IOUT = 10mA
+                                       100                                                                                                                100
+
+
+
+
+                Dropout Voltage (mV)
+                                                                                                                                  Dropout Voltage ( mV)
+                                        80                                                                                                                 80
+
+                                        60                                                                                                                 60
+
+                                        40
+                                                                                                                                                           40
+                                                                                                         -40°C
+                                        20
+                                                                                                         +25°C                                             20
+                                                                                                         +85°C                                                                       -55°C         0°C           85°C           150°C
+                                         0                                                                                                                                           -40°C         25°C          125°C
+                                             2.5      2.6    2.7     2.8        2.9     3    3.1         3.2     3.3                                        0
+                                                                                                                                                             2.5         2.6       2.7      2.8     2.9      3     3.1         3.2     3.3
+                                                                      Input Voltage (V)                                                                                                      Input Voltage (V)
+
+
+
+     Figure 6-7. Dropout Voltage vs Input Voltage (TLV70433) for                                                          Figure 6-8. Dropout Voltage vs Input Voltage (TLV70433) for
+                            Legacy Chip                                                                                                            New Chip
+                                       2100                                                                                                               2100
+                                                                                                                                                                                         -55°C      0°C          85°C            150°C
+                                       1800                                                                                                               1800                           -40°C      25°C         125°C
+
+
+
+
+        Dropout Voltage (mV)
+                                                                                                                            Dropout Voltage (mV)
+                                       1500                                                                                                               1500
+
+                                       1200                                                                                                               1200
+
+                                        900                                                                                                               900
+
+                                        600
+                                                                                                                                                          600
+                                                                                                          -40°C
+                                        300                                                               +25°C                                           300
+                                                                                                          +85°C
+                                          0
+                                              0             30            60           90          120           150                                        0
+                                                                                                                                                                 0              30            60          90             120            150
+                                                                     Output Current (mA)                                                                                                    Output Current (mA)
+
+
+
+    Figure 6-9. Dropout Voltage vs Output Current for Legacy Chip                                                        Figure 6-10. Dropout Voltage vs Output Current for New Chip
+                                       4.5                                                                                                                4.5
+                                                  VIN = 4.3 V                                                                                                        VIN = 4.3V
+                                                  VOUT = 3.3 V                                                                                                       VOUT = 3.3V
+                                         4                                                                                                                  4        COUT = 1F
+                                                  IOUT = 1 mF
+
+
+
+
+                 Ground Current (mA)
+                                                                                                                                   Ground Current (A)
+                                       3.5                                                                                                                3.5
+
+
+                                         3
+                                                                                                                                                            3
+
+
+                                       2.5
+                                                                                                                                                          2.5
+
+                                         2
+                                             -40 -25 -10         5   20    35     50   65   80     95     110 125                                           2
+                                                                                                                                                             -55          -25        5       35     65        95               125    150
+                                                                 Junction Temperature (°C)                                                                                           Junction Temperature (C)
+
+
+
+      Figure 6-11. Ground Current vs Junction Temperature for                                                              Figure 6-12. Ground Current vs Junction Temperature for
+                           Legacy Chip                                                                                                           New Chip
+
+
+
+
+8          Submit Document Feedback                                                                                                                                                        Copyright © 2023 Texas Instruments Incorporated
+
+                                                                                                         Product Folder Links: TLV704
+                                                                                                                                                                                                                                                       TLV704
+www.ti.com                                                                                                                                                                               SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+
+6.5 Typical Characteristics (continued)
+at operating temperature TJ = 25°C, VIN = VOUT(NOM) + 1.0 V or 2.5 V (whichever is greater), IOUT = 1 mA, CIN = 1 µF, and
+COUT = 1 µF (unless otherwise noted)
+
+                                                            4.5                                                                                                                4.5
+                                                                                                                          VOUT = 3.3 V
+                                                                 4                                                                                                               4
+
+                                                                                                                                                                               3.5
+
+
+
+
+                                  Ground Pin Current (mA)
+                                                            3.5
+
+
+
+
+                                                                                                                                                         Ground Current (A)
+                                                                 3                                                                                                               3
+                                                            2.5                                                                                                                2.5
+                                                                 2                                                                                                               2
+                                                            1.5                                                                                                                                                                         VOUT = 3.3V
+                                                                                                                                                                               1.5
+                                                                 1                                                               -40°C                                           1
+                                                            0.5                                                                  +25°C
+                                                                                                                                 +85°C                                         0.5                  -55°C         0°C           85°C           150°C
+                                                                 0                                                                                                                                  -40°C         25°C          125°C
+                                                                     3         6          9       12       15        18         21       24                                      0
+                                                                                                                                                                                     3    6         9          12       15       18           21       24
+                                                                                                Input Voltage (V)                                                                                           Input Voltage (V)
+
+
+
+                                  Figure 6-13. Ground Pin Current vs Input Voltage for                                                          Figure 6-14. Ground Pin Current vs Input Voltage for New Chip
+                                                     Legacy Chip
+                                                            4.5                                                                                                                4.5
+                                                                         VOUT = 3.3 V
+                                                             4                                                                                                                  4
+
+
+
+
+                           Ground Pin Current (mA)
+                                                            3.5                                                                                                                3.5
+
+
+
+
+                                                                                                                                                      Ground Current (A)
+                                                             3                                                                                                                  3
+                                                            2.5                                                                                                                2.5
+                                                             2                                                                                                                  2                                                       VOUT = 3.3V
+                                                            1.5
+                                                                                                                                                                               1.5
+                                                             1                                                                   -40°C                                          1
+                                                            0.5                                                                  +25°C
+                                                                                                                                 +85°C                                         0.5                  -55°C         0°C           85°C           150°C
+                                                             0                                                                                                                                      -40°C         25°C          125°C
+                                                                     0             30            60            90         120        150                                        0
+                                                                                                                                                                                     0         30         60          90                120           150
+                                                                                              Output Current (mA)                                                                                       Output Current (mA)
+
+
+
+                                 Figure 6-15. Ground Pin Current vs Load Current for                                                            Figure 6-16. Ground Pin Current vs Load Current for New Chip
+                                                    Legacy Chip
+                                                 250                                                                                                                           300
+                                                                     VOUT = 3.3 V, VIN = 4.8 V
+
+                                                                                        -40°C          +25°C          +85°C                                                    250
+                                                 200
+
+
+
+
+                                                                                                                                                     Current Limit (mA)
+                                                                                                                                                                               200
+
+
+
+
+      Current Limit (mA)
+                                                 150
+                                                                                                                                                                               150
+
+                                                 100
+                                                                                                                                                                               100
+
+
+                                                            50                                                                                                                 50                                                       VOUT = 3.3V
+                                                                                                                                                                                                                                        VIN = 4.8V
+                                                                                                                                                                                 0
+                                                             0                                                                                                                    -55    -25        5       35      65            95          125     150
+                                                                                                  Temperature (°C)                                                                                       Temperature (C)
+
+
+
+                 Figure 6-17. Current Limit vs Junction Temperature for                                                                             Figure 6-18. Current Limit vs Junction Temperature for
+                                      Legacy Chip                                                                                                                          New Chip
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                                                                                                                                    Submit Document Feedback                     9
+                                                                                                                                 Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                                                                                                                                                                                            www.ti.com
+
+6.5 Typical Characteristics (continued)
+at operating temperature TJ = 25°C, VIN = VOUT(NOM) + 1.0 V or 2.5 V (whichever is greater), IOUT = 1 mA, CIN = 1 µF, and
+COUT = 1 µF (unless otherwise noted)
+
+                                                                        8                                                                                                                                           20
+
+
+
+
+                              Output Spectral Noise Density (mV/?Hz)
+                                                                                                                                                                                                                    10                                                                   1mA
+
+
+
+
+                                                                                                                                                          Output Spectral Noise Density - V/Hz
+                                                                                                                                  VIN = 4.3 V
+                                                                        7                                                                                                                                            5                                                                   50mA
+                                                                                                                                 VOUT = 3.3 V
+                                                                                    IOUT = 1 mA
+                                                                        6                                                        COUT = 1 mF                                                                          2
+                                                                                                                                                                                                                      1
+                                                                                       IOUT = 50 mA
+                                                                        5                                                                                                                                           0.5
+
+                                                                        4                                                                                                                                           0.2
+                                                                                                                                                                                                                    0.1
+                                                                        3                                                                                                                                          0.05
+                                                                                                                                                                                                                             Integrated Noise from
+                                                                        2                                                                                                                                          0.02      200Hz to 100KHz
+                                                                                                                                                                                                                   0.01
+                                                                        1                                                                                                                                         0.005  1mA : 473VRMS
+                                                                                                                                                                                                                         50mA : 565VRMS
+                                                                        0                                                                                                                                         0.002
+                                                                            100                    1k                    10 k               100 k                                                                 0.001
+                                                                                                                                                                                                                     1x101    1x102   1x103     1x104     1x105                  1x106        1x107
+                                                                                                        Frequency (Hz)                                                                                                                   f - Frequency - Hz
+
+
+
+     Figure 6-19. Output Spectral Noise Density vs Frequency for                                                                                        Figure 6-20. Output Spectral Noise Density vs Frequency for
+                            Legacy Chip                                                                                                                                          New Chip
+                                                                       100                                                                                                                                        100
+
+
+
+
+                                                                                                                                                                      PSRR - Power Supply Ripple Rejection - dB
+                                                                                  VIN = 4.3 V                                                                                                                                                                                           1mA
+                                                                                                                                                                                                                   90
+
+
+
+
+            Power-Supply Rejection Ratio (dB)
+                                                                        90                                                                                                                                                                                                              50mA
+                                                                                  VOUT = 3.3 V
+                                                                        80        COUT = 10 mF                                                                                                                     80
+                                                                                                               IOUT = 1 mA
+                                                                        70        TJ = +25°C                                                                                                                       70
+                                                                        60                                                                                                                                         60
+                                                                        50                                                                                                                                         50
+                                                                        40
+                                                                                                                                                                                                                   40
+                                                                        30                                                                                                                                                                                                 VIN = 4.3V
+                                                                                                                     IOUT = 50 mA                                                                                  30                                                      VOUT = 3.3V
+                                                                        20                                                                                                                                                                                                 COUT = 10F
+                                                                                                                                                                                                                   20
+                                                                        10                                                                                                                                                                                                 TJ = 25C
+                                                                                                                                                                                                                   10
+                                                                         0
+                                                                             10        100         1k         10 k       100 k      1M          10 M                                                                 0
+                                                                                                                                                                                                                    1x101          1x102        1x103     1x104    1x105        1x106         1x107
+                                                                                                         Frequency (Hz)                                                                                                                            f - Frequency (Hz)
+
+
+
+     Figure 6-21. Power-Supply Ripple Rejection vs Frequency for                                                                                        Figure 6-22. Power-Supply Ripple Rejection vs Frequency for
+                            Legacy Chip                                                                                                                                         New Chip
+                                                                        8                                                                                                                                            8
+                                                                                  VOUT = 3.3 V                                                                                                                                                                                  VOUT = 3.3V
+                                                                        7                                                                                                                                            7                                                          IOUT = 50mA
+                                                                                  RL = 66 W                                                                                                                                                                                     COUT = 10F
+
+
+
+                                                                                                                                                                              VOUT - Output Voltage - V
+                                                                        6         COUT = 10 mF                                                                                                                       6
+
+
+       Input Voltage (V)
+                                                                        5                                                                                                                                            5
+                                                                                                                                                                                                                                   VIN
+                                                                        4                                                                                                                                            4
+
+
+                                                                                                                                                                                VIN - Input Voltage - V
+       Output Voltage (V)
+                                                                        3                                                                                                                                            3
+                                                                                     VIN          VOUT
+                                                                                                                                                                                                                                             VOUT
+                                                                        2                                                                                                                                            2
+
+                                                                        1                                                                                                                                            1
+
+                                                                        0                                                                                                                                            0
+                                                                                                                                                                                                                         0     2         4     6     8      10 12 14       16    18      20     22
+                                                                                                          Time (2 ms/div)                                                                                                                                t - Time - ms
+
+
+
+                    Figure 6-23. Power-Up, Power-Down for Legacy Chip                                                                                                                                             Figure 6-24. Power-Up, Power-Down for New Chip
+
+
+
+
+10          Submit Document Feedback                                                                                                                                                                                                                Copyright © 2023 Texas Instruments Incorporated
+
+                                                                                                                                        Product Folder Links: TLV704
+                                                                                                                                                                                                                                                                                              TLV704
+www.ti.com                                                                                                                                                                                                                   SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+
+6.5 Typical Characteristics (continued)
+at operating temperature TJ = 25°C, VIN = VOUT(NOM) + 1.0 V or 2.5 V (whichever is greater), IOUT = 1 mA, CIN = 1 µF, and
+COUT = 1 µF (unless otherwise noted)
+
+                                                                                                                                                                                                   8.5                                                                         150
+                                                                                                             VIN = 3.3 V                                                                                                                                                 VIN
+
+
+
+
+      Output Voltage (mV)
+                                                  100                                                                                                                                                    8                                                               VOUT 100
+
+
+
+
+                                                                                                                                                                                                                                                                                                            AC Coupled Output Voltage -mV
+                                                                                                           IOUT = 50 mA
+                                                                                                           COUT = 10 mF                                                                            7.5                                                                                50
+                                                   50
+
+
+
+
+                                                                                                                                                                VIN - Input Voltage - V
+                                                                                                                                                                                                         7                                                                            0
+                                                       0
+                                                                                                                                                                                                   6.5                                                                                -50
+                                                  -50
+                                                                                                                                                                                                         6                                                      VOUT = 3.3V           -100
+                                                                                                                                                                                                                                                                IOUT = 50mA
+                                                                                                                                                                                                   5.5                                                          COUT = 10F           -150
+
+
+
+
+      Input Voltage (V)
+                                                                                                                                                                                                                                                                dV/dt = 0.2V/s
+                                                   5.3                                                                                                                                                   5                                                                            -200
+
+                                                                                                                                                                                                   4.5                                                                                -250
+
+                                                   4.3                                                                                                                                                   4                                                                          -300
+                                                                                                                                                                                                             0       50      100   150   200 250 300       350     400   450      500
+                                                                               Time (50 ms/div)                                                                                                                                            t - Time - s
+
+
+
+                                  Figure 6-25. Line Transient Response for Legacy Chip                                                                                                                   Figure 6-26. Line Transient Response for New Chip
+                                                                                                                                                                                          160                                                                                  600
+                                                           VIN = 4.3 V                                                                                                                                                                        VIN = 6V                   IOUT
+
+
+
+
+        Output Current (mA) Output Voltage (mV)
+                                                                                                                                                                                          140                                                 VOUT = 5V                  VOUT 400
+
+
+
+
+                                                                                                                                                                                                                                                                                                                          AC Coupled Output Voltage - mV
+                                                           VOUT = 3.3 V
+                                                                                                                                                                                                                                              COUT = 10F
+
+
+
+
+                                                                                                                                                      IOUT - Output Current - mA
+                                                  200      COUT = 10 mF                                                                                                                   120                                                 dI/dt = 0.5A/s                         200
+
+                                                       0                                                                                                                                  100                                                                                         0
+
+                                                  -200                                                                                                                                              80                                                                                -200
+
+                                                                                                                                                                                                    60                                                                                -400
+
+                                                  100                                                                                                                                               40                                                                                -600
+
+                                                   50                                                                                                                                               20                                                                                -800
+
+                                                       0                                                                                                                                                 0                                                              -1000
+                                                                                                                                                                                                             0       300   600     900 1200 1500 1800 2100 2400 2700 3000
+                                                                               Time (0.5 ms/div)
+                                                                                                                                                                                                                                         t - Time - us
+
+
+
+                          Figure 6-27. Load Transient Response for Legacy Chip                                                                                                                           Figure 6-28. Load Transient Response for New Chip
+                                                  30                                                                 5                                                                                   30                                                                               7
+                                                                                                     VOUT(1mA)                                                                                                                                     IOUT = 50mA                 VIN
+                                                                                                     VOUT(50mA)                                                                                                                                    COUT = 10F                 VOUT
+                                                  25                                                                 4                                                                                   25                                                                               6
+                                                                                                                                                                                                                                                   dV/dt = 0.66V/s
+
+
+
+
+     VIN - Input Voltage - V                                                                                              VOUT - Output Voltage - V                            VIN - Inout Voltage - V                                                                                        VOUT - Output Voltage - V
+                                                  20                                                                 3                                                                                   20                                                                               5
+
+
+                                                  15                                                                 2                                                                                   15                                                                               4
+                                                                                               COUT = 10F
+                                                  10                 VIN                       dV/dt = 1.15V/s      1                                                                                   10                                                                               3
+
+
+                                                   5                                                                 0                                                                                       5                                                                            2
+
+
+                                                   0                                                                 -1                                                                                      0                                                                            1
+                                                       0      2000         4000         6000        8000          10000                                                                                          0     0.5         1     1.5       2     2.5      3      3.5          4
+                                                                             t - Time - s                                                                                                                                                  t - Time - ms
+
+
+
+                                                  Figure 6-29. Line Transient Response for New Chip                                                              Figure 6-30. Dropout Exit Transient Response for New Chip
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                                                                                                                                                                     Submit Document Feedback                                                                               11
+                                                                                                              Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                       www.ti.com
+
+
+7 Detailed Description
+7.1 Overview
+The TLV704 low-dropout regulator (LDO) consumes only 3.4 μA of quiescent current across the entire output
+current range, and offers a wide input voltage range and low-dropout voltage in a small package. The device,
+which operates over an input range of 2.5 V to 24 V, is stable with any output capacitor greater than or equal
+to 0.47 μF. The low quiescent current across the complete load current range makes the TLV704 designed
+for powering battery-operated applications. The TLV704 has internal soft-start to control inrush current into the
+output capacitor. This LDO also has overcurrent protection during a load-short or fault condition on the output.
+7.2 Functional Block Diagram
+         V(IN)                                                                                                 V(OUT)
+
+
+                                    Current
+                                    Sense                            Leakage Null
+                                                                    Control Circuit
+                                                                                          GND
+                                                 ILIM                                                 R1
+                                                        –   +
+
+         GND
+                      GND
+
+                                                                                                      R2
+                      Bandgap          VREF = 1.205 V
+                      Reference
+                                                                                                        GND
+
+
+
+
+7.3 Feature Description
+7.3.1 Wide Supply Range
+This device has an operational input supply range of 2.5 V to 24 V, allowing for a wide range of applications. This
+wide supply range is designed for applications that have either large transients or high DC voltage supplies.
+7.3.2 Low Quiescent Current
+This device only requires 3.4 μA (typical) of quiescent current across the complete load current range (0 mA to
+150 mA) and has a maximum current consumption of 4.5 μA (for new device only) at –40°C to +125°C.
+7.3.3 Dropout Voltage (VDO)
+Dropout voltage (VDO) is defined as the input voltage minus the output voltage (VIN – VOUT) at the rated output
+current (IRATED), where the pass transistor is fully on. IRATED is the maximum IOUT listed in the Recommended
+Operating Conditions table. In dropout operation, the pass transistor is in the ohmic or triode region of operation,
+and acts as a switch. The dropout voltage indirectly specifies a minimum input voltage greater than the nominal
+programmed output voltage at which the output voltage is expected to stay in regulation. If the input voltage falls
+to less than the value required to maintain output regulation, the output voltage falls as well.
+For a CMOS regulator, the dropout voltage is determined by the drain-source, on-state resistance (RDS(ON)) of
+the pass transistor. Therefore, if the linear regulator operates at less than the rated current, the dropout voltage
+for that current scales accordingly. Use Equation 1 to calculate the RDS(ON) of the device.
+                   V
+         RDS ON = I DO                                                                                                   (1)
+                     RATED
+
+
+
+
+12    Submit Document Feedback                                                        Copyright © 2023 Texas Instruments Incorporated
+
+                                                  Product Folder Links: TLV704
+                                                                                                                                   TLV704
+www.ti.com                                                                                 SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+
+7.3.4 Current Limit
+The device has an internal current limit circuit that protects the regulator during transient high-load current faults
+or shorting events. The current limit is a brick-wall scheme. In a high-load current fault, the brick-wall scheme
+limits the output current to the current limit (ICL). ICL is listed in the Electrical Characteristics table.
+The output voltage is not regulated when the device is in current limit. When a current limit event occurs, the
+device begins to heat up because of the increase in power dissipation. When the device is in brick-wall current
+limit, the pass transistor dissipates power [(VIN – VOUT) × ICL]. For more information on current limits, see the
+Know Your Limits application note.
+Figure 7-1 shows a diagram of the current limit.
+                                                  VOUT
+
+
+
+
+                                                                                           Brickwall
+                                        VOUT(nom)
+
+
+
+
+                                            0V                                                         IOUT
+
+                                                  0mA                 IRATED         ICL
+
+                                                         Figure 7-1. Current Limit
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                               Submit Document Feedback   13
+                                                          Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                     www.ti.com
+
+7.4 Device Functional Modes
+Table 7-1 provides a quick comparison between the normal, dropout, and disabled modes of operation.
+                                  Table 7-1. Device Functional Mode Comparison
+                                                                        PARAMETER
+                      OPERATING MODE
+                                                             VIN                        IOUT
+                            Normal                  VIN > VOUT(nom) + VDO            IOUT < ICL
+                           Dropout                  VIN < VOUT(nom) + VDO            IOUT < ICL
+
+
+7.4.1 Normal Operation
+The device regulates to the nominal output voltage under the following conditions:
+•    The input voltage is greater than the nominal output voltage plus the dropout voltage (VOUT(nom) + VDO)
+•    The output current is less than the current limit (IOUT < ICL)
+•    The device junction temperature is greater than –40°C and less than +125°C
+7.4.2 Dropout Operation
+If the input voltage is lower than the nominal output voltage plus the specified dropout voltage, but all other
+conditions are met for normal operation, the device operates in dropout mode. In this mode, the output voltage
+tracks the input voltage. During this mode, the transient performance of the device becomes significantly
+degraded because the pass transistor is in the ohmic or triode region, and acts as a switch. Line or load
+transients in dropout can result in large output voltage deviations.
+When the device is in a steady dropout state (defined as when the device is in dropout, VIN < VOUT(NOM) + VDO,
+directly after being in a normal regulation state, but not during start up), the pass transistor is driven into the
+ohmic or triode region. When the input voltage returns to a value greater than or equal to the nominal output
+voltage plus the dropout voltage (VOUT(NOM) + VDO), the output voltage can overshoot for a short period of time
+while the device pulls the pass transistor back into the linear region.
+
+
+
+
+14    Submit Document Feedback                                                      Copyright © 2023 Texas Instruments Incorporated
+
+                                                 Product Folder Links: TLV704
+                                                                                                                                          TLV704
+www.ti.com                                                                                          SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+
+8 Application and Implementation
+                                                                          Note
+       Information in the following applications sections is not part of the TI component specification,
+       and TI does not warrant its accuracy or completeness. TI’s customers are responsible for
+       determining suitability of components for their purposes, as well as validating and testing their design
+       implementation to confirm system functionality.
+
+8.1 Application Information
+The TLV704 LDO regulator is designed for battery-powered applications and is a good attachment to low-power
+microcontrollers (such as the MSP430) because of the device low IQ performance across the entire load current
+range. The ultra-low supply current of the TLV704 maximizes efficiency at light loads, and the high input voltage
+range and flexibility of output voltage selection in fixed output levels makes the device applicable for supplies
+such as unconditioned solar panels.
+8.2 Typical Application
+                                                                    TLV70433
+                                           VIN                                           VOUT
+                                                          IN                      OUT                   MCU
+                                                  0.1μF                                       1μF
+                                                                      GND
+
+                                                                            GND
+
+
+                                                      Figure 8-1. Typical Application
+
+8.2.1 Design Requirements
+Select the desired device based on the output voltage.
+Provide an input supply with adequate headroom to account for dropout and output current to account for the
+GND terminal current, and power the load.
+8.2.2 Detailed Design Procedure
+8.2.2.1 External Capacitor Requirements
+The device is designed to be stable using low equivalent series resistance (ESR) ceramic capacitors at the input
+and output. Multilayer ceramic capacitors have become the industry standard for these types of applications and
+are recommended, but must be used with good judgment. Ceramic capacitors that employ X7R-, X5R-, and
+C0G-rated dielectric materials provide relatively good capacitive stability across temperature, whereas the use of
+Y5V-rated capacitors is discouraged because of large variations in capacitance.
+Regardless of the ceramic capacitor type selected, the effective capacitance varies with operating voltage and
+temperature. Generally, expect the effective capacitance to decrease by as much as 50%. The input and output
+capacitors recommended in the Recommended Operating Conditions table account for an effective capacitance
+of approximately 50% of the nominal value.
+8.2.2.2 Input and Output Capacitor Requirements
+Although an input capacitor is not required for stability, good analog design practice is to connect a capacitor
+from IN to GND. This capacitor counteracts reactive input sources and improves transient response, input ripple,
+and PSRR. Use an input capacitor if the source impedance is more than 0.5 Ω. A higher value capacitor can be
+necessary if large, fast rise-time load or line transients are anticipated or if the device is located several inches
+from the input power source.
+Dynamic performance of the device is improved by using a large output capacitor. Use an output capacitor within
+the range specified in the Recommended Operating Conditions table for stability.
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                                     Submit Document Feedback     15
+                                                               Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                                www.ti.com
+
+8.2.2.3 Reverse Current
+Excessive reverse current can damage this device. Reverse current flows through the intrinsic body diode of the
+PMOS pass transistor instead of the normal conducting channel. At high magnitudes, this current flow degrades
+the long-term reliability of the device.
+Conditions where reverse current can occur are outlined in this section, all of which can exceed the absolute
+maximum rating of VOUT ≤ VIN + 0.3 V. These conditions are:
+•    If the device has a large COUT and the input supply collapses with little or no load current
+•    The output is biased when the input supply is not established
+•    The output is biased above the input supply
+If reverse current flow is expected in the application, external protection is recommended to protect the device.
+Reverse current is not limited in the device, so external limiting is required if extended reverse voltage operation
+is anticipated. Limit reverse current to 5% or less of the rated output current of the device in the event this
+current cannot be avoided.
+Figure 8-2 shows one approach for protecting the device.
+                                                              Schottky Diode
+
+
+
+
+                                                            Internal Body Diode
+                                                       IN                         OUT
+                                             CIN                                        COUT
+
+                                                                   GND
+
+                                                 GND                                     GND
+
+
+
+                                                                         GND
+
+              Figure 8-2. Example Circuit for Reverse Current Protection Using a Schottky Diode
+
+8.2.2.4 Power Dissipation (PD)
+Circuit reliability requires consideration of the device power dissipation, location of the circuit on the printed
+circuit board (PCB), and correct sizing of the thermal plane. The PCB area around the regulator must have few
+or no other heat-generating devices that cause added thermal stress.
+To first-order approximation, power dissipation in the regulator depends on the input-to-output voltage difference
+and load conditions. The following equation calculates power dissipation (PD).
+
+     PD = (VIN – VOUT) × IOUT                                                                                                     (2)
+
+                                                         Note
+       Power dissipation can be minimized, and therefore greater efficiency can be achieved, by correct
+       selection of the system voltage rails. For the lowest power dissipation, use the minimum input voltage
+       required for correct output regulation.
+
+For devices with a thermal pad, the primary heat conduction path for the device package is through the thermal
+pad to the PCB. Solder the thermal pad to a copper pad area under the device. This pad area must contain an
+array of plated vias that conduct heat to additional copper planes for increased heat dissipation.
+
+
+
+
+16    Submit Document Feedback                                                                 Copyright © 2023 Texas Instruments Incorporated
+
+                                                   Product Folder Links: TLV704
+                                                                                                                       TLV704
+www.ti.com                                                                       SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+The maximum power dissipation determines the maximum allowable ambient temperature (TA) for the device.
+According to the following equation, power dissipation and junction temperature are most often related by the
+junction-to-ambient thermal resistance (RθJA) of the combined PCB and device package and the temperature of
+the ambient air (TA).
+
+      TJ = TA + (RθJA × PD)                                                                                            (3)
+
+Thermal resistance (RθJA) is highly dependent on the heat-spreading capability built into the particular PCB
+design, and therefore varies according to the total copper area, copper weight, and location of the planes.
+The junction-to-ambient thermal resistance listed in the Thermal Information table is determined by the JEDEC
+standard PCB and copper-spreading area, and is used as a relative measure of package thermal performance.
+8.2.2.5 Estimating Junction Temperature
+The JEDEC standard now recommends the use of psi (Ψ) thermal metrics to estimate the junction temperatures
+of the linear regulator when in-circuit on a typical PCB board application. These metrics are not thermal
+resistance parameters and instead offer a practical and relative way to estimate junction temperature. These
+psi metrics are determined to be significantly independent of the copper area available for heat-spreading.
+The Thermal Information table lists the primary thermal metrics, which are the junction-to-top characterization
+parameter (ψJT) and junction-to-board characterization parameter (ψJB). These parameters provide two methods
+for calculating the junction temperature (TJ), as described in the following equations. Use the junction-to-top
+characterization parameter (ψJT) with the temperature at the center-top of device package (TT) to calculate
+the junction temperature. Use the junction-to-board characterization parameter (ψJB) with the PCB surface
+temperature 1 mm from the device package (TB) to calculate the junction temperature.
+
+      TJ = TT + ψJT × PD                                                                                               (4)
+
+where:
+•    PD is the dissipated power
+•    TT is the temperature at the center-top of the device package
+
+      TJ = TB + ψJB × PD                                                                                               (5)
+
+where:
+•    TB is the PCB surface temperature measured 1 mm from the device package and centered on the package
+     edge
+For detailed information on the thermal metrics and how to use them, see the Semiconductor and IC Package
+Thermal Metrics application note.
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                  Submit Document Feedback     17
+                                                  Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                                                                                                                                                                      www.ti.com
+
+8.2.3 Application Curves
+
+                                                     8                                                                                                                                8
+                                                         VOUT = 3.3 V                                                                                                                                                                                     VOUT = 3.3V
+                                                     7                                                                                                                                7                                                                   IOUT = 50mA
+                                                         RL = 66 W                                                                                                                                                                                        COUT = 10F
+
+
+
+                                                                                                                                                          VOUT - Output Voltage - V
+                                                     6   COUT = 10 mF                                                                                                                 6
+
+
+        Input Voltage (V)
+                                                     5                                                                                                                                5
+                                                                                                                                                                                                    VIN
+                                                     4                                                                                                                                4
+
+
+                                                                                                                                                            VIN - Input Voltage - V
+        Output Voltage (V)
+                                                     3                                                                                                                                3
+                                                            VIN         VOUT
+                                                                                                                                                                                                              VOUT
+                                                     2                                                                                                                                2
+
+                                                     1                                                                                                                                1
+
+                                                     0                                                                                                                                0
+                                                                                                                                                                                          0     2         4         6      8      10 12 14           16    18    20        22
+                                                                                Time (2 ms/div)                                                                                                                                t - Time - ms
+
+
+
+     Figure 8-3. Power-Up, Power-Down for Legacy                                                                       Figure 8-4. Power-Up, Power-Down for New Chip
+                         Chip
+                                                                                                                                                            8.5                                                                                                  150
+                                                                                                     VIN = 3.3 V                                                                                                                                           VIN
+
+
+
+
+      Output Voltage (mV)
+                                                  100                                                                                                               8                                                                                      VOUT 100
+
+
+
+
+                                                                                                                                                                                                                                                                                AC Coupled Output Voltage -mV
+                                                                                                   IOUT = 50 mA
+                                                                                                   COUT = 10 mF                                             7.5                                                                                                       50
+                                                   50
+
+
+
+
+                                                                                                                                VIN - Input Voltage - V
+                                                                                                                                                                    7                                                                                                 0
+                                                    0
+                                                                                                                                                            6.5                                                                                                       -50
+                                                  -50
+                                                                                                                                                                    6                                                                            VOUT = 3.3V          -100
+                                                                                                                                                                                                                                                 IOUT = 50mA
+                                                                                                                                                            5.5                                                                                  COUT = 10F          -150
+
+
+
+
+      Input Voltage (V)
+                                                                                                                                                                                                                                                 dV/dt = 0.2V/s
+                                                   5.3                                                                                                              5                                                                                                 -200
+
+                                                                                                                                                            4.5                                                                                                       -250
+
+                                                   4.3                                                                                                              4                                                                                                -300
+                                                                                                                                                                            0             50    100           150       200 250 300         350     400    450     500
+                                                                               Time (50 ms/div)                                                                                                                           t - Time - s
+
+
+
+     Figure 8-5. Line Transient Response for Legacy                                                                  Figure 8-6. Line Transient Response for New Chip
+                           Chip
+                                                                                                                                                          160                                                                                                    600
+                                                         VIN = 4.3 V                                                                                                                                                           VIN = 6V                    IOUT
+
+
+
+
+        Output Current (mA) Output Voltage (mV)
+                                                                                                                                                          140                                                                  VOUT = 5V                   VOUT 400
+
+
+
+
+                                                                                                                                                                                                                                                                                             AC Coupled Output Voltage - mV
+                                                         VOUT = 3.3 V
+                                                                                                                                                                                                                               COUT = 10F
+
+
+
+
+                                                                                                                      IOUT - Output Current - mA
+                                                  200    COUT = 10 mF                                                                                     120                                                                  dI/dt = 0.5A/s                        200
+
+                                                    0                                                                                                     100                                                                                                         0
+
+                                                  -200                                                                                                      80                                                                                                        -200
+
+                                                                                                                                                            60                                                                                                        -400
+
+                                                  100                                                                                                       40                                                                                                        -600
+
+                                                   50                                                                                                       20                                                                                                        -800
+
+                                                    0                                                                                                             0                                                                            -1000
+                                                                                                                                                                         0                300   600       900 1200 1500 1800 2100 2400 2700 3000
+                                                                               Time (0.5 ms/div)
+                                                                                                                                                                                                                t - Time - us
+
+
+
+     Figure 8-7. Load Transient Response for Legacy                                                                  Figure 8-8. Load Transient Response for New Chip
+                          Chip
+
+
+
+
+18                                 Submit Document Feedback                                                                                                                                                              Copyright © 2023 Texas Instruments Incorporated
+
+                                                                                                      Product Folder Links: TLV704
+                                                                                                                                                                                                                                    TLV704
+www.ti.com                                                                                                                                                                SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+                               30                                                              5                                                           30                                                                   7
+                                                                               VOUT(1mA)                                                                                                    IOUT = 50mA              VIN
+                                                                               VOUT(50mA)                                                                                                   COUT = 10F              VOUT
+                               25                                                              4                                                           25                                                                   6
+                                                                                                                                                                                            dV/dt = 0.66V/s
+
+
+
+
+     VIN - Input Voltage - V                                                                        VOUT - Output Voltage - V    VIN - Inout Voltage - V                                                                            VOUT - Output Voltage - V
+                               20                                                              3                                                           20                                                                   5
+
+
+                               15                                                              2                                                           15                                                                   4
+                                                                         COUT = 10F
+                               10              VIN                       dV/dt = 1.15V/s      1                                                           10                                                                   3
+
+
+                               5                                                               0                                                           5                                                                    2
+
+
+                               0                                                               -1                                                          0                                                                    1
+                                    0   2000         4000         6000        8000          10000                                                               0   0.5      1    1.5       2     2.5    3     3.5          4
+                                                       t - Time - s                                                                                                                 t - Time - ms
+
+
+
+  Figure 8-9. Line Transient Response for New Chip                                                                              Figure 8-10. Dropout Exit Transient Response for
+                                                                                                                                                   New Chip
+
+8.3 Best Design Practices
+Place at least one 0.47-µF capacitor as close as possible to the OUT and GND pins of the regulator.
+Do not connect the output capacitor to the regulator using a long, thin trace.
+Connect an input capacitor as close as possible to the IN and GND pins of the regulator for best performance.
+Do not exceed the absolute maximum ratings.
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                                                                                                              Submit Document Feedback                                           19
+                                                                                       Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                        www.ti.com
+
+8.4 Power Supply Recommendations
+The TLV704 is designed to operate from an input voltage supply range between 2.5 V and 24 V. The input
+voltage range must provide adequate headroom for the device to have a regulated output. Inductive impedances
+between the input supply and the IN pin can create significant voltage excursions at the IN pin during start-up or
+load transient events. If inductive impedances are unavoidable, use an input capacitor.
+8.5 Layout
+8.5.1 Layout Guidelines
+For best overall performance, place all circuit components on the same side of the printed-circuit-board and
+as near as practical to the respective LDO pin connections. Place ground return connections for the input
+and output capacitors as close to the GND pin as possible, using wide, component-side, copper planes. Do
+not use vias and long traces to create LDO circuit connections to the input capacitor, output capacitor, or the
+resistor divider because this practice negatively affects system performance. This grounding and layout scheme
+minimizes inductive parasitics, and thereby reduces load-current transients, minimizes noise, and increases
+circuit stability. A ground reference plane is also recommended and is either embedded in the PCB or located
+on the bottom side of the PCB opposite the components. This reference plane serves to assure accuracy of the
+output voltage and shield the LDO from noise.
+8.5.1.1 Power Dissipation
+To provide reliable operation, worst-case junction temperature must not exceed 125°C. This restriction limits the
+power dissipation the regulator can handle in any given application. To make sure the junction temperature is
+within acceptable limits, calculate the maximum allowable dissipation, PD(max), and the actual dissipation, PD,
+which must be less than or equal to PD(max).
+The maximum-power-dissipation limit is determined using Equation 6:
+
+                    TJmax− TA
+         PD max =      RθJA                                                                                               (6)
+
+
+where:
+•    TJmax is the maximum allowable junction temperature
+•    RθJA is the thermal resistance junction-to-ambient for the package (see the Thermal Informationtable)
+•    TA is the ambient temperature
+The regulator dissipation is calculated using Equation 7:
+
+         PD = VIN − VOUT × IOUT                                                                                           (7)
+
+8.5.2 Layout Example
+
+
+                                                                                VOUT
+                                          VIN
+
+
+
+                                                                                COUT
+                                           CIN
+
+
+
+
+                                                                   GND PLANE
+
+
+
+
+                                 Figure 8-11. Layout Example for the DBV Package
+
+
+
+20    Submit Document Feedback                                                         Copyright © 2023 Texas Instruments Incorporated
+
+                                                 Product Folder Links: TLV704
+                                                                                                                                       TLV704
+www.ti.com                                                                               SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023
+
+
+9 Device and Documentation Support
+9.1 Device Support
+9.1.1 Development Support
+9.1.1.1 Evaluation Module
+An evaluation module (EVM) is available to assist in the initial circuit performance evaluation using the TLV704.
+The TLV70433DBVEVM-712 evaluation module (and related user guide) can be requested at the Texas
+Instruments website through the product folders or purchased directly from the TI eStore.
+9.1.2 Device Nomenclature
+                                                   Table 9-1. Available Options(1)
+                             PRODUCT                                                                VOUT
+
+                           TLV704xxyyyz                          xx is the nominal output voltage (for example 33 = 3.3 V).
+                                                                 yyy is the package designator.
+                            Legacy chip
+                                                                 z is the package quantity.
+                                                                 xx is the nominal output voltage (for example 33 = 3.3 V).
+                         TLV704xxyyyzM3                          yyy is the package designator.
+                            New chip                             z is the package quantity. M3 is a suffix designator for newer chip
+                                                                 redesigns, fabricated on the latest TI process technology.
+
+(1)    For the most current package and ordering information, see the Package Option Addendum at the end of this document, or visit the
+       device product folder at www.ti.com.
+
+9.2 Documentation Support
+9.2.1 Related Documentation
+For related documentation see the following:
+•     Texas Instruments, TLV70433DBVEVM-712, TLV70433PKEVM-712 Evaluation Modules user guide
+9.3 Receiving Notification of Documentation Updates
+To receive notification of documentation updates, navigate to the device product folder on ti.com. Click on
+Subscribe to updates to register and receive a weekly digest of any product information that has changed. For
+change details, review the revision history included in any revised document.
+9.4 Support Resources
+TI E2E™ support forums are an engineer's go-to source for fast, verified answers and design help — straight
+from the experts. Search existing answers or ask your own question to get the quick design help you need.
+Linked content is provided "AS IS" by the respective contributors. They do not constitute TI specifications and do
+not necessarily reflect TI's views; see TI's Terms of Use.
+9.5 Trademarks
+TI E2E™ is a trademark of Texas Instruments.
+All trademarks are the property of their respective owners.
+9.6 Electrostatic Discharge Caution
+                    This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled
+                    with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.
+                    ESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may
+                    be more susceptible to damage because very small parametric changes could cause the device not to meet its published
+                    specifications.
+
+
+9.7 Glossary
+ TI Glossary             This glossary lists and explains terms, acronyms, and definitions.
+
+
+
+
+Copyright © 2023 Texas Instruments Incorporated                                                             Submit Document Feedback         21
+                                                        Product Folder Links: TLV704
+TLV704
+SBVS148F – SEPTEMBER 2010 – REVISED MARCH 2023                                                                 www.ti.com
+
+
+10 Mechanical, Packaging, and Orderable Information
+The following pages include mechanical, packaging, and orderable information. This information is the most
+current data available for the designated devices. This data is subject to change without notice and revision of
+this document. For browser-based versions of this data sheet, refer to the left-hand navigation.
+
+
+
+
+22    Submit Document Feedback                                                  Copyright © 2023 Texas Instruments Incorporated
+
+                                                 Product Folder Links: TLV704
+                                                                                                                                PACKAGE OPTION ADDENDUM
+
+  www.ti.com                                                                                                                                                   15-Jul-2026
+
+
+
+
+PACKAGING INFORMATION
+
+ Orderable part number   Status   Material type   Package | Pins     Package qty | Carrier   RoHS      Lead finish/       MSL rating/       Op temp (°C)   Part marking
+                           (1)         (2)                                                    (3)      Ball material      Peak reflow                           (6)
+                                                                                                            (4)                (5)
+
+     TLV70418DBVR        Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       1NG
+    TLV70418DBVR.A       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       1NG
+     TLV70430DBVR        Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       QUQ
+    TLV70430DBVR.A       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       QUQ
+    TLV70430DBVRG4       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       QUQ
+   TLV70430DBVRG4.A      Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       QUQ
+     TLV70430DBVT        Active    Production     SOT-23 (DBV) | 5     250 | SMALL T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       QUQ
+    TLV70430DBVT.A       Active    Production     SOT-23 (DBV) | 5     250 | SMALL T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       QUQ
+     TLV70433DBVR        Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAO
+    TLV70433DBVR.A       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAO
+    TLV70433DBVRG4       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAO
+   TLV70433DBVRG4.A      Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAO
+    TLV70433DBVRM3       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAO
+   TLV70433DBVRM3.A      Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAO
+     TLV70433DBVT        Active    Production     SOT-23 (DBV) | 5     250 | SMALL T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAO
+    TLV70433DBVT.A       Active    Production     SOT-23 (DBV) | 5     250 | SMALL T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAO
+     TLV704345DBVR       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125        13T
+   TLV704345DBVR.A       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125        13T
+   TLV704345DBVRM3       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125        13T
+  TLV704345DBVRM3.A      Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125        13T
+     TLV704345DBVT       Active    Production     SOT-23 (DBV) | 5     250 | SMALL T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125        13T
+    TLV704345DBVT.A      Active    Production     SOT-23 (DBV) | 5     250 | SMALL T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125        13T
+     TLV70436DBVR        Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAW
+    TLV70436DBVR.A       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAW
+    TLV70436DBVRG4       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAW
+   TLV70436DBVRG4.A      Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAW
+    TLV70436DBVRM3       Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAW
+   TLV70436DBVRM3.A      Active    Production     SOT-23 (DBV) | 5    3000 | LARGE T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAW
+     TLV70436DBVT        Active    Production     SOT-23 (DBV) | 5     250 | SMALL T&R        Yes        NIPDAU        Level-1-260C-UNLIM    -40 to 125       PAW
+
+
+                                                                                     Addendum-Page 1
+                                                                                                                                                                     PACKAGE OPTION ADDENDUM
+
+       www.ti.com                                                                                                                                                                                                    15-Jul-2026
+
+
+
+
+       Orderable part number          Status     Material type      Package | Pins      Package qty | Carrier       RoHS             Lead finish/               MSL rating/          Op temp (°C)               Part marking
+                                        (1)            (2)                                                            (3)            Ball material              Peak reflow                                           (6)
+                                                                                                                                          (4)                       (5)
+
+          TLV70436DBVT.A              Active      Production       SOT-23 (DBV) | 5       250 | SMALL T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                   PAW
+           TLV70450DBVR               Active      Production       SOT-23 (DBV) | 5      3000 | LARGE T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                    PAX
+         TLV70450DBVR.A               Active      Production       SOT-23 (DBV) | 5      3000 | LARGE T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                    PAX
+         TLV70450DBVRG4               Active      Production       SOT-23 (DBV) | 5      3000 | LARGE T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                    PAX
+        TLV70450DBVRG4.A              Active      Production       SOT-23 (DBV) | 5      3000 | LARGE T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                    PAX
+         TLV70450DBVRM3               Active      Production       SOT-23 (DBV) | 5      3000 | LARGE T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                    PAX
+        TLV70450DBVRM3.A              Active      Production       SOT-23 (DBV) | 5      3000 | LARGE T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                    PAX
+           TLV70450DBVT               Active      Production       SOT-23 (DBV) | 5       250 | SMALL T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                    PAX
+          TLV70450DBVT.A              Active      Production       SOT-23 (DBV) | 5       250 | SMALL T&R            Yes               NIPDAU            Level-1-260C-UNLIM            -40 to 125                    PAX
+
+(1)
+      Status: For more details on status, see our product life cycle.
+
+(2)
+   Material type: When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+
+(3)
+      RoHS values: Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+
+(4)
+   Lead finish/Ball material: Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+column width.
+
+(5)
+  MSL rating/Peak reflow: The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+
+(6)
+      Part marking: There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+
+
+
+
+                                                                                                          Addendum-Page 2
+                                                                                                                                                                      PACKAGE OPTION ADDENDUM
+
+    www.ti.com                                                                                                                                                                            15-Jul-2026
+
+
+
+
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+
+
+
+
+                                                                                                          Addendum-Page 3
+                                                                               PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                                                          15-Jul-2026
+
+
+
+TAPE AND REEL INFORMATION
+
+       REEL DIMENSIONS                                                                      TAPE DIMENSIONS
+                                                                                       K0         P1
+
+
+
+                                                                                                                         B0 W
+                                         Reel
+                                       Diameter
+                                                                                    Cavity             A0
+                                                                A0   Dimension designed to accommodate the component width
+                                                                B0   Dimension designed to accommodate the component length
+                                                                K0   Dimension designed to accommodate the component thickness
+                                                                W    Overall width of the carrier tape
+                                                                P1   Pitch between successive cavity centers
+
+
+                                        Reel Width (W1)
+                              QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+
+                                                                                                        Sprocket Holes
+
+
+                                                  Q1       Q2          Q1    Q2
+
+                                                  Q3       Q4          Q3    Q4                    User Direction of Feed
+
+
+
+                                                            Pocket Quadrants
+
+
+*All dimensions are nominal
+             Device           Package Package Pins              SPQ        Reel   Reel   A0                    B0         K0     P1     W     Pin1
+                               Type Drawing                              Diameter Width (mm)                  (mm)       (mm)   (mm)   (mm) Quadrant
+                                                                           (mm) W1 (mm)
+     TLV70418DBVR             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+     TLV70418DBVR             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+     TLV70430DBVR             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+     TLV70430DBVR             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+    TLV70430DBVRG4            SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+    TLV70430DBVRG4            SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+     TLV70430DBVT             SOT-23     DBV           5         250        178.0           8.4        3.23   3.17       1.37   4.0    8.0     Q3
+     TLV70433DBVR             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+     TLV70433DBVR             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+    TLV70433DBVRG4            SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+    TLV70433DBVRG4            SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+   TLV70433DBVRM3             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+   TLV70433DBVRM3             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+     TLV70433DBVT             SOT-23     DBV           5         250        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+     TLV70433DBVT             SOT-23     DBV           5         250        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+    TLV704345DBVR             SOT-23     DBV           5        3000        180.0           8.4        3.2     3.2       1.4    4.0    8.0     Q3
+
+
+
+
+                                                                       Pack Materials-Page 1
+                                                           PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                          15-Jul-2026
+
+
+
+             Device   Package Package Pins   SPQ       Reel   Reel   A0            B0     K0     P1     W     Pin1
+                       Type Drawing                  Diameter Width (mm)          (mm)   (mm)   (mm)   (mm) Quadrant
+                                                       (mm) W1 (mm)
+    TLV704345DBVR     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV704345DBVRM3    SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV704345DBVRM3    SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV704345DBVRM3    SOT-23   DBV     5     3000      178.0      9.0      3.3    3.2    1.4    4.0    8.0     Q3
+    TLV704345DBVT     SOT-23   DBV     5     250       178.0      8.4      3.23   3.17   1.37   4.0    8.0     Q3
+     TLV70436DBVR     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+     TLV70436DBVR     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV70436DBVRG4     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV70436DBVRG4     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV70436DBVRM3     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV70436DBVRM3     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+     TLV70436DBVT     SOT-23   DBV     5     250       178.0      8.4      3.23   3.17   1.37   4.0    8.0     Q3
+     TLV70450DBVR     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+     TLV70450DBVR     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV70450DBVRG4     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV70450DBVRG4     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV70450DBVRM3     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+   TLV70450DBVRM3     SOT-23   DBV     5     3000      180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+     TLV70450DBVT     SOT-23   DBV     5     250       180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+     TLV70450DBVT     SOT-23   DBV     5     250       180.0      8.4      3.2    3.2    1.4    4.0    8.0     Q3
+
+
+
+
+                                                   Pack Materials-Page 2
+                                                                PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                              15-Jul-2026
+
+
+
+ TAPE AND REEL BOX DIMENSIONS
+
+
+
+
+                                                               Width (mm)
+                                                                              H
+
+
+
+
+                      W                                   L
+
+
+
+
+*All dimensions are nominal
+             Device           Package Type   Package Drawing   Pins         SPQ    Length (mm)   Width (mm)   Height (mm)
+     TLV70418DBVR               SOT-23            DBV           5           3000      210.0        185.0         35.0
+     TLV70418DBVR               SOT-23            DBV           5           3000      210.0        185.0         35.0
+     TLV70430DBVR               SOT-23            DBV           5           3000      210.0        185.0         35.0
+     TLV70430DBVR               SOT-23            DBV           5           3000      210.0        185.0         35.0
+    TLV70430DBVRG4              SOT-23            DBV           5           3000      210.0        185.0         35.0
+    TLV70430DBVRG4              SOT-23            DBV           5           3000      210.0        185.0         35.0
+      TLV70430DBVT              SOT-23            DBV           5           250       180.0        180.0         18.0
+     TLV70433DBVR               SOT-23            DBV           5           3000      210.0        185.0         35.0
+     TLV70433DBVR               SOT-23            DBV           5           3000      210.0        185.0         35.0
+    TLV70433DBVRG4              SOT-23            DBV           5           3000      210.0        185.0         35.0
+    TLV70433DBVRG4              SOT-23            DBV           5           3000      210.0        185.0         35.0
+    TLV70433DBVRM3              SOT-23            DBV           5           3000      210.0        185.0         35.0
+    TLV70433DBVRM3              SOT-23            DBV           5           3000      210.0        185.0         35.0
+      TLV70433DBVT              SOT-23            DBV           5           250       210.0        185.0         35.0
+      TLV70433DBVT              SOT-23            DBV           5           250       210.0        185.0         35.0
+     TLV704345DBVR              SOT-23            DBV           5           3000      210.0        185.0         35.0
+     TLV704345DBVR              SOT-23            DBV           5           3000      210.0        185.0         35.0
+   TLV704345DBVRM3              SOT-23            DBV           5           3000      210.0        185.0         35.0
+
+
+
+
+                                                        Pack Materials-Page 3
+                                                        PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                   15-Jul-2026
+
+
+
+             Device   Package Type   Package Drawing   Pins     SPQ     Length (mm)   Width (mm)   Height (mm)
+   TLV704345DBVRM3      SOT-23            DBV           5       3000       210.0        185.0         35.0
+   TLV704345DBVRM3      SOT-23            DBV           5       3000       180.0        180.0         18.0
+     TLV704345DBVT      SOT-23            DBV           5       250        180.0        180.0         18.0
+     TLV70436DBVR       SOT-23            DBV           5       3000       210.0        185.0         35.0
+     TLV70436DBVR       SOT-23            DBV           5       3000       210.0        185.0         35.0
+    TLV70436DBVRG4      SOT-23            DBV           5       3000       210.0        185.0         35.0
+    TLV70436DBVRG4      SOT-23            DBV           5       3000       210.0        185.0         35.0
+    TLV70436DBVRM3      SOT-23            DBV           5       3000       210.0        185.0         35.0
+    TLV70436DBVRM3      SOT-23            DBV           5       3000       210.0        185.0         35.0
+     TLV70436DBVT       SOT-23            DBV           5       250        180.0        180.0         18.0
+     TLV70450DBVR       SOT-23            DBV           5       3000       210.0        185.0         35.0
+     TLV70450DBVR       SOT-23            DBV           5       3000       210.0        185.0         35.0
+    TLV70450DBVRG4      SOT-23            DBV           5       3000       210.0        185.0         35.0
+    TLV70450DBVRG4      SOT-23            DBV           5       3000       210.0        185.0         35.0
+    TLV70450DBVRM3      SOT-23            DBV           5       3000       210.0        185.0         35.0
+    TLV70450DBVRM3      SOT-23            DBV           5       3000       210.0        185.0         35.0
+     TLV70450DBVT       SOT-23            DBV           5       250        210.0        185.0         35.0
+     TLV70450DBVT       SOT-23            DBV           5       250        210.0        185.0         35.0
+
+
+
+
+                                                Pack Materials-Page 4
+                                                                                                            PACKAGE OUTLINE
+DBV0005A                                                          SCALE 4.000
+                                                                                                     SOT-23 - 1.45 mm max height
+                                                                                                              SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                            3.0                                                                       C
+                                            2.6
+                                          1.75                                                                0.1 C
+                                                           B                               A
+                                          1.45
+            PIN 1
+      INDEX AREA
+
+                        1                                        5
+
+
+              2X 0.95                                            (0.1)
+                                                                                          3.05
+                                                                                          2.75
+        1.9                                                                         1.9
+                        2
+                                                                 (0.15)
+
+
+
+                                                                 4
+                            3
+              0.5
+           5X
+              0.3
+                                                                                                                             0.15
+               0.2      C A B                                                   NOTE 5           4X 0 -15      (1.1)              TYP
+                                                                                                                             0.00
+                                                                                                                1.45
+                                                                                                                0.90
+                                                               4X 4 -15
+
+
+
+          0.25
+ GAGE PLANE                                                                          0.22
+                                                                                          TYP
+                                                                                     0.08
+
+
+
+   8
+     TYP                          0.6
+   0                                  TYP            SEATING PLANE
+                                  0.3
+
+
+
+
+                                                                                                                          4214839/K 08/2024
+
+NOTES:
+
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+   per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. Refernce JEDEC MO-178.
+4. Body dimensions do not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+   exceed 0.25 mm per side.
+5. Support pin may differ or may not be present.
+
+
+
+
+                                                                                www.ti.com
+                                                                               EXAMPLE BOARD LAYOUT
+DBV0005A                                                                             SOT-23 - 1.45 mm max height
+                                                                                                     SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                                                 PKG
+                                                 5X (1.1)
+                                             1
+                                                                                         5
+                                  5X (0.6)
+
+
+                                                                                             SYMM
+                                                                                                     (1.9)
+                                             2
+                              2X (0.95)
+
+
+                                             3                                           4
+
+                             (R0.05) TYP                         (2.6)
+
+
+                                                     LAND PATTERN EXAMPLE
+                                                       EXPOSED METAL SHOWN
+                                                            SCALE:15X
+
+
+
+
+                                                                                                         SOLDER MASK
+                 SOLDER MASK                     METAL                   METAL UNDER                     OPENING
+                 OPENING                                                 SOLDER MASK
+
+
+
+
+         EXPOSED METAL                                        EXPOSED METAL
+
+                                          0.07 MAX                                           0.07 MIN
+                                          ARROUND                                            ARROUND
+
+                                NON SOLDER MASK                                        SOLDER MASK
+                                    DEFINED                                              DEFINED
+                                  (PREFERRED)
+
+                                                      SOLDER MASK DETAILS
+
+
+
+
+                                                                                                               4214839/K 08/2024
+
+NOTES: (continued)
+
+6. Publication IPC-7351 may have alternate designs.
+7. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+
+
+
+
+                                                                www.ti.com
+                                                                               EXAMPLE STENCIL DESIGN
+ DBV0005A                                                                              SOT-23 - 1.45 mm max height
+                                                                                                       SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                                                 PKG
+                                                 5X (1.1)
+                                             1
+                                                                                         5
+                                  5X (0.6)
+
+
+
+                                                                                             SYMM
+                                             2                                                      (1.9)
+                             2X(0.95)
+
+
+                                             3                                           4
+
+                            (R0.05) TYP
+                                                                (2.6)
+
+
+                                                   SOLDER PASTE EXAMPLE
+                                                 BASED ON 0.125 mm THICK STENCIL
+                                                            SCALE:15X
+
+
+
+
+                                                                                                                   4214839/K 08/2024
+
+NOTES: (continued)
+
+8. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+    design recommendations.
+9. Board assembly site may have different recommendations for stencil design.
+
+
+
+
+                                                                  www.ti.com
+                                         IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS”
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+
+                                                Copyright © 2026, Texas Instruments Incorporated
+                                                                Last updated 10/2025
+

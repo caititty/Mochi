@@ -1,0 +1,78 @@
+{
+  "revision": "B2-SRC1",
+  "date": "2026-11-30",
+  "files": [
+    {
+      "id": "BS01",
+      "status": "ARCHIVED",
+      "file": "research/b2_sourcing/sources/ti_tps7b81_q1.pdf",
+      "url": "https://www.ti.com/lit/ds/symlink/tps7b81-q1.pdf",
+      "bytes": 2674379,
+      "sha256": "980b5c46e32187e34af207a2f1e97fc5907eb3d73f1c03964a43ef80302d7266",
+      "note": "TI TPS7B81-Q1 (SBVS370F, rev Sep 2025): 40V/45V 150mA 2.7uA LDO; VOUT=3.3V VDO_max=650mV @ 150mA (-40..150C)"
+    },
+    {
+      "id": "BS02",
+      "status": "ARCHIVED",
+      "file": "research/b2_sourcing/sources/ti_tvs1400.pdf",
+      "url": "https://www.ti.com/lit/ds/symlink/tvs1400.pdf",
+      "bytes": 1261284,
+      "sha256": "0ad33b44ada3506bc99f3b4f89f433c635804a0f4a8fa9747260f74b9acd206a",
+      "note": "TI TVS1400: 14V standoff flat-clamp surge diode; VBR=16.2..17.8V, VCLAMP_max=18.8V"
+    },
+    {
+      "id": "BS03",
+      "status": "ARCHIVED",
+      "file": "research/b2_sourcing/sources/vishay_smbj.pdf",
+      "url": "https://www.vishay.com/docs/88392/smbj.pdf",
+      "bytes": 129599,
+      "sha256": "1b65b57a4311128068c1dec747bbb99f6846ae932d77fcfd39904cb2d7a5cd50",
+      "note": "Vishay SMBJ12A: 12V standoff TVS; VBR=13.3..14.7V, VCLAMP_max=19.9V @ 30.2A (10/1000us)"
+    },
+    {
+      "id": "BS04",
+      "status": "ARCHIVED",
+      "file": "research/b2_sourcing/sources/bourns_sf1206f.pdf",
+      "url": "https://www.bourns.com/docs/Product-Datasheets/sf1206f.pdf",
+      "bytes": 231409,
+      "sha256": "60d466d517d0effcf9449c3adc32e2026c585ce98997f5a54da2b3ba270efb42",
+      "note": "Bourns SF-1206F300-2: 3.0A 32VDC 50A-interrupting 1206 fast-acting fuse; R_typ=23.25mOhm, I2t=0.501 A2s"
+    },
+    {
+      "id": "BS05",
+      "status": "ARCHIVED",
+      "file": "research/b2_sourcing/sources/adafruit_3421_i2s_mic.brd",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-I2S-Microphone-Breakout-PCB/master/Adafruit%20I2S%20Mic%20SPK0415HM4H.brd",
+      "bytes": 116408,
+      "sha256": "bc19165508a96c52788d4fb0c704a4041ad65e87b1265f856ea8b7cf3ff5e055",
+      "note": "Adafruit #3421 SPH0645LM4H I2S MEMS Mic Breakout official Eagle PCB XML (active open-source candidate replacing NRND INMP441)"
+    },
+    {
+      "id": "BS06",
+      "status": "ARCHIVED",
+      "file": "research/b2_sourcing/sources/adafruit_3006_max98357.brd",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/master/Adafruit%20MAX98357%20Breakout.brd",
+      "bytes": 130239,
+      "sha256": "de54250dee04ac9aa117992ecf2da398a11785ee4310fdfde1480231e2b54f84",
+      "note": "Adafruit #3006 MAX98357A I2S Amp official Eagle PCB XML"
+    },
+    {
+      "id": "BS07",
+      "status": "ARCHIVED",
+      "file": "research/b2_sourcing/sources/adafruit_5580_max17048.brd",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX17048-PCB/main/Adafruit-MAX17048-STEMMA.brd",
+      "bytes": 256985,
+      "sha256": "01830495f0e61780aba63709bdb3ba2ddadd4f3bf83ce6022c07f68072542906",
+      "note": "Adafruit #5580 MAX17048 STEMMA QT Fuel Gauge official Eagle PCB XML"
+    },
+    {
+      "id": "BS08",
+      "status": "ARCHIVED",
+      "file": "research/b2_sourcing/sources/rrc1130_official.pdf",
+      "url": "https://www.rrc-ps.com/en/products/standard-battery-packs/rrc1130/",
+      "bytes": 836263,
+      "sha256": "dec742faf745543eab3c34809260da33a3fb63b3d19e4f273ab69a5f2e0d32e7",
+      "note": "RRC Power Solutions RRC1130 (P/N 110019, DS_RRC1130_K): 3.80V 3.81Ah 14.47Wh <60mOhm 83.95x61.23x6.73mm 65g IEC62133/UL2054/CCC/UN38.3"
+    }
+  ]
+}

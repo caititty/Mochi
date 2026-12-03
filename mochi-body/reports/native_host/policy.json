@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "date": "2026-11-30",
+  "body_version": "body-host/0.1.0",
+  "tests_run": 26,
+  "test_ids": [
+    "firmware.body.tests.test_native_host.NativeTests.test_action_cancel_preserves_unrelated_playback_and_late_action_is_dropped",
+    "firmware.body.tests.test_native_host.NativeTests.test_cancel_waits_until_port_stopped_before_ack",
+    "firmware.body.tests.test_native_host.NativeTests.test_current_schema_rejects_original_handoff_counterexamples",
+    "firmware.body.tests.test_native_host.NativeTests.test_duplicate_action_never_reexecutes_or_increments_seq",
+    "firmware.body.tests.test_native_host.NativeTests.test_duplicate_cancel_resends_same_ack_without_repeating_stop",
+    "firmware.body.tests.test_native_host.NativeTests.test_expired_server_message_closes",
+    "firmware.body.tests.test_native_host.NativeTests.test_future_mapping_deadline_is_local_and_capped",
+    "firmware.body.tests.test_native_host.NativeTests.test_invalid_action_cancel_target_closes",
+    "firmware.body.tests.test_native_host.NativeTests.test_mode_mismatch_closes",
+    "firmware.body.tests.test_native_host.NativeTests.test_no_audio_frames_or_fake_playback_ack",
+    "firmware.body.tests.test_native_host.NativeTests.test_nonfinite_duplicate_and_oversize_json_rejected",
+    "firmware.body.tests.test_native_host.NativeTests.test_old_cancel_cannot_ack_or_stop_new_generation_work",
+    "firmware.body.tests.test_native_host.NativeTests.test_out_of_order_text_does_not_render",
+    "firmware.body.tests.test_native_host.NativeTests.test_owner_or_simulator_events_cannot_be_emitted",
+    "firmware.body.tests.test_native_host.NativeTests.test_queue_overflow_disconnects_and_clears",
+    "firmware.body.tests.test_native_host.NativeTests.test_reconnect_discards_work_and_old_session",
+    "firmware.body.tests.test_native_host.NativeTests.test_remote_source_and_safety_spoofing_rejected",
+    "firmware.body.tests.test_native_host.NativeTests.test_reused_id_with_changed_payload_closes",
+    "firmware.body.tests.test_native_host.NativeTests.test_stop_failure_never_acknowledges",
+    "firmware.body.tests.test_native_host.NativeTests.test_text_chunks_aggregate_boundedly",
+    "firmware.body.tests.test_native_host.NativeTests.test_text_input_is_explicitly_not_speech",
+    "firmware.body.tests.test_native_host.NativeTests.test_tombstone_capacity_disconnects_without_evicting",
+    "firmware.body.tests.test_native_host.NativeTests.test_truthful_capabilities_and_unknown_telemetry",
+    "firmware.body.tests.test_native_host.NativeTests.test_turn_cancel_discards_late_text_and_expression",
+    "firmware.body.tests.test_native_host.NativeTests.test_unadvertised_speech_start_closes",
+    "firmware.body.tests.test_native_host.NativeTests.test_wrong_session_stops_local_work"
+  ],
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "loopback_TLS_mock_peer_tested": false,
+  "Brain_service_contacted": false,
+  "joint_confirmation": false,
+  "protocol_frozen": false,
+  "ESP_IDF_built": false,
+  "physical_actions": 0,
+  "ASR_TTS_tested": false,
+  "simulated_buffers_only": true,
+  "dependencies": {
+    "aiohttp": "3.14.5",
+    "jsonschema": "4.26.0"
+  },
+  "executable": "/Users/kkie/toyPrograms/Mochi/mochi-body/.venv/bin/python",
+  "source_fingerprints": [
+    {
+      "file": "firmware/body/host/__init__.py",
+      "sha256": "382016edfc417f1b56eb208765054eca6566b1083bfa30353e7f819b463c4ae3"
+    },
+    {
+      "file": "firmware/body/host/ble_framing.py",
+      "sha256": "71eb7e711fd43124aeee45e55db2c192712b412c983c152d971796060a7763ce"
+    },
+    {
+      "file": "firmware/body/host/native.py",
+      "sha256": "dc9fcfaa30eb88a8678360a710feda2564ee2a3dbea7845294afd23f40065051"
+    },
+    {
+      "file": "firmware/body/host/wss_client.py",
+      "sha256": "585448f4fe8f64f5b402f4659384fc7fb272f68235da2b01547818f444fbeb1c"
+    },
+    {
+      "file": "firmware/body/tests/test_native_host.py",
+      "sha256": "4ac53f4200a9583f320dda867b5c370d440696b3b40190318bb7fdc810f2c142"
+    },
+    {
+      "file": "firmware/body/tests/test_native_wss.py",
+      "sha256": "a2bf879041c719bbeb0f07afa40278678b4aec54a60264221735badf6c67d79c"
+    },
+    {
+      "file": "protocol/brain_073_reference/body-hello.schema.json",
+      "sha256": "8176bef2527718415a06cea0859375fd8e1d1c861605b46d3057a2861e931b84"
+    },
+    {
+      "file": "protocol/brain_073_reference/body-status.schema.json",
+      "sha256": "0256c51e22a1dff29dbac26d5b6505fc41cbd55c473c97c0ed291ba2483e16a7"
+    },
+    {
+      "file": "protocol/brain_073_reference/downlink.schema.json",
+      "sha256": "135ec9844d860e5efff0438684dbade1939a6118cec833ae6c8274c438feb747"
+    },
+    {
+      "file": "protocol/brain_073_reference/manifest.json",
+      "sha256": "7fe2a4949b0a7ac3aa9ad11a39b98ee3d53e3df3405f0ae2f9e3bc319aa2ef1f"
+    },
+    {
+      "file": "protocol/brain_073_reference/uplink.schema.json",
+      "sha256": "b879f12d080e5a502bdb3f78206f36c9edad0ceb00b59841ed878aafa027dbb1"
+    },
+    {
+      "file": "scripts/test_body_native.py",
+      "sha256": "db7b57746f864a3159ba1b2c094131ec027f6c0bd85bbf341dbaef426f54799e"
+    }
+  ],
+  "scope": "Body-only host policies and optional real TLS/WS to its own mock peer; no Brain runtime, real audio or physical safety proof"
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "file": "01_sheet.kicad_sch",
+    "title": "Charger - implementation OPEN [1]"
+  },
+  {
+    "file": "02_sheet.kicad_sch",
+    "title": "Charger - implementation OPEN [2]"
+  },
+  {
+    "file": "03_sheet.kicad_sch",
+    "title": "USB input - qualification OPEN [1]"
+  },
+  {
+    "file": "04_sheet.kicad_sch",
+    "title": "USB input - qualification OPEN [2]"
+  },
+  {
+    "file": "05_sheet.kicad_sch",
+    "title": "Main cutoff and local edge arm [1]"
+  },
+  {
+    "file": "06_sheet.kicad_sch",
+    "title": "Main cutoff and local edge arm [2]"
+  },
+  {
+    "file": "07_sheet.kicad_sch",
+    "title": "Power ports and CC candidate"
+  },
+  {
+    "file": "08_sheet.kicad_sch",
+    "title": "Switch receiver and filter"
+  },
+  {
+    "file": "09_sheet.kicad_sch",
+    "title": "REMOTE switch - permanent EOL"
+  },
+  {
+    "file": "10_sheet.kicad_sch",
+    "title": "OFF-seen and run health"
+  },
+  {
+    "file": "11_sheet.kicad_sch",
+    "title": "Run enable and raw USB veto"
+  },
+  {
+    "file": "12_sheet.kicad_sch",
+    "title": "REMOTE PACK energized health [1]"
+  },
+  {
+    "file": "13_sheet.kicad_sch",
+    "title": "REMOTE PACK energized health [2]"
+  },
+  {
+    "file": "14_sheet.kicad_sch",
+    "title": "REMOTE CORE energized health [1]"
+  },
+  {
+    "file": "15_sheet.kicad_sch",
+    "title": "REMOTE CORE energized health [2]"
+  },
+  {
+    "file": "16_sheet.kicad_sch",
+    "title": "Charge CE candidate - controller OPEN"
+  },
+  {
+    "file": "17_sheet.kicad_sch",
+    "title": "Ratiometric window comparators [1]"
+  },
+  {
+    "file": "18_sheet.kicad_sch",
+    "title": "Ratiometric window comparators [2]"
+  },
+  {
+    "file": "19_sheet.kicad_sch",
+    "title": "Fault recovery requalification"
+  },
+  {
+    "file": "20_sheet.kicad_sch",
+    "title": "CM1 raw"
+  },
+  {
+    "file": "21_sheet.kicad_sch",
+    "title": "CM1 protected"
+  },
+  {
+    "file": "22_sheet.kicad_sch",
+    "title": "CM1 charger"
+  },
+  {
+    "file": "23_sheet.kicad_sch",
+    "title": "CM1 cc"
+  },
+  {
+    "file": "24_sheet.kicad_sch",
+    "title": "CM1 qualifier"
+  },
+  {
+    "file": "25_sheet.kicad_sch",
+    "title": "CS1 low_voltage"
+  },
+  {
+    "file": "26_sheet.kicad_sch",
+    "title": "CS1 requests"
+  },
+  {
+    "file": "27_sheet.kicad_sch",
+    "title": "CS1 quiet_qualification"
+  },
+  {
+    "file": "28_sheet.kicad_sch",
+    "title": "CS1 session_latch"
+  },
+  {
+    "file": "29_sheet.kicad_sch",
+    "title": "CS1 authorization"
+  },
+  {
+    "file": "30_sheet.kicad_sch",
+    "title": "IP1 latched requests"
+  },
+  {
+    "file": "31_sheet.kicad_sch",
+    "title": "IP1 qualification and timeout [1]"
+  },
+  {
+    "file": "32_sheet.kicad_sch",
+    "title": "IP1 qualification and timeout [2]"
+  },
+  {
+    "file": "33_sheet.kicad_sch",
+    "title": "IP1 static physical health"
+  },
+  {
+    "file": "34_sheet.kicad_sch",
+    "title": "IP1 stage-dependent health [1]"
+  },
+  {
+    "file": "35_sheet.kicad_sch",
+    "title": "IP1 stage-dependent health [2]"
+  },
+  {
+    "file": "36_sheet.kicad_sch",
+    "title": "IP1 latch capture and real enables [1]"
+  },
+  {
+    "file": "37_sheet.kicad_sch",
+    "title": "IP1 latch capture and real enables [2]"
+  },
+  {
+    "file": "38_sheet.kicad_sch",
+    "title": "Normal-wiring supply assumptions"
+  }
+]

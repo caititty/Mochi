@@ -1,0 +1,21 @@
+{
+  "untrusted_ca_rejected": true,
+  "hostname_mismatch_rejected": true,
+  "plaintext_rejected": true,
+  "https_owner_and_forwarded_headers_ignored": true,
+  "wss_still_requires_device_key": true,
+  "negotiated_tls": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "virtual_wss_roundtrip": true,
+  "native_wss_pcm_and_playback_ack": true,
+  "cli_explicit_ca_succeeds_system_trust_rejects_test_ca": true,
+  "verified_wss_restart_and_data_persistence": true,
+  "passed": true,
+  "transport": "real-loopback-tls",
+  "mode": "mock",
+  "python_openssl": "OpenSSL 3.6.1 27 Jan 2026",
+  "system_trust_modified": false,
+  "remote_deployment_tested": false,
+  "hardware_tested": false,
+  "protocol_frozen": false
+}

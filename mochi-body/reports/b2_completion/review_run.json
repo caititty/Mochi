@@ -1,0 +1,265 @@
+{
+  "status": "PASS",
+  "scope": "Evidence review and explicit open-gate enforcement; not B2 completion",
+  "runs": [
+    {
+      "script": "cad/build_component_library_B2_completion.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"STEP_files\": 2, \"holes_cross_checked\": 15}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/research_catalog.py",
+      "exit_code": 0,
+      "stdout": "35 BOM rows, 73 sources written\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_charge_monitor_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"instances\": 32, \"ICs\": 5, \"permission_outputs\": 0, \"status\": \"DISCONNECTED_CANDIDATE_NOT_RELEASED\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_kicad_charge_monitor_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"sheets\": 7, \"candidate_and_contract_instances\": 32, \"supply_assumptions\": 2}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/check_charge_monitor_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CHECKS_PASS_DESIGN_OPEN\", \"checks\": 54, \"failures\": [], \"native\": {\"version\": \"10.0.8\", \"instances\": 32, \"named_nets\": 20, \"erc_errors\": 0, \"erc_warnings\": 0, \"exclusions_empty\": true, \"connectivity_match\": true}, \"resistor_cases\": 238, \"false_valid_cases\": 13}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/write_charge_monitor_report_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"report\": \"reports/B2_charge_monitor_review.md\", \"drawings\": 7, \"safety_approval\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_charge_session_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"instances\": 43, \"ICs\": 12, \"status\": \"LOCAL_ACK_LATCH_CANDIDATE_NOT_INTEGRATED\", \"physical_unplug_proven\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_kicad_charge_session_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"sheets\": 7, \"instances\": 43, \"policy\": \"local acknowledgment; not physical unplug detection\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/check_charge_session_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CHECKS_PASS_DESIGN_OPEN\", \"checks\": 462, \"failures\": [], \"native\": {\"version\": \"10.0.8\", \"instances\": 43, \"named_nets\": 31, \"connectivity_match\": true, \"instances_match\": true, \"explicit_no_connects_match\": true, \"explicit_no_connect_count\": 3, \"erc_errors\": 0, \"erc_warnings\": 0, \"exclusions_and_ignored_checks_empty\": true}, \"combinational_conditions\": 1024, \"delay_corners\": 27, \"event_assertions\": 369}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/write_charge_session_report_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"report\": \"reports/B2_charge_session_review.md\", \"sheets\": 7, \"safety_approval\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/test_charge_sequence.py",
+      "exit_code": 0,
+      "stdout": "{\"status\":\"PASS\",\"checks\":2123,\"fault_combinations\":256,\"scope\":\"host behavior only; synthetic timing, no GPIO or hardware validation\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/run_kicad_power_checks_B24.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CONNECTIVITY_PASS_DESIGN_OPEN\", \"components_compared\": 159, \"named_nets_compared\": 103, \"erc_errors\": 0, \"erc_warnings\": 4, \"erc_exclusions_empty\": true}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/review_charge_B24.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CHECKS_PASS_DESIGN_OPEN\", \"checks\": 61, \"failures\": []}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_power_integration_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"instances\": 302, \"groups\": 28, \"new_ICs\": 30, \"charge_release_link\": \"DNP\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_kicad_power_integration_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"sheets\": 39, \"instances\": 302, \"ICs\": 79}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/review_timeout_history_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CONDITIONAL_HISTORY_SCAN_ONLY\", \"source_CT_ohm\": 100000, \"timeout_CT_F\": 1.8e-07, \"cases\": 36, \"early_timeout_or_no_charge_cases\": 7, \"scope\": \"Recomputed ideal control graph after CT repair. Test-only release fixture. No native or hardware result.\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/check_power_integration_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CHECKS_PASS_DESIGN_OPEN\", \"checks\": 740, \"failures\": [], \"scenarios\": 21, \"timing_corners\": 36, \"native\": {\"instances\": 302, \"named_nets\": 187, \"erc_errors\": 0, \"erc_warnings\": 4}}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/write_power_integration_report_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"report\": \"reports/B2_power_integration_review.md\", \"sheets\": 39, \"ICs\": 79, \"as_built_charge\": \"DNP\", \"safety_approval\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_recovery_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"revision\": \"RC1\", \"instances\": 9, \"ICs\": 1, \"output_link\": \"DNP\", \"main_power_integrated\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/check_recovery_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"checks\": 26, \"supply_cases\": 1008, \"request_cases\": 256, \"transition_scenarios\": 13, \"ERC\": [0, 0], \"main_power_integrated\": false, \"recovery_hardware_implemented\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/write_recovery_report_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"report\": \"reports/B2_recovery_review.md\", \"evidence_files\": 38, \"safety_approval\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/prepare_control_sources_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"existing_primary_PDFs\": 14, \"new_software_installed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_control_domain_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"revision\": \"CB1\", \"endpoints\": 196, \"preserve\": 5, \"USB_CE\": 1, \"moved_to_control\": 190, \"instances\": 310, \"current_main\": \"IP1\", \"release\": \"DNP\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_kicad_control_domain_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"sheets\": 40, \"instances\": 310, \"ICs\": 80, \"DNP\": [\"R39\", \"RIP1\", \"RRC4\"]}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/check_control_domain_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CHECKS_PASS_DESIGN_OPEN\", \"checks\": 35, \"ERC\": [1, 4], \"AON_ICs\": 72, \"USB_current_pressure_mA\": [23.320475174319682, 99.36997517431966], \"startup_over_150mA_rows\": 36, \"guaranteed_current\": null}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/write_control_domain_report_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"report\": \"reports/B2_control_domain_review.md\", \"ERC\": [1, 4], \"current_main\": \"IP1\", \"source_frozen\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/prepare_compact_sources_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"existing_primary_PDFs\": 14, \"includes_LTC2937\": true, \"new_software_installed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_compact_sequencer_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"revision\": \"CSQ1\", \"instances\": 229, \"ICs\": 50, \"base_vbat_endpoints\": 66, \"groups\": 18, \"DNP\": [\"R39\", \"RIP1\", \"RRC4\", \"RRC5\"], \"current_main\": \"IP1\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_kicad_compact_sequencer_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"sheets\": 28, \"instances\": 229, \"ICs\": 50, \"DNP\": [\"R39\", \"RIP1\", \"RRC4\", \"RRC5\"]}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/check_compact_sequencer_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CHECKS_PASS_DESIGN_OPEN\", \"checks\": 71, \"passed\": 71, \"ERC\": [1, 4], \"comparison_vs_CB1\": {\"CB1_total_ICs\": 80, \"CSQ1_total_ICs\": 50, \"IC_reduction\": 30, \"IC_reduction_pct\": 37.5, \"CB1_AON_ICs\": 72, \"CSQ1_AON_ICs\": 42, \"CB1_nonrail_LVC_inputs\": 152, \"CSQ1_nonrail_LVC_inputs\": 86, \"CB1_mux_load_cap_uF\": 17.2, \"CSQ1_mux_load_cap_uF\": 14.2, \"CB1_USB_pressure_mA\": [23.32, 99.37], \"CSQ1_USB_pressure_mA\": [19.91, 62.95], \"CB1_startup_over_150mA_rows\": 36, \"CSQ1_startup_over_150mA_rows\": 21, \"CB1_startup_max_mA\": 253.5, \"CSQ1_startup_max_mA\": 193.3}}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/write_compact_sequencer_report_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"report\": \"reports/B2_compact_sequencer_review.md\", \"page\": \"output/B2_COMPACT_SEQUENCER_REVIEW.html\", \"ERC\": [1, 4], \"total_ICs\": 50, \"current_main\": \"IP1\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/prepare_power_system_sources_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"existing_primary_PDFs\": 17, \"includes_TCA9406_and_TPS2553\": true, \"new_software_installed\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_power_system_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"revision\": \"PS1\", \"instances\": 253, \"ICs\": 56, \"groups\": 21, \"DNP\": [\"R39\", \"RIP1\", \"RRC4\", \"RRC5\"], \"current_main\": \"IP1\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/build_kicad_power_system_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"sheets\": 32, \"instances\": 253, \"ICs\": 56, \"DNP\": [\"R39\", \"RIP1\", \"RRC4\", \"RRC5\"]}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/check_power_system_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"CHECKS_PASS_DESIGN_OPEN\", \"checks\": 51, \"passed\": 51, \"summary\": {\"CB1_total_ICs\": 80, \"CSQ1_total_ICs\": 50, \"PS1_total_ICs\": 56, \"CB1_over_150mA_rows\": 36, \"CSQ1_over_150mA_rows\": 21, \"PS1_U5_CC_over_150mA_rows\": 0, \"PS1_UAUX1_CTRL_over_150mA_rows\": 0, \"PS1_U5_CC_peak_mA\": 13.13, \"PS1_UAUX1_steady_max_mA\": 59.46, \"PS1_UAUX1_clamped_max_mA\": 150.0, \"PS1_worst_soft_charge_ms_at_110mA\": 1.203, \"CSQ1_ERC\": [1, 4], \"PS1_ERC\": [1, 2]}}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/write_power_system_report_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"report\": \"reports/B2_power_system_review.md\", \"page\": \"output/B2_POWER_SYSTEM_REVIEW.html\", \"ERC\": [1, 2], \"total_ICs\": 56, \"current_main\": \"IP1\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/verify_B24.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"checks\": 36, \"failures\": []}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/verify_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"checks\": 77, \"failures\": []}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/audit_B2.py",
+      "exit_code": 0,
+      "stdout": "{\"integrity\": \"PASS\", \"freeze\": \"NOT_READY\", \"gates_met\": 1, \"gates_total\": 4, \"safety_approval\": false}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/test_B2_gate.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"negative_cases\": 3}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/update_stage_report.py",
+      "exit_code": 0,
+      "stdout": "{\"current_stage\": \"B2\", \"standard_virtual_stages\": 7, \"complete\": 2, \"remaining\": 5, \"open_tasks\": 15, \"scope\": \"declared acceptance status, not safety approval\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "scripts/check_project.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"checks\": 10, \"failures\": [], \"notes\": 1}\n",
+      "stderr": ""
+    },
+    {
+      "script": "audit_B2.py --require-complete",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "stdout": "{\"integrity\": \"PASS\", \"freeze\": \"NOT_READY\", \"gates_met\": 1, \"gates_total\": 4, \"safety_approval\": false}\n",
+      "stderr": ""
+    }
+  ]
+}

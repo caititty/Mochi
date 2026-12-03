@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "scope": "Current B2.2 evidence integrity only; not design or safety approval",
+  "checks": [
+    {
+      "check": "electronics/power_network_B22.json",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/B22_connectivity.xml",
+      "pass": true
+    },
+    {
+      "check": "reports/b22/network_checks.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b22/power_model_tests.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b22/power_model_trace.csv",
+      "pass": true
+    },
+    {
+      "check": "reports/b22/kicad_verification.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b22/kicad_erc.json",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_native/actual_netlist.xml",
+      "pass": true
+    },
+    {
+      "check": "reports/b22/kicad_environment.json",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B22/sym-lib-table",
+      "pass": true
+    },
+    {
+      "check": "firmware/body/include/power_supervisor_model.hpp",
+      "pass": true
+    },
+    {
+      "check": "firmware/body/tests/power_model_checks.cpp",
+      "pass": true
+    },
+    {
+      "check": "scripts/check_power_network_B22.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/build_kicad_power_B22.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/run_kicad_power_checks_B22.py",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B22/01_charger.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B22/02_input.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B22/03_safety.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B22/04_interfaces.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B22/Mochi_B22.kicad_sym",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B22/mochi_power_B22.kicad_pro",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B22/mochi_power_B22.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "native source hash current",
+      "pass": true
+    },
+    {
+      "check": "candidate CSV row count",
+      "pass": true
+    },
+    {
+      "check": "design release disabled",
+      "pass": true
+    },
+    {
+      "check": "ERC recorded without exclusions or ignored checks",
+      "pass": true
+    },
+    {
+      "check": "native source digest matches network checker",
+      "pass": true
+    }
+  ],
+  "failures": []
+}

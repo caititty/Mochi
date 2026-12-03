@@ -1,0 +1,402 @@
+{
+  "type": "object",
+  "properties": {
+    "protocol_version": {
+      "const": "body-mgmt/0.2-draft"
+    },
+    "boot_nonce": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "session_nonce": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "session_epoch": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "uptime_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "battery": {
+      "type": "object",
+      "properties": {
+        "soc_percent": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "charging_state": {
+          "enum": [
+            "unknown",
+            "not_charging",
+            "charging",
+            "done",
+            "fault"
+          ]
+        },
+        "temperature_C": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -40,
+              "maximum": 125
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sample_age_ms": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "soc_percent",
+        "charging_state",
+        "temperature_C",
+        "sample_age_ms"
+      ],
+      "additionalProperties": false
+    },
+    "core_temperature_C": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": -40,
+          "maximum": 125
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "core_sample_age_ms": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "wifi": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": [
+            "disabled",
+            "unprovisioned",
+            "connecting",
+            "connected",
+            "no_internet",
+            "error"
+          ]
+        },
+        "rssi_dbm": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": -200,
+              "maximum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "profile_type": {
+          "enum": [
+            "home",
+            "phone_hotspot",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "state",
+        "rssi_dbm",
+        "profile_type"
+      ],
+      "additionalProperties": false
+    },
+    "lte": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": [
+            "not_present",
+            "powered_off",
+            "registering",
+            "connected",
+            "denied",
+            "fault"
+          ]
+        },
+        "rat": {
+          "anyOf": [
+            {
+              "enum": [
+                "LTE",
+                "GSM"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rssi_dbm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rsrp_dbm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rsrq_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sinr_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "state",
+        "rat",
+        "rssi_dbm",
+        "rsrp_dbm",
+        "rsrq_db",
+        "sinr_db"
+      ],
+      "additionalProperties": false
+    },
+    "active_transport": {
+      "enum": [
+        "offline",
+        "wifi",
+        "lte"
+      ]
+    },
+    "device_state": {
+      "enum": [
+        "booting",
+        "idle",
+        "listening",
+        "speaking",
+        "sleep_pending",
+        "fault"
+      ]
+    },
+    "requested_volume_percent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "applied_volume_percent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "requested_brightness_percent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "applied_brightness_percent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "firmware_version": {
+      "type": "string",
+      "maxLength": 64
+    },
+    "safety_latched": {
+      "type": "boolean"
+    },
+    "safety_events": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "properties": {
+          "event_id": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "code": {
+            "enum": [
+              "battery_hot",
+              "core_hot",
+              "sensor_invalid",
+              "overcurrent",
+              "actuator_jam",
+              "low_battery",
+              "hardware_trip"
+            ]
+          },
+          "latched": {
+            "type": "boolean"
+          },
+          "device_time_ms": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": [
+          "event_id",
+          "code",
+          "latched",
+          "device_time_ms"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "safety_events_dropped": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "action": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": [
+            "idle",
+            "accepted",
+            "running",
+            "completed",
+            "rejected",
+            "cancelled",
+            "fault"
+          ]
+        },
+        "source": {
+          "anyOf": [
+            {
+              "enum": [
+                "ble",
+                "brain"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "seq": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4294967295
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "command_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "state",
+        "source",
+        "seq",
+        "command_id"
+      ],
+      "additionalProperties": false
+    },
+    "simulated": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "protocol_version",
+    "boot_nonce",
+    "session_nonce",
+    "session_epoch",
+    "uptime_ms",
+    "battery",
+    "core_temperature_C",
+    "core_sample_age_ms",
+    "wifi",
+    "lte",
+    "active_transport",
+    "device_state",
+    "requested_volume_percent",
+    "applied_volume_percent",
+    "requested_brightness_percent",
+    "applied_brightness_percent",
+    "firmware_version",
+    "safety_latched",
+    "safety_events",
+    "safety_events_dropped",
+    "action",
+    "simulated"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mochi:body:status:0.2"
+}

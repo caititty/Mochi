@@ -1,0 +1,8 @@
+{
+  "revision":"IP1",
+  "network":"electronics/power_integration_B2.json",
+  "native_report":"reports/power_integration_B2/native_verification.json",
+  "tests":"reports/power_integration_B2/tests.json",
+  "report":"reports/B2_power_integration_review.md",
+  "status":"INTEGRATED_REFERENCE_NOT_PRODUCT_RELEASED"
+}

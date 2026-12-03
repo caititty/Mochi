@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "transport": "real-loopback-tcp",
+  "mode": "mock",
+  "native_auth": true,
+  "reserved_identity": true,
+  "pcm_bounded_and_acked": true,
+  "capability_clamping": true,
+  "cancel_ack_barrier": true,
+  "cancel_timeout_disconnect": true,
+  "new_session_on_reconnect": true,
+  "context_change_disconnect": true,
+  "virtual_device_regression": true,
+  "hardware_tested": false,
+  "protocol_frozen": false
+}

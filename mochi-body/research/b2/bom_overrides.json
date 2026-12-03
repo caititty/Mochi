@@ -1,0 +1,125 @@
+{
+  "revision": "B2.1-selection-review",
+  "checked_date": "2026-11-28",
+  "items": {
+    "E01": {
+      "selection_status": "CANDIDATE_REVISION_TO_MATCH",
+      "verified_parameters": "原厂2026-01-10族板图：PCB63.3×25.4×1.6mm；4×Ø2孔，孔距59.7×21.8mm；族STEP含排针约25.421×63.600×13.350mm",
+      "unresolved": "N16R8 SKU与族STEP装配修订匹配、插头外形/供电回灌和3.3V稳压热评估；族模型不能作为每个订货变体的确认",
+      "source_ids": [
+        "S01",
+        "S02",
+        "B203",
+        "B204"
+      ]
+    },
+    "E04": {
+      "selection_status": "CANDIDATE_REVISION_UNMATCHED",
+      "verified_parameters": "原厂Eagle单声道板框17.78×19.05mm，无安装通孔；原厂STEP包络17.78×19.05×2.5701mm",
+      "unresolved": "商品页19.4×17.8mm及2024预焊端子与已归档开源模型不完全一致；禁止将旧STEP高度用于当前端子版；功耗/声学/EMI仍待测",
+      "source_ids": [
+        "S05",
+        "S14",
+        "B205",
+        "B207"
+      ]
+    },
+    "E07": {
+      "manufacturer_part": "LiPol LP954896, drawing FD_2532_70 index3; procurement revision TBD",
+      "selection_status": "PCM_NTC_DOCUMENTED_CONDITIONAL",
+      "verified_parameters": "PDF明确1S/3.7V/5000mAh最小、PCM、10kΩ±1%/B3380 NTC；本体96±1×48±0.5×9.5±0.3mm；持续放电3A",
+      "unresolved": "网页/图纸线规和充电电流不一致；NTC B容差/R-T表、PCM恢复电压疑点、脉冲能力、膨胀/老化外形、接头及批次需厂家闭合；不沿用旧DNK尺寸；NTC内部参考节点与B值测温区间未明确",
+      "purchase_or_inquiry_url": "https://www.lipoly-battery.com/lipoly-battery-lp954896-3-7v-5000mah-18-5wh-with-pcm-10k-ntc/",
+      "source_ids": [
+        "B201",
+        "B202"
+      ]
+    },
+    "E08": {
+      "manufacturer_part": "MODULE TBD; TI BQ25895RTWR retained; BQ25606 alternative reviewed",
+      "selection_status": "IC_PREFERENCE_ONLY_BOARD_NOT_FROZEN",
+      "verified_parameters": "BQ25895硬件TS检测和电源路径；BQ25606可电阻设定自主充电。两者均不原生完成USB-C PD协商",
+      "unresolved": "真实板级原理图未完成；BQ25895默认2.048A/看门狗与主控断电行为，BQ25606原生60℃热停充窗口，均不能不经适配直接用于电池0–45℃要求",
+      "source_ids": [
+        "S13",
+        "B209",
+        "B210",
+        "B219"
+      ]
+    },
+    "E10": {
+      "verified_parameters": "原厂Eagle PCB25.40×20.32mm；2×Ø2.54孔，中心(2.54,17.78)/(22.86,17.78)；STEP高度6.37mm",
+      "unresolved": "商品页25.7×20.3×7.2mm与开源文件修订/公差待匹配；JST-PH回路额定值不能由PCM3A阈值推定；不可未经核算让全部功率经过检测板",
+      "source_ids": [
+        "S10",
+        "B206",
+        "B208"
+      ]
+    },
+    "E11": {
+      "manufacturer_part": "DFRobot DFR0030 / TTP223-BA6 candidate",
+      "selection_status": "MODULE_IDENTIFIED_MECHANICS_OPEN",
+      "verified_parameters": "厂家原理图确认TTP223-BA6；板框22×30mm，3.3–5V数字输出",
+      "unresolved": "准确孔位、接口高度、板修订/LED电流及隔毛绒触摸仍待核验；比原16×12mm预算大，B3需重新布局",
+      "purchase_or_inquiry_url": "https://www.dfrobot.com/product-78.html/",
+      "source_ids": [
+        "S12",
+        "B221",
+        "B223"
+      ]
+    },
+    "E12": {
+      "manufacturer_part": "GCT USB4105-GF-A receptacle candidate; daughterboard TBD",
+      "selection_status": "CONNECTOR_IDENTIFIED_BOARD_OPEN",
+      "verified_parameters": "原厂B4图：壳宽8.94、深7.35、PCB上高3.31mm；默认壳脚0.95mm；独立CC1/CC2",
+      "unresolved": "板级CC控制/ESD/限流/固定、实际插头路径和外壳开孔未闭合；连接器额定值不等于USB源授予电流",
+      "purchase_or_inquiry_url": "https://gct.co/connector/usb4105",
+      "source_ids": [
+        "B220",
+        "B211"
+      ]
+    },
+    "E14": {
+      "manufacturer_part": "LP954896 B3380 NTC + charger TS; TMP390A2 hardware cutoff candidate",
+      "selection_status": "CANDIDATE_HARDWARE_CHAIN_NOT_FROZEN",
+      "verified_parameters": "电池NTC参数部分有据；TMP390是独立硬件温度开关，可用于主负载否决链候选",
+      "unresolved": "不能把芯片自身温度当电池测量；测点贴附/误差/热滞后、阈值与回差、电路故障检测/默认关断尚未冻结",
+      "source_ids": [
+        "B201",
+        "B209",
+        "B213"
+      ]
+    },
+    "E16": {
+      "manufacturer_part": "TMP117 WSON telemetry sensor candidate; board TBD",
+      "selection_status": "IC_IDENTIFIED_BOARD_RESERVATION",
+      "verified_parameters": "原厂WSON本体2×2mm；-20～50℃芯片温度准确度±0.1℃，1Hz典型3.5µA",
+      "unresolved": "6×6×2mm仍为自定义板预算；整机测温误差包含贴附/温差/滞后，不等于IC准确度；电池测点及总线/关机隔离待设计",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TMP117",
+      "source_ids": [
+        "B222"
+      ]
+    }
+  },
+  "new_items": [
+    {
+      "id": "E17",
+      "name": "电池表面温度遥测组件（不替代包内NTC）",
+      "manufacturer_part": "TMP117 WSON candidate; custom sensor board TBD",
+      "quantity": 1,
+      "selection_status": "IC_CANDIDATE_BOARD_AND_ATTACHMENT_OPEN",
+      "verified_parameters": "独立温度测量候选；用不同I2C地址与机芯测点区分，避免直接加载充电TS网络",
+      "unresolved": "实际PCB/固定位置/热滞后/开短路与失联检测/断电回灌待设计；尚未加入P0.2装配，不能以IC精度当整包温度精度",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TMP117",
+      "source_ids": [
+        "B222"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    }
+  ]
+}

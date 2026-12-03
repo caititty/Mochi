@@ -1,0 +1,2063 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_sch</source>
+    <date>2026-11-30T11:13:49</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Mochi CS1 local-ack session latch</title>
+        <company/>
+        <rev>CS1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>mochi_charge_session_B2.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/">
+      <title_block>
+        <title>CS1 - low_voltage</title>
+        <company/>
+        <rev>CS1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>01_low_voltage.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/">
+      <title_block>
+        <title>CS1 - requests</title>
+        <company/>
+        <rev>CS1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>02_requests.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/">
+      <title_block>
+        <title>CS1 - quiet_qualification</title>
+        <company/>
+        <rev>CS1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>03_quiet_qualification.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/">
+      <title_block>
+        <title>CS1 - session_latch</title>
+        <company/>
+        <rev>CS1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>04_session_latch.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/authorization/" tstamps="/53f6d1d9-2241-50a0-a9a2-2c990918ed5c/">
+      <title_block>
+        <title>CS1 - authorization</title>
+        <company/>
+        <rev>CS1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>05_authorization.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/boundary/" tstamps="/a6edfe94-ee59-50b3-be78-f80b11f738ec/">
+      <title_block>
+        <title>CS1 - boundary</title>
+        <company/>
+        <rev>CS1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>06_boundary.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="CCS1">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>c4275b33-7668-5bbc-89b7-1c66606d307f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS2">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS2_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>274ca8bd-6fe9-5807-a7f2-c2373defd82f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS1">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>6120822b-6032-50fe-b0fb-00333fdb0898</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS2">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS2_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>ef60c493-39f8-5c47-a62d-9a6e97b5b007</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS3">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS3_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>6e500238-783d-5a39-b9aa-2b9122f14552</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS4">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS4_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>e247fcd1-b76e-512b-84c8-d4871af12da5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS5">
+      <value>100000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS5_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>7d7f20ac-98d2-5966-a3f0-8bc0cd4199fe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS1">
+      <value>TLV6700DDCR</value>
+      <fields>
+        <field name="Source_IDs">BM01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS1_device" description=""/>
+      <property name="Source_IDs" value="BM01"/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>4d5dd918-a7a8-5194-9b8a-d029faa860cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS2">
+      <value>TLV6700DDCR</value>
+      <fields>
+        <field name="Source_IDs">BM01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS2_device" description=""/>
+      <property name="Source_IDs" value="BM01"/>
+      <property name="Sheetname" value="low_voltage"/>
+      <property name="Sheetfile" value="01_low_voltage.kicad_sch"/>
+      <sheetpath names="/low_voltage/" tstamps="/361d1625-91df-5422-b1c4-24f1df01a5ea/"/>
+      <tstamps>17661884-d1ae-527c-8e04-622f9a4f3556</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS3">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS3_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="requests"/>
+      <property name="Sheetfile" value="02_requests.kicad_sch"/>
+      <sheetpath names="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/"/>
+      <tstamps>268318d2-394f-5c37-9ee5-9437304b77ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS4">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS4_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="requests"/>
+      <property name="Sheetfile" value="02_requests.kicad_sch"/>
+      <sheetpath names="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/"/>
+      <tstamps>385deec9-b4fd-56d9-a605-6dd275149158</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS6">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS6_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="requests"/>
+      <property name="Sheetfile" value="02_requests.kicad_sch"/>
+      <sheetpath names="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/"/>
+      <tstamps>55bf82f2-28e1-5aa9-90d9-313d810610b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS7">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS7_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="requests"/>
+      <property name="Sheetfile" value="02_requests.kicad_sch"/>
+      <sheetpath names="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/"/>
+      <tstamps>72ca0a6f-39e7-5e1b-bbce-41ac6d3c0160</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS8">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS8_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="requests"/>
+      <property name="Sheetfile" value="02_requests.kicad_sch"/>
+      <sheetpath names="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/"/>
+      <tstamps>3ab3c300-03a8-53ef-a05e-d66dd3a2d28f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS9">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS9_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="requests"/>
+      <property name="Sheetfile" value="02_requests.kicad_sch"/>
+      <sheetpath names="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/"/>
+      <tstamps>56ec641b-de5f-5ac9-8813-7e6185ca4651</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS3">
+      <value>SN74LVC2G32DCUR</value>
+      <fields>
+        <field name="Source_IDs">B230</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS3_device" description=""/>
+      <property name="Source_IDs" value="B230"/>
+      <property name="Sheetname" value="requests"/>
+      <property name="Sheetfile" value="02_requests.kicad_sch"/>
+      <sheetpath names="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/"/>
+      <tstamps>94514022-3de2-539d-ac14-d307f3076864</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS4">
+      <value>SN74LVC2G14DBVR</value>
+      <fields>
+        <field name="Source_IDs">B231</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS4_device" description=""/>
+      <property name="Source_IDs" value="B231"/>
+      <property name="Sheetname" value="requests"/>
+      <property name="Sheetfile" value="02_requests.kicad_sch"/>
+      <sheetpath names="/requests/" tstamps="/a3e4039c-1e69-5e88-bf7f-08242eb457bb/"/>
+      <tstamps>a7820703-5280-51b9-9930-49ef3f8315a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS5">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS5_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>6b1a1392-75d4-5150-ae7a-692ee9275640</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS6">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS6_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>fc8d4ec0-795a-5db9-a6ac-1b0b4046fc72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS7">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS7_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>86118d26-7549-59a5-a8bf-a7b44f7014bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS10">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS10_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>0983a820-b5c3-5df0-a384-d4e2d0b7b553</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS11">
+      <value>100000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS11_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>46e11346-c953-56be-9799-45f6243bad19</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS12">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS12_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>b9018da4-c9b0-51a3-ae02-90d021985981</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS13">
+      <value>100000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS13_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>9cdda217-45ba-5194-8d6f-d34444412cd1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS5">
+      <value>SN74LVC2G08DCUR</value>
+      <fields>
+        <field name="Source_IDs">B229</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS5_device" description=""/>
+      <property name="Source_IDs" value="B229"/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>787a8f2a-1645-567b-8cd2-e881879fbb1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS6">
+      <value>TPS3808G30DBVR</value>
+      <fields>
+        <field name="Source_IDs">B225</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS6_device" description=""/>
+      <property name="Source_IDs" value="B225"/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>c980e582-2481-533c-86dc-2d892d4e0d0d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS7">
+      <value>TPS3808G30DBVR</value>
+      <fields>
+        <field name="Source_IDs">B225</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS7_device" description=""/>
+      <property name="Source_IDs" value="B225"/>
+      <property name="Sheetname" value="quiet_qualification"/>
+      <property name="Sheetfile" value="03_quiet_qualification.kicad_sch"/>
+      <sheetpath names="/quiet_qualification/" tstamps="/6d933525-b7d8-5a38-a53c-cd0b9ac07798/"/>
+      <tstamps>8eae923a-e505-543d-a411-c0754d7033a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS8">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS8_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>5c76ecb2-fe9b-5843-9cfc-02c530eeedc8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS9">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS9_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>9276dc7d-283f-5746-bcea-26a03aaa7cf9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS10">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS10_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>508cc57a-fcf9-5aa8-97b5-608cc075d2b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS11">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS11_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>be85d356-19d2-5a0d-a619-fba881d4f107</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS14">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS14_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>b7586c55-a881-5e55-98c1-6965f693a504</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS15">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS15_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>1c031dc1-7a8c-59a3-8b37-742c05c2e4be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS16">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS16_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>1182135c-3cd7-5a6e-9180-eb9dee75f6d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS17">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS17_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>c2035d58-4a7a-57a6-a2a1-84af16486d3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS8">
+      <value>TPS3808G30DBVR</value>
+      <fields>
+        <field name="Source_IDs">B225</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS8_device" description=""/>
+      <property name="Source_IDs" value="B225"/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>cd1f99f1-fd9b-5a69-b37e-f487946c9647</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS9">
+      <value>SN74LVC2G00DCUR</value>
+      <fields>
+        <field name="Source_IDs">B235</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS9_device" description=""/>
+      <property name="Source_IDs" value="B235"/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>b0c53359-d3d0-5060-a63f-08fd00019e5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS10">
+      <value>SN74LVC2G08DCUR</value>
+      <fields>
+        <field name="Source_IDs">B229</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS10_device" description=""/>
+      <property name="Source_IDs" value="B229"/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>6a160175-3cca-57a8-9d59-21b4f532bbe8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS11">
+      <value>SN74LVC1G74DCUR</value>
+      <fields>
+        <field name="Source_IDs">B226</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS11_device" description=""/>
+      <property name="Source_IDs" value="B226"/>
+      <property name="Sheetname" value="session_latch"/>
+      <property name="Sheetfile" value="04_session_latch.kicad_sch"/>
+      <sheetpath names="/session_latch/" tstamps="/e0840ae2-faf0-5df9-af81-f5052d454465/"/>
+      <tstamps>7768c05c-e03c-53c4-a6a2-c90951d233e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCS12">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="CCS12_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="authorization"/>
+      <property name="Sheetfile" value="05_authorization.kicad_sch"/>
+      <sheetpath names="/authorization/" tstamps="/53f6d1d9-2241-50a0-a9a2-2c990918ed5c/"/>
+      <tstamps>2e401936-ce7b-5f1f-9945-ef65796d3e62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCS18">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="RCS18_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="authorization"/>
+      <property name="Sheetfile" value="05_authorization.kicad_sch"/>
+      <sheetpath names="/authorization/" tstamps="/53f6d1d9-2241-50a0-a9a2-2c990918ed5c/"/>
+      <tstamps>0f0bc929-56aa-5ac4-bc01-bc4ecd034ea3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCS12">
+      <value>SN74LVC2G08DCUR</value>
+      <fields>
+        <field name="Source_IDs">B229</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="UCS12_device" description=""/>
+      <property name="Source_IDs" value="B229"/>
+      <property name="Sheetname" value="authorization"/>
+      <property name="Sheetfile" value="05_authorization.kicad_sch"/>
+      <sheetpath names="/authorization/" tstamps="/53f6d1d9-2241-50a0-a9a2-2c990918ed5c/"/>
+      <tstamps>66bddf98-424e-5d3b-9168-5df5bfd668ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JCS1">
+      <value>LOGICAL BOUNDARY / NO CONNECTOR MPN</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CS1" part="JCS1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="boundary"/>
+      <property name="Sheetfile" value="06_boundary.kicad_sch"/>
+      <sheetpath names="/boundary/" tstamps="/a6edfe94-ee59-50b3-be78-f80b11f738ec/"/>
+      <tstamps>64d1400d-dc26-5c70-b154-f2653e54ac8b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Mochi_CS1" part="CCS10_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS11_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS12_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS1_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS2_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS3_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS4_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS5_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS6_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS7_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS8_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="CCS9_device">
+      <fields>
+        <field name="Reference">CCS</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="JCS1_device">
+      <fields>
+        <field name="Reference">JCS</field>
+        <field name="Value">LOGICAL BOUNDARY / NO CONNECTOR MPN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="passive"/>
+        <pin num="11" name="11" type="passive"/>
+        <pin num="12" name="12" type="passive"/>
+        <pin num="13" name="13" type="passive"/>
+        <pin num="14" name="14" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS10_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS11_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">100000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS12_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS13_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">100000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS14_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS15_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS16_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS17_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS18_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS1_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS2_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS3_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS4_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS5_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">100000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS6_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS7_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS8_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="RCS9_device">
+      <fields>
+        <field name="Reference">RCS</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS10_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">SN74LVC2G08DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS11_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">SN74LVC1G74DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CLK" type="input"/>
+        <pin num="2" name="D" type="input"/>
+        <pin num="3" name="Q_N" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="Q" type="output"/>
+        <pin num="6" name="CLR_N" type="input"/>
+        <pin num="7" name="PRE_N" type="input"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS12_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">SN74LVC2G08DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS1_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">TLV6700DDCR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="INA+" type="input"/>
+        <pin num="4" name="INB-" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTB" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS2_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">TLV6700DDCR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="INA+" type="input"/>
+        <pin num="4" name="INB-" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTB" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS3_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">SN74LVC2G32DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS4_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">SN74LVC2G14DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="2A" type="input"/>
+        <pin num="4" name="2Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+        <pin num="6" name="1Y" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS5_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">SN74LVC2G08DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS6_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">TPS3808G30DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS7_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">TPS3808G30DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS8_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">TPS3808G30DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CS1" part="UCS9_device">
+      <fields>
+        <field name="Reference">UCS</field>
+        <field name="Value">SN74LVC2G00DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Mochi_CS1">
+      <uri>${KIPRJMOD}/Mochi_CS1.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="CHG_IN" class="Default">
+      <node ref="JCS1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="RCS3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="CS_AON_READY" class="Default">
+      <node ref="RCS14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCS10" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="UCS12" pin="1" pinfunction="1A_1" pintype="input"/>
+      <node ref="UCS8" pin="1" pinfunction="RESET_1" pintype="open_collector"/>
+    </net>
+    <net code="3" name="CS_CHARGE_ALLOWED" class="Default">
+      <node ref="JCS1" pin="13" pinfunction="13_13" pintype="passive"/>
+      <node ref="RCS18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS12" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="4" name="CS_CHG_LOW_SENSE" class="Default">
+      <node ref="RCS3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS2" pin="4" pinfunction="INB-_4" pintype="input"/>
+    </net>
+    <net code="5" name="CS_CLEAR_N" class="Default">
+      <node ref="UCS10" pin="3" pinfunction="2Y_3" pintype="output"/>
+      <node ref="UCS11" pin="6" pinfunction="CLR_N_6" pintype="input"/>
+    </net>
+    <net code="6" name="CS_HEALTH_BAD" class="Default">
+      <node ref="UCS4" pin="4" pinfunction="2Y_4" pintype="output"/>
+      <node ref="UCS9" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="7" name="CS_HEALTH_OK" class="Default">
+      <node ref="JCS1" pin="11" pinfunction="11_11" pintype="passive"/>
+      <node ref="RCS9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS12" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="UCS4" pin="3" pinfunction="2A_3" pintype="input"/>
+    </net>
+    <net code="8" name="CS_HEALTH_READY" class="Default">
+      <node ref="UCS12" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="UCS12" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="9" name="CS_LOW_VOLTAGES" class="Default">
+      <node ref="RCS5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCS1" pin="1" pinfunction="OUTA_1" pintype="open_collector"/>
+      <node ref="UCS1" pin="6" pinfunction="OUTB_6" pintype="open_collector"/>
+      <node ref="UCS2" pin="1" pinfunction="OUTA_1" pintype="open_collector"/>
+      <node ref="UCS2" pin="6" pinfunction="OUTB_6" pintype="open_collector"/>
+      <node ref="UCS5" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="10" name="CS_QUIET_CT1" class="Default">
+      <node ref="RCS10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCS6" pin="4" pinfunction="CT_4" pintype="passive"/>
+    </net>
+    <net code="11" name="CS_QUIET_CT2" class="Default">
+      <node ref="RCS12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCS7" pin="4" pinfunction="CT_4" pintype="passive"/>
+    </net>
+    <net code="12" name="CS_QUIET_PRE" class="Default">
+      <node ref="UCS5" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="UCS5" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="13" name="CS_QUIET_QUALIFIED" class="Default">
+      <node ref="JCS1" pin="14" pinfunction="14_14" pintype="passive"/>
+      <node ref="RCS13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCS10" pin="1" pinfunction="1A_1" pintype="input"/>
+      <node ref="UCS7" pin="1" pinfunction="RESET_1" pintype="open_collector"/>
+    </net>
+    <net code="14" name="CS_QUIET_STAGE1" class="Default">
+      <node ref="RCS11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCS6" pin="1" pinfunction="RESET_1" pintype="open_collector"/>
+      <node ref="UCS7" pin="3" pinfunction="MR_3" pintype="input"/>
+    </net>
+    <net code="15" name="CS_QUIET_STATIC" class="Default">
+      <node ref="UCS5" pin="3" pinfunction="2Y_3" pintype="output"/>
+      <node ref="UCS6" pin="3" pinfunction="MR_3" pintype="input"/>
+    </net>
+    <net code="16" name="CS_RAW_LOW_SENSE" class="Default">
+      <node ref="RCS1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS1" pin="4" pinfunction="INB-_4" pintype="input"/>
+    </net>
+    <net code="17" name="CS_REQ_A" class="Default">
+      <node ref="UCS3" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="UCS3" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="18" name="CS_REQ_ANY" class="Default">
+      <node ref="UCS3" pin="3" pinfunction="2Y_3" pintype="output"/>
+      <node ref="UCS4" pin="1" pinfunction="1A_1" pintype="input"/>
+      <node ref="UCS9" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="19" name="CS_REQ_CE" class="Default">
+      <node ref="JCS1" pin="10" pinfunction="10_10" pintype="passive"/>
+      <node ref="RCS8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS3" pin="6" pinfunction="2B_6" pintype="input"/>
+    </net>
+    <net code="20" name="CS_REQ_INPUT" class="Default">
+      <node ref="JCS1" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="RCS6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS3" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="21" name="CS_REQ_OFF" class="Default">
+      <node ref="UCS4" pin="6" pinfunction="1Y_6" pintype="output"/>
+      <node ref="UCS5" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="22" name="CS_REQ_PATH" class="Default">
+      <node ref="JCS1" pin="9" pinfunction="9_9" pintype="passive"/>
+      <node ref="RCS7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS3" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="23" name="CS_RESET_D" class="Default">
+      <node ref="UCS10" pin="7" pinfunction="1Y_7" pintype="output"/>
+      <node ref="UCS11" pin="2" pinfunction="D_2" pintype="input"/>
+    </net>
+    <net code="24" name="CS_SESSION_ARMED" class="Default">
+      <node ref="JCS1" pin="12" pinfunction="12_12" pintype="passive"/>
+      <node ref="UCS11" pin="5" pinfunction="Q_5" pintype="output"/>
+      <node ref="UCS12" pin="6" pinfunction="2B_6" pintype="input"/>
+    </net>
+    <net code="25" name="CS_TRIP_N" class="Default">
+      <node ref="UCS10" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="UCS9" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="26" name="GND" class="Default">
+      <node ref="CCS1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCS9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="JCS1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCS9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCS1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCS10" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="UCS11" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="UCS12" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="UCS2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCS3" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="UCS4" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCS5" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="UCS6" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCS7" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCS8" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCS9" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="UCS9" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="UCS9" pin="6" pinfunction="2B_6" pintype="input"/>
+    </net>
+    <net code="27" name="LOCAL_ON_RESOLVED" class="Default">
+      <node ref="JCS1" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="RCS15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS11" pin="1" pinfunction="CLK_1" pintype="input"/>
+    </net>
+    <net code="28" name="RUN_OFF_SEEN" class="Default">
+      <node ref="JCS1" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="RCS16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS10" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="29" name="SW_LOOP_OK_N" class="Default">
+      <node ref="JCS1" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="RCS17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS5" pin="6" pinfunction="2B_6" pintype="input"/>
+    </net>
+    <net code="30" name="VBAT_PROT" class="Default">
+      <node ref="CCS1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCS9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JCS1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCS10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCS11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCS12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCS13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCS14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCS5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCS1" pin="3" pinfunction="INA+_3" pintype="input"/>
+      <node ref="UCS1" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+      <node ref="UCS10" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="UCS11" pin="7" pinfunction="PRE_N_7" pintype="input"/>
+      <node ref="UCS11" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="UCS12" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="UCS2" pin="3" pinfunction="INA+_3" pintype="input"/>
+      <node ref="UCS2" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+      <node ref="UCS3" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="UCS4" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="UCS5" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="UCS6" pin="5" pinfunction="SENSE_5" pintype="input"/>
+      <node ref="UCS6" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+      <node ref="UCS7" pin="5" pinfunction="SENSE_5" pintype="input"/>
+      <node ref="UCS7" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+      <node ref="UCS8" pin="3" pinfunction="MR_3" pintype="input"/>
+      <node ref="UCS8" pin="5" pinfunction="SENSE_5" pintype="input"/>
+      <node ref="UCS8" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+      <node ref="UCS9" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+    </net>
+    <net code="31" name="VBUS_RAW" class="Default">
+      <node ref="JCS1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="RCS1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="32" name="unconnected-(UCS8-CT-Pad4)" class="Default">
+      <node ref="UCS8" pin="4" pinfunction="CT_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(UCS9-2Y-Pad3)" class="Default">
+      <node ref="UCS9" pin="3" pinfunction="2Y_3" pintype="output+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(UCS11-Q_N-Pad3)" class="Default">
+      <node ref="UCS11" pin="3" pinfunction="Q_N_3" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,719 @@
+{
+  "revision": "CM1",
+  "status": "DISCONNECTED_CANDIDATE_NOT_RELEASED",
+  "config_sha256": "7c00e31bd6108e24eb8da5ea6e12c9f6f4b34155ac0c26d92dec8c7cf3411bb4",
+  "components": [
+    {
+      "ref": "UCM1",
+      "part": "TLV6700DDCR",
+      "role": "precision_window",
+      "pins": {
+        "1": "CM_SOURCE_STATIC_OK",
+        "2": "GND",
+        "3": "CM_RAW_UV",
+        "4": "CM_RAW_OV",
+        "5": "VBAT_PROT",
+        "6": "CM_SOURCE_STATIC_OK"
+      },
+      "pin_names": {
+        "1": "OUTA",
+        "2": "GND",
+        "3": "INA+",
+        "4": "INB-",
+        "5": "VDD",
+        "6": "OUTB"
+      },
+      "source_ids": [
+        "BM01"
+      ],
+      "selection_status": "CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "RCM1",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBUS_RAW",
+        "2": "CM_RAW_UV"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 102000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM2",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CM_RAW_UV",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM3",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBUS_RAW",
+        "2": "CM_RAW_OV"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 130000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM4",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CM_RAW_OV",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM5",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "CM_SOURCE_STATIC_OK"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "CCM1",
+      "part": null,
+      "role": "capacitor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-07,
+      "voltage_rating_V": 10
+    },
+    {
+      "ref": "UCM3",
+      "part": "TLV6700DDCR",
+      "role": "precision_window",
+      "pins": {
+        "1": "CM_PROTECTED_READY",
+        "2": "GND",
+        "3": "CM_PROTECTED_UV",
+        "4": "CM_PROTECTED_OV",
+        "5": "VBAT_PROT",
+        "6": "CM_PROTECTED_READY"
+      },
+      "pin_names": {
+        "1": "OUTA",
+        "2": "GND",
+        "3": "INA+",
+        "4": "INB-",
+        "5": "VDD",
+        "6": "OUTB"
+      },
+      "source_ids": [
+        "BM01"
+      ],
+      "selection_status": "CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "RCM6",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBUS_PROTECTED",
+        "2": "CM_PROTECTED_UV"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 97600,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM7",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CM_PROTECTED_UV",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM8",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBUS_PROTECTED",
+        "2": "CM_PROTECTED_OV"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 130000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM9",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CM_PROTECTED_OV",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM10",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "CM_PROTECTED_READY"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "CCM3",
+      "part": null,
+      "role": "capacitor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-07,
+      "voltage_rating_V": 10
+    },
+    {
+      "ref": "UCM4",
+      "part": "TLV6700DDCR",
+      "role": "precision_window",
+      "pins": {
+        "1": "CM_CHARGER_READY",
+        "2": "GND",
+        "3": "CM_CHARGER_UV",
+        "4": "CM_CHARGER_OV",
+        "5": "VBAT_PROT",
+        "6": "CM_CHARGER_READY"
+      },
+      "pin_names": {
+        "1": "OUTA",
+        "2": "GND",
+        "3": "INA+",
+        "4": "INB-",
+        "5": "VDD",
+        "6": "OUTB"
+      },
+      "source_ids": [
+        "BM01"
+      ],
+      "selection_status": "CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "RCM11",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CHG_IN",
+        "2": "CM_CHARGER_UV"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 97600,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM12",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CM_CHARGER_UV",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM13",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CHG_IN",
+        "2": "CM_CHARGER_OV"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 130000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM14",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CM_CHARGER_OV",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM15",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "CM_CHARGER_READY"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "CCM4",
+      "part": null,
+      "role": "capacitor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-07,
+      "voltage_rating_V": 10
+    },
+    {
+      "ref": "UCM2",
+      "part": "TLV6700DDCR",
+      "role": "precision_window",
+      "pins": {
+        "1": "CM_SOURCE_STATIC_OK",
+        "2": "GND",
+        "3": "CM_CC_SUPPLY_UV",
+        "4": "CM_CC_LOW_SENSE",
+        "5": "VBAT_PROT",
+        "6": "CM_SOURCE_STATIC_OK"
+      },
+      "pin_names": {
+        "1": "OUTA",
+        "2": "GND",
+        "3": "INA+",
+        "4": "INB-",
+        "5": "VDD",
+        "6": "OUTB"
+      },
+      "source_ids": [
+        "BM01"
+      ],
+      "selection_status": "CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "RCM16",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "CM_CC_SUPPLY_UV"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 68100,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM17",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CM_CC_SUPPLY_UV",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM18",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CC_OUT1_N",
+        "2": "CM_CC_LOW_SENSE"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM19",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "CM_CC_LOW_SENSE",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "CCM2",
+      "part": null,
+      "role": "capacitor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-07,
+      "voltage_rating_V": 10
+    },
+    {
+      "ref": "UCM5",
+      "part": "TPS3808G30DBVR",
+      "role": "source_qualification_supervisor",
+      "pins": {
+        "1": "CM_SOURCE_QUALIFIED",
+        "2": "GND",
+        "3": "CM_SOURCE_STATIC_OK",
+        "4": "CM_SOURCE_CT",
+        "5": "VBAT_PROT",
+        "6": "VBAT_PROT"
+      },
+      "pin_names": {
+        "1": "RESET",
+        "2": "GND",
+        "3": "MR",
+        "4": "CT",
+        "5": "SENSE",
+        "6": "VDD"
+      },
+      "source_ids": [
+        "B225"
+      ],
+      "selection_status": "CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "RCM20",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "CM_SOURCE_CT"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.01,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "RCM21",
+      "part": null,
+      "role": "resistor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "CM_SOURCE_QUALIFIED"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.001,
+      "origin": "PROJECT_CANDIDATE_VALUE_NOT_PURCHASED"
+    },
+    {
+      "ref": "CCM5",
+      "part": null,
+      "role": "capacitor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "GND"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-07,
+      "voltage_rating_V": 10
+    },
+    {
+      "ref": "JCM1",
+      "part": null,
+      "role": "logical_boundary",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "GND",
+        "3": "VBUS_RAW",
+        "4": "VBUS_PROTECTED",
+        "5": "CHG_IN",
+        "6": "VUSB_3V3",
+        "7": "CC_OUT1_N",
+        "8": "CM_SOURCE_STATIC_OK",
+        "9": "CM_SOURCE_QUALIFIED",
+        "10": "CM_PROTECTED_READY",
+        "11": "CM_CHARGER_READY"
+      },
+      "pin_names": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11"
+      },
+      "source_ids": [],
+      "selection_status": "CANDIDATE_NOT_RELEASED",
+      "note": "Schematic boundary only, not a selected connector or additional carrier PCB. No conductor or connector dimensions claimed."
+    }
+  ],
+  "groups": [
+    {
+      "name": "raw",
+      "refs": [
+        "UCM1",
+        "RCM1",
+        "RCM2",
+        "RCM3",
+        "RCM4",
+        "RCM5",
+        "CCM1"
+      ]
+    },
+    {
+      "name": "protected",
+      "refs": [
+        "UCM3",
+        "RCM6",
+        "RCM7",
+        "RCM8",
+        "RCM9",
+        "RCM10",
+        "CCM3"
+      ]
+    },
+    {
+      "name": "charger",
+      "refs": [
+        "UCM4",
+        "RCM11",
+        "RCM12",
+        "RCM13",
+        "RCM14",
+        "RCM15",
+        "CCM4"
+      ]
+    },
+    {
+      "name": "cc",
+      "refs": [
+        "UCM2",
+        "RCM16",
+        "RCM17",
+        "RCM18",
+        "RCM19",
+        "CCM2"
+      ]
+    },
+    {
+      "name": "qualifier",
+      "refs": [
+        "UCM5",
+        "RCM20",
+        "RCM21",
+        "CCM5"
+      ]
+    },
+    {
+      "name": "boundary",
+      "refs": [
+        "JCM1"
+      ]
+    }
+  ],
+  "external_inputs": [
+    "VBAT_PROT",
+    "GND",
+    "VBUS_RAW",
+    "VBUS_PROTECTED",
+    "CHG_IN",
+    "VUSB_3V3",
+    "CC_OUT1_N"
+  ],
+  "observation_outputs": [
+    "CM_SOURCE_STATIC_OK",
+    "CM_SOURCE_QUALIFIED",
+    "CM_PROTECTED_READY",
+    "CM_CHARGER_READY"
+  ],
+  "permission_outputs": [],
+  "source_circuit": "electronics/power_network_B24.json",
+  "existing_R18_is_not_duplicated": true,
+  "limits": [
+    "All outputs are observations, not charging permits. Existing INPUT_ALLOW_HW/CHARGE_PATH_ALLOW_HW/CHARGE_CE_ALLOW_HW stay undriven and pulled down.",
+    "This subcircuit is not merged into the B2.4 full power schematic, PCB, mechanical assembly or calibrated thermal analysis.",
+    "VBAT domain below 3.0V, missing/disconnected PCM and recovery charging are not qualified.",
+    "Comparator/CC stuck signals and divider faults can mimic validity. No single-fault safety claim.",
+    "Delay and threshold bounds are conditional analyses; no SPICE, transient, EMC or physical validation.",
+    "Package pin maps are reviewed; exact passive MPNs, footprints, PCB routing, connectors, purchase availability and price remain open."
+  ]
+}

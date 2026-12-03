@@ -1,0 +1,135 @@
+{
+  "status": "CONNECTIVITY_PASS_DESIGN_OPEN",
+  "scope": "Native parse/export, exact pin-net comparison and unwaived ERC; no functional or safety approval",
+  "native_version": "10.0.8",
+  "components_compared": 96,
+  "named_nets_compared": 67,
+  "network_sha256": "e49abf37412e1fdf07fed946b91b83ada1eb89c7faea85076f85dd5986ca4451",
+  "connectivity_mismatches": [],
+  "unexpected_components": [],
+  "virtual_external_supply_flags": [],
+  "declared_dnp_instances": [
+    "R39"
+  ],
+  "native_dnp_instances": [
+    "R39"
+  ],
+  "dnp_instances_match": true,
+  "erc_errors": 0,
+  "erc_warnings": 4,
+  "erc_types": {
+    "isolated_pin_label": 2,
+    "single_global_label": 2
+  },
+  "erc_exclusions_empty": true,
+  "erc_ignored_checks_empty": true,
+  "native_erc_exit_code": 5,
+  "native_project_files": [
+    {
+      "file": "electronics/kicad_B23/01_charger.kicad_sch",
+      "sha256": "b8e25473a09b6ee8ab082fd57a50a4900f53753142e5b5d89a76f8544ccf00d6"
+    },
+    {
+      "file": "electronics/kicad_B23/02_input.kicad_sch",
+      "sha256": "e51b773c3424f3e57744559332c53675795c187ac2b26839a15a24d0006a034f"
+    },
+    {
+      "file": "electronics/kicad_B23/03_safety.kicad_sch",
+      "sha256": "70f6b9d6e515241b26dbe562e2c50c97cc8930f44646d2790a31eb80564c659b"
+    },
+    {
+      "file": "electronics/kicad_B23/04_ports.kicad_sch",
+      "sha256": "a5210e6cb9037c513221d8e8396a95ab670435babec09052279fa095a4e4c47c"
+    },
+    {
+      "file": "electronics/kicad_B23/05_switch.kicad_sch",
+      "sha256": "6d81b56687a761010962bb0dadc379c159cee20a31cb9b0de076cb7f8497f285"
+    },
+    {
+      "file": "electronics/kicad_B23/06_health.kicad_sch",
+      "sha256": "047fd2f0c57d6bece4c64472e1055ce9d8f1c4a82704459f978312e1b954f9a9"
+    },
+    {
+      "file": "electronics/kicad_B23/07_run.kicad_sch",
+      "sha256": "e2cafaa998986a43b7907f02b90e52bb62384c1d1ade9600aa9d63b4a95b3a88"
+    },
+    {
+      "file": "electronics/kicad_B23/Mochi_B23.kicad_sym",
+      "sha256": "ff2250639af6bd4e9370ba93c149eb12da1735e302689f4d5659c63907a2a04e"
+    },
+    {
+      "file": "electronics/kicad_B23/mochi_power_B23.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_B23/mochi_power_B23.kicad_sch",
+      "sha256": "6f5b2e9461dead0160791c4f247339e5d1eb5f9529c2c7bebb8e9d66f8dbba3f"
+    }
+  ],
+  "design_open_blocks": [
+    {
+      "id": "CHARGE_LOGIC",
+      "state": "NOT_IMPLEMENTED",
+      "ports": [
+        "INPUT_ALLOW_HW",
+        "CHARGE_ALLOW_HW",
+        "CHG_CE_N"
+      ],
+      "note": "CC/source qualification, charge-session latch and CE driver not implemented; input and charge enables remain pulled low."
+    },
+    {
+      "id": "RUN_ANALOG_AND_WIRING",
+      "state": "NOT_QUALIFIED",
+      "ports": [
+        "USB_ABSENT_RAW",
+        "SW_ON_N",
+        "SW_OFF_N",
+        "UV_RUN_OK_N",
+        "PACK_TEMP_OK_N",
+        "CORE_TEMP_OK_N"
+      ],
+      "note": "Switch common-wire open, stuck-high health, startup/contact/brownout timing, sensor continuity and analog thresholds remain blockers."
+    },
+    {
+      "id": "CC_COORDINATION",
+      "state": "SHUNT_CANDIDATE_ONLY",
+      "ports": [
+        "CC1_PORT",
+        "CC2_PORT"
+      ],
+      "note": "No port-level ESD, sustained short or PCB inductance validation."
+    },
+    {
+      "id": "VBUS_TVS",
+      "state": "PART_AND_COORDINATION_NOT_SELECTED",
+      "ports": [
+        "VBUS_RAW",
+        "GND"
+      ]
+    },
+    {
+      "id": "I2C_ISOLATION",
+      "state": "EVALUATED_NOT_SELECTED",
+      "ports": [
+        "CHG_SCL_ISOLATED",
+        "CHG_SDA_ISOLATED"
+      ],
+      "note": "TCA9406 evaluated; VCCA<=VCCB and internal pullups must be reconciled. Normal V1 host-off charging provides no live host I2C/BLE."
+    },
+    {
+      "id": "SHIELD_TERMINATION",
+      "state": "EMI_ESD_CONNECTION_NOT_SELECTED",
+      "ports": [
+        "CHASSIS_TBD"
+      ]
+    },
+    {
+      "id": "HOST_BRANCHES",
+      "state": "NOT_IMPLEMENTED",
+      "ports": [
+        "MAIN_5V"
+      ],
+      "note": "No selected host connector/power branches in this schematic."
+    }
+  ]
+}

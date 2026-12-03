@@ -1,0 +1,32 @@
+{
+  "checked_date": "2026-11-29",
+  "decision": "NO_REPLACEMENT_FROZEN",
+  "scope": "Primary authored documents; third-party hosting is explicitly identified. No purchases or supplier messages.",
+  "candidates": [
+    {
+      "model": "LiPol LP954896 / FD_2532_70 index3",
+      "source_ids": ["B201", "B202"],
+      "role": "CURRENT_CONDITIONAL_CANDIDATE",
+      "known": "Published minimum 5000mAh; PCM; 10k +/-1% B3380 NTC; 3A continuous; 97 x 48.5 x 9.8mm drawing maximum.",
+      "blockers": ["PCM recovery voltage below detection in drawing", "NTC B tolerance, curve and return node missing", "wire revision and charge-current conflicts", "order revision, connector and aged thickness not established"],
+      "procurement_url": "https://www.lipoly-battery.com/lipoly-battery-lp954896-3-7v-5000mah-18-5wh-with-pcm-10k-ntc/"
+    },
+    {
+      "model": "Huawen 905590P5000 / A1 / 2020-06-11",
+      "source_ids": ["BC04"],
+      "role": "ALTERNATIVE_NOT_SELECTED",
+      "source_provenance": "Manufacturer-authored customer-specific PDF, hosted by a TI discussion user; not a current manufacturer order confirmation.",
+      "known": "5000mAh nominal, 4800mAh minimum; 93.5 x 55.5 x 9.3mm maximum; PCM 2.4 +/-0.1V trip, 3.0 +/-0.1V recovery; 10k +/-1% B3435 +/-1% NTC; XHR-3Pin, UL1007 AWG24, 100 +/-3mm wires; 5A published pack continuous limit.",
+      "blockers": ["Minimum capacity differs from current LP954896 candidate", "NTC beta interval, R-T curve and return node not established", "Customer-specific 2020 revision and current order availability unconfirmed", "Pack/cell charging entries and document unit errors require clarification", "Aged thickness and strain relief not established; cannot reuse LP954896 fit"],
+      "procurement_url": "https://www.huawennewpower.com/"
+    },
+    {
+      "model": "GlobTek BL5000C21701S1PFTM104IBC1NN / A5",
+      "source_ids": ["B218"],
+      "role": "ALTERNATIVE_NOT_DROP_IN",
+      "known": "21700 pack with BQ27742; published charge recommendations use 4.125V in 5-35C and 4.000V at temperature edges, not a universal 4.2V profile.",
+      "blockers": ["Exact NTC interface and usable-capacity requirements not closed", "Requires independent voltage/temperature charging-profile redesign", "Cylindrical pack requires new mechanical evaluation"],
+      "procurement_url": "https://www.globtek.com/_0/BL5000C21701S1PFTM104IBC1NN/o"
+    }
+  ]
+}

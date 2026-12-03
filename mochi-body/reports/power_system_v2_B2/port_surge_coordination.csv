@@ -1,0 +1,6 @@
+event,V_port_V,tvs_state,V1_pin_V,within_eFuse_23V,within_TLV704_24V,within_UL1_6V,status
+Normal 5V USB max (5.50V),5.5,OFF (<12V V_RWM),1.096,True,True,True,PASS_NORMAL
+Sustained 9V faulty charger,9.0,OFF (<12V V_RWM; no TVS smoke),1.793,True,True,True,PASS_BLOCKED_BY_OVLO_AND_UL1
+Sustained 12V faulty charger,12.0,OFF (<=12V V_RWM; no TVS smoke),2.39,True,True,True,PASS_BLOCKED_BY_OVLO_AND_UL1
+Fast ESD/8x20us surge clamped by DTVS1,19.9,CLAMPING <=19.9V,3.964,True,True,True,PASS_SURGE_COORDINATED
+Sustained 20V faulty USB-PD (unfused),20.0,CONDUCTING >13.3V V_BR -> THERMAL RISK,3.984,True,True,True,OPEN_NEEDS_INPUT_FUSE_OR_B7_ABUSE_TEST

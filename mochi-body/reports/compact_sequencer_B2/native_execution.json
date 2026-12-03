@@ -1,0 +1,46 @@
+[
+  {
+    "command": [
+      "sch",
+      "export",
+      "svg",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [1].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [2].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [1].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [2].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [1].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [2].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Power ports and CC candidate.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Switch receiver and filter.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE switch - permanent EOL.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-OFF-seen and run health.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Run enable and raw USB veto.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [1].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [2].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [1].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [2].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charge CE candidate - controller OPEN.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [1].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [2].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Fault recovery requalification.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 isolated auxiliary MUX (RC1).svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 independent CC source qualifier.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 dual-path battery qual and external health cutoff.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [1].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [2].svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Normal-wiring boundary assumptions.svg'\u3002\n\u5b8c\u6210\u3002\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "sch",
+      "export",
+      "netlist",
+      "--format",
+      "kicadxml",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/compact_sequencer_B2/netlist.xml",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "sch",
+      "erc",
+      "--format",
+      "json",
+      "--severity-all",
+      "--exit-code-violations",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/reports/compact_sequencer_B2/erc.json",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_sch"
+    ],
+    "exit_code": 5,
+    "stdout": "\u53d1\u73b0 5 \u6761\u8fdd\u89c4\u9879\n\u5df2\u5c06 ERC \u62a5\u544a\u4fdd\u5b58\u5230\u6587\u4ef6 /Users/kkie/toyPrograms/Mochi/mochi-body/reports/compact_sequencer_B2/erc.json\n",
+    "stderr": ""
+  }
+]

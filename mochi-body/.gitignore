@@ -1,0 +1,17 @@
+.venv/
+.cache/
+__pycache__/
+tmp/
+.DS_Store
+tools/kicad/
+tools/esp-idf/
+tools/espressif/
+tools/wokwi/
+firmware/esp32s3_app/build/
+firmware/esp32s3_app/build_desktop_kit/
+firmware/esp32s3_app/sdkconfig.desktop_kit.generated
+firmware/esp32s3_app/sdkconfig.old
+.env
+.env.*
+!.env.example
+*.key

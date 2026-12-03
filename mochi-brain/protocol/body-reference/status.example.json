@@ -1,0 +1,45 @@
+{
+  "protocol_version": "body-mgmt/0.2-draft",
+  "boot_nonce": "00000000000000000000000000000000",
+  "session_nonce": "11111111111111111111111111111111",
+  "session_epoch": 1,
+  "uptime_ms": 1000,
+  "battery": {
+    "soc_percent": null,
+    "charging_state": "unknown",
+    "temperature_C": null,
+    "sample_age_ms": null
+  },
+  "core_temperature_C": null,
+  "core_sample_age_ms": null,
+  "wifi": {
+    "state": "unprovisioned",
+    "rssi_dbm": null,
+    "profile_type": "unknown"
+  },
+  "lte": {
+    "state": "not_present",
+    "rat": null,
+    "rssi_dbm": null,
+    "rsrp_dbm": null,
+    "rsrq_db": null,
+    "sinr_db": null
+  },
+  "active_transport": "offline",
+  "device_state": "idle",
+  "requested_volume_percent": 50,
+  "applied_volume_percent": 0,
+  "requested_brightness_percent": 50,
+  "applied_brightness_percent": 0,
+  "firmware_version": "P0.2-host-design",
+  "safety_latched": false,
+  "safety_events": [],
+  "safety_events_dropped": 0,
+  "action": {
+    "state": "idle",
+    "source": null,
+    "seq": null,
+    "command_id": null
+  },
+  "simulated": true
+}

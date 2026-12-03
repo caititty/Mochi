@@ -1,0 +1,10 @@
+# Local management of Body-scoped data; no device connection is required.
+# Supply MOCHI_OWNER_KEYS through the process environment, never this file.
+log_level: INFO
+data_dir: data
+provider:
+  mode: mock
+body:
+  enabled: false
+owner:
+  enabled: true

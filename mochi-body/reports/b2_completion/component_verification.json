@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "scope": "15 STEP/DXF hole correspondences and 2 STEP round-trips; no assembly fit claim",
+  "mounting_holes": 2,
+  "electrical_holes": 13,
+  "dxf_units_declared": 0,
+  "dxf_unit_calibration": "undeclared; calibrated as inch by 1.6 x 0.6 board and PDF 1600 x 600 mil",
+  "vendor_family_bbox_mm": [
+    40.6400002,
+    15.240000199999999,
+    5.4848001
+  ],
+  "config_sha256": "654cac065f8229567d89f551bbb9b8724ab057377cdcb4bf98ae70357955fefb",
+  "exports": [
+    {
+      "file": "output/cad/components_B2_completion/pololu_U3V70x_FAMILY_VENDOR.step",
+      "sha256": "fb3b9f2c8ea2826511dbc4ffa5246459df30cfd5b691ec8f4bdcf392715baece",
+      "bbox_mm": [
+        40.6400002,
+        15.240000199999999,
+        5.4848001
+      ],
+      "solids": 4,
+      "roundtrip_error_mm": 0.0,
+      "limitation": "Family with trimmer; not exact #2891 populated revision"
+    },
+    {
+      "file": "output/cad/components_B2_completion/pololu_U3V70x_PCB_15_HOLES.step",
+      "sha256": "5a63471cb6531803274901500298f8f60a75520ec7b2197bda97fb6cb4d86f86",
+      "bbox_mm": [
+        40.64,
+        15.24,
+        1.5748
+      ],
+      "solids": 1,
+      "roundtrip_error_mm": 0.0,
+      "limitation": "Source-derived PCB and holes only, no components or harness"
+    }
+  ],
+  "source_hashes": {
+    "research/b2_completion/sources/pololu_dimensions.pdf": "2fbc45278f464458e2ffe3154168317d6ccfffa3577921ea0ae172368e75e626",
+    "research/b2_completion/sources/pololu_drill.dxf": "0ad2149233fb793c29c53b37ecab95cfc44a91cd568390d95da82475262bd416",
+    "research/b2_completion/sources/pololu_family.step": "0407ad51b9083b7e6f0e6d02d9d6311db355d28cf553f6c322a61f9e6924682d"
+  }
+}

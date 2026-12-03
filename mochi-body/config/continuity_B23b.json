@@ -1,0 +1,27 @@
+{
+  "revision": "B2.3b",
+  "status": "SENSITIVITY_INPUTS_NOT_RELEASE_LIMITS",
+  "vbat_scenarios_V": [3.0, 3.7, 4.2],
+  "resistor_tolerance_fraction": 0.01,
+  "wire_resistance_scenarios_ohm": [0.01, 1.0, 10.0],
+  "receiver_leakage_scenarios_A": [-0.000001, 0, 0.000001],
+  "comparator_threshold_error_budget_V": 0.04,
+  "transmitter_vce_scenarios_V": [0, 0.1, 0.3],
+  "switch_contact_closed_resistance_ohm": 1.0,
+  "rc_output_low_fraction_sensitivity": 0.15,
+  "rc_rising_fraction_sensitivity": 0.8,
+  "rc_falling_fraction_sensitivity": 0.2,
+  "origins": {
+    "vbat_scenarios_V": "Study points, not a battery operating permission. Real UV logic and pack review remain required.",
+    "resistor_tolerance_fraction": "Project-selected candidate value; no passive MPN or temperature coefficient is released.",
+    "wire_resistance_scenarios_ohm": "Pressure assumptions including contact degradation; not a purchased cable specification.",
+    "receiver_leakage_scenarios_A": "Sensitivity assumption for aggregate input/cable/PCB leakage. Wet/contaminated plush leakage not known.",
+    "switch_contact_closed_resistance_ohm": "Project study point, not the guaranteed contact resistance of a selected switch.",
+    "comparator_threshold_error_budget_V": "Study envelope 40mV exceeds sum of B240 table quad VIO max 8mV and VHYS max 25mV. Table conditions VS=1.8/5V, VCM=VS/2 do not guarantee this entire circuit.",
+    "transmitter_vce_scenarios_V": "Reduced BJT-on model sensitivity. Not a guaranteed saturation range at the selected small current.",
+    "rc_parameters": "Synthetic Schmitt/output-level sensitivity, not guaranteed 3.0-4.2V logic levels or real capacitor bias/timing.",
+    "remote_supply_loss": "Model assumes normally energized transmitter turns off after loss of its supply/return, with no alternate return/backpower path. Requires circuit and physical validation."
+  },
+  "analog_spice_executed": false,
+  "safety_acceptance": false
+}

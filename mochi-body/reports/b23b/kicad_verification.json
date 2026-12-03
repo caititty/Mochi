@@ -1,0 +1,153 @@
+{
+  "status": "CONNECTIVITY_PASS_DESIGN_OPEN",
+  "scope": "Native parse/export, exact pin-net comparison and unwaived ERC; no functional or safety approval",
+  "native_version": "10.0.8",
+  "components_compared": 156,
+  "named_nets_compared": 102,
+  "network_sha256": "d31d878e3942db1ceda30ae0b995eaa75285c04c2296e9e567e537cba364a41d",
+  "connectivity_mismatches": [],
+  "unexpected_components": [],
+  "virtual_external_supply_flags": [],
+  "declared_dnp_instances": [
+    "R39"
+  ],
+  "native_dnp_instances": [
+    "R39"
+  ],
+  "dnp_instances_match": true,
+  "erc_errors": 0,
+  "erc_warnings": 4,
+  "erc_types": {
+    "isolated_pin_label": 2,
+    "single_global_label": 2
+  },
+  "erc_exclusions_empty": true,
+  "erc_ignored_checks_empty": true,
+  "native_erc_exit_code": 5,
+  "native_project_files": [
+    {
+      "file": "electronics/kicad_B23b/01_charger.kicad_sch",
+      "sha256": "df30a22fe384f58182e20e6b0a8f5e76069ab90bdee24ad5ba24d27a93d22e81"
+    },
+    {
+      "file": "electronics/kicad_B23b/02_input.kicad_sch",
+      "sha256": "ddc521f23025c23d001da756d45be174c81d089758a5ffcc91af9e822fd1077b"
+    },
+    {
+      "file": "electronics/kicad_B23b/03_safety.kicad_sch",
+      "sha256": "216bc2ab408be3c8c33377e0b339a67ca658ed0704b998947ebd4a72484dc85d"
+    },
+    {
+      "file": "electronics/kicad_B23b/04_ports.kicad_sch",
+      "sha256": "dc2ccb343822d090ce6ee67da231e0fd9fc0638fd7e6852767770951ffeedd0d"
+    },
+    {
+      "file": "electronics/kicad_B23b/05_switch_rx.kicad_sch",
+      "sha256": "0cd15314e077f42c50b18a62e08a0b6754207c80849d4ff9a27fd01ff7157328"
+    },
+    {
+      "file": "electronics/kicad_B23b/06_switch_eol.kicad_sch",
+      "sha256": "4885cd876292e43f8141f6c9cdccf15d1a3c9af57bde66c1d86bace031ff2564"
+    },
+    {
+      "file": "electronics/kicad_B23b/07_health.kicad_sch",
+      "sha256": "40783116ca54318bf997482ced6b3dcfcb4aa98606bb5cded80e46f02bfc478f"
+    },
+    {
+      "file": "electronics/kicad_B23b/08_run.kicad_sch",
+      "sha256": "9e9a20193bebb06dc56f90437c7338ed6c19f0657b87675a11e68071fde74a6d"
+    },
+    {
+      "file": "electronics/kicad_B23b/09_pack.kicad_sch",
+      "sha256": "9fd3ea5327413e50c5811a30482f5c9dad9dcce4e8aafcaf4d20a23a2300c90d"
+    },
+    {
+      "file": "electronics/kicad_B23b/10_core.kicad_sch",
+      "sha256": "3f9d02f3a357f41072235db1cfca81b48739e635fa2d977fb72dfdf9b0ea7126"
+    },
+    {
+      "file": "electronics/kicad_B23b/11_windows.kicad_sch",
+      "sha256": "b9656eadc0ca2797db166e7c60388b3cfbc1b50cd13fd143955faeb84c353669"
+    },
+    {
+      "file": "electronics/kicad_B23b/12_qual.kicad_sch",
+      "sha256": "83ea4a376283747175a659f955ad9a24a42e6f8daae47eb09c503c1d9713a875"
+    },
+    {
+      "file": "electronics/kicad_B23b/Mochi_B23b.kicad_sym",
+      "sha256": "a3ded999d5067bf9c8ed72c1471f9fbb6c114546dae09d1b0ba9276d09a4b726"
+    },
+    {
+      "file": "electronics/kicad_B23b/mochi_power_B23b.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_B23b/mochi_power_B23b.kicad_sch",
+      "sha256": "534bfd20ba324c14a605e0123f9cda459d48653182507db6cba3dbbd7eb05fad"
+    }
+  ],
+  "design_open_blocks": [
+    {
+      "id": "CHARGE_LOGIC",
+      "state": "NOT_IMPLEMENTED",
+      "ports": [
+        "INPUT_ALLOW_HW",
+        "CHARGE_ALLOW_HW",
+        "CHG_CE_N"
+      ],
+      "note": "CC/source qualification, charge-session latch and CE driver not implemented; input and charge enables remain pulled low."
+    },
+    {
+      "id": "CC_COORDINATION",
+      "state": "SHUNT_CANDIDATE_ONLY",
+      "ports": [
+        "CC1_PORT",
+        "CC2_PORT"
+      ],
+      "note": "No port-level ESD, sustained short or PCB inductance validation."
+    },
+    {
+      "id": "VBUS_TVS",
+      "state": "PART_AND_COORDINATION_NOT_SELECTED",
+      "ports": [
+        "VBUS_RAW",
+        "GND"
+      ]
+    },
+    {
+      "id": "I2C_ISOLATION",
+      "state": "EVALUATED_NOT_SELECTED",
+      "ports": [
+        "CHG_SCL_ISOLATED",
+        "CHG_SDA_ISOLATED"
+      ],
+      "note": "TCA9406 evaluated; VCCA<=VCCB and internal pullups must be reconciled. Normal V1 host-off charging provides no live host I2C/BLE."
+    },
+    {
+      "id": "SHIELD_TERMINATION",
+      "state": "EMI_ESD_CONNECTION_NOT_SELECTED",
+      "ports": [
+        "CHASSIS_TBD"
+      ]
+    },
+    {
+      "id": "HOST_BRANCHES",
+      "state": "NOT_IMPLEMENTED",
+      "ports": [
+        "MAIN_5V"
+      ],
+      "note": "No selected host connector/power branches in this schematic."
+    },
+    {
+      "id": "CONTINUITY_VALIDATION",
+      "state": "CANDIDATE_STATIC_MODEL_ONLY",
+      "ports": [
+        "SW_LOOP_OK_N",
+        "PACK_TEMP_OK_N",
+        "CORE_TEMP_OK_N",
+        "CONTINUITY_READY_N"
+      ],
+      "note": "Reduced DC fault and abstract timed tests only. Semiconductor stuck-normal, alternate returns, PCB/supply faults, EMI and all worst delays remain unqualified."
+    }
+  ]
+}

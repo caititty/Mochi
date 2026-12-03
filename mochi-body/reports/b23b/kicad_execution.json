@@ -1,0 +1,46 @@
+[
+  {
+    "command": [
+      "sch",
+      "export",
+      "svg",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_B23b/mochi_power_B23b.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-Charger - implementation OPEN.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-USB input - qualification OPEN.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-Main cutoff and local edge arm.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-Power ports and CC candidate.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-Switch receiver and filter.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-REMOTE switch - permanent EOL.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-OFF-seen and run health.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-Run enable and raw USB veto.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-REMOTE PACK energized health.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-REMOTE CORE energized health.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-Ratiometric window comparators.svg'。\n已绘制到 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/mochi_power_B23b-Fault recovery requalification.svg'。\n完成。\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "sch",
+      "export",
+      "netlist",
+      "--format",
+      "kicadxml",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/kicad_B23b/actual_netlist.xml",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_B23b/mochi_power_B23b.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "sch",
+      "erc",
+      "--format",
+      "json",
+      "--severity-all",
+      "--exit-code-violations",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/reports/b23b/kicad_erc.json",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_B23b/mochi_power_B23b.kicad_sch"
+    ],
+    "exit_code": 5,
+    "stdout": "发现 4 条违规项\n已将 ERC 报告保存到文件 /Users/kkie/toyPrograms/Mochi/mochi-body/reports/b23b/kicad_erc.json\n",
+    "stderr": ""
+  }
+]

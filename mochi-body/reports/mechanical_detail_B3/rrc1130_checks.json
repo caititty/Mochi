@@ -1,0 +1,138 @@
+{
+  "revision": "B3-MD2",
+  "date": "2026-11-30",
+  "status": "CANDIDATE_PASS_RRC1130_CORE",
+  "core_bbox_mm": {
+    "width_X": 106.0,
+    "depth_Y": 89.6,
+    "height_Z": 80.95
+  },
+  "stuffing_sensitivity": {
+    "8mm": {
+      "count": 0,
+      "parts": []
+    },
+    "12mm": {
+      "count": 0,
+      "parts": []
+    },
+    "16mm": {
+      "count": 7,
+      "parts": [
+        {
+          "part": "mcu",
+          "outside_mm3": 132.88
+        },
+        {
+          "part": "battery",
+          "outside_mm3": 3.02
+        },
+        {
+          "part": "power_pcb",
+          "outside_mm3": 1.48
+        },
+        {
+          "part": "touch",
+          "outside_mm3": 82.93
+        },
+        {
+          "part": "battery_tray",
+          "outside_mm3": 92.46
+        },
+        {
+          "part": "frame",
+          "outside_mm3": 7.81
+        },
+        {
+          "part": "speaker_retainer",
+          "outside_mm3": 0.75
+        }
+      ]
+    }
+  },
+  "overlaps": [],
+  "tool_blockers": [],
+  "step_export": {
+    "file": "output/cad/core_rrc1130_B3_MD2/mochi_core_rrc1130_B3_MD2.step",
+    "bytes": 2983583,
+    "sha256": "08317108d278a4e11b61d8b348b7a33f5c542cb3212d027b2362c60675176bd0",
+    "solids": 134
+  },
+  "checks": [
+    {
+      "check": "Core depth strictly <= 90.0mm with RRC1130 hardpack",
+      "passed": true,
+      "value": 89.6
+    },
+    {
+      "check": "Zero static part overlaps across updated RRC1130 + #3421 + #3006 core",
+      "passed": true,
+      "overlaps": []
+    },
+    {
+      "check": "Zero 2.4GHz antenna keepout intrusions",
+      "passed": true
+    },
+    {
+      "check": "Zero Ø6mm bottom tool-access blockers at 4xM2 bosses",
+      "passed": true,
+      "blockers": []
+    },
+    {
+      "check": "Zero protrusions at 8mm AND 12mm plush stuffing",
+      "passed": true,
+      "stuffing": {
+        "8mm": {
+          "count": 0,
+          "parts": []
+        },
+        "12mm": {
+          "count": 0,
+          "parts": []
+        },
+        "16mm": {
+          "count": 7,
+          "parts": [
+            {
+              "part": "mcu",
+              "outside_mm3": 132.88
+            },
+            {
+              "part": "battery",
+              "outside_mm3": 3.02
+            },
+            {
+              "part": "power_pcb",
+              "outside_mm3": 1.48
+            },
+            {
+              "part": "touch",
+              "outside_mm3": 82.93
+            },
+            {
+              "part": "battery_tray",
+              "outside_mm3": 92.46
+            },
+            {
+              "part": "frame",
+              "outside_mm3": 7.81
+            },
+            {
+              "part": "speaker_retainer",
+              "outside_mm3": 0.75
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check": "All 4xM2 screw bosses strictly outside RRC1130 X=+-42.1mm hardpack",
+      "passed": true
+    },
+    {
+      "check": "Exported B3-MD2 STEP re-imports cleanly",
+      "passed": true,
+      "solids": 134
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "revision": "B6-AP1",
+  "date": "2026-11-30",
+  "status": "CANDIDATE_PASS_PHYSICAL_TEXTILE_OPEN",
+  "dimensions_mm": {
+    "body_width_mm": 149.63,
+    "width_with_ears_mm": 164.9,
+    "height_with_bow_mm": 161.02,
+    "depth_without_tail_mm": 135.6,
+    "depth_with_tail_mm": 150.6
+  },
+  "checks": [
+    {
+      "check": "body width within 145-150mm constraint",
+      "passed": true
+    },
+    {
+      "check": "width with droopy ears within 160-170mm constraint",
+      "passed": true
+    },
+    {
+      "check": "depth without tail within 135-150mm constraint",
+      "passed": true
+    },
+    {
+      "check": "editable appearance STEP re-imports cleanly",
+      "passed": true
+    },
+    {
+      "check": "all 7 mandated views + composite sheet rendered",
+      "passed": true
+    }
+  ],
+  "step_export": {
+    "file": "output/cad/appearance_B6/mochi_appearance_B6_AP1.step",
+    "bytes": 464699,
+    "sha256": "5a3c061acb3447e94f4a9eb978e4a433ce340d2dd79156ace68133bd7d4f0792",
+    "solids": 28
+  },
+  "views": [
+    "output/appearance_B6/01_front.png",
+    "output/appearance_B6/02_side_left.png",
+    "output/appearance_B6/03_rear.png",
+    "output/appearance_B6/04_top.png",
+    "output/appearance_B6/05_bottom.png",
+    "output/appearance_B6/06_cutaway_with_B3_MD1.png",
+    "output/appearance_B6/07_exploded_with_B3_MD1.png"
+  ],
+  "limitations": [
+    "Parametric B-rep appearance model (CadQuery + Matplotlib) showing macro proportions, palette, visor expression, and alignment with B3-MD1 internal core; not a photorealistic fiber/fur simulation or textile sewing pattern.",
+    "Plush pile loft, zipper/Velcro removable cover seam, and optical visor transmissivity require physical sampling in B7."
+  ]
+}

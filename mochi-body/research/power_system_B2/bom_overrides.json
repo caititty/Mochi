@@ -1,0 +1,13 @@
+{
+  "revision": "B2-PS1",
+  "checked_date": "2026-11-30",
+  "items": {
+    "E21": {
+      "manufacturer_part": "TPS2116DRLR + LTC2937IUHE#PBF + split TLV704/TPS2553 aux + TCA9406 I2C + 3x TPS2553 host branches (PS1 bench); passive/connector MPNs TBD",
+      "verified_parameters": "PS1在CSQ1(50IC)上拆分独立辅助供电(U5专供CC<20mA；UAUX1 TLV704+UAUX2 TPS2553 RILIM=210kΩ将控制域浪涌硬钳位至110-150mA，两路启动超150mA均降至0/135)、新增TCA9406(VCCA=3.3V<=VCCB=5.0V，关机高阻Ioff<=2uA)及3路TPS2553主机分支(MCU 1.2-1.375A/音频0.475-0.565A/舵机0.475-0.565A)；总计56IC/32页，MAIN_5V两项ERC警告合法消除（ERC 1错/2警告）；R39/RIP1/RRC4/RRC5均DNP，标准版装配数量仍为0",
+      "unresolved": "PS1为独立收敛分支，当前主电源仍为IP1；TLV704在4.48V/35℃/150mA压差与毛绒温升、VBUS TVS、机壳屏蔽(CHASSIS_TBD)、LTC2937烧录工装、LP954896电池恢复许可及三路同时满载电池电流预算仍待闭合",
+      "source_ids": ["BR01", "BR02", "B224", "B225", "B226", "B228", "B229", "B230", "B231", "B232", "B235", "B236", "BM01"]
+    }
+  },
+  "new_items": []
+}

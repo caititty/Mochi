@@ -1,0 +1,118 @@
+---PAGE 1---
+date
+02/26/2025
+page
+1 of 5
+SERIES: CMS-28588N-L152 | DESCRIPTION: SPEAKER
+sameskydevices.com
+FEATURES
+• miniature speaker
+• 550 Hz resonant frequency
+• wire leads with connector options
+SPECIFICATIONS
+parameter conditions/description min typ max units
+input power maximum power: IEC-60268-5, filter 60s on/120s off, 10 cycles at room temp 2.0 2.5 W
+impedance at 2.0 kHz, 1.0 V 6.8 8 9.2 Ω
+resonant frequency (Fo) at 1.0 V 440 550 660 Hz
+frequency response output SPL -10 dB Fo 20,000 Hz
+sound pressure level at 1.0 W, 0.1 m ave, at 0.8, 1.0, 1.2, 1.5 kHzat 2.0 W, 0.5 m ave, at 0.8, 1.0, 1.2, 1.5 kHz 9685 9988 10291 dBdB
+distortion at 1.0 kHz, 1.0 W 10 %
+buzz, rattle, etc. must be normal at sine wave between Fo ~ 20,000 Hz 4.0 V
+dimensions Ø28 x 5.5 mm
+magnet Nd-Fe-B
+material SPCC
+cone material PET
+terminal wire leads
+weight 7. 6 g
+operating temperature -20 55 °C
+storage temperature -30 70 °C
+hand soldering for maximum 3 seconds 370 380 390 °C
+RoHS yes
+Notes: 1. All specifications measured at 5~35°C, humidity at 45~85%, under 86~106 kPa pressure, unless otherwise noted.
+PART NUMBER KEY
+Base Number
+Termination Options:
+“blank” = wire leads, no connector
+A = wire leads with Molex housing 51021-0200
+B = wire leads with JST housing SHR-02V-S-B
+CMS-28588N-L152 X
+CUI Devices is now Same Sky!    Learn More
+Additional Resources:    Product Page    |    3D Model
+---PAGE 2---
+SAME SKY | SERIES: CMS-28588N-L152 | DESCRIPTION: SPEAKER date 02/26/2025 | page 2 of 5
+sameskydevices.com
+MECHANICAL DRAWINGS
+EODFNJOXH%ODFN 5HG
+¡:
+
+88
+01 8&&,
+02 8&&,
+::
+16 2016
+17 2017
+units: mm
+tolerance: ±0.2 mm
+&8,
+¡:
+
+WIRE LEADS WITH MOLEX CONNECTOR
+&8,
+¡:
+
+WIRE LEADS WITH JST CONNECTOR
+WIRE LEADS, NO CONNECTOR
+wire: UL 1007 28 AWG
+wire: UL 1571 28 AWG
+connector: JST SHR-02V-S-B
+mating connector: JST BM02B-SRSS-TB
+wire: UL 1571 28 AWG
+connector: Molex 51021-0200
+mating connector: Molex 53261-0271
+Additional Resources:    Product Page    |    3D Model
+---PAGE 3---
+SAME SKY | SERIES: CMS-28588N-L152 | DESCRIPTION: SPEAKER date 02/26/2025 | page 3 of 5
+sameskydevices.com
+Frequency Response.Magn dB re 20.00μ PA  AT  1 W / 0.1 m 
+FREQUENCY RESPONSE CURVE
+THIELE-SMALL PARAMETERS
+parameter conditions/description typ
+Mechanical Q Factor Qms 2.138
+Electrical Q Factor Qes 4.876
+Total Q Factor Qts 1.486
+Compliance Equivalent Volume Vas 0.0159
+Notes: 2. Results represent typical performance in Free Air conditions.
+Additional Resources:    Product Page    |    3D Model
+---PAGE 4---
+SAME SKY | SERIES: CMS-28588N-L152 | DESCRIPTION: SPEAKER date 02/26/2025 | page 4 of 5
+sameskydevices.com
+PACKAGING
+units: mm
+Tray Size: 330 x 250 x 13 mm
+Carton Size: 345 x 265 x 305 mm
+Tray QTY: 50 pcs per tray
+Carton QTY: 1,000 pcs per carton 
+500pcs 500pcs
+330
+250
+Additional Resources:    Product Page    |    3D Model
+---PAGE 5---
+SAME SKY | SERIES: CMS-28588N-L152 | DESCRIPTION: SPEAKER date 02/26/2025 | page 5 of 5
+Same Sky offers a one (1) year limited warranty.  Complete warranty information is listed on our website.
+Same Sky reserves the right to make changes to the product at any time without notice.  Information provided by Same Sky is believed to be accurate and 
+reliable.  However, no responsibility is assumed by Same Sky for its use, nor for any infringements of patents or other rights of third parties which may result 
+from its use.
+Same Sky products are not authorized or warranted for use as critical components in equipment that requires an extremely high level of reliability.  A critical 
+component is any component of a life support device or system whose failure to perform can be reasonably expected to cause the failure of the life support 
+device or system, or to affect its safety or effectiveness.
+sameskydevices.com
+rev. description date
+1.0 initial release 06/28/2016
+1.01 brand update 01/22/2020
+1.02 added Molex and JST connector options 10/23/2020
+1.03 logo, datasheet style update 08/05/2022
+1.04 CUI Devices rebranded to Same Sky 09/11/2024
+1.05 added Thiele-Small Parameters 02/26/2025
+The revision history provided is for informational purposes only and is believed to be accurate.
+REVISION HISTORY
+Additional Resources:    Product Page    |    3D Model

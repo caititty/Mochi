@@ -1,0 +1,472 @@
+{
+  "result": "CHECKS_PASS_DESIGN_OPEN",
+  "scope": "pin-network consistency and conditional arithmetic; not ERC or safety approval",
+  "network_sha256": "427834153fc4cba3a4ec52e24f6cb56d171b67b31f8d1ea1bf12d15bc7976468",
+  "candidate_components": 63,
+  "nets": 53,
+  "checks": [
+    {
+      "check": "unique references",
+      "result": "PASS"
+    },
+    {
+      "check": "U1 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U2 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U3 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U4 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U5 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U6 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U7 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U8 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U9 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U10 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "J1 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "J2 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "J3 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R1 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R2 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R3 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R4 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R5 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R6 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R7 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R8 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R9 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R10 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R11 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R12 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R13 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R14 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R15 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R16 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R17 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R18 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R19 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R20 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R21 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R22 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R23 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R24 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R25 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R26 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R27 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R28 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R29 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R30 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R31 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R32 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C1 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C2 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C3 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C4 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C5 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C6 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C7 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C8 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C9 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C10 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C11 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C12 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "C13 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "L1 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R33 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R34 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R35 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "R36 pin names nonempty",
+      "result": "PASS"
+    },
+    {
+      "check": "U1.8 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U1.11 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U1.9 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U4.5 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U4.6 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U4.1 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U3.1 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U3.6 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U6.3 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U6.11 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "U6.7 intended net",
+      "result": "PASS"
+    },
+    {
+      "check": "CC GPIO ADDR left open",
+      "result": "PASS"
+    },
+    {
+      "check": "external DPDM isolated",
+      "result": "PASS"
+    },
+    {
+      "check": "main cut dominates declared power paths",
+      "result": "PASS"
+    },
+    {
+      "check": "negative fixture detects devboard USB bypass",
+      "result": "PASS"
+    },
+    {
+      "check": "unknown/default CC not accepted",
+      "result": "PASS"
+    },
+    {
+      "check": "R29 default-enable pulldown",
+      "result": "PASS"
+    },
+    {
+      "check": "R30 default-enable pulldown",
+      "result": "PASS"
+    },
+    {
+      "check": "R31 default-enable pulldown",
+      "result": "PASS"
+    },
+    {
+      "check": "boost default pulldown stronger than onboard bias",
+      "result": "PASS"
+    },
+    {
+      "check": "unresolved blocks not erased",
+      "result": "PASS"
+    },
+    {
+      "check": "no manufacturing or actual-hardware claim",
+      "result": "PASS"
+    },
+    {
+      "check": "declared normal input arithmetic below conservative 2A",
+      "result": "PASS"
+    },
+    {
+      "check": "precision-switch short steady-bound screen",
+      "result": "PASS"
+    },
+    {
+      "check": "coarse-switch short steady-bound screen",
+      "result": "PASS"
+    },
+    {
+      "check": "negative fixture detects earlier 1A coarse gap",
+      "result": "PASS"
+    },
+    {
+      "check": "boost default divider screening below 0.4V",
+      "result": "PASS"
+    },
+    {
+      "check": "negative fixture detects equal 100k default error",
+      "result": "PASS"
+    }
+  ],
+  "failures": [],
+  "arithmetic": {
+    "OVLO_nominal_V": 5.484,
+    "OVLO_divider_corner_V": [
+      5.287337099009902,
+      5.713371242424243
+    ],
+    "input_switch_table_limit_A": [
+      0.6302,
+      0.696,
+      0.7708
+    ],
+    "coarse_input_nominal_R_table_A": [
+      0.425,
+      0.5,
+      0.575
+    ],
+    "steady_ideal_charge_upper_A_at_2p75V": 1.2066807950023652,
+    "main_limit_nominal_R_table_A": [
+      1.8,
+      2.028,
+      2.2
+    ],
+    "main_inverse_R_1percent_approx_A": [
+      1.7821782178217822,
+      2.2222222222222223
+    ],
+    "UV_RUN_nominal_V": 3.09825,
+    "UV_RUN_guaranteed_corner_V": null,
+    "no_precision_switch_single_fault_charge_upper_A": 1.2066807950023652,
+    "no_coarse_switch_single_fault_charge_upper_A": 1.601406019512948,
+    "earlier_1A_coarse_negative_fixture_charge_upper_A": 2.4133615900047305,
+    "BQ_ILIM_inverse_ratio_screening_A": [
+      0.31683168316831684,
+      0.355,
+      0.3939393939393939
+    ],
+    "boost_default_EN_V_nominal_5V_input": 0.04950495049504951,
+    "boost_default_EN_V_assumed_minus20percent_internal_pullup": 0.06233798296506604,
+    "boost_100k_external_negative_fixture_EN_V": 2.5,
+    "limitations": [
+      "Steady power bounds assume no other source, all main loads OFF and pack >=2.75V; no transient guarantee.",
+      "TPS25947 example table uses stated test conditions (including VIN=12V); 3-5V application accuracy still needs review.",
+      "Main inverse-resistance corner is an approximation, not a published guaranteed limit.",
+      "Supervisor threshold/temperature/leakage corners are not yet closed; only nominal divider result is shown."
+    ]
+  },
+  "open_blocks": [
+    {
+      "id": "HW_LOGIC",
+      "ports": [
+        "INPUT_ALLOW_HW",
+        "CHARGE_ALLOW_HW",
+        "RUN_ALLOW_HW",
+        "BOOST_ALLOW_HW",
+        "RUN_CLEAR_N_HW",
+        "LOCAL_ON_DEBOUNCED"
+      ],
+      "state": "NOT_IMPLEMENTED",
+      "default": "all enables pulled down; latch clear implementation must be completed before hardware use"
+    },
+    {
+      "id": "CC_ESD",
+      "ports": [
+        "CC1_RAW",
+        "CC1_PROTECTED",
+        "CC2_RAW",
+        "CC2_PROTECTED"
+      ],
+      "state": "PART_AND_COORDINATION_NOT_SELECTED"
+    },
+    {
+      "id": "VBUS_TVS",
+      "ports": [
+        "VBUS_RAW",
+        "GND"
+      ],
+      "state": "PART_AND_COORDINATION_NOT_SELECTED"
+    },
+    {
+      "id": "I2C_ISOLATION",
+      "ports": [
+        "CHG_SCL_ISOLATED",
+        "CHG_SDA_ISOLATED"
+      ],
+      "state": "PART_AND_BACKPOWER_PATH_NOT_SELECTED"
+    },
+    {
+      "id": "SHIELD_TERMINATION",
+      "ports": [
+        "CHASSIS_TBD"
+      ],
+      "state": "EMI_ESD_CONNECTION_NOT_SELECTED"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "version": "10.0.8",
+  "instances": 9,
+  "named_nets": 7,
+  "connectivity_match": true,
+  "instances_match": true,
+  "explicit_no_connects_match": true,
+  "explicit_no_connect_count": 0,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "exclusions_and_ignored_checks_empty": true,
+  "libpins": {
+    "CRC1_device": {
+      "1": [
+        "1",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "passive"
+      ]
+    },
+    "CRC2_device": {
+      "1": [
+        "1",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "passive"
+      ]
+    },
+    "CRC3_device": {
+      "1": [
+        "1",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "passive"
+      ]
+    },
+    "JRC1_device": {
+      "AON": [
+        "AON",
+        "passive"
+      ],
+      "BAT": [
+        "BAT",
+        "passive"
+      ],
+      "GND": [
+        "GND",
+        "passive"
+      ],
+      "STATUS": [
+        "STATUS",
+        "passive"
+      ],
+      "USB": [
+        "USB",
+        "passive"
+      ]
+    },
+    "RRC1_device": {
+      "1": [
+        "1",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "passive"
+      ]
+    },
+    "RRC2_device": {
+      "1": [
+        "1",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "passive"
+      ]
+    },
+    "RRC3_device": {
+      "1": [
+        "1",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "passive"
+      ]
+    },
+    "RRC4_device": {
+      "1": [
+        "1",
+        "passive"
+      ],
+      "2": [
+        "2",
+        "passive"
+      ]
+    },
+    "URC1_device": {
+      "1": [
+        "GND",
+        "power_in"
+      ],
+      "2": [
+        "VOUT",
+        "power_out"
+      ],
+      "3": [
+        "VIN1",
+        "power_in"
+      ],
+      "4": [
+        "PR1",
+        "input"
+      ],
+      "5": [
+        "MODE",
+        "input"
+      ],
+      "6": [
+        "VIN2",
+        "power_in"
+      ],
+      "7": [
+        "VOUT",
+        "passive"
+      ],
+      "8": [
+        "ST",
+        "open_collector"
+      ]
+    }
+  },
+  "network_sha256": "c6181007848a8a5bf01a4b0a480b41dbd5c133d87aeb81d4d7462c9a0e1467de",
+  "native_project_files": [
+    {
+      "file": "electronics/kicad_recovery_B2/Mochi_RC1.kicad_sym",
+      "sha256": "553c23c6ef77913225969165459ed80b2dc9229ae119dd1616560fffb9c9b416"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_prl",
+      "sha256": "4c07e338ea5a627b089b354e0a9bd3b7b60bb4c46fbee1f536b16192ae76e0f3"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_sch",
+      "sha256": "80b99ed9605e29068228fe839416e3110fdfb7d3f0d19ed00a1c1e7d6aa2a49e"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/sym-lib-table",
+      "sha256": "3b2d72f914130141bf231dd2f7c7398eff3a53ae2f2f83a379e9cdc5c9bcb14d"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "revision": "CSQ1",
+  "checked_date": "2026-11-30",
+  "note": "Independent pin-audit fixture transcribed from archived LTC2937 Rev. B PDF (BR02, pages 3 & 12); never auto-generated from builder script.",
+  "devices": {
+    "LTC2937IUHE#PBF": {
+      "source_id": "BR02",
+      "package": "UHE 28-Lead QFN (5mm x 6mm) + Exposed Pad (Pin 29)",
+      "pins": {
+        "1": "MARGB",
+        "2": "VPWR",
+        "3": "VDD",
+        "4": "GND",
+        "5": "ON",
+        "6": "ASEL1",
+        "7": "ASEL2",
+        "8": "ASEL3",
+        "9": "EN1",
+        "10": "EN2",
+        "11": "EN3",
+        "12": "EN4",
+        "13": "EN5",
+        "14": "EN6",
+        "15": "ALERTB",
+        "16": "FAULTB",
+        "17": "RSTB",
+        "18": "SDA",
+        "19": "SCL",
+        "20": "SPCLK",
+        "21": "SHARE_CLK",
+        "22": "WP",
+        "23": "V6",
+        "24": "V5",
+        "25": "V4",
+        "26": "V3",
+        "27": "V2",
+        "28": "V1",
+        "29": "EP"
+      }
+    }
+  }
+}

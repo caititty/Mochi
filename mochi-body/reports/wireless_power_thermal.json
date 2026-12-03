@@ -1,0 +1,3528 @@
+{
+  "status": "CONDITIONAL_SENSITIVITY_NOT_REAL_TEMPERATURE_PREDICTION",
+  "input_status": "ALL_LOADS_AND_THERMAL_PARAMETERS_ARE_EXPLICIT_UNMEASURED_SCENARIOS",
+  "thermal_cases": [
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 27.44343669199839,
+        "charger": 27.07710166442188,
+        "logic_boost": 29.937488817011907,
+        "shell": 26.922727272727272
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.27397173858188,
+        "charger": 35.46132980065606,
+        "logic_boost": 42.42461519051223,
+        "shell": 34.91666666666666
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 73.45695540896148,
+        "charger": 71.38330990231066,
+        "logic_boost": 86.1908150391118,
+        "shell": 70.06666666666666
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 26.6582840211622,
+        "charger": 26.213436398555757,
+        "logic_boost": 28.499861987398777,
+        "shell": 26.307868007261682
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 31.54496684509719,
+        "charger": 30.26499826340396,
+        "logic_boost": 35.75592890338291,
+        "shell": 30.781788093891493
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 46.78522485608497,
+        "charger": 42.92209432951182,
+        "logic_boost": 54.380401724041654,
+        "shell": 45.19025916163145
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 32.443436691998386,
+        "charger": 32.077101664421875,
+        "logic_boost": 34.93748881701191,
+        "shell": 31.922727272727272
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 41.27397173858188,
+        "charger": 40.46132980065606,
+        "logic_boost": 47.42461519051223,
+        "shell": 39.91666666666666
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 78.45695540896148,
+        "charger": 76.38330990231066,
+        "logic_boost": 91.1908150391118,
+        "shell": 75.06666666666666
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 31.6582840211622,
+        "charger": 31.213436398555757,
+        "logic_boost": 33.49986198739878,
+        "shell": 31.307868007261682
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.544966845097186,
+        "charger": 35.26499826340396,
+        "logic_boost": 40.75592890338291,
+        "shell": 35.78178809389149
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 51.78522485608497,
+        "charger": 47.92209432951182,
+        "logic_boost": 59.380401724041654,
+        "shell": 50.19025916163145
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 37.443436691998386,
+        "charger": 37.077101664421875,
+        "logic_boost": 39.93748881701191,
+        "shell": 36.92272727272727
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 46.27397173858188,
+        "charger": 45.46132980065606,
+        "logic_boost": 52.42461519051223,
+        "shell": 44.91666666666666
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 83.45695540896148,
+        "charger": 81.38330990231066,
+        "logic_boost": 96.1908150391118,
+        "shell": 80.06666666666666
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.658284021162196,
+        "charger": 36.21343639855576,
+        "logic_boost": 38.49986198739878,
+        "shell": 36.30786800726168
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 41.544966845097186,
+        "charger": 40.26499826340396,
+        "logic_boost": 45.75592890338291,
+        "shell": 40.78178809389149
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 56.78522485608497,
+        "charger": 52.92209432951182,
+        "logic_boost": 64.38040172404166,
+        "shell": 55.19025916163145
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 33.38030417727617,
+        "charger": 31.631628931250432,
+        "logic_boost": 41.45048910211666,
+        "shell": 31.381818181818186
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 60.556825637143554,
+        "charger": 56.190436537976254,
+        "logic_boost": 79.08445622003529,
+        "shell": 55.56666666666664
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 187.99550845319203,
+        "charger": 175.80777188998238,
+        "logic_boost": 228.0084856349808,
+        "shell": 174.0666666666667
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 30.783067775954393,
+        "charger": 28.81367961309099,
+        "logic_boost": 36.67405010772765,
+        "shell": 29.349555506915713
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 46.02325173789427,
+        "charger": 40.37470807352463,
+        "logic_boost": 58.49189000363163,
+        "shell": 42.86235356579853
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 100.005371036213,
+        "charger": 82.2803614610526,
+        "logic_boost": 122.86907310677402,
+        "shell": 92.02258040625524
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 38.38030417727617,
+        "charger": 36.63162893125043,
+        "logic_boost": 46.45048910211666,
+        "shell": 36.38181818181819
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 65.55682563714356,
+        "charger": 61.190436537976254,
+        "logic_boost": 84.08445622003529,
+        "shell": 60.56666666666664
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 192.99550845319203,
+        "charger": 180.80777188998238,
+        "logic_boost": 233.0084856349808,
+        "shell": 179.0666666666667
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 35.78306777595439,
+        "charger": 33.81367961309099,
+        "logic_boost": 41.67405010772765,
+        "shell": 34.34955550691571
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 51.02325173789427,
+        "charger": 45.37470807352463,
+        "logic_boost": 63.49189000363163,
+        "shell": 47.86235356579853
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 105.005371036213,
+        "charger": 87.2803614610526,
+        "logic_boost": 127.86907310677402,
+        "shell": 97.02258040625524
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 43.38030417727617,
+        "charger": 41.63162893125043,
+        "logic_boost": 51.45048910211666,
+        "shell": 41.38181818181819
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 70.55682563714356,
+        "charger": 66.19043653797625,
+        "logic_boost": 89.08445622003529,
+        "shell": 65.56666666666663
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 197.99550845319203,
+        "charger": 185.80777188998238,
+        "logic_boost": 238.0084856349808,
+        "shell": 184.0666666666667
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 40.78306777595439,
+        "charger": 38.81367961309099,
+        "logic_boost": 46.67405010772765,
+        "shell": 39.34955550691571
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 56.02325173789427,
+        "charger": 50.37470807352463,
+        "logic_boost": 68.49189000363162,
+        "shell": 52.86235356579853
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 110.005371036213,
+        "charger": 92.2803614610526,
+        "logic_boost": 132.869073106774,
+        "shell": 102.02258040625524
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 26.58327958944916,
+        "charger": 27.806919688940887,
+        "logic_boost": 25.98849209080095,
+        "shell": 25.94090909090909
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 34.09671965682563,
+        "charger": 38.30792329043653,
+        "logic_boost": 31.939263184456212,
+        "shell": 31.766666666666662
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 80.54844598248079,
+        "charger": 95.23212717638151,
+        "logic_boost": 73.41099599870228,
+        "shell": 72.83999999999997
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 26.20911346102973,
+        "charger": 27.124032126520653,
+        "logic_boost": 25.575787432156698,
+        "shell": 25.669068207886028
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 30.97819936122528,
+        "charger": 33.93156037674222,
+        "logic_boost": 28.460732100978728,
+        "shell": 29.124517745403686
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 52.878440460109495,
+        "charger": 62.435422519588364,
+        "logic_boost": 43.46846710043715,
+        "shell": 47.33278600677265
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 31.58327958944916,
+        "charger": 32.80691968894089,
+        "logic_boost": 30.98849209080095,
+        "shell": 30.94090909090909
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 39.09671965682563,
+        "charger": 43.30792329043653,
+        "logic_boost": 36.93926318445621,
+        "shell": 36.76666666666666
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 85.54844598248079,
+        "charger": 100.23212717638151,
+        "logic_boost": 78.41099599870228,
+        "shell": 77.83999999999997
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 31.20911346102973,
+        "charger": 32.12403212652065,
+        "logic_boost": 30.575787432156698,
+        "shell": 30.669068207886028
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 35.97819936122528,
+        "charger": 38.93156037674222,
+        "logic_boost": 33.46073210097873,
+        "shell": 34.124517745403686
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 57.878440460109495,
+        "charger": 67.43542251958837,
+        "logic_boost": 48.46846710043715,
+        "shell": 52.33278600677265
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.583279589449155,
+        "charger": 37.80691968894089,
+        "logic_boost": 35.988492090800946,
+        "shell": 35.94090909090909
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 44.09671965682563,
+        "charger": 48.30792329043653,
+        "logic_boost": 41.93926318445621,
+        "shell": 41.76666666666666
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 90.54844598248079,
+        "charger": 105.23212717638151,
+        "logic_boost": 83.41099599870228,
+        "shell": 82.83999999999997
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.20911346102973,
+        "charger": 37.12403212652065,
+        "logic_boost": 35.575787432156694,
+        "shell": 35.66906820788603
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 40.97819936122528,
+        "charger": 43.93156037674222,
+        "logic_boost": 38.46073210097873,
+        "shell": 39.124517745403686
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 62.878440460109495,
+        "charger": 72.43542251958837,
+        "logic_boost": 53.46846710043715,
+        "shell": 57.33278600677265
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "lte": 0.05,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 27.622827384779296,
+        "charger": 27.345246055217768,
+        "logic_boost": 29.864441852348502,
+        "lte": 27.8791923069858,
+        "shell": 27.12727272727273
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "lte": 0.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 38.57925843604768,
+        "charger": 38.061628611840774,
+        "logic_boost": 44.20337441907455,
+        "lte": 40.22539907051929,
+        "shell": 37.24999999999999
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "lte": 0.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 90.82276939064175,
+        "charger": 89.59560950264128,
+        "logic_boost": 102.68122564443041,
+        "lte": 96.59485899027226,
+        "shell": 87.40000000000006
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "lte": 0.05,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 26.671649634297502,
+        "charger": 26.278495184680818,
+        "logic_boost": 28.335591994824405,
+        "lte": 26.646903612177432,
+        "shell": 26.34162292548399
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "lte": 0.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 31.98870461781216,
+        "charger": 30.84171900323598,
+        "logic_boost": 35.77529334641783,
+        "lte": 32.380391334967165,
+        "shell": 31.281279083028352
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "lte": 0.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 49.360651197176,
+        "charger": 45.74569746815982,
+        "logic_boost": 56.00936157059749,
+        "lte": 50.774122506529324,
+        "shell": 47.936027509873654
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "lte": 0.05,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 32.62282738477929,
+        "charger": 32.345246055217764,
+        "logic_boost": 34.864441852348506,
+        "lte": 32.8791923069858,
+        "shell": 32.127272727272725
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "lte": 0.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 43.57925843604768,
+        "charger": 43.061628611840774,
+        "logic_boost": 49.20337441907455,
+        "lte": 45.22539907051929,
+        "shell": 42.24999999999999
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "lte": 0.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 95.82276939064175,
+        "charger": 94.59560950264128,
+        "logic_boost": 107.68122564443041,
+        "lte": 101.59485899027226,
+        "shell": 92.40000000000006
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "lte": 0.05,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 31.671649634297502,
+        "charger": 31.278495184680818,
+        "logic_boost": 33.335591994824405,
+        "lte": 31.646903612177432,
+        "shell": 31.34162292548399
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "lte": 0.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.98870461781216,
+        "charger": 35.84171900323598,
+        "logic_boost": 40.77529334641783,
+        "lte": 37.380391334967165,
+        "shell": 36.28127908302835
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "lte": 0.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 54.360651197176,
+        "charger": 50.74569746815982,
+        "logic_boost": 61.00936157059749,
+        "lte": 55.774122506529324,
+        "shell": 52.936027509873654
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "lte": 0.05,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 37.62282738477929,
+        "charger": 37.345246055217764,
+        "logic_boost": 39.864441852348506,
+        "lte": 37.8791923069858,
+        "shell": 37.127272727272725
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "lte": 0.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 48.57925843604768,
+        "charger": 48.061628611840774,
+        "logic_boost": 54.20337441907455,
+        "lte": 50.22539907051929,
+        "shell": 47.24999999999999
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "lte": 0.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 100.82276939064175,
+        "charger": 99.59560950264128,
+        "logic_boost": 112.68122564443041,
+        "lte": 106.59485899027226,
+        "shell": 97.40000000000006
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.01,
+        "charger": 0.01,
+        "logic_boost": 0.45,
+        "lte": 0.05,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.6716496342975,
+        "charger": 36.278495184680814,
+        "logic_boost": 38.335591994824405,
+        "lte": 36.64690361217743,
+        "shell": 36.34162292548399
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.02,
+        "charger": 0.03,
+        "logic_boost": 0.8,
+        "lte": 0.2,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 41.98870461781216,
+        "charger": 40.84171900323598,
+        "logic_boost": 45.77529334641783,
+        "lte": 42.380391334967165,
+        "shell": 41.28127908302835
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.05,
+        "charger": 0.05,
+        "logic_boost": 1.2,
+        "lte": 0.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 59.360651197176,
+        "charger": 55.74569746815982,
+        "logic_boost": 66.00936157059749,
+        "lte": 60.774122506529324,
+        "shell": 57.936027509873654
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "lte": 0.7,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.29088940964068,
+        "charger": 35.16396622169506,
+        "logic_boost": 43.847971648476815,
+        "lte": 40.46662476743302,
+        "shell": 34.24545454545455
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "lte": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 78.27660806897015,
+        "charger": 75.62233447834576,
+        "logic_boost": 95.90037044520774,
+        "lte": 90.85773556947528,
+        "shell": 73.06666666666663
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "lte": 3.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 292.7767090994816,
+        "charger": 285.15900855391686,
+        "logic_boost": 331.47139489459175,
+        "lte": 327.18770121910177,
+        "shell": 278.0666666666669
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "lte": 0.7,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 32.193737568904766,
+        "charger": 30.49174435291281,
+        "logic_boost": 37.54650655456678,
+        "lte": 34.67473460090868,
+        "shell": 30.827834790824436
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "lte": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 52.49771750466185,
+        "charger": 47.30167938718199,
+        "logic_boost": 63.49202205597449,
+        "lte": 59.174212730722495,
+        "shell": 49.642243332860936
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "lte": 3.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 124.83780747244116,
+        "charger": 107.47635853663904,
+        "logic_boost": 143.51415643443735,
+        "lte": 139.6706262787038,
+        "shell": 118.07047584050925
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "lte": 0.7,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 41.29088940964068,
+        "charger": 40.16396622169506,
+        "logic_boost": 48.847971648476815,
+        "lte": 45.46662476743302,
+        "shell": 39.24545454545455
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "lte": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 83.27660806897015,
+        "charger": 80.62233447834576,
+        "logic_boost": 100.90037044520774,
+        "lte": 95.85773556947528,
+        "shell": 78.06666666666663
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "lte": 3.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 297.7767090994816,
+        "charger": 290.15900855391686,
+        "logic_boost": 336.47139489459175,
+        "lte": 332.18770121910177,
+        "shell": 283.0666666666669
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "lte": 0.7,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 37.193737568904766,
+        "charger": 35.49174435291281,
+        "logic_boost": 42.54650655456678,
+        "lte": 39.67473460090868,
+        "shell": 35.82783479082444
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "lte": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 57.49771750466185,
+        "charger": 52.30167938718199,
+        "logic_boost": 68.49202205597449,
+        "lte": 64.1742127307225,
+        "shell": 54.642243332860936
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "lte": 3.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 129.83780747244117,
+        "charger": 112.47635853663904,
+        "logic_boost": 148.51415643443735,
+        "lte": 144.6706262787038,
+        "shell": 123.07047584050925
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "lte": 0.7,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 46.29088940964068,
+        "charger": 45.16396622169506,
+        "logic_boost": 53.847971648476815,
+        "lte": 50.46662476743302,
+        "shell": 44.24545454545455
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "lte": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 88.27660806897015,
+        "charger": 85.62233447834576,
+        "logic_boost": 105.90037044520774,
+        "lte": 100.85773556947528,
+        "shell": 83.06666666666663
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "lte": 3.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 302.7767090994816,
+        "charger": 295.15900855391686,
+        "logic_boost": 341.47139489459175,
+        "lte": 337.18770121910177,
+        "shell": 288.0666666666669
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.06,
+        "charger": 0.0,
+        "logic_boost": 1.5,
+        "lte": 0.7,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 42.193737568904766,
+        "charger": 40.49174435291281,
+        "logic_boost": 47.54650655456678,
+        "lte": 44.67473460090868,
+        "shell": 40.82783479082444
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.12,
+        "charger": 0.0,
+        "logic_boost": 2.5,
+        "lte": 1.5,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 62.49771750466185,
+        "charger": 57.30167938718199,
+        "logic_boost": 73.49202205597449,
+        "lte": 69.1742127307225,
+        "shell": 59.642243332860936
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.3,
+        "charger": 0.0,
+        "logic_boost": 4.0,
+        "lte": 3.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 134.83780747244117,
+        "charger": 117.47635853663904,
+        "logic_boost": 153.51415643443735,
+        "lte": 149.6706262787038,
+        "shell": 128.07047584050923
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 26.554452952583887,
+        "charger": 27.615056826382347,
+        "logic_boost": 26.00131090368512,
+        "lte": 26.108980562779312,
+        "shell": 25.94090909090909
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 33.995601805078465,
+        "charger": 37.63542803259917,
+        "logic_boost": 31.98357917424395,
+        "lte": 32.35658382164747,
+        "shell": 31.766666666666662
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 80.20252634009759,
+        "charger": 92.9297728256791,
+        "logic_boost": 73.5648217533124,
+        "lte": 74.85685766244265,
+        "shell": 72.84000000000003
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 26.141350857074265,
+        "charger": 26.94084435503904,
+        "logic_boost": 25.54264418491461,
+        "lte": 25.61673381264762,
+        "shell": 25.619295253210538
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 30.436121894961943,
+        "charger": 33.01358579331735,
+        "logic_boost": 28.08082042243229,
+        "lte": 28.330847606991856,
+        "shell": 28.625097332554056
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 25,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 48.884885191490454,
+        "charger": 57.36681010243352,
+        "logic_boost": 40.32063951373888,
+        "lte": 41.164803992201186,
+        "shell": 43.339035066184124
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 31.554452952583887,
+        "charger": 32.61505682638235,
+        "logic_boost": 31.00131090368512,
+        "lte": 31.108980562779312,
+        "shell": 30.94090909090909
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 38.995601805078465,
+        "charger": 42.63542803259917,
+        "logic_boost": 36.98357917424395,
+        "lte": 37.35658382164747,
+        "shell": 36.766666666666666
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 85.20252634009759,
+        "charger": 97.9297728256791,
+        "logic_boost": 78.5648217533124,
+        "lte": 79.85685766244265,
+        "shell": 77.84000000000003
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 31.141350857074265,
+        "charger": 31.94084435503904,
+        "logic_boost": 30.54264418491461,
+        "lte": 30.61673381264762,
+        "shell": 30.619295253210538
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 35.43612189496194,
+        "charger": 38.01358579331735,
+        "logic_boost": 33.08082042243229,
+        "lte": 33.33084760699186,
+        "shell": 33.625097332554056
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 30,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 53.884885191490454,
+        "charger": 62.36681010243352,
+        "logic_boost": 45.32063951373888,
+        "lte": 46.164803992201186,
+        "shell": 48.339035066184124
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.55445295258389,
+        "charger": 37.61505682638235,
+        "logic_boost": 36.00131090368512,
+        "lte": 36.10898056277931,
+        "shell": 35.94090909090909
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 43.995601805078465,
+        "charger": 47.63542803259917,
+        "logic_boost": 41.98357917424395,
+        "lte": 42.35658382164747,
+        "shell": 41.766666666666666
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "sealed",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 90.20252634009759,
+        "charger": 102.9297728256791,
+        "logic_boost": 83.5648217533124,
+        "lte": 84.85685766244265,
+        "shell": 82.84000000000003
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "optimistic",
+      "heat_inputs_W": {
+        "battery": 0.03,
+        "charger": 0.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 36.141350857074265,
+        "charger": 36.94084435503904,
+        "logic_boost": 35.54264418491461,
+        "lte": 35.616733812647624,
+        "shell": 35.61929525321054
+      },
+      "shell_to_ambient_R_K_W": 4.090909090909091,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "middle_assumption",
+      "heat_inputs_W": {
+        "battery": 0.08,
+        "charger": 0.5,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 40.43612189496194,
+        "charger": 43.01358579331735,
+        "logic_boost": 38.08082042243229,
+        "lte": 38.33084760699186,
+        "shell": 38.625097332554056
+      },
+      "shell_to_ambient_R_K_W": 11.666666666666668,
+      "linear_extrapolation_caution": false
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "off_charge",
+      "ambient_C": 35,
+      "structure": "vented",
+      "scenario": "hot_assumption",
+      "heat_inputs_W": {
+        "battery": 0.18,
+        "charger": 1.2,
+        "logic_boost": 0.0,
+        "lte": 0.0,
+        "shell": 0.0
+      },
+      "conditional_node_C": {
+        "battery": 58.884885191490454,
+        "charger": 67.36681010243352,
+        "logic_boost": 50.32063951373888,
+        "lte": 51.164803992201186,
+        "shell": 53.339035066184124
+      },
+      "shell_to_ambient_R_K_W": 34.666666666666664,
+      "linear_extrapolation_caution": true
+    }
+  ],
+  "runtime_scenarios": [
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 20.041666666666668
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 20.041666666666668
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 20.041666666666668
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 24.666666666666668
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 24.666666666666668
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 24.666666666666668
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 27.750000000000004
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 27.750000000000004
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 0.6,
+      "conditional_runtime_h": 27.750000000000004
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 12.025
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 12.025
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 12.025
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 14.8
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 14.8
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 14.8
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 16.650000000000002
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 16.650000000000002
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 1.0,
+      "conditional_runtime_h": 16.650000000000002
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 8.016666666666667
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 8.016666666666667
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 8.016666666666667
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 9.866666666666667
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 9.866666666666667
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 9.866666666666667
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 11.100000000000001
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 11.100000000000001
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 1.5,
+      "conditional_runtime_h": 11.100000000000001
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 6.0125
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 6.0125
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 6.0125
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 7.4
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 7.4
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 7.4
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 8.325000000000001
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 8.325000000000001
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 2.0,
+      "conditional_runtime_h": 8.325000000000001
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 3.435714285714286
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 3.435714285714286
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 3.435714285714286
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 4.228571428571429
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 4.228571428571429
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 4.228571428571429
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 4.757142857142858
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 4.757142857142858
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 3.5,
+      "conditional_runtime_h": 4.757142857142858
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 2.1863636363636365
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 2.1863636363636365
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 2.1863636363636365
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 2.690909090909091
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 2.690909090909091
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 2.690909090909091
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 3.027272727272728
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 3.027272727272728
+    },
+    {
+      "variant": "wifi_ble",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 5.5,
+      "conditional_runtime_h": 3.027272727272728
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 0.6625,
+      "conditional_runtime_h": 18.150943396226417
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 0.6555555555555556,
+      "conditional_runtime_h": 18.343220338983052
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 0.6526315789473685,
+      "conditional_runtime_h": 18.425403225806452
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 0.6625,
+      "conditional_runtime_h": 22.339622641509436
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 0.6555555555555556,
+      "conditional_runtime_h": 22.576271186440678
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 0.6526315789473685,
+      "conditional_runtime_h": 22.677419354838708
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 0.6625,
+      "conditional_runtime_h": 25.132075471698116
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 0.6555555555555556,
+      "conditional_runtime_h": 25.398305084745765
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 0.6526315789473685,
+      "conditional_runtime_h": 25.51209677419355
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 1.25,
+      "conditional_runtime_h": 9.620000000000001
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 1.2222222222222223,
+      "conditional_runtime_h": 9.838636363636363
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 1.2105263157894737,
+      "conditional_runtime_h": 9.933695652173913
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 1.25,
+      "conditional_runtime_h": 11.84
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 1.2222222222222223,
+      "conditional_runtime_h": 12.10909090909091
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 1.2105263157894737,
+      "conditional_runtime_h": 12.22608695652174
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 1.25,
+      "conditional_runtime_h": 13.320000000000002
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 1.2222222222222223,
+      "conditional_runtime_h": 13.622727272727273
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 1.2105263157894737,
+      "conditional_runtime_h": 13.754347826086958
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 2.125,
+      "conditional_runtime_h": 5.658823529411765
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 2.0555555555555554,
+      "conditional_runtime_h": 5.8500000000000005
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 2.026315789473684,
+      "conditional_runtime_h": 5.934415584415585
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 2.125,
+      "conditional_runtime_h": 6.964705882352941
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 2.0555555555555554,
+      "conditional_runtime_h": 7.200000000000001
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 2.026315789473684,
+      "conditional_runtime_h": 7.303896103896105
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 2.125,
+      "conditional_runtime_h": 7.835294117647059
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 2.0555555555555554,
+      "conditional_runtime_h": 8.100000000000001
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "idle",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 2.026315789473684,
+      "conditional_runtime_h": 8.21688311688312
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 2.875,
+      "conditional_runtime_h": 4.182608695652174
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 2.7777777777777777,
+      "conditional_runtime_h": 4.329000000000001
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 2.736842105263158,
+      "conditional_runtime_h": 4.39375
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 2.875,
+      "conditional_runtime_h": 5.147826086956522
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 2.7777777777777777,
+      "conditional_runtime_h": 5.328
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 2.736842105263158,
+      "conditional_runtime_h": 5.407692307692308
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 2.875,
+      "conditional_runtime_h": 5.791304347826087
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 2.7777777777777777,
+      "conditional_runtime_h": 5.994000000000001
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 0,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 2.736842105263158,
+      "conditional_runtime_h": 6.0836538461538465
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 5.375,
+      "conditional_runtime_h": 2.2372093023255815
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 5.166666666666666,
+      "conditional_runtime_h": 2.32741935483871
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 5.078947368421053,
+      "conditional_runtime_h": 2.3676165803108806
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 5.375,
+      "conditional_runtime_h": 2.7534883720930234
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 5.166666666666666,
+      "conditional_runtime_h": 2.8645161290322587
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 5.078947368421053,
+      "conditional_runtime_h": 2.9139896373056993
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 5.375,
+      "conditional_runtime_h": 3.0976744186046514
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 5.166666666666666,
+      "conditional_runtime_h": 3.2225806451612913
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 1,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 5.078947368421053,
+      "conditional_runtime_h": 3.278238341968912
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.8,
+      "battery_W": 9.25,
+      "conditional_runtime_h": 1.3
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.9,
+      "battery_W": 8.833333333333332,
+      "conditional_runtime_h": 1.3613207547169814
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.65,
+      "eta_lte": 0.95,
+      "battery_W": 8.657894736842106,
+      "conditional_runtime_h": 1.3889057750759877
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.8,
+      "battery_W": 9.25,
+      "conditional_runtime_h": 1.6
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.9,
+      "battery_W": 8.833333333333332,
+      "conditional_runtime_h": 1.6754716981132078
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.8,
+      "eta_lte": 0.95,
+      "battery_W": 8.657894736842106,
+      "conditional_runtime_h": 1.7094224924012158
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.8,
+      "battery_W": 9.25,
+      "conditional_runtime_h": 1.8000000000000003
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.9,
+      "battery_W": 8.833333333333332,
+      "conditional_runtime_h": 1.884905660377359
+    },
+    {
+      "variant": "lte_eval",
+      "mode": "voice",
+      "load_index": 2,
+      "usable_fraction": 0.9,
+      "eta_lte": 0.95,
+      "battery_W": 8.657894736842106,
+      "conditional_runtime_h": 1.9231003039513679
+    }
+  ],
+  "peak_current_budgets": [
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.0,
+      "assumed_body_5V_A": 0.5,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 3.9607843137254903
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.0,
+      "assumed_body_5V_A": 0.5,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 5.450980392156862
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.0,
+      "assumed_body_5V_A": 1.0,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 4.9411764705882355
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.0,
+      "assumed_body_5V_A": 1.0,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 6.431372549019607
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.0,
+      "assumed_body_5V_A": 1.6,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 6.117647058823529
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.0,
+      "assumed_body_5V_A": 1.6,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 7.607843137254901
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.3,
+      "assumed_body_5V_A": 0.5,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 3.6007130124777187
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.3,
+      "assumed_body_5V_A": 0.5,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 4.955436720142602
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.3,
+      "assumed_body_5V_A": 1.0,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 4.491978609625669
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.3,
+      "assumed_body_5V_A": 1.0,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 5.846702317290553
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.3,
+      "assumed_body_5V_A": 1.6,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 5.561497326203209
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.3,
+      "assumed_body_5V_A": 1.6,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 6.9162210338680925
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.7,
+      "assumed_body_5V_A": 0.5,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 3.2114467408585057
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.7,
+      "assumed_body_5V_A": 0.5,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 4.4197138314785365
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.7,
+      "assumed_body_5V_A": 1.0,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 4.006359300476947
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.7,
+      "assumed_body_5V_A": 1.0,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 5.214626391096979
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 3.7,
+      "assumed_body_5V_A": 1.6,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 4.960254372019078
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 3.7,
+      "assumed_body_5V_A": 1.6,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 6.1685214626391085
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 4.2,
+      "assumed_body_5V_A": 0.5,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 2.8291316526610646
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 4.2,
+      "assumed_body_5V_A": 0.5,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 3.893557422969187
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 4.2,
+      "assumed_body_5V_A": 1.0,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 3.5294117647058822
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 4.2,
+      "assumed_body_5V_A": 1.0,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 4.593837535014005
+    },
+    {
+      "network_variant": "LTE_only",
+      "vcell_V": 4.2,
+      "assumed_body_5V_A": 1.6,
+      "modem_supply_capability_budget_A": 2.0,
+      "battery_current_budget_A": 4.369747899159663
+    },
+    {
+      "network_variant": "GSM_supported",
+      "vcell_V": 4.2,
+      "assumed_body_5V_A": 1.6,
+      "modem_supply_capability_budget_A": 3.0,
+      "battery_current_budget_A": 5.4341736694677865
+    }
+  ],
+  "numerical_balance_max_residual_W": 3.9968028886505635e-15,
+  "professional_and_physical_validation_required": true
+}

@@ -1,0 +1,333 @@
+{
+  "scope": "Manufacturer package pin transcription with archived SHA; not a certified CAD library. TLV7044 PW is NOT TLV1704 pin compatible. SN74LVC2G14 uses package drawing despite caption/table typos.",
+  "specifications": [
+    {
+      "part": "BQ25895RTWR",
+      "source_id": "B209",
+      "page_1based": [
+        4,
+        5
+      ],
+      "pins": {
+        "1": "VBUS",
+        "2": "D+",
+        "3": "D-",
+        "4": "STAT",
+        "5": "SCL",
+        "6": "SDA",
+        "7": "INT",
+        "8": "OTG",
+        "9": "CE",
+        "10": "ILIM",
+        "11": "TS",
+        "12": "QON",
+        "13": "BAT",
+        "14": "BAT",
+        "15": "SYS",
+        "16": "SYS",
+        "17": "PGND",
+        "18": "PGND",
+        "19": "SW",
+        "20": "SW",
+        "21": "BTST",
+        "22": "REGN",
+        "23": "PMID",
+        "24": "DSEL",
+        "25": "EP"
+      },
+      "file": "research/b2/sources/bq25895.pdf",
+      "sha256": "2667a8d185cbf9138aed63f47616d35c0d0d29da877702b32b301caa55f8d404"
+    },
+    {
+      "part": "TPS259470LRPWR",
+      "source_id": "B212",
+      "page_1based": [
+        5,
+        6
+      ],
+      "pins": {
+        "1": "EN/UVLO",
+        "2": "OVLO",
+        "3": "AUXOFF",
+        "4": "FLT",
+        "5": "IN",
+        "6": "OUT",
+        "7": "dVdt",
+        "8": "GND",
+        "9": "ILM",
+        "10": "ITIMER"
+      },
+      "file": "research/b2/sources/tps25947.pdf",
+      "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+    },
+    {
+      "part": "TPS2553DBVR",
+      "source_id": "B224",
+      "page_1based": [
+        4
+      ],
+      "pins": {
+        "1": "IN",
+        "2": "GND",
+        "3": "EN",
+        "4": "FAULT",
+        "5": "ILIM",
+        "6": "OUT"
+      },
+      "file": "research/b22/sources/tps2553.pdf",
+      "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e"
+    },
+    {
+      "part": "TLV70433DBVR",
+      "source_id": "B228",
+      "page_1based": [
+        3
+      ],
+      "pins": {
+        "1": "GND",
+        "2": "IN",
+        "3": "OUT",
+        "4": "NC",
+        "5": "NC"
+      },
+      "file": "research/b22/sources/tlv704.pdf",
+      "sha256": "4e3d09609c7cbe65cc991e6fd37e3ab07b0a2bbd0fedfd6c913e51541dfa7158"
+    },
+    {
+      "part": "TUSB320LAIRWBR",
+      "source_id": "B211",
+      "page_1based": [
+        3
+      ],
+      "pins": {
+        "1": "CC1",
+        "2": "CC2",
+        "3": "PORT",
+        "4": "VBUS_DET",
+        "5": "ADDR",
+        "6": "OUT3",
+        "7": "OUT1",
+        "8": "OUT2",
+        "9": "ID",
+        "10": "GND",
+        "11": "EN_N",
+        "12": "VDD"
+      },
+      "file": "research/b2/sources/tusb320lai.pdf",
+      "sha256": "62f7b3f65338e25ebd6fd46ef04474ba806b06b1cc04bc0b3d7b8191b01ca87d"
+    },
+    {
+      "part": "TPS3808G01DBVR",
+      "source_id": "B225",
+      "page_1based": [
+        4
+      ],
+      "pins": {
+        "1": "RESET_N",
+        "2": "GND",
+        "3": "MR_N",
+        "4": "CT",
+        "5": "SENSE",
+        "6": "VDD"
+      },
+      "file": "research/b22/sources/tps3808.pdf",
+      "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83"
+    },
+    {
+      "part": "TMP390A2DRLR",
+      "source_id": "B213",
+      "page_1based": [
+        3
+      ],
+      "pins": {
+        "1": "SETA",
+        "2": "SETB",
+        "3": "GND",
+        "4": "OUTB",
+        "5": "VDD",
+        "6": "OUTA"
+      },
+      "file": "research/b2/sources/tmp390.pdf",
+      "sha256": "49bba45b91c8e4671d75692696c183eebd4f075ee674be362d84286b41389a95"
+    },
+    {
+      "part": "SN74LVC1G74DCUR",
+      "source_id": "B226",
+      "page_1based": [
+        4
+      ],
+      "pins": {
+        "1": "CLK",
+        "2": "D",
+        "3": "Q_N",
+        "4": "GND",
+        "5": "Q",
+        "6": "CLR_N",
+        "7": "PRE_N",
+        "8": "VCC"
+      },
+      "file": "research/b22/sources/sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a"
+    },
+    {
+      "part": "SN74LVC2G08DCUR",
+      "source_id": "B229",
+      "page_1based": [
+        3
+      ],
+      "pins": {
+        "1": "1A",
+        "2": "1B",
+        "3": "2Y",
+        "4": "GND",
+        "5": "2A",
+        "6": "2B",
+        "7": "1Y",
+        "8": "VCC"
+      },
+      "file": "research/b22/sources/sn74lvc2g08.pdf",
+      "sha256": "75dff6a7b9ba988865b776e0f7c5dd2855f13f64f05bfcda3b1baec886007199"
+    },
+    {
+      "part": "SN74LVC2G00DCUR",
+      "source_id": "B235",
+      "page_1based": [
+        3
+      ],
+      "pins": {
+        "1": "1A",
+        "2": "1B",
+        "3": "2Y",
+        "4": "GND",
+        "5": "2A",
+        "6": "2B",
+        "7": "1Y",
+        "8": "VCC"
+      },
+      "file": "research/b23/sources/sn74lvc2g00.pdf",
+      "sha256": "e15782a519f712eed3d794da178f8ca94af402b7960e71ae5ce192729a74a564"
+    },
+    {
+      "part": "SN74LVC1G17DBVR",
+      "source_id": "B227",
+      "page_1based": [
+        3
+      ],
+      "pins": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "file": "research/b22/sources/sn74lvc1g17.pdf",
+      "sha256": "ade19853307838593bd60d27ae4f6a026fc8a52935de8d5f487457b8214e050f"
+    },
+    {
+      "part": "MMBT3904LT1G",
+      "source_id": "B237",
+      "page_1based": [
+        1
+      ],
+      "pins": {
+        "1": "B",
+        "2": "E",
+        "3": "C"
+      },
+      "file": "research/b23/sources/mmbt3904.pdf",
+      "sha256": "bd951679d798d00f69bba96478b94383aaaf5ec6f1e8252cdde2ab2411b612aa"
+    },
+    {
+      "part": "TPD2E2U06DCKR",
+      "source_id": "B238",
+      "page_1based": [
+        3
+      ],
+      "pins": {
+        "1": "IO1",
+        "2": "IO2",
+        "3": "GND"
+      },
+      "file": "research/b23/sources/tpd2e2u06.pdf",
+      "sha256": "a133b86ea3d3c3d34667339b92d3b5e98d541d10e9775d63e7cdfa153794f4ed"
+    },
+    {
+      "part": "SN74LVC2G14DBVR",
+      "source_id": "B231",
+      "page_1based": [
+        3
+      ],
+      "pins": {
+        "1": "1A",
+        "2": "GND",
+        "3": "2A",
+        "4": "2Y",
+        "5": "VCC",
+        "6": "1Y"
+      },
+      "file": "research/b22/sources/sn74lvc2g14.pdf",
+      "sha256": "a38d473910e6ebc719730b0d8f3ec71672daa02bc51cf0eb4e74b8067974068b"
+    },
+    {
+      "part": "TLV7044PWR",
+      "source_id": "B240",
+      "page_1based": [
+        5
+      ],
+      "pins": {
+        "1": "OUT_A",
+        "2": "IN_A_N",
+        "3": "IN_A_P",
+        "4": "VCC",
+        "5": "IN_B_P",
+        "6": "IN_B_N",
+        "7": "OUT_B",
+        "8": "OUT_C",
+        "9": "IN_C_N",
+        "10": "IN_C_P",
+        "11": "VEE",
+        "12": "IN_D_P",
+        "13": "IN_D_N",
+        "14": "OUT_D"
+      },
+      "file": "research/b23b/sources/tlv7044.pdf",
+      "sha256": "6dc3780f7b59b4ba9e26c9f8f088e409ddef650e43cb07c5ed0c1dc4d8c95e60"
+    },
+    {
+      "part": "TPS3808G30DBVR",
+      "source_id": "B225",
+      "page_1based": [
+        3,
+        4,
+        7
+      ],
+      "pins": {
+        "1": "RESET_N",
+        "2": "GND",
+        "3": "MR_N",
+        "4": "CT",
+        "5": "SENSE",
+        "6": "VDD"
+      },
+      "file": "research/b22/sources/tps3808.pdf",
+      "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83"
+    },
+    {
+      "part": "SN74LVC1G06DBVR",
+      "source_id": "B232",
+      "page_1based": [
+        3,
+        6
+      ],
+      "pins": {
+        "1": "NC",
+        "2": "A",
+        "3": "GND",
+        "4": "Y",
+        "5": "VCC"
+      },
+      "file": "research/b22/sources/sn74lvc1g06.pdf",
+      "sha256": "cd5a6836d22be6b78edced8422d4b903db2c7b8abbfe7cf45d76e14bbe63a275"
+    }
+  ]
+}

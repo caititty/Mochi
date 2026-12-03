@@ -1,0 +1,31 @@
+test_action_cancel_preserves_unrelated_playback_and_late_action_is_dropped (firmware.body.tests.test_native_host.NativeTests.test_action_cancel_preserves_unrelated_playback_and_late_action_is_dropped) ... ok
+test_cancel_waits_until_port_stopped_before_ack (firmware.body.tests.test_native_host.NativeTests.test_cancel_waits_until_port_stopped_before_ack) ... ok
+test_current_schema_rejects_original_handoff_counterexamples (firmware.body.tests.test_native_host.NativeTests.test_current_schema_rejects_original_handoff_counterexamples) ... ok
+test_duplicate_action_never_reexecutes_or_increments_seq (firmware.body.tests.test_native_host.NativeTests.test_duplicate_action_never_reexecutes_or_increments_seq) ... ok
+test_duplicate_cancel_resends_same_ack_without_repeating_stop (firmware.body.tests.test_native_host.NativeTests.test_duplicate_cancel_resends_same_ack_without_repeating_stop) ... ok
+test_expired_server_message_closes (firmware.body.tests.test_native_host.NativeTests.test_expired_server_message_closes) ... ok
+test_future_mapping_deadline_is_local_and_capped (firmware.body.tests.test_native_host.NativeTests.test_future_mapping_deadline_is_local_and_capped) ... ok
+test_invalid_action_cancel_target_closes (firmware.body.tests.test_native_host.NativeTests.test_invalid_action_cancel_target_closes) ... ok
+test_mode_mismatch_closes (firmware.body.tests.test_native_host.NativeTests.test_mode_mismatch_closes) ... ok
+test_no_audio_frames_or_fake_playback_ack (firmware.body.tests.test_native_host.NativeTests.test_no_audio_frames_or_fake_playback_ack) ... ok
+test_nonfinite_duplicate_and_oversize_json_rejected (firmware.body.tests.test_native_host.NativeTests.test_nonfinite_duplicate_and_oversize_json_rejected) ... ok
+test_old_cancel_cannot_ack_or_stop_new_generation_work (firmware.body.tests.test_native_host.NativeTests.test_old_cancel_cannot_ack_or_stop_new_generation_work) ... ok
+test_out_of_order_text_does_not_render (firmware.body.tests.test_native_host.NativeTests.test_out_of_order_text_does_not_render) ... ok
+test_owner_or_simulator_events_cannot_be_emitted (firmware.body.tests.test_native_host.NativeTests.test_owner_or_simulator_events_cannot_be_emitted) ... ok
+test_queue_overflow_disconnects_and_clears (firmware.body.tests.test_native_host.NativeTests.test_queue_overflow_disconnects_and_clears) ... ok
+test_reconnect_discards_work_and_old_session (firmware.body.tests.test_native_host.NativeTests.test_reconnect_discards_work_and_old_session) ... ok
+test_remote_source_and_safety_spoofing_rejected (firmware.body.tests.test_native_host.NativeTests.test_remote_source_and_safety_spoofing_rejected) ... ok
+test_reused_id_with_changed_payload_closes (firmware.body.tests.test_native_host.NativeTests.test_reused_id_with_changed_payload_closes) ... ok
+test_stop_failure_never_acknowledges (firmware.body.tests.test_native_host.NativeTests.test_stop_failure_never_acknowledges) ... ok
+test_text_chunks_aggregate_boundedly (firmware.body.tests.test_native_host.NativeTests.test_text_chunks_aggregate_boundedly) ... ok
+test_text_input_is_explicitly_not_speech (firmware.body.tests.test_native_host.NativeTests.test_text_input_is_explicitly_not_speech) ... ok
+test_tombstone_capacity_disconnects_without_evicting (firmware.body.tests.test_native_host.NativeTests.test_tombstone_capacity_disconnects_without_evicting) ... ok
+test_truthful_capabilities_and_unknown_telemetry (firmware.body.tests.test_native_host.NativeTests.test_truthful_capabilities_and_unknown_telemetry) ... ok
+test_turn_cancel_discards_late_text_and_expression (firmware.body.tests.test_native_host.NativeTests.test_turn_cancel_discards_late_text_and_expression) ... ok
+test_unadvertised_speech_start_closes (firmware.body.tests.test_native_host.NativeTests.test_unadvertised_speech_start_closes) ... ok
+test_wrong_session_stops_local_work (firmware.body.tests.test_native_host.NativeTests.test_wrong_session_stops_local_work) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.291s
+
+OK

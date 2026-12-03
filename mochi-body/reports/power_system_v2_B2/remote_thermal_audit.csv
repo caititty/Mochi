@@ -1,0 +1,4 @@
+mode,fault,detector,status
+HOST_RUN_AND_BOOT,Single TMP390 stuck-normal while pack/core overheats,B5-FW1 cross-check: TMP117_PACK/CORE I2C + BQ25895 TS vs PACK_TEMP_OK_N/CORE_TEMP_OK_N,MITIGATED_IN_RUN_FIRMWARE_B7_VERIFY_OPEN
+HOST_OFF_V1_CHARGE,Remote board cable open/short or full-board power loss,B2.3b energized window loop leaves TLV7044 window -> cuts hardware charge permit,MITIGATED_IN_DC_WINDOW_MODEL
+HOST_OFF_V1_CHARGE,Single TMP390 failed-normal while auxiliary loop stays powered,BQ25895 independent pack NTC TS pin provides secondary thermal cutoff for pack only; core TMP390 lacks off-state dynamic self-test,RETAINED_OPEN_SAFETY_REVIEW_ITEM_B7

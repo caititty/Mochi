@@ -1,0 +1,69 @@
+{
+  "scope": "B3-CD1 compressed core depth candidate; 90.0mm depth, zero overlaps, 8mm/12mm stuffing pass; mounting/harness/B2 final dims remain open",
+  "files": [
+    {
+      "file": "cad/build.py",
+      "sha256": "b3601c8eb4682b910d11ed54c83c9a0fc6d5deaa129abb3d4a40a9166c2a1b8d"
+    },
+    {
+      "file": "cad/build_core_depth_B3.py",
+      "sha256": "855781a60c500186df6482b643f21b4e577ef450e91f06a2cf84b52977b3484d"
+    },
+    {
+      "file": "cad/render_core_depth_B3.py",
+      "sha256": "b7173662ebf1a1c07e864a0df73fd9c4643b8efad614d0b2815a068987db66ef"
+    },
+    {
+      "file": "config/core_depth_B3.json",
+      "sha256": "160bc4e656506b01d557b5931b0012ec91e583320fbae6515ae286562c98b9c9"
+    },
+    {
+      "file": "output/B3_CORE_DEPTH_REVIEW.html",
+      "sha256": "d29319e66252f0d3765781e84e39e654b305b41c6b821363319437dc280da95b"
+    },
+    {
+      "file": "output/cad/core_depth_B3/mochi_core_depth_B3_CD1.step",
+      "sha256": "c6e77d03c6344352a2174814e0cfb4afeb8840084da3ee173b555570888226fa"
+    },
+    {
+      "file": "output/previews_B3_CD1/cutaway.png",
+      "sha256": "088158904df391f7ace85812a524558c0ab0bd8167aa68518c82b7c1cb927b5b"
+    },
+    {
+      "file": "output/previews_B3_CD1/depth_projection_B3_CD1.svg",
+      "sha256": "716f3fa25b592b80c5bb1e558ae32d1e0d06cbee5819907469ddca497f084ef9"
+    },
+    {
+      "file": "output/previews_B3_CD1/exploded.png",
+      "sha256": "4325a1ade8cedd736369e8299fc07d883e5c5e2db7261228d2c9f3ae5dc330b7"
+    },
+    {
+      "file": "output/previews_B3_CD1/front.png",
+      "sha256": "6ab376fa4fdb667c2a90ede875cd2a822442346026a0cc3ce5fcac533032fb3a"
+    },
+    {
+      "file": "output/previews_B3_CD1/isometric.png",
+      "sha256": "3dd1361776cbbbb5b9d86a4541c4c5a4fe965cd3990fb7e32ab88b0508bce640"
+    },
+    {
+      "file": "output/previews_B3_CD1/left.png",
+      "sha256": "bfadf720abebc703dc316bca535707b62e9d4119a9dcd24eb29c354ec4725fcc"
+    },
+    {
+      "file": "output/previews_B3_CD1/top.png",
+      "sha256": "3c21b68ea7dcc2ef53ae721524525b27f2c053ad29b42a100ac8c59688045345"
+    },
+    {
+      "file": "reports/B3_core_depth_review.md",
+      "sha256": "ec8b05e6da5d14b3136a92543f6cb1217176738123f227994aa38aa1a01efe45"
+    },
+    {
+      "file": "reports/core_depth_B3/checks.json",
+      "sha256": "4981604ba4a00262e4ddd6c1747f61cf34163220cbcee0465d81a3c7d9f1fec9"
+    },
+    {
+      "file": "reports/core_depth_B3/depth_projection_B3_CD1.svg",
+      "sha256": "716f3fa25b592b80c5bb1e558ae32d1e0d06cbee5819907469ddca497f084ef9"
+    }
+  ]
+}

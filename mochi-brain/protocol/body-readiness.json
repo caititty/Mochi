@@ -1,0 +1,28 @@
+{
+  "brain_version": "0.8.0",
+  "envelope": "0.1-draft",
+  "native_profile": "mochi-body-v1-draft",
+  "body_reference": "body-mgmt/0.2-draft",
+  "protocol_frozen": false,
+  "joint_confirmation": false,
+  "hardware_tested": false,
+  "brain_software_adapter_implemented": true,
+  "hello_schema_constraints_exported": true,
+  "body_contract_vectors_available": true,
+  "draft_manifest": "body-contract-manifest.json",
+  "body_transport_implementation_confirmed": false,
+  "body_local_motion_limits_reviewed": false,
+  "owner_management_binding_implemented": true,
+  "tls_server_implemented": true,
+  "local_wss_verified": true,
+  "wss_deployment_tested": false,
+  "opus_network_interoperability_tested": false,
+  "required_signoff": {
+    "brain_revision": null,
+    "body_revision": null,
+    "xiaozhi_upstream_commit": null,
+    "body_reviewer": null,
+    "confirmed_at": null,
+    "physical_test_report": null
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "revision": "B2-consolidated-review",
+  "checked_date": "2026-11-29",
+  "items": {
+    "E09": {
+      "selection_status": "CANDIDATE_GEOMETRY_CROSS_CHECKED_REVISION_OPEN",
+      "verified_parameters": "原厂PDF/DXF/STEP交叉核对：PCB40.64×15.24×1.5748mm；2×Ø2.1844安装孔，中心(2.159,13.081)/(38.481,2.159)mm；另4电源孔+9排针孔；孔位置±0.1mm、板边±0.3mm；族STEP总高5.4848mm含电位器",
+      "unresolved": "族STEP包含调节电位器，与固定输出F5标称4.6mm需匹配；排针/插头/线材、使能高阈值、SG90电压匹配、低压峰值及毛绒环境热降额未闭合；原P0.2装配未更新",
+      "source_ids": ["S09", "B234", "BC01", "BC02", "BC03"]
+    }
+  }
+}

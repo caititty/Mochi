@@ -1,0 +1,1488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_charge_monitor_B2/mochi_charge_monitor_B2.kicad_sch</source>
+    <date>2026-11-30T11:13:46</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Mochi independent charge observations</title>
+        <company/>
+        <rev>CM1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>mochi_charge_monitor_B2.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/raw/" tstamps="/e0f89c25-07ae-5c7d-9326-0f435d45c0c2/">
+      <title_block>
+        <title>Charge observation - raw</title>
+        <company/>
+        <rev>CM1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>01_raw.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/protected/" tstamps="/5faae1ba-659d-5dcd-838e-baffd3a08f17/">
+      <title_block>
+        <title>Charge observation - protected</title>
+        <company/>
+        <rev>CM1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>02_protected.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/charger/" tstamps="/61b48d34-68ae-5b8a-b553-442689599f96/">
+      <title_block>
+        <title>Charge observation - charger</title>
+        <company/>
+        <rev>CM1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>03_charger.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/cc/" tstamps="/4ce048ed-5d31-59f0-ab0c-eb7a06b23421/">
+      <title_block>
+        <title>Charge observation - cc</title>
+        <company/>
+        <rev>CM1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>04_cc.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/qualifier/" tstamps="/7dbbd71c-0be2-5119-8bec-cbd2e0ef69db/">
+      <title_block>
+        <title>Charge observation - qualifier</title>
+        <company/>
+        <rev>CM1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>05_qualifier.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/boundary/" tstamps="/c26befcd-4692-5358-97dd-f6b2a25dd7d4/">
+      <title_block>
+        <title>Charge observation - boundary</title>
+        <company/>
+        <rev>CM1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>06_boundary.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="CCM1">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="CCM1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="raw"/>
+      <property name="Sheetfile" value="01_raw.kicad_sch"/>
+      <sheetpath names="/raw/" tstamps="/e0f89c25-07ae-5c7d-9326-0f435d45c0c2/"/>
+      <tstamps>a105c66c-f460-5a38-92b5-6b1ac16b4a00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM1">
+      <value>102000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="raw"/>
+      <property name="Sheetfile" value="01_raw.kicad_sch"/>
+      <sheetpath names="/raw/" tstamps="/e0f89c25-07ae-5c7d-9326-0f435d45c0c2/"/>
+      <tstamps>b12d8b82-9ff2-59e0-a26c-48d3bc5fc550</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM2">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM2_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="raw"/>
+      <property name="Sheetfile" value="01_raw.kicad_sch"/>
+      <sheetpath names="/raw/" tstamps="/e0f89c25-07ae-5c7d-9326-0f435d45c0c2/"/>
+      <tstamps>ead69a60-cf53-5931-aee8-f26f3aa01d39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM3">
+      <value>130000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM3_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="raw"/>
+      <property name="Sheetfile" value="01_raw.kicad_sch"/>
+      <sheetpath names="/raw/" tstamps="/e0f89c25-07ae-5c7d-9326-0f435d45c0c2/"/>
+      <tstamps>3246e83b-e528-573c-849f-d2e3cb0beb22</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM4">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM4_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="raw"/>
+      <property name="Sheetfile" value="01_raw.kicad_sch"/>
+      <sheetpath names="/raw/" tstamps="/e0f89c25-07ae-5c7d-9326-0f435d45c0c2/"/>
+      <tstamps>c42ec0d7-60d3-5dcc-b8da-d39c552e6e41</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM5">
+      <value>100000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM5_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="raw"/>
+      <property name="Sheetfile" value="01_raw.kicad_sch"/>
+      <sheetpath names="/raw/" tstamps="/e0f89c25-07ae-5c7d-9326-0f435d45c0c2/"/>
+      <tstamps>69039d3a-e71e-5a4a-bb48-e3c81db3ad95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCM1">
+      <value>TLV6700DDCR</value>
+      <fields>
+        <field name="Source_IDs">BM01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="UCM1_device" description=""/>
+      <property name="Source_IDs" value="BM01"/>
+      <property name="Sheetname" value="raw"/>
+      <property name="Sheetfile" value="01_raw.kicad_sch"/>
+      <sheetpath names="/raw/" tstamps="/e0f89c25-07ae-5c7d-9326-0f435d45c0c2/"/>
+      <tstamps>edd9e686-3097-52a9-93a9-4338743e3160</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCM3">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="CCM3_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="protected"/>
+      <property name="Sheetfile" value="02_protected.kicad_sch"/>
+      <sheetpath names="/protected/" tstamps="/5faae1ba-659d-5dcd-838e-baffd3a08f17/"/>
+      <tstamps>60a44ffd-1713-5360-9f6c-18a70ee82408</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM6">
+      <value>97600 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM6_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="protected"/>
+      <property name="Sheetfile" value="02_protected.kicad_sch"/>
+      <sheetpath names="/protected/" tstamps="/5faae1ba-659d-5dcd-838e-baffd3a08f17/"/>
+      <tstamps>78b9c4d3-40c1-5b4a-876f-37c53221313d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM7">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM7_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="protected"/>
+      <property name="Sheetfile" value="02_protected.kicad_sch"/>
+      <sheetpath names="/protected/" tstamps="/5faae1ba-659d-5dcd-838e-baffd3a08f17/"/>
+      <tstamps>584f4c9c-03bd-5238-9819-494d9f5c1e59</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM8">
+      <value>130000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM8_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="protected"/>
+      <property name="Sheetfile" value="02_protected.kicad_sch"/>
+      <sheetpath names="/protected/" tstamps="/5faae1ba-659d-5dcd-838e-baffd3a08f17/"/>
+      <tstamps>1a9227d8-fd06-520e-80a9-e14e87dd922d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM9">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM9_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="protected"/>
+      <property name="Sheetfile" value="02_protected.kicad_sch"/>
+      <sheetpath names="/protected/" tstamps="/5faae1ba-659d-5dcd-838e-baffd3a08f17/"/>
+      <tstamps>1b6df7c3-cd4f-5fbf-b912-fd46a51efc32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM10">
+      <value>100000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM10_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="protected"/>
+      <property name="Sheetfile" value="02_protected.kicad_sch"/>
+      <sheetpath names="/protected/" tstamps="/5faae1ba-659d-5dcd-838e-baffd3a08f17/"/>
+      <tstamps>b38d7059-5697-582a-82e5-48064b2f17eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCM3">
+      <value>TLV6700DDCR</value>
+      <fields>
+        <field name="Source_IDs">BM01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="UCM3_device" description=""/>
+      <property name="Source_IDs" value="BM01"/>
+      <property name="Sheetname" value="protected"/>
+      <property name="Sheetfile" value="02_protected.kicad_sch"/>
+      <sheetpath names="/protected/" tstamps="/5faae1ba-659d-5dcd-838e-baffd3a08f17/"/>
+      <tstamps>6bb8095e-9ec2-58bc-ab22-9437d95bee60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCM4">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="CCM4_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="charger"/>
+      <property name="Sheetfile" value="03_charger.kicad_sch"/>
+      <sheetpath names="/charger/" tstamps="/61b48d34-68ae-5b8a-b553-442689599f96/"/>
+      <tstamps>c6c80086-8de5-5eb6-be2c-2c5f27d7631c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM11">
+      <value>97600 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM11_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="charger"/>
+      <property name="Sheetfile" value="03_charger.kicad_sch"/>
+      <sheetpath names="/charger/" tstamps="/61b48d34-68ae-5b8a-b553-442689599f96/"/>
+      <tstamps>fcbb7191-6de7-5513-9e3d-c133dc80e5c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM12">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM12_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="charger"/>
+      <property name="Sheetfile" value="03_charger.kicad_sch"/>
+      <sheetpath names="/charger/" tstamps="/61b48d34-68ae-5b8a-b553-442689599f96/"/>
+      <tstamps>ffbbeb3e-475a-5f0d-8add-ded6de9e1de3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM13">
+      <value>130000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM13_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="charger"/>
+      <property name="Sheetfile" value="03_charger.kicad_sch"/>
+      <sheetpath names="/charger/" tstamps="/61b48d34-68ae-5b8a-b553-442689599f96/"/>
+      <tstamps>4f891dc2-c433-51d3-8856-3cb68dfeb669</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM14">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM14_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="charger"/>
+      <property name="Sheetfile" value="03_charger.kicad_sch"/>
+      <sheetpath names="/charger/" tstamps="/61b48d34-68ae-5b8a-b553-442689599f96/"/>
+      <tstamps>6d9ec1bf-72c6-50ca-acb8-223553263395</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM15">
+      <value>100000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM15_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="charger"/>
+      <property name="Sheetfile" value="03_charger.kicad_sch"/>
+      <sheetpath names="/charger/" tstamps="/61b48d34-68ae-5b8a-b553-442689599f96/"/>
+      <tstamps>4c5a80ba-7c02-5e03-93c5-61e99ff0d3f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCM4">
+      <value>TLV6700DDCR</value>
+      <fields>
+        <field name="Source_IDs">BM01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="UCM4_device" description=""/>
+      <property name="Source_IDs" value="BM01"/>
+      <property name="Sheetname" value="charger"/>
+      <property name="Sheetfile" value="03_charger.kicad_sch"/>
+      <sheetpath names="/charger/" tstamps="/61b48d34-68ae-5b8a-b553-442689599f96/"/>
+      <tstamps>0484d729-2c83-51c6-a09d-1b09e71926ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCM2">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="CCM2_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="cc"/>
+      <property name="Sheetfile" value="04_cc.kicad_sch"/>
+      <sheetpath names="/cc/" tstamps="/4ce048ed-5d31-59f0-ab0c-eb7a06b23421/"/>
+      <tstamps>8d2ba5f3-c66c-5b72-950f-c77fb0204741</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM16">
+      <value>68100 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM16_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="cc"/>
+      <property name="Sheetfile" value="04_cc.kicad_sch"/>
+      <sheetpath names="/cc/" tstamps="/4ce048ed-5d31-59f0-ab0c-eb7a06b23421/"/>
+      <tstamps>5841e7fb-b89b-52f7-a4a4-1b5657880723</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM17">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM17_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="cc"/>
+      <property name="Sheetfile" value="04_cc.kicad_sch"/>
+      <sheetpath names="/cc/" tstamps="/4ce048ed-5d31-59f0-ab0c-eb7a06b23421/"/>
+      <tstamps>4228d75a-dd19-59f5-8f63-8512a84d6d64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM18">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM18_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="cc"/>
+      <property name="Sheetfile" value="04_cc.kicad_sch"/>
+      <sheetpath names="/cc/" tstamps="/4ce048ed-5d31-59f0-ab0c-eb7a06b23421/"/>
+      <tstamps>239725ba-5158-513b-8029-f3fc8ddfdb27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM19">
+      <value>10000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM19_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="cc"/>
+      <property name="Sheetfile" value="04_cc.kicad_sch"/>
+      <sheetpath names="/cc/" tstamps="/4ce048ed-5d31-59f0-ab0c-eb7a06b23421/"/>
+      <tstamps>9526ee04-aa3c-5573-82bf-cbfd5731f0e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCM2">
+      <value>TLV6700DDCR</value>
+      <fields>
+        <field name="Source_IDs">BM01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="UCM2_device" description=""/>
+      <property name="Source_IDs" value="BM01"/>
+      <property name="Sheetname" value="cc"/>
+      <property name="Sheetfile" value="04_cc.kicad_sch"/>
+      <sheetpath names="/cc/" tstamps="/4ce048ed-5d31-59f0-ab0c-eb7a06b23421/"/>
+      <tstamps>0bbd9c55-7cf3-59dc-91cf-d1effeb0e92c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CCM5">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="CCM5_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="qualifier"/>
+      <property name="Sheetfile" value="05_qualifier.kicad_sch"/>
+      <sheetpath names="/qualifier/" tstamps="/7dbbd71c-0be2-5119-8bec-cbd2e0ef69db/"/>
+      <tstamps>3b107f87-deda-57a0-b94d-48341c1804d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM20">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM20_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="qualifier"/>
+      <property name="Sheetfile" value="05_qualifier.kicad_sch"/>
+      <sheetpath names="/qualifier/" tstamps="/7dbbd71c-0be2-5119-8bec-cbd2e0ef69db/"/>
+      <tstamps>dcc67c47-e445-5e3b-bb67-98b58dc4efa1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RCM21">
+      <value>100000 ohm 0.1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="RCM21_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="qualifier"/>
+      <property name="Sheetfile" value="05_qualifier.kicad_sch"/>
+      <sheetpath names="/qualifier/" tstamps="/7dbbd71c-0be2-5119-8bec-cbd2e0ef69db/"/>
+      <tstamps>7ad87e44-807d-517f-854b-746a39ec8837</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UCM5">
+      <value>TPS3808G30DBVR</value>
+      <fields>
+        <field name="Source_IDs">B225</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="UCM5_device" description=""/>
+      <property name="Source_IDs" value="B225"/>
+      <property name="Sheetname" value="qualifier"/>
+      <property name="Sheetfile" value="05_qualifier.kicad_sch"/>
+      <sheetpath names="/qualifier/" tstamps="/7dbbd71c-0be2-5119-8bec-cbd2e0ef69db/"/>
+      <tstamps>07a9bbde-897c-58de-a54d-724508e2c454</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JCM1">
+      <value>LOGICAL BOUNDARY / NO CONNECTOR MPN</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_CM1" part="JCM1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="boundary"/>
+      <property name="Sheetfile" value="06_boundary.kicad_sch"/>
+      <sheetpath names="/boundary/" tstamps="/c26befcd-4692-5358-97dd-f6b2a25dd7d4/"/>
+      <tstamps>01d12567-bd50-50a3-bd3c-fd1188ada082</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Mochi_CM1" part="CCM1_device">
+      <fields>
+        <field name="Reference">CCM</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="CCM2_device">
+      <fields>
+        <field name="Reference">CCM</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="CCM3_device">
+      <fields>
+        <field name="Reference">CCM</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="CCM4_device">
+      <fields>
+        <field name="Reference">CCM</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="CCM5_device">
+      <fields>
+        <field name="Reference">CCM</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="JCM1_device">
+      <fields>
+        <field name="Reference">JCM</field>
+        <field name="Value">LOGICAL BOUNDARY / NO CONNECTOR MPN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="passive"/>
+        <pin num="11" name="11" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM10_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">100000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM11_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">97600 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM12_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM13_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">130000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM14_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM15_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">100000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM16_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">68100 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM17_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM18_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM19_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM1_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">102000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM20_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM21_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">100000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM2_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM3_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">130000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM4_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM5_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">100000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM6_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">97600 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM7_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM8_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">130000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="RCM9_device">
+      <fields>
+        <field name="Reference">RCM</field>
+        <field name="Value">10000 ohm 0.1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="UCM1_device">
+      <fields>
+        <field name="Reference">UCM</field>
+        <field name="Value">TLV6700DDCR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="INA+" type="input"/>
+        <pin num="4" name="INB-" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTB" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="UCM2_device">
+      <fields>
+        <field name="Reference">UCM</field>
+        <field name="Value">TLV6700DDCR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="INA+" type="input"/>
+        <pin num="4" name="INB-" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTB" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="UCM3_device">
+      <fields>
+        <field name="Reference">UCM</field>
+        <field name="Value">TLV6700DDCR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="INA+" type="input"/>
+        <pin num="4" name="INB-" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTB" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="UCM4_device">
+      <fields>
+        <field name="Reference">UCM</field>
+        <field name="Value">TLV6700DDCR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="INA+" type="input"/>
+        <pin num="4" name="INB-" type="input"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTB" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_CM1" part="UCM5_device">
+      <fields>
+        <field name="Reference">UCM</field>
+        <field name="Value">TPS3808G30DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Mochi_CM1">
+      <uri>${KIPRJMOD}/Mochi_CM1.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="CC_OUT1_N" class="Default">
+      <node ref="JCM1" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="RCM18" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="CHG_IN" class="Default">
+      <node ref="JCM1" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="RCM11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCM13" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="CM_CC_LOW_SENSE" class="Default">
+      <node ref="RCM18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM2" pin="4" pinfunction="INB-_4" pintype="input"/>
+    </net>
+    <net code="4" name="CM_CC_SUPPLY_UV" class="Default">
+      <node ref="RCM16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM2" pin="3" pinfunction="INA+_3" pintype="input"/>
+    </net>
+    <net code="5" name="CM_CHARGER_OV" class="Default">
+      <node ref="RCM13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM4" pin="4" pinfunction="INB-_4" pintype="input"/>
+    </net>
+    <net code="6" name="CM_CHARGER_READY" class="Default">
+      <node ref="JCM1" pin="11" pinfunction="11_11" pintype="passive"/>
+      <node ref="RCM15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCM4" pin="1" pinfunction="OUTA_1" pintype="open_collector"/>
+      <node ref="UCM4" pin="6" pinfunction="OUTB_6" pintype="open_collector"/>
+    </net>
+    <net code="7" name="CM_CHARGER_UV" class="Default">
+      <node ref="RCM11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM4" pin="3" pinfunction="INA+_3" pintype="input"/>
+    </net>
+    <net code="8" name="CM_PROTECTED_OV" class="Default">
+      <node ref="RCM8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM3" pin="4" pinfunction="INB-_4" pintype="input"/>
+    </net>
+    <net code="9" name="CM_PROTECTED_READY" class="Default">
+      <node ref="JCM1" pin="10" pinfunction="10_10" pintype="passive"/>
+      <node ref="RCM10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCM3" pin="1" pinfunction="OUTA_1" pintype="open_collector"/>
+      <node ref="UCM3" pin="6" pinfunction="OUTB_6" pintype="open_collector"/>
+    </net>
+    <net code="10" name="CM_PROTECTED_UV" class="Default">
+      <node ref="RCM6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM3" pin="3" pinfunction="INA+_3" pintype="input"/>
+    </net>
+    <net code="11" name="CM_RAW_OV" class="Default">
+      <node ref="RCM3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM1" pin="4" pinfunction="INB-_4" pintype="input"/>
+    </net>
+    <net code="12" name="CM_RAW_UV" class="Default">
+      <node ref="RCM1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM1" pin="3" pinfunction="INA+_3" pintype="input"/>
+    </net>
+    <net code="13" name="CM_SOURCE_CT" class="Default">
+      <node ref="RCM20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCM5" pin="4" pinfunction="CT_4" pintype="passive"/>
+    </net>
+    <net code="14" name="CM_SOURCE_QUALIFIED" class="Default">
+      <node ref="JCM1" pin="9" pinfunction="9_9" pintype="passive"/>
+      <node ref="RCM21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCM5" pin="1" pinfunction="RESET_1" pintype="open_collector"/>
+    </net>
+    <net code="15" name="CM_SOURCE_STATIC_OK" class="Default">
+      <node ref="JCM1" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="RCM5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCM1" pin="1" pinfunction="OUTA_1" pintype="open_collector"/>
+      <node ref="UCM1" pin="6" pinfunction="OUTB_6" pintype="open_collector"/>
+      <node ref="UCM2" pin="1" pinfunction="OUTA_1" pintype="open_collector"/>
+      <node ref="UCM2" pin="6" pinfunction="OUTB_6" pintype="open_collector"/>
+      <node ref="UCM5" pin="3" pinfunction="MR_3" pintype="input"/>
+    </net>
+    <net code="16" name="GND" class="Default">
+      <node ref="CCM1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCM2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCM3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCM4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CCM5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="JCM1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RCM9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="UCM1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCM2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCM3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCM4" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UCM5" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="17" name="VBAT_PROT" class="Default">
+      <node ref="CCM1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCM2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCM3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCM4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CCM5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JCM1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCM10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCM15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCM20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCM21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCM5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="UCM1" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+      <node ref="UCM2" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+      <node ref="UCM3" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+      <node ref="UCM4" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+      <node ref="UCM5" pin="5" pinfunction="SENSE_5" pintype="input"/>
+      <node ref="UCM5" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+    </net>
+    <net code="18" name="VBUS_PROTECTED" class="Default">
+      <node ref="JCM1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="RCM6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCM8" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="VBUS_RAW" class="Default">
+      <node ref="JCM1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="RCM1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RCM3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="20" name="VUSB_3V3" class="Default">
+      <node ref="JCM1" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="RCM16" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

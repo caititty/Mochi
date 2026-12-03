@@ -1,0 +1,201 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T15:52:16",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c",
+            "violations": []
+        },
+        {
+            "path": "/Charger - implementation OPEN [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/bdaf26fe-08e7-5a7c-9348-eeb839e4e176",
+            "violations": []
+        },
+        {
+            "path": "/Charger - implementation OPEN [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/aed3d955-8f28-560f-80b3-67dce3aea732",
+            "violations": []
+        },
+        {
+            "path": "/USB input - qualification OPEN [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/2e201180-5cd8-5187-b87e-627d12024849",
+            "violations": []
+        },
+        {
+            "path": "/USB input - qualification OPEN [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/68cb324b-e4f6-5fe0-b86e-c60494d825fc",
+            "violations": []
+        },
+        {
+            "path": "/Main cutoff and local edge arm [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/f8bbccd2-2286-5b90-bb9d-8e9e07984c12",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U7 引脚 6 [VDD, 电源输入, 图线]",
+                            "pos": {
+                                "x": 214.63,
+                                "y": 62.23
+                            },
+                            "uuid": "cba5b1e0-d0c2-4206-8930-d64d2596785a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/Main cutoff and local edge arm [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/fc0cd001-d618-5da7-a219-1f170870d9f3",
+            "violations": []
+        },
+        {
+            "path": "/Power ports and CC candidate/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/cf9f0ccf-7a57-54b6-9590-442e08403e61",
+            "violations": []
+        },
+        {
+            "path": "/Switch receiver and filter/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/48fbf320-5f80-54f0-813c-aad92835ca49",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE switch - permanent EOL/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/ea9e1675-a59e-52e8-942b-7b79d4c721f8",
+            "violations": []
+        },
+        {
+            "path": "/OFF-seen and run health/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/c585a968-bd47-5a4f-9f2f-edfa5b00169f",
+            "violations": []
+        },
+        {
+            "path": "/Run enable and raw USB veto/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/4c79f4ce-0a7d-5553-9f6c-39456aa99323",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE PACK energized health [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/fb3b2dfb-2382-568a-ab90-81192dfade68",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE PACK energized health [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/450a12e8-c5b3-5a4b-90af-6b066c5be279",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE CORE energized health [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/13eaa671-d30b-567b-8ea4-5163e0ca2d55",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE CORE energized health [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/f0b41111-04c5-5244-9f3f-fdd7707b1402",
+            "violations": []
+        },
+        {
+            "path": "/Charge CE candidate - controller OPEN/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/31d3eefe-a366-585e-8217-1206f53a1652",
+            "violations": []
+        },
+        {
+            "path": "/Ratiometric window comparators [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/dc1d7b29-d5ce-5aaa-a8c3-27ab2e85de77",
+            "violations": []
+        },
+        {
+            "path": "/Ratiometric window comparators [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/b9175b4e-5799-59e7-890d-dcd814caa3df",
+            "violations": []
+        },
+        {
+            "path": "/Fault recovery requalification/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/d228d5da-9691-5e7a-8f5d-963ec3c4cf4c",
+            "violations": []
+        },
+        {
+            "path": "/CSQ1 isolated auxiliary MUX (RC1)/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/b4675b7e-9dd0-5cf5-a1e2-402112648e5c",
+            "violations": []
+        },
+        {
+            "path": "/CSQ1 LTC2937 6-channel sequencer and monitors [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/b79e069e-598e-56c9-a2b5-dd20486878eb",
+            "violations": []
+        },
+        {
+            "path": "/CSQ1 LTC2937 6-channel sequencer and monitors [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/a37e1f9d-be8b-5b5e-8dcd-c7e6615d24fe",
+            "violations": []
+        },
+        {
+            "path": "/CSQ1 independent CC source qualifier/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/b52aae23-7d7c-5d7e-a44a-c9617f7c4301",
+            "violations": []
+        },
+        {
+            "path": "/CSQ1 dual-path battery qual and external health cutoff/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/e1ba5f89-3ecf-59f1-9771-d88ce397fe00",
+            "violations": []
+        },
+        {
+            "path": "/CSQ1 local-confirm arm latch and independent enable gates [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/17c14677-8121-5608-ae8f-b3d5d9507a74",
+            "violations": []
+        },
+        {
+            "path": "/CSQ1 local-confirm arm latch and independent enable gates [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/c0d9c969-833f-5711-beab-9326ab98c6ba",
+            "violations": []
+        },
+        {
+            "path": "/PS1 split current-limited auxiliary control supply/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/8921a727-18e2-57e6-a05b-3890704cc57e",
+            "violations": []
+        },
+        {
+            "path": "/PS1 TCA9406 host-to-charger I2C isolation/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/e5ecca6a-e8cd-541f-8b06-7e3187501ad1",
+            "violations": []
+        },
+        {
+            "path": "/PS1 protected 5V host load branches [1]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/a0cb046b-7cdb-5e98-bc06-9800ca2004fc",
+            "violations": []
+        },
+        {
+            "path": "/PS1 protected 5V host load branches [2]/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/2eb8fa53-ee0c-5de2-a737-a402d3d0647d",
+            "violations": []
+        },
+        {
+            "path": "/PS2 USB-C shield RC bleed and VBUS TVS candidate/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/f406923e-e099-5a44-a824-7f37554f7475",
+            "violations": []
+        },
+        {
+            "path": "/PS3 20V abuse fuse (FUSB1) and RRC1130 smart battery connector (JBATT1)/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/fb43e6a5-53c0-5a3c-b119-63fe3a77452b",
+            "violations": []
+        },
+        {
+            "path": "/Normal-wiring boundary assumptions/",
+            "uuid_path": "/fcf23004-3e95-5f70-af2d-7599344a8a9c/b1e90d64-4a6f-596d-be8b-a9eeb4394bff",
+            "violations": []
+        }
+    ],
+    "source": "mochi_power_system_v3_B2.kicad_sch"
+}

@@ -1,0 +1,465 @@
+{
+  "scope": "PS2 port TVS, shield RC bleed & zero-warning ERC convergence; retains RRC4 DNP error, no safety approval",
+  "files": [
+    {
+      "file": "config/power_system_v2_B2.json",
+      "sha256": "b09d0f0b69f3f9c6061f17cb33c5657634bee50cb45a348868b45e0f8486ecbb"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/01_sheet.kicad_sch",
+      "sha256": "5a4927666af838328cd1cbf3df0cc59ba370b201e4eedd46682337efbf13f786"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/02_sheet.kicad_sch",
+      "sha256": "1060598ef87ad68828fe8204c03c80d29d2cbb8dc2b4bae94720591c56f2ea88"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/03_sheet.kicad_sch",
+      "sha256": "3f910e7afeb1d95608a0be03c3e2f02d15abcd2be8dae0d632e90d451a2c82f3"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/04_sheet.kicad_sch",
+      "sha256": "82ccd8bfcc67cdd7587f79c345a2e5c30786c9d9f32ec9025567ba3999f86833"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/05_sheet.kicad_sch",
+      "sha256": "d77211cb9af8fcd224b5418efd523926566ef6d5586d779a335bdee9e383212f"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/06_sheet.kicad_sch",
+      "sha256": "49b7bcc1704a868c0ffcb4c5b896c287d41e3e4c291106490edf44f916a24fc8"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/07_sheet.kicad_sch",
+      "sha256": "40eb13265966b4bbae847a2f5d8f8e81f36826e36e4e5a1a87b51ad3c0ee6978"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/08_sheet.kicad_sch",
+      "sha256": "12c942dacc7bc9c50494dbee6ac0dadd9cce448ccad8d553795ecfb2e7ce408a"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/09_sheet.kicad_sch",
+      "sha256": "7ef50be82e0bc4f014015f5a64dd907e237147293b7f8e462226ca8f1edd5bc4"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/10_sheet.kicad_sch",
+      "sha256": "3aa605417e8e54e87b04fc86a78b369e2229c7ef09c3ba48c2d4ec6ff5a85855"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/11_sheet.kicad_sch",
+      "sha256": "d4acbfa1de7ffd090af2df42dcb7ee2d839c843682f97b12616c1cc4cd2d9cd6"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/12_sheet.kicad_sch",
+      "sha256": "a7d1baf78e0fadb117fe70627e3fa9ed59a6dcea1b94b32d70a55a9b3c183f14"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/13_sheet.kicad_sch",
+      "sha256": "80e74cd323c2f17f0b5282e88a818c3d0a0684a9ca57813d4bc676c61365be38"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/14_sheet.kicad_sch",
+      "sha256": "47b298564a32b02cd2eeae4a916d8cfb5e887da3622ed4e37384150c69a26605"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/15_sheet.kicad_sch",
+      "sha256": "e74d4dce6595bdf274c474e4501496396bac880c1a837d87ae1a5eb8c1355cb8"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/16_sheet.kicad_sch",
+      "sha256": "b58bf758eeff1cf08822aec4a3e4fbf29fdcee8815d5c458bed3262635d7c3b7"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/17_sheet.kicad_sch",
+      "sha256": "fc441dc6033a04ad04e4f83df22c306fe0e1dda901dc33a90a88bf2d08409875"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/18_sheet.kicad_sch",
+      "sha256": "0ecbb080d0d7b1bc865e3e4c5c16cd1cbaab89864cc9d15e07c8fa8d6014a084"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/19_sheet.kicad_sch",
+      "sha256": "4f352f5ce49960d547bd8ae41a4142785f5693fc841d25e82bf6ebc0b3debaba"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/20_sheet.kicad_sch",
+      "sha256": "b1a7aa17e4af2d706b8778f86f50eeff6b8e9e186cdf56f6b713430c802dac57"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/21_sheet.kicad_sch",
+      "sha256": "3c87972180122b61383886736887a5313e84af185e697a679bd5283ed3028907"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/22_sheet.kicad_sch",
+      "sha256": "f5547f254f47584ed8cc06033778044995bdde69ea8d69c120b897289f9dc346"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/23_sheet.kicad_sch",
+      "sha256": "7cef50edd031aeb0fc03732da0b7c774e1010f1f2295543bf1412d217ceafdf4"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/24_sheet.kicad_sch",
+      "sha256": "c40d741bc484ca084d4369dea7f2902f39ee5f1741af4bf333abc0134242a9d1"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/25_sheet.kicad_sch",
+      "sha256": "d4bcb24b00105794fb8dadbc2605333c80cf46d5390d9fc3ad63ac9a09706f33"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/26_sheet.kicad_sch",
+      "sha256": "929a9cfb0d815616c0abc32bc9435fee0a35615aa7752900f9def9ca1bcc7e9c"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/27_sheet.kicad_sch",
+      "sha256": "55785d2ac95cee82f420ec4df2e3c3b3285ee830d406c4049efeaf630863310b"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/28_sheet.kicad_sch",
+      "sha256": "04fdcc0fb7cab6be60e69110b032b65072cde311075cc124bc710e8819197128"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/29_sheet.kicad_sch",
+      "sha256": "46da7e41f26516e094ee491d76c0f32474208772afac7cabac3f7a0d31c9374b"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/30_sheet.kicad_sch",
+      "sha256": "3d480bb6b2e6e8ea5465ffc2cc7720df6e493c782dc634c8e7d3ee704fc20450"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/31_sheet.kicad_sch",
+      "sha256": "202e56d66d4cd29cd3624b241eadef7aabacd1b675ed1199a420e821d5c12e60"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/32_sheet.kicad_sch",
+      "sha256": "9d71b9695251383bcc6f5233167f894567c45a269e9e3f59eabecc497fe988e2"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/Mochi_PS2.kicad_sym",
+      "sha256": "74f9783b915fe683d3a3aeb7aaec7e968d45e0b54679bb667aad7530948b91b6"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_prl",
+      "sha256": "133b442b4c21108a4862be60fd9c3d8fe43411e3cd15aee63d7551438e33e1ae"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_sch",
+      "sha256": "c07f47a4dc466b74abc0e50dba06a500e2bf5cc55b4698f5ca21860b822e8424"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/sym-lib-table",
+      "sha256": "d9ea18306f900fb2413463b5fd18a9dcf0812c842407a503a6676c53efab8ab5"
+    },
+    {
+      "file": "electronics/power_system_v2_B2.json",
+      "sha256": "6d5fde68fb8586f9a10183c500c4c4718a9a3dcad116d1f3120f55a685817c31"
+    },
+    {
+      "file": "output/B2_POWER_SYSTEM_V2_REVIEW.html",
+      "sha256": "6a9c2c8d3d96bc060ee0e6e662d12e26ff37151f29d6c71d07a7d76d9cda5744"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].png",
+      "sha256": "852e57798bc32a112d93be71f63182c0316afae80e52da83325c1f604a509d38"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].svg",
+      "sha256": "7290201e7e4e9cb569394ac3797097502e61cf0bc7ee6998831e32507cae6cde"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].png",
+      "sha256": "a14b8e7db8c67d7bdfa8d6915c249dfa6f002e9f939de0bbf4d626e8b637a51b"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].svg",
+      "sha256": "75f4ac3231662f8bf1b610407d338115ca5ff8e00caa90fe8c2a551e07e90247"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 dual-path battery qual and external health cutoff.png",
+      "sha256": "c8649ff1ca43911b647ab8795a93fde60ad384deb98e9d51f4e865d56b45e7ba"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 dual-path battery qual and external health cutoff.svg",
+      "sha256": "64764cb8c9ab7195d296f0bd89738daa0ceb03016092c3b550e2b4cbc70db5ae"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 independent CC source qualifier.png",
+      "sha256": "d17a3af5bb65f3314a275537072de43e62a9328839a2bc6409b2db14dd071eff"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 independent CC source qualifier.svg",
+      "sha256": "63057d33e26b028ab8dc3e0f62ae77b2f34c000c89b1a2721c7fd26b4f0927e8"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 isolated auxiliary MUX (RC1).png",
+      "sha256": "e3f3a5330bde93452f7799dde66e6126c26ddb96a395dac311d4f1f4d8409d4e"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 isolated auxiliary MUX (RC1).svg",
+      "sha256": "87c6d6934c610e53993a7c6b6f8deb97b733ac169701adc8079f84e498e2a77d"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 local-confirm arm latch and independent enable gates [1].png",
+      "sha256": "c06d991710f19c075fe85cbe99f4931e03eaa40f57e72d4084268f9823c105ed"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 local-confirm arm latch and independent enable gates [1].svg",
+      "sha256": "50c21a1aab35d592745d48b6ea970f9914f4c3399ddbaec79cb2bac2f71f8826"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 local-confirm arm latch and independent enable gates [2].png",
+      "sha256": "5aeed94462b97940fa4b4c8a10359160f4f58fd54f526bcbcf7ccc08c09466b0"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 local-confirm arm latch and independent enable gates [2].svg",
+      "sha256": "e4b9f5d187d1ef3c1dcb6c2bc164545e9433e520d242146289a800eac3d3ea5a"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charge CE candidate - controller OPEN.png",
+      "sha256": "c40c82426a1c99384d47394bcc58e7d9ec7eb032a0a51bd7fe7bc9007ee06dd7"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charge CE candidate - controller OPEN.svg",
+      "sha256": "3a9e4c0abb56ef03d324e2a7bca1d7f27ce4460840986bd1bc0d31b0e74c0782"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charger - implementation OPEN [1].png",
+      "sha256": "5a802535e83a343d70371f54f82b115d5c12383dcaf5dc733160c07054bd51fc"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charger - implementation OPEN [1].svg",
+      "sha256": "244fd09f08bebb4f36e88935781f83a1fccbc06ee076b5b925709ccc9cff100b"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charger - implementation OPEN [2].png",
+      "sha256": "8bc834e0193ae52d43bf2d7a4b471ed96d776ed3d6926603492c0a74caeb3c4c"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charger - implementation OPEN [2].svg",
+      "sha256": "e7423fb1bc05622cbb37c9e1e5dc6e167117434445904b619255b8e84028daf6"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Fault recovery requalification.png",
+      "sha256": "deb4faa3cd7a696d6c2cd602b08d3447cd08608ceeca8d082bac98a62a6622e9"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Fault recovery requalification.svg",
+      "sha256": "392e2c38f50261865a5cb903bcdf3b072cb06d2321dc1912454a59841090504d"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Main cutoff and local edge arm [1].png",
+      "sha256": "11d9ba71d61a40d23ac368b5da704dc365e78e1bbd2db00a8b25946d780d5da2"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Main cutoff and local edge arm [1].svg",
+      "sha256": "135c3440a7cf72b8455bbe87588ec3e986aca4a391261162221b6ae398a5013e"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Main cutoff and local edge arm [2].png",
+      "sha256": "d05fd2039750ea6a76f5baa9e4e71bd1aa046fa3eba496b22cba3f915ff2a3d0"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Main cutoff and local edge arm [2].svg",
+      "sha256": "2e1a8003b5364dc8c5e7e2a9710ccf802eecc99e6fea8d3f8b1b86ca317857d6"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Normal-wiring boundary assumptions.png",
+      "sha256": "c42ac28ef88994d82b78d4c4ac7704a809934bb3718ca40a45769f2301401bc7"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Normal-wiring boundary assumptions.svg",
+      "sha256": "965e2473aeeda95e7682dc4f1a7c32a0f063fcf8a31f47bb088b1f6bdaff3f8e"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-OFF-seen and run health.png",
+      "sha256": "089e12e4189a04ef8695ba7968362e306b2a086a1a48b56746a95d159d260f83"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-OFF-seen and run health.svg",
+      "sha256": "26542bab705ef4d4b9795ddf42ad16960fbba55ec82b79b6160ab4100574f372"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 TCA9406 host-to-charger I2C isolation.png",
+      "sha256": "70908fb6d723b124f64e101029ae89c1f3e53b2efa75aa56cfef2a6cf305d35c"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 TCA9406 host-to-charger I2C isolation.svg",
+      "sha256": "fc6f710693c15e290a2272839a362deda60e3c777bd5b6f3246185b32734b64c"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 protected 5V host load branches [1].png",
+      "sha256": "6e6e0333ce9334c315062ac98f0bc501928e4c3094cf5ada3828420cee9a60d8"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 protected 5V host load branches [1].svg",
+      "sha256": "a189894bc50a63db0b67b3cb2a060a51eb4647f1948a0f43031e2378c7b2a46f"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 protected 5V host load branches [2].png",
+      "sha256": "e2db2545845f067c8d5364f4640e65696bc438950e4b29754642e4cf62eccd9a"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 protected 5V host load branches [2].svg",
+      "sha256": "8871ae981d0a8a4340f6353c4e768be5c5572a155e2c7845aa9c1a37337d0e79"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 split current-limited auxiliary control supply.png",
+      "sha256": "6106d2a177683af2a0632929de3b808964371175dfb1b355c3626a26abe94604"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 split current-limited auxiliary control supply.svg",
+      "sha256": "639afffac61501e76f716cf791d736fab5341931d6de78dc0f38412621f23970"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS2 USB-C shield RC bleed and VBUS TVS candidate.png",
+      "sha256": "c531a683ff8dcef993830be8dca65cf5b876715b24f261f1abbf7aa9624c3292"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS2 USB-C shield RC bleed and VBUS TVS candidate.svg",
+      "sha256": "a541ff603fef72adaec8979249e41b80587fc5350658f6928d3b930fa0896b80"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Power ports and CC candidate.png",
+      "sha256": "b78d6ba8d99c08d05bcacf86b867c0ec6311560bf8d5733d6c660df6a584a492"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Power ports and CC candidate.svg",
+      "sha256": "4650d553092d9131eb745b2080d47190e6eaa12ba7a6ff52c94631dd7e6061d9"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE CORE energized health [1].png",
+      "sha256": "03c7b9ca820807f1de9cf827047f272567c87f1b51467d74dbd17a401b5a3ded"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE CORE energized health [1].svg",
+      "sha256": "aa28c32640266e3f3ffd2c7707d5d717923f8b37d1e70acd159b66c613daff71"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE CORE energized health [2].png",
+      "sha256": "c60b6390517936849765c7e2ddf79d6d4553192e80396d6db1cc03de045276fc"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE CORE energized health [2].svg",
+      "sha256": "92bf8dc09be9470eeaae3a6a9fc3630e57130a9674456519f581b59d96e2ea8d"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE PACK energized health [1].png",
+      "sha256": "5db108e146e8472aa09bca7c1e0ae333fed551cde4758239e39e0a3679b537e3"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE PACK energized health [1].svg",
+      "sha256": "d302d9e0153341f612ac4ab03df536c716addbde24e8978353dc5e457c1f1158"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE PACK energized health [2].png",
+      "sha256": "470fc0cedef25cc86ae3340f834b3752de5cf41caffd04e0ba8c4008078260ac"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE PACK energized health [2].svg",
+      "sha256": "96e8eab63d44a49dc9c1eb3dcf351f6e7afee31c681664ca2031cfad3b779a42"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE switch - permanent EOL.png",
+      "sha256": "f77706c3304ba9d85463d192d5a281aca4dd57a6595413f16ce81ca288743b0e"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE switch - permanent EOL.svg",
+      "sha256": "cbe877cf20f85867d524da62da172815e23c9a332f583ec7ca187193e08853b0"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Ratiometric window comparators [1].png",
+      "sha256": "c98f59e85dff9f7c4b056a194493285c21c87209af3f225a5849c9f7f6817ba7"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Ratiometric window comparators [1].svg",
+      "sha256": "6dbf471acd7bb85a1c8eb62a6ddd741f5dc2e8099e353317748e7389dec44e9f"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Ratiometric window comparators [2].png",
+      "sha256": "ca87dba4423bf82c2376ca844f63f0ae3811f9c0392c442a6174d4de99f07ee0"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Ratiometric window comparators [2].svg",
+      "sha256": "3ad7cdfc2e706a9fe543b46742cfda13022bc20127c2907844b3cf855f7b3ac6"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Run enable and raw USB veto.png",
+      "sha256": "d32d2595fb47a164fbe20d2da0b86255f26bb2e60e65c9f1b4e1b2ce4b934e07"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Run enable and raw USB veto.svg",
+      "sha256": "5172a81674e0519ce69d7d819c485b18a359dbc052e18cc366c82967dda534a1"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Switch receiver and filter.png",
+      "sha256": "b29cb35a9eac89a6acd341feb54e353e57c10c49ff4629e2c665c3dad2cc74a2"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Switch receiver and filter.svg",
+      "sha256": "7da795d8bb34e08fc04f7d15ce40a55ae8f773234eea13d5e1c6d55922fe7af1"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-USB input - qualification OPEN [1].png",
+      "sha256": "cab51c7de08f2806859e48ea2f347e83f3ea6f436b72c0ce36d7e310843b8bf6"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-USB input - qualification OPEN [1].svg",
+      "sha256": "d74e98dc62b5ae0200bf8484d6b0fb4cd0154eb22de4148a4aa95eb4b0a807b3"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-USB input - qualification OPEN [2].png",
+      "sha256": "07b8cdb6f86e7ce870733cb1aeab3613a0852fc1ea35c8d794abe1c657974e07"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-USB input - qualification OPEN [2].svg",
+      "sha256": "cbd75494a77beee465e7b4093e60dfde01d7044b06f1ff231360eccac052b76f"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2.png",
+      "sha256": "8299069a33fd7e2420bb5128d9ae8cfa3b0c98f03bfb9dc3caa62cb2ccca8989"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/mochi_power_system_v2_B2.svg",
+      "sha256": "74f799235eedd26a0805a2b22ead77e4d9d0b03570e70b343af426f427632435"
+    },
+    {
+      "file": "output/electronics/power_system_v2_B2/netlist.xml",
+      "sha256": "370dfea7c66ce0543d1e66d822257e25df52c2adf5b05df523ba9948da54a483"
+    },
+    {
+      "file": "reports/B2_power_system_v2_review.md",
+      "sha256": "0553b25d42dc31f9ef9068126dfb543e45de4e1ae3d8f4a5e4874dd3531228e8"
+    },
+    {
+      "file": "reports/power_system_v2_B2/checks.json",
+      "sha256": "2494f5e21b9185558b796e946c2a54ac216998af78a7c5abbe7ffbfde92e6c7c"
+    },
+    {
+      "file": "reports/power_system_v2_B2/erc.json",
+      "sha256": "c85090bc93b135fa94218b4a5ad949f15859db8a49d52885def9da480279f5a7"
+    },
+    {
+      "file": "reports/power_system_v2_B2/native_execution.json",
+      "sha256": "979dcff565b2f928d6b0319556479e696055fe814b87aff993b3a75937294fc1"
+    },
+    {
+      "file": "reports/power_system_v2_B2/native_verification.json",
+      "sha256": "bd5e28479be6634280898c6f93f7a10fb4cb5665839dc952c2a65abf11f3e9af"
+    },
+    {
+      "file": "reports/power_system_v2_B2/port_surge_coordination.csv",
+      "sha256": "3e8d1565c3bab6fbf9a5abc9ab86071e63ce9829fa62903673726f0dc0d4c5b0"
+    },
+    {
+      "file": "reports/power_system_v2_B2/remote_thermal_audit.csv",
+      "sha256": "83a5269b42029cd4d7b1d0d2c9a853f1fb4a5430d7494183767b5947fb815503"
+    },
+    {
+      "file": "scripts/build_and_check_ps2_B2.py",
+      "sha256": "c12334785b18a5ecc85cace6bcef8d58a3b5826e5f75f0b9de665cf5e696cee6"
+    }
+  ]
+}

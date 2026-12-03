@@ -1,0 +1,12 @@
+{
+  "version": "10.0.8",
+  "instances": 302,
+  "named_nets": 187,
+  "connectivity_match": true,
+  "instances_match": true,
+  "explicit_no_connects_match": true,
+  "explicit_no_connect_count": 43,
+  "erc_errors": 0,
+  "erc_warnings": 4,
+  "exclusions_and_ignored_checks_empty": true
+}

@@ -1,0 +1,114 @@
+{
+  "status": "EVIDENCE_CONSISTENT_NOT_JOINT_ACCEPTANCE",
+  "date": "2026-11-30",
+  "tests": 39,
+  "Brain_service_contacted": false,
+  "physical_actions": 0,
+  "temporary_fixture_private_keys_remaining": 0,
+  "files": [
+    {
+      "file": "docs/BODY_TO_BRAIN_REPLY_073.md",
+      "sha256": "992f70dd8b275e1f7e95e4c54a793262699513bc45233616c6ae4d8f65e27dbd"
+    },
+    {
+      "file": "docs/body_brain_bridge.md",
+      "sha256": "115ab6ca152113d138bf98a01480e24498b4f6150278a8a4dbaeb8dc4e0ebb1f"
+    },
+    {
+      "file": "firmware/body/host/__init__.py",
+      "sha256": "382016edfc417f1b56eb208765054eca6566b1083bfa30353e7f819b463c4ae3"
+    },
+    {
+      "file": "firmware/body/host/ble_framing.py",
+      "sha256": "71eb7e711fd43124aeee45e55db2c192712b412c983c152d971796060a7763ce"
+    },
+    {
+      "file": "firmware/body/host/native.py",
+      "sha256": "dc9fcfaa30eb88a8678360a710feda2564ee2a3dbea7845294afd23f40065051"
+    },
+    {
+      "file": "firmware/body/host/wss_client.py",
+      "sha256": "585448f4fe8f64f5b402f4659384fc7fb272f68235da2b01547818f444fbeb1c"
+    },
+    {
+      "file": "firmware/body/tests/test_native_host.py",
+      "sha256": "4ac53f4200a9583f320dda867b5c370d440696b3b40190318bb7fdc810f2c142"
+    },
+    {
+      "file": "firmware/body/tests/test_native_wss.py",
+      "sha256": "a2bf879041c719bbeb0f07afa40278678b4aec54a60264221735badf6c67d79c"
+    },
+    {
+      "file": "protocol/body/host-hello.example.json",
+      "sha256": "0300701e330329aeb9629f7f8f71cc1a9b29141817e26a89fefb6bcd05fca062"
+    },
+    {
+      "file": "protocol/body/status.example.json",
+      "sha256": "07fb046d7b7659d290230b9e81fd2fe87f17ab5994ccc2d03379a5308332bfcb"
+    },
+    {
+      "file": "protocol/brain_073_reference/body-hello.schema.json",
+      "sha256": "8176bef2527718415a06cea0859375fd8e1d1c861605b46d3057a2861e931b84"
+    },
+    {
+      "file": "protocol/brain_073_reference/body-status.schema.json",
+      "sha256": "0256c51e22a1dff29dbac26d5b6505fc41cbd55c473c97c0ed291ba2483e16a7"
+    },
+    {
+      "file": "protocol/brain_073_reference/downlink.schema.json",
+      "sha256": "135ec9844d860e5efff0438684dbade1939a6118cec833ae6c8274c438feb747"
+    },
+    {
+      "file": "protocol/brain_073_reference/manifest.json",
+      "sha256": "7fe2a4949b0a7ac3aa9ad11a39b98ee3d53e3df3405f0ae2f9e3bc319aa2ef1f"
+    },
+    {
+      "file": "protocol/brain_073_reference/uplink.schema.json",
+      "sha256": "b879f12d080e5a502bdb3f78206f36c9edad0ceb00b59841ed878aafa027dbb1"
+    },
+    {
+      "file": "reports/B5_native_host_review.md",
+      "sha256": "2b349b1a15d5f18f60149eabcbcde01a1c551644793b8091ab1e3df9770af736"
+    },
+    {
+      "file": "reports/brain_handoff_check.json",
+      "sha256": "3f46b82a330d59ffb952a6b77e1b030ed7b354c89e9c01cc0c58a80408c4bed2"
+    },
+    {
+      "file": "reports/native_host/peer_revision_check.json",
+      "sha256": "4291b07b7153e03561375a330a298e03f3b0f923ed29ccb9543fccccf90de271"
+    },
+    {
+      "file": "reports/native_host/policy.json",
+      "sha256": "0cf69dfb54840b1a0aa9af8a83ada89556a7fc785624d6c8de7cbc8e34e5816a"
+    },
+    {
+      "file": "reports/native_host/policy.log",
+      "sha256": "804d31824ed4bdf5a32cf0210f3ff6caac1bb90549b14bb2c3572d4e7c2a589b"
+    },
+    {
+      "file": "reports/native_host/with_tls.json",
+      "sha256": "d7829faae7b02bf15cd52c58f56612e419769fdf30a2dc190621e3c3178a8cc1"
+    },
+    {
+      "file": "reports/native_host/with_tls.log",
+      "sha256": "0572a7b426f323f68bede9abee8bd6d977905ba89abd6d3b7c82a9c58daf6a03"
+    },
+    {
+      "file": "requirements-body-host.txt",
+      "sha256": "5f29f367e634bc2d82cc9d69f983617c78de2f82c55dd31bdddee030a0e7875f"
+    },
+    {
+      "file": "scripts/check_brain_handoff.py",
+      "sha256": "1ef432d1ca1fd5bf6edcd2ee4a4cd96b02227ebff7164d08da2d1cb338e2f4e7"
+    },
+    {
+      "file": "scripts/test_body_native.py",
+      "sha256": "db7b57746f864a3159ba1b2c094131ec027f6c0bd85bbf341dbaef426f54799e"
+    },
+    {
+      "file": "scripts/write_native_host_report.py",
+      "sha256": "a30390c6ee173054154ee3dca14f4794ec61c8cb97373a0f3f90a2925e8f8836"
+    }
+  ]
+}

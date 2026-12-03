@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 740,
+  "fault_combinations": 11,
+  "scope": "Ideal graph and declared voltage/sensor/plant assumptions only; not safety approval"
+}

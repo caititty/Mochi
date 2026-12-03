@@ -1,0 +1,4 @@
+# Existing Body environment direct dependencies; no installation performed.
+# Installation/recreation requires user authorization; transitive versions are not frozen by this file.
+aiohttp==3.14.5
+jsonschema==4.26.0

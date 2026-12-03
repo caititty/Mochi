@@ -1,0 +1,5007 @@
+{
+  "date": "2026-11-30",
+  "integrity_status": "PASS",
+  "freeze_status": "NOT_READY",
+  "b2_complete_eligible": false,
+  "safety_approval": false,
+  "manufacturing_release": false,
+  "gates": [
+    {
+      "id": "B2-A1",
+      "name": "统一BOM与可追踪来源",
+      "met": true,
+      "missing": []
+    },
+    {
+      "id": "B2-A2",
+      "name": "5000mAh电池资料闭合",
+      "met": false,
+      "missing": [
+        "wire revision conflict",
+        "charge-current listing conflict",
+        "B tolerance and R-T table missing",
+        "PCM resume value below detection value in drawing; needs erratum",
+        "swelling/aged maximum and pulse curve missing",
+        "actual procurement revision/quote unconfirmed",
+        "NTC internal return/reference node and B temperature interval not specified",
+        "Unclosed field: procurement_revision_confirmed",
+        "Unclosed field: ntc_rt_table_file",
+        "Unclosed field: ntc_reference_node",
+        "Unclosed field: pcm_corrected_spec_file",
+        "Unclosed field: swelling_allowance_mm",
+        "Unclosed field: ntc_B_tolerance_fraction",
+        "Exact supplier order revision not confirmed"
+      ]
+    },
+    {
+      "id": "B2-A3",
+      "name": "可评审且设计闭合的电源方案",
+      "met": false,
+      "missing": [
+        {
+          "id": "CHARGE_LOGIC",
+          "state": "INTEGRATED_CANDIDATE_DYNAMIC_AND_FAILURE_REVIEW_OPEN",
+          "note": "Actual gate/flip-flop/timer drivers now declared. No physical build, asynchronous timing, all-fault diagnosis or safety approval. Charge release link DNP."
+        },
+        {
+          "id": "CC_COORDINATION",
+          "state": "SHUNT_CANDIDATE_ONLY",
+          "note": "No port-level ESD, sustained short or PCB inductance validation."
+        },
+        {
+          "id": "VBUS_TVS",
+          "state": "PART_AND_COORDINATION_NOT_SELECTED",
+          "note": ""
+        },
+        {
+          "id": "I2C_ISOLATION",
+          "state": "EVALUATED_NOT_SELECTED",
+          "note": "TCA9406 evaluated; VCCA<=VCCB and internal pullups must be reconciled. Normal V1 host-off charging provides no live host I2C/BLE."
+        },
+        {
+          "id": "SHIELD_TERMINATION",
+          "state": "EMI_ESD_CONNECTION_NOT_SELECTED",
+          "note": ""
+        },
+        {
+          "id": "HOST_BRANCHES",
+          "state": "NOT_IMPLEMENTED",
+          "note": "No selected host connector/power branches in this schematic."
+        },
+        {
+          "id": "CONTINUITY_VALIDATION",
+          "state": "CANDIDATE_STATIC_MODEL_ONLY",
+          "note": "Reduced DC fault and abstract timed tests only. Semiconductor stuck-normal, alternate returns, PCB/supply faults, EMI and all worst delays remain unqualified."
+        }
+      ]
+    },
+    {
+      "id": "B2-A4",
+      "name": "准确板型、孔位、接口和线束",
+      "met": false,
+      "missing": [
+        {
+          "id": "E01",
+          "part": "Waveshare ESP32-S3-DEV-KIT-N16R8 / SKU28409",
+          "status": "CANDIDATE_REVISION_TO_MATCH",
+          "missing": "N16R8 SKU与族STEP装配修订匹配、插头外形/供电回灌和3.3V稳压热评估；族模型不能作为每个订货变体的确认"
+        },
+        {
+          "id": "E02",
+          "part": "EastRising ER-TFTM024IPS-3",
+          "status": "CANDIDATE_OPTIONS_OPEN",
+          "missing": "确认无触摸、3.3V、4-wire SPI 的准确订货选项与插接方案；孔细节和层叠厚度未冻结"
+        },
+        {
+          "id": "E03",
+          "part": "INMP441 IC; breakout TBD",
+          "status": "MODULE_NOT_SELECTED",
+          "missing": "实际模块厂商、PCB尺寸、接口/孔位、声学通道；TDK 产品页标注 NRND"
+        },
+        {
+          "id": "E04",
+          "part": "Adafruit MAX98357A #3006",
+          "status": "CANDIDATE_REVISION_UNMATCHED",
+          "missing": "商品页19.4×17.8mm及2024预焊端子与已归档开源模型不完全一致；禁止将旧STEP高度用于当前端子版；功耗/声学/EMI仍待测"
+        },
+        {
+          "id": "E05",
+          "part": "Same Sky CMS-28588N-L152",
+          "status": "CANDIDATE",
+          "missing": "精确引线/接头后缀、声腔、声压/失真与毛绒衰减；选定 L152 不代表其他接头版本"
+        },
+        {
+          "id": "E06",
+          "part": "TowerPro SG90 Analog",
+          "status": "CANDIDATE",
+          "missing": "堵转/峰值电流、5V容差、真实行程、轴/舵盘/耳片/孔位；本轮±25°是机构假设"
+        },
+        {
+          "id": "E07",
+          "part": "LiPol LP954896, drawing FD_2532_70 index3; procurement revision TBD",
+          "status": "PCM_NTC_DOCUMENTED_CONDITIONAL",
+          "missing": "网页/图纸线规和充电电流不一致；NTC B容差/R-T表、PCM恢复电压疑点、脉冲能力、膨胀/老化外形、接头及批次需厂家闭合；不沿用旧DNK尺寸；NTC内部参考节点与B值测温区间未明确"
+        },
+        {
+          "id": "E08",
+          "part": "BQ25895RTWR + independent input/path/CE gate drivers; IP1 integrated reference",
+          "status": "INTEGRATED_REFERENCE_CHARGE_AUTH_DNP_NOT_RELEASED",
+          "missing": "非产品定稿；79IC参考架构的面积/成本/静态功耗未闭合；公共故障、实际限流瞬态、BQ/NTC行为、电池版本及电气时序待专业与实物验证"
+        },
+        {
+          "id": "E09",
+          "part": "Pololu U3V70F5 #2891",
+          "status": "CANDIDATE_GEOMETRY_CROSS_CHECKED_REVISION_OPEN",
+          "missing": "族STEP包含调节电位器，与固定输出F5标称4.6mm需匹配；排针/插头/线材、使能高阈值、SG90电压匹配、低压峰值及毛绒环境热降额未闭合；原P0.2装配未更新"
+        },
+        {
+          "id": "E10",
+          "part": "Adafruit MAX17048 #5580",
+          "status": "CANDIDATE_OPTIONAL",
+          "missing": "商品页25.7×20.3×7.2mm与开源文件修订/公差待匹配；JST-PH回路额定值不能由PCM3A阈值推定；不可未经核算让全部功率经过检测板"
+        },
+        {
+          "id": "E11",
+          "part": "DFRobot DFR0030 / TTP223-BA6 candidate",
+          "status": "MODULE_IDENTIFIED_MECHANICS_OPEN",
+          "missing": "准确孔位、接口高度、板修订/LED电流及隔毛绒触摸仍待核验；比原16×12mm预算大，B3需重新布局"
+        },
+        {
+          "id": "E12",
+          "part": "GCT USB4105-GF-A / TUSB320LAIRWBR candidate; daughterboard TBD",
+          "status": "PIN_NETWORK_CANDIDATE_ENTRY_NOT_FROZEN",
+          "missing": "CC只作并联保护候选，未验证端口ESD/持续故障；VBUS TVS与熔断/限流协调、屏蔽与源资格未闭合"
+        },
+        {
+          "id": "E13",
+          "part": "TPS259470LRPWR + SN74LVC1G74DCUR + TLV7044PWR + TPS3808G30DBVR + LVC gates candidates",
+          "status": "SUPERVISED_LOOPS_CONDITIONAL_NOT_RELEASED",
+          "missing": "半导体卡正常/单芯片掉电、阻性桥接、触点/编码电阻故障、低压电平/实际时序仍未闭合；ERC0错4警告不是安全结论"
+        },
+        {
+          "id": "E14",
+          "part": "Matched pack NTC + TMP390A2DRLR remote-board energized-loop candidates",
+          "status": "REMOTE_LOOP_STATIC_MODEL_CANDIDATE",
+          "missing": "TMP390单独失电但辅助电路仍供电、输出开路/卡正常、NPN短路可能伪装正常；动态证明测试未实现；测点热偏差与远端自热/尺寸未冻结"
+        },
+        {
+          "id": "E15",
+          "part": "TBD",
+          "status": "NOT_SELECTED",
+          "missing": "导体/连接器/开关准确MPN、额定值、布局/应力与替代回流未知；0.01/1/10Ω是压力假设，不能当成线缆规格"
+        },
+        {
+          "id": "E16",
+          "part": "TMP117 WSON telemetry sensor candidate; board TBD",
+          "status": "IC_IDENTIFIED_BOARD_RESERVATION",
+          "missing": "6×6×2mm仍为自定义板预算；整机测温误差包含贴附/温差/滞后，不等于IC准确度；电池测点及总线/关机隔离待设计"
+        },
+        {
+          "id": "E17",
+          "part": "TMP117 WSON candidate; custom sensor board TBD",
+          "status": "IC_CANDIDATE_BOARD_AND_ATTACHMENT_OPEN",
+          "missing": "实际PCB/固定位置/热滞后/开短路与失联检测/断电回灌待设计；尚未加入P0.2装配，不能以IC精度当整包温度精度"
+        },
+        {
+          "id": "E18",
+          "part": "4x TI TLV6700DDCR + TPS3808G30DBVR; passive MPNs/PCB TBD",
+          "status": "CM1_INTEGRATED_IN_IP1_REFERENCE_NOT_RELEASED",
+          "missing": "CM1已合入IP1参考图，接口扇出使上拉改10k；13组伪正常观察反例、器件/线束故障、精确无源MPN、布局及实测电热继续开放"
+        },
+        {
+          "id": "E19",
+          "part": "TLV6700DDCR x2; TPS3808G30DBVR x3; SN74LVC1G74DCUR; LVC2G08 x3 / 2G32 / 2G14 / 2G00; passive MPNs/PCB TBD",
+          "status": "CS1_INTEGRATED_IN_IP1_REFERENCE_NOT_RELEASED",
+          "missing": "已合入IP1、健康与阶段节点已有门电路来源；特定健康线卡高反例有旁路处理，公共健康/传感故障、异步竞争、精确无源MPN、PCB/电热及恢复策略定稿仍开放"
+        },
+        {
+          "id": "E20",
+          "part": "UIP1-UIP30: LVC gates/phase DFFs/TPS3808 qualification and timeout candidates; does not duplicate E08/E18/E19 source parts",
+          "status": "REFERENCE_IMPLEMENTATION_SIZE_COST_OPEN",
+          "missing": "79IC参考不等于产品选型；330nF延时及电源建立条件为敏感性假设，真实Ceff/时序/热待验证；实际PCB、成本、紧凑控制替代、精确MPN及封装未定"
+        },
+        {
+          "id": "E21",
+          "part": "TPS2116DRLR + LTC2937IUHE#PBF + split TLV704/TPS2553 aux + TCA9406 I2C + 3x TPS2553 host branches (PS1 bench); passive/connector MPNs TBD",
+          "status": "RC1_SUPPLY_IN_CB1_UNPOWERED_BENCH_NOT_PRODUCT_RELEASED",
+          "missing": "PS1为独立收敛分支，当前主电源仍为IP1；TLV704在4.48V/35℃/150mA压差与毛绒温升、VBUS TVS、机壳屏蔽(CHASSIS_TBD)、LTC2937烧录工装、LP954896电池恢复许可及三路同时满载电池电流预算仍待闭合"
+        }
+      ]
+    }
+  ],
+  "integrity_checks": [
+    {
+      "check": "archive:B201",
+      "passed": true
+    },
+    {
+      "check": "archive:B202",
+      "passed": true
+    },
+    {
+      "check": "archive:B203",
+      "passed": true
+    },
+    {
+      "check": "archive:B204",
+      "passed": true
+    },
+    {
+      "check": "archive:B205",
+      "passed": true
+    },
+    {
+      "check": "archive:B206",
+      "passed": true
+    },
+    {
+      "check": "archive:B207",
+      "passed": true
+    },
+    {
+      "check": "archive:B208",
+      "passed": true
+    },
+    {
+      "check": "archive:B209",
+      "passed": true
+    },
+    {
+      "check": "archive:B210",
+      "passed": true
+    },
+    {
+      "check": "archive:B211",
+      "passed": true
+    },
+    {
+      "check": "archive:B212",
+      "passed": true
+    },
+    {
+      "check": "archive:B213",
+      "passed": true
+    },
+    {
+      "check": "archive:B214",
+      "passed": true
+    },
+    {
+      "check": "archive:B215",
+      "passed": true
+    },
+    {
+      "check": "archive:B216",
+      "passed": true
+    },
+    {
+      "check": "archive:B217",
+      "passed": true
+    },
+    {
+      "check": "archive:B218",
+      "passed": true
+    },
+    {
+      "check": "archive:B219",
+      "passed": true
+    },
+    {
+      "check": "archive:B220",
+      "passed": true
+    },
+    {
+      "check": "archive:B221",
+      "passed": true
+    },
+    {
+      "check": "archive:B222",
+      "passed": true
+    },
+    {
+      "check": "archive:B223",
+      "passed": true
+    },
+    {
+      "check": "archive:B224",
+      "passed": true
+    },
+    {
+      "check": "archive:B225",
+      "passed": true
+    },
+    {
+      "check": "archive:B226",
+      "passed": true
+    },
+    {
+      "check": "archive:B227",
+      "passed": true
+    },
+    {
+      "check": "archive:B228",
+      "passed": true
+    },
+    {
+      "check": "archive:B229",
+      "passed": true
+    },
+    {
+      "check": "archive:B230",
+      "passed": true
+    },
+    {
+      "check": "archive:B231",
+      "passed": true
+    },
+    {
+      "check": "archive:B232",
+      "passed": true
+    },
+    {
+      "check": "archive:B233",
+      "passed": true
+    },
+    {
+      "check": "archive:B234",
+      "passed": true
+    },
+    {
+      "check": "archive:B235",
+      "passed": true
+    },
+    {
+      "check": "archive:B236",
+      "passed": true
+    },
+    {
+      "check": "archive:B237",
+      "passed": true
+    },
+    {
+      "check": "archive:B238",
+      "passed": true
+    },
+    {
+      "check": "archive:B239",
+      "passed": true
+    },
+    {
+      "check": "archive:B240",
+      "passed": true
+    },
+    {
+      "check": "archive:BC01",
+      "passed": true
+    },
+    {
+      "check": "archive:BC02",
+      "passed": true
+    },
+    {
+      "check": "archive:BC03",
+      "passed": true
+    },
+    {
+      "check": "archive:BC04",
+      "passed": true
+    },
+    {
+      "check": "archive:BM01",
+      "passed": true
+    },
+    {
+      "check": "archive:BR01",
+      "passed": true
+    },
+    {
+      "check": "archive:BR02",
+      "passed": true
+    },
+    {
+      "check": "archive:BR03",
+      "passed": true
+    },
+    {
+      "check": "archive:BS01",
+      "passed": true
+    },
+    {
+      "check": "archive:BS02",
+      "passed": true
+    },
+    {
+      "check": "archive:BS03",
+      "passed": true
+    },
+    {
+      "check": "archive:BS04",
+      "passed": true
+    },
+    {
+      "check": "archive:BS05",
+      "passed": true
+    },
+    {
+      "check": "archive:BS06",
+      "passed": true
+    },
+    {
+      "check": "archive:BS07",
+      "passed": true
+    },
+    {
+      "check": "archive:BS08",
+      "passed": true
+    },
+    {
+      "check": "output/cad/components_B2_completion/pololu_U3V70x_FAMILY_VENDOR.step",
+      "passed": true
+    },
+    {
+      "check": "output/cad/components_B2_completion/pololu_U3V70x_PCB_15_HOLES.step",
+      "passed": true
+    },
+    {
+      "check": "research/b2_completion/sources/pololu_dimensions.pdf",
+      "passed": true
+    },
+    {
+      "check": "research/b2_completion/sources/pololu_drill.dxf",
+      "passed": true
+    },
+    {
+      "check": "research/b2_completion/sources/pololu_family.step",
+      "passed": true
+    },
+    {
+      "check": "component configuration current",
+      "passed": true
+    },
+    {
+      "check": "network matches native report",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/01_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/02_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/03_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/04_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/05_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/06_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/07_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/08_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/09_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/10_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/11_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/12_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/13_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/14_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/15_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/16_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/17_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/18_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/19_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/20_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/21_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/22_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/23_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/24_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/25_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/26_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/27_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/28_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/29_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/30_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/31_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/32_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/33_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/34_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/35_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/36_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/37_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/38_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/Mochi_IP1.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/power_network_B24.json",
+      "passed": true
+    },
+    {
+      "check": "B24:reports/B24_charge_review.md",
+      "passed": true
+    },
+    {
+      "check": "B24:output/B24_POWER_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "B24:reports/b24/charge_review_checks.json",
+      "passed": true
+    },
+    {
+      "check": "B24:reports/b24/charge_tests.json",
+      "passed": true
+    },
+    {
+      "check": "B24:reports/b24/charge_trace.csv",
+      "passed": true
+    },
+    {
+      "check": "B24:reports/b24/kicad_verification.json",
+      "passed": true
+    },
+    {
+      "check": "B24:reports/b24/kicad_erc.json",
+      "passed": true
+    },
+    {
+      "check": "B24:reports/b24/candidate_instances.csv",
+      "passed": true
+    },
+    {
+      "check": "B24:research/b24/pin_audit.json",
+      "passed": true
+    },
+    {
+      "check": "B24:firmware/body/include/charge_sequence_model.hpp",
+      "passed": true
+    },
+    {
+      "check": "B24:firmware/body/tests/charge_sequence_checks.cpp",
+      "passed": true
+    },
+    {
+      "check": "B24:scripts/build_charge_network_B24.py",
+      "passed": true
+    },
+    {
+      "check": "B24:scripts/test_charge_sequence.py",
+      "passed": true
+    },
+    {
+      "check": "B24:scripts/build_kicad_power_B24.py",
+      "passed": true
+    },
+    {
+      "check": "B24:scripts/run_kicad_power_checks_B24.py",
+      "passed": true
+    },
+    {
+      "check": "B24:scripts/review_charge_B24.py",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/01_charger.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/02_input.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/03_safety.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/04_ports.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/05_switch_rx.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/06_switch_eol.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/07_health.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/08_run.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/09_pack.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/10_core.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/11_windows.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/12_qual.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/13_ce.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/Mochi_B24.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/mochi_power_B24.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "B24:electronics/kicad_B24/mochi_power_B24.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CM1:config/charge_monitor_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:docs/charge_monitor_interface_B2.md",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/charge_monitor_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/01_raw.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/02_protected.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/03_charger.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/04_cc.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/05_qualifier.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/06_boundary.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/Mochi_CM1.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/mochi_charge_monitor_B2.kicad_prl",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/mochi_charge_monitor_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/mochi_charge_monitor_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/kicad_charge_monitor_B2/sym-lib-table",
+      "passed": true
+    },
+    {
+      "check": "CM1:electronics/power_network_B24.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/B2_CHARGE_MONITOR_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-boundary.png",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-boundary.svg",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-cc.png",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-cc.svg",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-charger.png",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-charger.svg",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-protected.png",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-protected.svg",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-qualifier.png",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-qualifier.svg",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-raw.png",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-raw.svg",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2.png",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/mochi_charge_monitor_B2.svg",
+      "passed": true
+    },
+    {
+      "check": "CM1:output/electronics/charge_monitor_B2/netlist.xml",
+      "passed": true
+    },
+    {
+      "check": "CM1:reports/B2_charge_monitor_review.md",
+      "passed": true
+    },
+    {
+      "check": "CM1:reports/charge_monitor_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:reports/charge_monitor_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:reports/charge_monitor_B2/qualification_trace.csv",
+      "passed": true
+    },
+    {
+      "check": "CM1:reports/charge_monitor_B2/resistor_faults.csv",
+      "passed": true
+    },
+    {
+      "check": "CM1:reports/charge_monitor_B2/threshold_bounds.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:research/charge_monitor_B2/bom_overrides.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:research/charge_monitor_B2/download_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:research/charge_monitor_B2/pin_audit.json",
+      "passed": true
+    },
+    {
+      "check": "CM1:scripts/build_charge_monitor_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CM1:scripts/build_kicad_charge_monitor_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CM1:scripts/build_kicad_power_B22.py",
+      "passed": true
+    },
+    {
+      "check": "CM1:scripts/check_charge_monitor_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CM1:scripts/write_charge_monitor_report_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CS1 evidence manifest exists",
+      "passed": true
+    },
+    {
+      "check": "CS1:config/charge_session_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/charge_session_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/01_low_voltage.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/02_requests.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/03_quiet_qualification.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/04_session_latch.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/05_authorization.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/06_boundary.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/Mochi_CS1.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_prl",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/kicad_charge_session_B2/sym-lib-table",
+      "passed": true
+    },
+    {
+      "check": "CS1:electronics/power_network_B24.json",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/B2_CHARGE_SESSION_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-authorization.png",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-authorization.svg",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-boundary.png",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-boundary.svg",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-low_voltage.png",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-low_voltage.svg",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-quiet_qualification.png",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-quiet_qualification.svg",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-requests.png",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-requests.svg",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-session_latch.png",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2-session_latch.svg",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2.png",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/mochi_charge_session_B2.svg",
+      "passed": true
+    },
+    {
+      "check": "CS1:output/electronics/charge_session_B2/netlist.xml",
+      "passed": true
+    },
+    {
+      "check": "CS1:reports/B2_charge_session_review.md",
+      "passed": true
+    },
+    {
+      "check": "CS1:reports/charge_session_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "CS1:reports/charge_session_B2/dc_pulldown_load.csv",
+      "passed": true
+    },
+    {
+      "check": "CS1:reports/charge_session_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "CS1:reports/charge_session_B2/session_trace.csv",
+      "passed": true
+    },
+    {
+      "check": "CS1:research/charge_session_B2/bom_overrides.json",
+      "passed": true
+    },
+    {
+      "check": "CS1:research/charge_session_B2/pin_audit.json",
+      "passed": true
+    },
+    {
+      "check": "CS1:scripts/build_charge_session_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CS1:scripts/build_kicad_charge_monitor_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CS1:scripts/build_kicad_charge_session_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CS1:scripts/build_kicad_power_B22.py",
+      "passed": true
+    },
+    {
+      "check": "CS1:scripts/charge_session_model_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CS1:scripts/check_charge_session_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CS1:scripts/kicad_network_review.py",
+      "passed": true
+    },
+    {
+      "check": "CS1:scripts/write_charge_session_report_B2.py",
+      "passed": true
+    },
+    {
+      "check": "IP1 evidence manifest exists",
+      "passed": true
+    },
+    {
+      "check": "IP1:config/B2_current_power.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:config/power_integration_B2.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:config/power_integration_groups_B2.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/charge_monitor_B2.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/charge_session_B2.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/01_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/02_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/03_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/04_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/05_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/06_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/07_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/08_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/09_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/10_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/11_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/12_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/13_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/14_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/15_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/16_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/17_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/18_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/19_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/20_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/21_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/22_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/23_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/24_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/25_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/26_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/27_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/28_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/29_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/30_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/31_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/32_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/33_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/34_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/35_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/36_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/37_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/38_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/Mochi_IP1.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_prl",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/kicad_power_integration_B2/sym-lib-table",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/power_integration_B2.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:electronics/power_network_B24.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/B2_POWER_INTEGRATION_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 cc.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 cc.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 charger.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 charger.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 protected.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 protected.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 qualifier.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 qualifier.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 raw.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 raw.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 authorization.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 authorization.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 low_voltage.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 low_voltage.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 quiet_qualification.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 quiet_qualification.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 requests.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 requests.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 session_latch.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 session_latch.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Charge CE candidate - controller OPEN.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Charge CE candidate - controller OPEN.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Charger - implementation OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Charger - implementation OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Charger - implementation OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Charger - implementation OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Fault recovery requalification.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Fault recovery requalification.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latch capture and real enables [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latch capture and real enables [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latch capture and real enables [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latch capture and real enables [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latched requests.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latched requests.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 qualification and timeout [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 qualification and timeout [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 qualification and timeout [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 qualification and timeout [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 stage-dependent health [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 stage-dependent health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 stage-dependent health [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 stage-dependent health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 static physical health.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 static physical health.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Main cutoff and local edge arm [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Main cutoff and local edge arm [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Main cutoff and local edge arm [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Main cutoff and local edge arm [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Normal-wiring supply assumptions.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Normal-wiring supply assumptions.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-OFF-seen and run health.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-OFF-seen and run health.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Power ports and CC candidate.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Power ports and CC candidate.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE CORE energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE CORE energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE CORE energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE CORE energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE PACK energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE PACK energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE PACK energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE PACK energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE switch - permanent EOL.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE switch - permanent EOL.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Ratiometric window comparators [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Ratiometric window comparators [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Ratiometric window comparators [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Ratiometric window comparators [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Run enable and raw USB veto.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Run enable and raw USB veto.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Switch receiver and filter.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-Switch receiver and filter.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-USB input - qualification OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-USB input - qualification OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-USB input - qualification OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2-USB input - qualification OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2.png",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/mochi_power_integration_B2.svg",
+      "passed": true
+    },
+    {
+      "check": "IP1:output/electronics/power_integration_B2/netlist.xml",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/B2_power_integration_review.md",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/README.md",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/checks_180nF.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/corrected_180nF_network.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/corrected_180nF_parameters.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/corrected_180nF_summary.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/corrected_180nF_timing.csv",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/network_180nF.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/parameters_180nF.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/history/timing_corners_180nF.csv",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/integration_trace.csv",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/native_verification.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/stalled_timing_corners.csv",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/tests.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:reports/power_integration_B2/timing_corners.csv",
+      "passed": true
+    },
+    {
+      "check": "IP1:research/charge_session_B2/pin_audit.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:research/power_integration_B2/bom_overrides.json",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/build_kicad_charge_monitor_B2.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/build_kicad_charge_session_B2.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/build_kicad_power_B22.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/build_kicad_power_B23.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/build_kicad_power_B24.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/build_kicad_power_integration_B2.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/build_power_integration_B2.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/check_power_integration_B2.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/kicad_network_review.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/power_integration_model_B2.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/review_timeout_history_B2.py",
+      "passed": true
+    },
+    {
+      "check": "IP1:scripts/write_power_integration_report_B2.py",
+      "passed": true
+    },
+    {
+      "check": "RC1 evidence manifest exists",
+      "passed": true
+    },
+    {
+      "check": "RC1:config/recovery_B2.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:electronics/kicad_recovery_B2/Mochi_RC1.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "RC1:electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_prl",
+      "passed": true
+    },
+    {
+      "check": "RC1:electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "RC1:electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "RC1:electronics/kicad_recovery_B2/sym-lib-table",
+      "passed": true
+    },
+    {
+      "check": "RC1:electronics/power_integration_B2.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:electronics/recovery_B2.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:output/B2_RECOVERY_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "RC1:output/electronics/recovery_B2/mochi_recovery_supply_B2.png",
+      "passed": true
+    },
+    {
+      "check": "RC1:output/electronics/recovery_B2/mochi_recovery_supply_B2.svg",
+      "passed": true
+    },
+    {
+      "check": "RC1:output/electronics/recovery_B2/netlist.xml",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/B2_recovery_review.md",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/IP1_battery_domain_pin_inventory.csv",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/PR1_corners.csv",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/gap_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/inrush_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/native_execution.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/native_verification.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/request_cutset.csv",
+      "passed": true
+    },
+    {
+      "check": "RC1:reports/recovery_B2/supply_corners.csv",
+      "passed": true
+    },
+    {
+      "check": "RC1:research/recovery_B2/bom_overrides.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:research/recovery_B2/download_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "RC1:research/recovery_B2/sources/LTC2937.pdf",
+      "passed": true
+    },
+    {
+      "check": "RC1:research/recovery_B2/sources/LTC2937.txt",
+      "passed": true
+    },
+    {
+      "check": "RC1:research/recovery_B2/sources/tps2116.pdf",
+      "passed": true
+    },
+    {
+      "check": "RC1:research/recovery_B2/sources/tps2116.txt",
+      "passed": true
+    },
+    {
+      "check": "RC1:research/recovery_B2/sources/tps38700.pdf",
+      "passed": true
+    },
+    {
+      "check": "RC1:research/recovery_B2/sources/tps38700.txt",
+      "passed": true
+    },
+    {
+      "check": "RC1:scripts/build_kicad_power_B22.py",
+      "passed": true
+    },
+    {
+      "check": "RC1:scripts/build_recovery_B2.py",
+      "passed": true
+    },
+    {
+      "check": "RC1:scripts/check_recovery_B2.py",
+      "passed": true
+    },
+    {
+      "check": "RC1:scripts/kicad_network_review.py",
+      "passed": true
+    },
+    {
+      "check": "RC1:scripts/power_integration_model_B2.py",
+      "passed": true
+    },
+    {
+      "check": "RC1:scripts/recovery_model_B2.py",
+      "passed": true
+    },
+    {
+      "check": "RC1:scripts/write_recovery_report_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CB1 evidence manifest exists",
+      "passed": true
+    },
+    {
+      "check": "CB1:config/control_domain_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/control_domain_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/01_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/02_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/03_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/04_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/05_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/06_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/07_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/08_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/09_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/10_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/11_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/12_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/13_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/14_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/15_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/16_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/17_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/18_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/19_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/20_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/21_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/22_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/23_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/24_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/25_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/26_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/27_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/28_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/29_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/30_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/31_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/32_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/33_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/34_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/35_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/36_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/37_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/38_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/39_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/Mochi_CB1.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/mochi_control_domain_B2.kicad_prl",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/mochi_control_domain_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/mochi_control_domain_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/kicad_control_domain_B2/sym-lib-table",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/power_integration_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:electronics/recovery_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/B2_CONTROL_DOMAIN_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CB1 isolated auxiliary source.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CB1 isolated auxiliary source.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 cc.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 cc.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 charger.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 charger.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 protected.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 protected.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 qualifier.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 qualifier.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 raw.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CM1 raw.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 authorization.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 authorization.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 low_voltage.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 low_voltage.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 quiet_qualification.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 quiet_qualification.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 requests.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 requests.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 session_latch.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-CS1 session_latch.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Charge CE candidate - controller OPEN.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Charge CE candidate - controller OPEN.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Charger - implementation OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Charger - implementation OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Charger - implementation OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Charger - implementation OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Fault recovery requalification.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Fault recovery requalification.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 latch capture and real enables [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 latch capture and real enables [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 latch capture and real enables [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 latch capture and real enables [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 latched requests.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 latched requests.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 qualification and timeout [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 qualification and timeout [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 qualification and timeout [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 qualification and timeout [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 stage-dependent health [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 stage-dependent health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 stage-dependent health [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 stage-dependent health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 static physical health.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-IP1 static physical health.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Main cutoff and local edge arm [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Main cutoff and local edge arm [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Main cutoff and local edge arm [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Main cutoff and local edge arm [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Normal-wiring boundary assumptions.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Normal-wiring boundary assumptions.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-OFF-seen and run health.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-OFF-seen and run health.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Power ports and CC candidate.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Power ports and CC candidate.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE CORE energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE CORE energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE CORE energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE CORE energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE PACK energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE PACK energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE PACK energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE PACK energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE switch - permanent EOL.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-REMOTE switch - permanent EOL.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Ratiometric window comparators [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Ratiometric window comparators [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Ratiometric window comparators [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Ratiometric window comparators [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Run enable and raw USB veto.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Run enable and raw USB veto.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Switch receiver and filter.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-Switch receiver and filter.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-USB input - qualification OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-USB input - qualification OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-USB input - qualification OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2-USB input - qualification OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2.png",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/mochi_control_domain_B2.svg",
+      "passed": true
+    },
+    {
+      "check": "CB1:output/electronics/control_domain_B2/netlist.xml",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/B2_control_domain_review.md",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/IC_current_ledger.csv",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/LDO_thermal_pressure.csv",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/LVC_inputs.csv",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/capacitance_ledger.csv",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/current_pressure.csv",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/migration_plan.csv",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/native_execution.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/native_verification.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/resistor_pressure_branches.csv",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/sheet_index.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:reports/control_domain_B2/startup_pressure.csv",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b2/sources/tmp390.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b2/sources/tusb320lai.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b22/sources/sn74lvc1g06.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b22/sources/sn74lvc1g17.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b22/sources/sn74lvc1g74.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b22/sources/sn74lvc2g08.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b22/sources/sn74lvc2g14.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b22/sources/sn74lvc2g32.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b22/sources/tlv704.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b22/sources/tps3808.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b23/sources/sn74lvc2g00.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/b23b/sources/tlv7044.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/charge_monitor_B2/sources/tlv6700.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/bom_overrides.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/source_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B211_tusb320lai.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B213_tmp390.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B225_tps3808.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B226_sn74lvc1g74.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B227_sn74lvc1g17.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B228_tlv704.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B229_sn74lvc2g08.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B230_sn74lvc2g32.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B231_sn74lvc2g14.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B232_sn74lvc1g06.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B235_sn74lvc2g00.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/B240_tlv7044.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/BM01_tlv6700.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/control_domain_B2/text/BR01_tps2116.txt",
+      "passed": true
+    },
+    {
+      "check": "CB1:research/recovery_B2/sources/tps2116.pdf",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/build_control_domain_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/build_kicad_charge_monitor_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/build_kicad_charge_session_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/build_kicad_control_domain_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/build_kicad_power_B22.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/build_kicad_power_B23.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/build_kicad_power_B24.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/build_kicad_power_integration_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/check_control_domain_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/kicad_network_review.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/prepare_control_sources_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CB1:scripts/write_control_domain_report_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1 evidence manifest exists",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:config/compact_sequencer_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/compact_sequencer_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/01_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/02_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/03_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/04_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/05_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/06_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/07_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/08_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/09_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/10_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/11_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/12_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/13_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/14_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/15_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/16_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/17_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/18_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/19_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/20_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/21_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/22_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/23_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/24_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/25_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/26_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/27_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/Mochi_CSQ1.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_prl",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/kicad_compact_sequencer_B2/sym-lib-table",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/power_network_B24.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:electronics/recovery_B2.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/B2_COMPACT_SEQUENCER_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 dual-path battery qual and external health cutoff.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 dual-path battery qual and external health cutoff.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 independent CC source qualifier.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 independent CC source qualifier.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 isolated auxiliary MUX (RC1).png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 isolated auxiliary MUX (RC1).svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [1].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [2].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charge CE candidate - controller OPEN.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charge CE candidate - controller OPEN.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Fault recovery requalification.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Fault recovery requalification.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [1].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [2].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Normal-wiring boundary assumptions.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Normal-wiring boundary assumptions.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-OFF-seen and run health.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-OFF-seen and run health.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Power ports and CC candidate.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Power ports and CC candidate.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE switch - permanent EOL.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE switch - permanent EOL.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [1].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [2].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Run enable and raw USB veto.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Run enable and raw USB veto.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Switch receiver and filter.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Switch receiver and filter.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2.png",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2.svg",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:output/electronics/compact_sequencer_B2/netlist.xml",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/B2_compact_sequencer_review.md",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/IC_current_ledger.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/LDO_thermal_pressure.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/LVC_inputs.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/capacitance_ledger.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/current_pressure.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/enable_cutset.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/migration_plan.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/native_execution.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/native_verification.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/nominal_trace.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/resistor_pressure_branches.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/sheet_index.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/startup_pressure.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/threshold_corners.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:reports/compact_sequencer_B2/timing_corners.csv",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b2/sources/tmp390.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b2/sources/tusb320lai.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b22/sources/sn74lvc1g06.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b22/sources/sn74lvc1g74.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b22/sources/sn74lvc2g08.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b22/sources/sn74lvc2g14.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b22/sources/sn74lvc2g32.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b22/sources/tlv704.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b22/sources/tps3808.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b23/sources/sn74lvc2g00.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/b23b/sources/tlv7044.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/charge_monitor_B2/sources/tlv6700.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/bom_overrides.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/pin_audit.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/source_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B211_tusb320lai.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B213_tmp390.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B225_tps3808.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B226_sn74lvc1g74.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B228_tlv704.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B229_sn74lvc2g08.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B230_sn74lvc2g32.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B231_sn74lvc2g14.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B232_sn74lvc1g06.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B235_sn74lvc2g00.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/B240_tlv7044.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/BM01_tlv6700.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/BR01_tps2116.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/compact_sequencer_B2/text/BR02_LTC2937.txt",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/recovery_B2/sources/LTC2937.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:research/recovery_B2/sources/tps2116.pdf",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/build_compact_sequencer_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/build_kicad_compact_sequencer_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/build_kicad_power_B22.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/build_kicad_power_B23.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/build_kicad_power_B24.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/build_kicad_power_integration_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/check_compact_sequencer_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/compact_sequencer_model_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/kicad_network_review.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/prepare_compact_sources_B2.py",
+      "passed": true
+    },
+    {
+      "check": "CSQ1:scripts/write_compact_sequencer_report_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS1 evidence manifest exists",
+      "passed": true
+    },
+    {
+      "check": "PS1:config/compact_sequencer_B2.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:config/power_system_B2.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/compact_sequencer_B2.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/01_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/02_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/03_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/04_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/05_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/06_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/07_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/08_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/09_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/10_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/11_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/12_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/13_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/14_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/15_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/16_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/17_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/18_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/19_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/20_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/21_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/22_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/23_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/24_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/25_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/26_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/27_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/28_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/29_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/30_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/31_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/Mochi_PS1.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/mochi_power_system_B2.kicad_prl",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/mochi_power_system_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/mochi_power_system_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/kicad_power_system_B2/sym-lib-table",
+      "passed": true
+    },
+    {
+      "check": "PS1:electronics/power_system_B2.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/B2_POWER_SYSTEM_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 dual-path battery qual and external health cutoff.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 dual-path battery qual and external health cutoff.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 independent CC source qualifier.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 independent CC source qualifier.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 isolated auxiliary MUX (RC1).png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 isolated auxiliary MUX (RC1).svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 local-confirm arm latch and independent enable gates [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 local-confirm arm latch and independent enable gates [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 local-confirm arm latch and independent enable gates [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-CSQ1 local-confirm arm latch and independent enable gates [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Charge CE candidate - controller OPEN.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Charge CE candidate - controller OPEN.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Charger - implementation OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Charger - implementation OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Charger - implementation OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Charger - implementation OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Fault recovery requalification.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Fault recovery requalification.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Main cutoff and local edge arm [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Main cutoff and local edge arm [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Main cutoff and local edge arm [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Main cutoff and local edge arm [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Normal-wiring boundary assumptions.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Normal-wiring boundary assumptions.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-OFF-seen and run health.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-OFF-seen and run health.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-PS1 TCA9406 host-to-charger I2C isolation.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-PS1 TCA9406 host-to-charger I2C isolation.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-PS1 protected 5V host load branches [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-PS1 protected 5V host load branches [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-PS1 protected 5V host load branches [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-PS1 protected 5V host load branches [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-PS1 split current-limited auxiliary control supply.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-PS1 split current-limited auxiliary control supply.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Power ports and CC candidate.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Power ports and CC candidate.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE CORE energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE CORE energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE CORE energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE CORE energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE PACK energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE PACK energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE PACK energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE PACK energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE switch - permanent EOL.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-REMOTE switch - permanent EOL.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Ratiometric window comparators [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Ratiometric window comparators [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Ratiometric window comparators [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Ratiometric window comparators [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Run enable and raw USB veto.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Run enable and raw USB veto.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Switch receiver and filter.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-Switch receiver and filter.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-USB input - qualification OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-USB input - qualification OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-USB input - qualification OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2-USB input - qualification OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2.png",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/mochi_power_system_B2.svg",
+      "passed": true
+    },
+    {
+      "check": "PS1:output/electronics/power_system_B2/netlist.xml",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/B2_power_system_review.md",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/aux_cc_startup.csv",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/aux_ctrl_startup.csv",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/aux_dropout_and_thermal.csv",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/host_branch_budget.csv",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/i2c_isolation_audit.csv",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/native_execution.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/native_verification.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:reports/power_system_B2/sheet_index.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b2/sources/bq25895.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b2/sources/tmp390.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b2/sources/tusb320lai.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b22/sources/sn74lvc1g06.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b22/sources/sn74lvc1g74.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b22/sources/sn74lvc2g08.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b22/sources/sn74lvc2g14.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b22/sources/sn74lvc2g32.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b22/sources/tlv704.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b22/sources/tps2553.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b22/sources/tps3808.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b23/sources/sn74lvc2g00.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b23/sources/tca9406.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/b23b/sources/tlv7044.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/charge_monitor_B2/sources/tlv6700.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/bom_overrides.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/pin_audit.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/source_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B209_bq25895.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B211_tusb320lai.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B213_tmp390.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B224_tps2553.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B225_tps3808.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B226_sn74lvc1g74.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B228_tlv704.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B229_sn74lvc2g08.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B230_sn74lvc2g32.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B231_sn74lvc2g14.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B232_sn74lvc1g06.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B235_sn74lvc2g00.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B236_tca9406.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/B240_tlv7044.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/BM01_tlv6700.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/BR01_tps2116.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/power_system_B2/text/BR02_LTC2937.txt",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/recovery_B2/sources/LTC2937.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:research/recovery_B2/sources/tps2116.pdf",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/build_kicad_compact_sequencer_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/build_kicad_power_system_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/build_power_system_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/check_compact_sequencer_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/check_power_system_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/compact_sequencer_model_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/kicad_network_review.py",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/prepare_power_system_sources_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS1:scripts/write_power_system_report_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS2 evidence manifest exists",
+      "passed": true
+    },
+    {
+      "check": "PS2:config/power_system_v2_B2.json",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/01_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/02_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/03_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/04_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/05_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/06_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/07_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/08_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/09_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/10_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/11_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/12_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/13_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/14_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/15_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/16_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/17_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/18_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/19_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/20_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/21_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/22_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/23_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/24_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/25_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/26_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/27_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/28_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/29_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/30_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/31_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/32_sheet.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/Mochi_PS2.kicad_sym",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_prl",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/kicad_power_system_v2_B2/sym-lib-table",
+      "passed": true
+    },
+    {
+      "check": "PS2:electronics/power_system_v2_B2.json",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/B2_POWER_SYSTEM_V2_REVIEW.html",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 dual-path battery qual and external health cutoff.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 dual-path battery qual and external health cutoff.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 independent CC source qualifier.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 independent CC source qualifier.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 isolated auxiliary MUX (RC1).png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 isolated auxiliary MUX (RC1).svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 local-confirm arm latch and independent enable gates [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 local-confirm arm latch and independent enable gates [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 local-confirm arm latch and independent enable gates [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-CSQ1 local-confirm arm latch and independent enable gates [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charge CE candidate - controller OPEN.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charge CE candidate - controller OPEN.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charger - implementation OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charger - implementation OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charger - implementation OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Charger - implementation OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Fault recovery requalification.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Fault recovery requalification.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Main cutoff and local edge arm [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Main cutoff and local edge arm [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Main cutoff and local edge arm [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Main cutoff and local edge arm [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Normal-wiring boundary assumptions.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Normal-wiring boundary assumptions.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-OFF-seen and run health.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-OFF-seen and run health.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 TCA9406 host-to-charger I2C isolation.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 TCA9406 host-to-charger I2C isolation.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 protected 5V host load branches [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 protected 5V host load branches [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 protected 5V host load branches [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 protected 5V host load branches [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 split current-limited auxiliary control supply.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS1 split current-limited auxiliary control supply.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS2 USB-C shield RC bleed and VBUS TVS candidate.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-PS2 USB-C shield RC bleed and VBUS TVS candidate.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Power ports and CC candidate.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Power ports and CC candidate.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE CORE energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE CORE energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE CORE energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE CORE energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE PACK energized health [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE PACK energized health [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE PACK energized health [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE PACK energized health [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE switch - permanent EOL.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-REMOTE switch - permanent EOL.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Ratiometric window comparators [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Ratiometric window comparators [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Ratiometric window comparators [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Ratiometric window comparators [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Run enable and raw USB veto.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Run enable and raw USB veto.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Switch receiver and filter.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-Switch receiver and filter.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-USB input - qualification OPEN [1].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-USB input - qualification OPEN [1].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-USB input - qualification OPEN [2].png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2-USB input - qualification OPEN [2].svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2.png",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/mochi_power_system_v2_B2.svg",
+      "passed": true
+    },
+    {
+      "check": "PS2:output/electronics/power_system_v2_B2/netlist.xml",
+      "passed": true
+    },
+    {
+      "check": "PS2:reports/B2_power_system_v2_review.md",
+      "passed": true
+    },
+    {
+      "check": "PS2:reports/power_system_v2_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "PS2:reports/power_system_v2_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "PS2:reports/power_system_v2_B2/native_execution.json",
+      "passed": true
+    },
+    {
+      "check": "PS2:reports/power_system_v2_B2/native_verification.json",
+      "passed": true
+    },
+    {
+      "check": "PS2:reports/power_system_v2_B2/port_surge_coordination.csv",
+      "passed": true
+    },
+    {
+      "check": "PS2:reports/power_system_v2_B2/remote_thermal_audit.csv",
+      "passed": true
+    },
+    {
+      "check": "PS2:scripts/build_and_check_ps2_B2.py",
+      "passed": true
+    },
+    {
+      "check": "PS3 evidence manifest exists",
+      "passed": true
+    },
+    {
+      "check": "PS3:config/power_system_v3_B2.json",
+      "passed": true
+    },
+    {
+      "check": "PS3:electronics/power_system_v3_B2.json",
+      "passed": true
+    },
+    {
+      "check": "PS3:reports/B2_power_system_v3_review.md",
+      "passed": true
+    },
+    {
+      "check": "PS3:reports/power_system_v3_B2/checks.json",
+      "passed": true
+    },
+    {
+      "check": "PS3:reports/power_system_v3_B2/erc.json",
+      "passed": true
+    },
+    {
+      "check": "PS3:reports/power_system_v3_B2/ldo_dropout_audit.csv",
+      "passed": true
+    },
+    {
+      "check": "PS3:reports/power_system_v3_B2/fuse_tvs_coordination.csv",
+      "passed": true
+    },
+    {
+      "check": "PS3:electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_pro",
+      "passed": true
+    },
+    {
+      "check": "PS3:electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_sch",
+      "passed": true
+    },
+    {
+      "check": "PS3:electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_pcb",
+      "passed": true
+    },
+    {
+      "check": "PS3:reports/B2_ps3_pcb_layout_review.md",
+      "passed": true
+    },
+    {
+      "check": "PS3:reports/power_system_v3_B2/pcb_checks.json",
+      "passed": true
+    },
+    {
+      "check": "PS3:output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_bom_PS3.csv",
+      "passed": true
+    },
+    {
+      "check": "PS3:output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_cpl_PS3.csv",
+      "passed": true
+    },
+    {
+      "check": "PS3:output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_gerber_PS3_6L_46x36mm.zip",
+      "passed": true
+    }
+  ],
+  "standard_parts": [
+    {
+      "id": "E01",
+      "name": "主控开发板",
+      "manufacturer_part": "Waveshare ESP32-S3-DEV-KIT-N16R8 / SKU28409",
+      "quantity": 1,
+      "selection_status": "CANDIDATE_REVISION_TO_MATCH",
+      "verified_parameters": "原厂2026-01-10族板图：PCB63.3×25.4×1.6mm；4×Ø2孔，孔距59.7×21.8mm；族STEP含排针约25.421×63.600×13.350mm",
+      "unresolved": "N16R8 SKU与族STEP装配修订匹配、插头外形/供电回灌和3.3V稳压热评估；族模型不能作为每个订货变体的确认",
+      "purchase_or_inquiry_url": "https://www.waveshare.com/product/mcu-tools/esp32-s3-dev-kit-n8r8.htm",
+      "source_ids": [
+        "S01",
+        "S02",
+        "B203",
+        "B204"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E02",
+      "name": "2.4 英寸 IPS 彩屏",
+      "manufacturer_part": "EastRising ER-TFTM024IPS-3",
+      "quantity": 1,
+      "selection_status": "CANDIDATE_OPTIONS_OPEN",
+      "verified_parameters": "ST7789，240×320；PCB56×72.70；AA36.72×48.96 mm；IDD85/100mA typ/max（手册条件）",
+      "unresolved": "确认无触摸、3.3V、4-wire SPI 的准确订货选项与插接方案；孔细节和层叠厚度未冻结",
+      "purchase_or_inquiry_url": "https://www.buydisplay.com/chinese/2-4-inch-ips-tft-lcd-display-module-240x320-optl-touch-screen",
+      "source_ids": [
+        "S03"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E03",
+      "name": "I2S 麦克风模块",
+      "manufacturer_part": "INMP441 IC; breakout TBD",
+      "quantity": 1,
+      "selection_status": "MODULE_NOT_SELECTED",
+      "verified_parameters": "芯片4.72×3.76×1mm；3.3V正常2.2mA典型/2.5mA最大；底部声孔",
+      "unresolved": "实际模块厂商、PCB尺寸、接口/孔位、声学通道；TDK 产品页标注 NRND",
+      "purchase_or_inquiry_url": "https://product.tdk.com/en/search/sw_piezo/mic/mems-mic/info?part_no=INMP441",
+      "source_ids": [
+        "S04"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E04",
+      "name": "I2S 功放模块",
+      "manufacturer_part": "Adafruit MAX98357A #3006",
+      "quantity": 1,
+      "selection_status": "CANDIDATE_REVISION_UNMATCHED",
+      "verified_parameters": "原厂Eagle单声道板框17.78×19.05mm，无安装通孔；原厂STEP包络17.78×19.05×2.5701mm",
+      "unresolved": "商品页19.4×17.8mm及2024预焊端子与已归档开源模型不完全一致；禁止将旧STEP高度用于当前端子版；功耗/声学/EMI仍待测",
+      "purchase_or_inquiry_url": "https://www.adafruit.com/product/3006",
+      "source_ids": [
+        "S05",
+        "S14",
+        "B205",
+        "B207"
+      ],
+      "price": {
+        "value": 5.95,
+        "currency": "USD",
+        "basis": "page single unit; variant/shipping/tax not included",
+        "confirmed_order_quote": false
+      },
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E05",
+      "name": "28mm 扬声器",
+      "manufacturer_part": "Same Sky CMS-28588N-L152",
+      "quantity": 1,
+      "selection_status": "CANDIDATE",
+      "verified_parameters": "直径28±0.2mm，厚5.5±0.2mm，8Ω，额定2W",
+      "unresolved": "精确引线/接头后缀、声腔、声压/失真与毛绒衰减；选定 L152 不代表其他接头版本",
+      "purchase_or_inquiry_url": "https://www.sameskydevices.com/product/audio/speakers/miniature-(10-mm~40-mm)/cms-28588n-l152",
+      "source_ids": [
+        "S06"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E06",
+      "name": "尾巴舵机",
+      "manufacturer_part": "TowerPro SG90 Analog",
+      "quantity": 1,
+      "selection_status": "CANDIDATE",
+      "verified_parameters": "本体23×12.2×29mm，4.8V，9g，1.8kgf·cm@4.8V",
+      "unresolved": "堵转/峰值电流、5V容差、真实行程、轴/舵盘/耳片/孔位；本轮±25°是机构假设",
+      "purchase_or_inquiry_url": "https://towerpro.com.tw/product/sg90-analog/",
+      "source_ids": [
+        "S07"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E07",
+      "name": "5000mAh 保护锂电池组（必须 PCM+NTC）",
+      "manufacturer_part": "LiPol LP954896, drawing FD_2532_70 index3; procurement revision TBD",
+      "quantity": 1,
+      "selection_status": "PCM_NTC_DOCUMENTED_CONDITIONAL",
+      "verified_parameters": "PDF明确1S/3.7V/5000mAh最小、PCM、10kΩ±1%/B3380 NTC；本体96±1×48±0.5×9.5±0.3mm；持续放电3A",
+      "unresolved": "网页/图纸线规和充电电流不一致；NTC B容差/R-T表、PCM恢复电压疑点、脉冲能力、膨胀/老化外形、接头及批次需厂家闭合；不沿用旧DNK尺寸；NTC内部参考节点与B值测温区间未明确",
+      "purchase_or_inquiry_url": "https://www.lipoly-battery.com/lipoly-battery-lp954896-3-7v-5000mah-18-5wh-with-pcm-10k-ntc/",
+      "source_ids": [
+        "B201",
+        "B202"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E08",
+      "name": "USB-C 开关型充电管理模块",
+      "manufacturer_part": "BQ25895RTWR + independent input/path/CE gate drivers; IP1 integrated reference",
+      "quantity": 1,
+      "selection_status": "INTEGRATED_REFERENCE_CHARGE_AUTH_DNP_NOT_RELEASED",
+      "verified_parameters": "IP1将B2.4主电源、CM1检测及CS1锁存合图；加入记忆请求、轨资格、阶段超时、健康聚合和实际三路门驱动；RIP1充电授权及R39运行授权保持DNP",
+      "unresolved": "非产品定稿；79IC参考架构的面积/成本/静态功耗未闭合；公共故障、实际限流瞬态、BQ/NTC行为、电池版本及电气时序待专业与实物验证",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/BQ25895",
+      "source_ids": [
+        "B209",
+        "B211",
+        "B224",
+        "B232"
+      ],
+      "price": null,
+      "checked_date": "2026-11-29",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E09",
+      "name": "5V 升压模块",
+      "manufacturer_part": "Pololu U3V70F5 #2891",
+      "quantity": 1,
+      "selection_status": "CANDIDATE_GEOMETRY_CROSS_CHECKED_REVISION_OPEN",
+      "verified_parameters": "原厂PDF/DXF/STEP交叉核对：PCB40.64×15.24×1.5748mm；2×Ø2.1844安装孔，中心(2.159,13.081)/(38.481,2.159)mm；另4电源孔+9排针孔；孔位置±0.1mm、板边±0.3mm；族STEP总高5.4848mm含电位器",
+      "unresolved": "族STEP包含调节电位器，与固定输出F5标称4.6mm需匹配；排针/插头/线材、使能高阈值、SG90电压匹配、低压峰值及毛绒环境热降额未闭合；原P0.2装配未更新",
+      "purchase_or_inquiry_url": "https://www.pololu.com/product/2891",
+      "source_ids": [
+        "S09",
+        "B234",
+        "BC01",
+        "BC02",
+        "BC03"
+      ],
+      "price": null,
+      "checked_date": "2026-11-29",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E10",
+      "name": "电量监测（不是保护板）",
+      "manufacturer_part": "Adafruit MAX17048 #5580",
+      "quantity": 1,
+      "selection_status": "CANDIDATE_OPTIONAL",
+      "verified_parameters": "原厂Eagle PCB25.40×20.32mm；2×Ø2.54孔，中心(2.54,17.78)/(22.86,17.78)；STEP高度6.37mm",
+      "unresolved": "商品页25.7×20.3×7.2mm与开源文件修订/公差待匹配；JST-PH回路额定值不能由PCM3A阈值推定；不可未经核算让全部功率经过检测板",
+      "purchase_or_inquiry_url": "https://www.adafruit.com/product/5580",
+      "source_ids": [
+        "S10",
+        "B206",
+        "B208"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E11",
+      "name": "头部触摸传感器",
+      "manufacturer_part": "DFRobot DFR0030 / TTP223-BA6 candidate",
+      "quantity": 1,
+      "selection_status": "MODULE_IDENTIFIED_MECHANICS_OPEN",
+      "verified_parameters": "厂家原理图确认TTP223-BA6；板框22×30mm，3.3–5V数字输出",
+      "unresolved": "准确孔位、接口高度、板修订/LED电流及隔毛绒触摸仍待核验；比原16×12mm预算大，B3需重新布局",
+      "purchase_or_inquiry_url": "https://www.dfrobot.com/product-78.html/",
+      "source_ids": [
+        "S12",
+        "B221",
+        "B223"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E12",
+      "name": "底面 USB-C 充电入口",
+      "manufacturer_part": "GCT USB4105-GF-A / TUSB320LAIRWBR candidate; daughterboard TBD",
+      "quantity": 1,
+      "selection_status": "PIN_NETWORK_CANDIDATE_ENTRY_NOT_FROZEN",
+      "verified_parameters": "USB4105-GF-A/TUSB320LAIRWBR候选；增加TPD2E2U06DCKR并联CC ESD候选，同一CC直流网络",
+      "unresolved": "CC只作并联保护候选，未验证端口ESD/持续故障；VBUS TVS与熔断/限流协调、屏蔽与源资格未闭合",
+      "purchase_or_inquiry_url": "https://gct.co/connector/usb4105",
+      "source_ids": [
+        "B220",
+        "B211",
+        "B238"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E13",
+      "name": "电源开关、负载隔离及保险/限流",
+      "manufacturer_part": "TPS259470LRPWR + SN74LVC1G74DCUR + TLV7044PWR + TPS3808G30DBVR + LVC gates candidates",
+      "quantity": 1,
+      "selection_status": "SUPERVISED_LOOPS_CONDITIONAL_NOT_RELEASED",
+      "verified_parameters": "B2.3b电阻编码开关、窗口及恢复资格候选；16类指定线缆/整板失电/温度报警场景在条件模型中撤销运行，48次恢复场景不自动重启；R39 DNP",
+      "unresolved": "半导体卡正常/单芯片掉电、阻性桥接、触点/编码电阻故障、低压电平/实际时序仍未闭合；ERC0错4警告不是安全结论",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TPS25947/part-details/TPS259470LRPWR",
+      "source_ids": [
+        "B212",
+        "B225",
+        "B226",
+        "B227",
+        "B229",
+        "B231",
+        "B237",
+        "B240"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E14",
+      "name": "电池 NTC 与独立硬件温控链",
+      "manufacturer_part": "Matched pack NTC + TMP390A2DRLR remote-board energized-loop candidates",
+      "quantity": 1,
+      "selection_status": "REMOTE_LOOP_STATIC_MODEL_CANDIDATE",
+      "verified_parameters": "包内NTC仍独立接充电TS；额外两路温控各用欠压监控+逻辑门+NPN形成有源终端；指定模块外部断线/失电在声明假设下离开窗口",
+      "unresolved": "TMP390单独失电但辅助电路仍供电、输出开路/卡正常、NPN短路可能伪装正常；动态证明测试未实现；测点热偏差与远端自热/尺寸未冻结",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [
+        "B201",
+        "B209",
+        "B213",
+        "B225",
+        "B229",
+        "B237",
+        "B240"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E15",
+      "name": "线束、接头、应力释放与退耦器件",
+      "manufacturer_part": "TBD",
+      "quantity": 1,
+      "selection_status": "NOT_SELECTED",
+      "verified_parameters": "B2.3b定义8条诊断导体契约：开关2线、包表面温控板3线、机芯温控板3线；不含原电池NTC/其他负载线束",
+      "unresolved": "导体/连接器/开关准确MPN、额定值、布局/应力与替代回流未知；0.01/1/10Ω是压力假设，不能当成线缆规格",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E16",
+      "name": "机芯温度传感器",
+      "manufacturer_part": "TMP117 WSON telemetry sensor candidate; board TBD",
+      "quantity": 1,
+      "selection_status": "IC_IDENTIFIED_BOARD_RESERVATION",
+      "verified_parameters": "原厂WSON本体2×2mm；-20～50℃芯片温度准确度±0.1℃，1Hz典型3.5µA",
+      "unresolved": "6×6×2mm仍为自定义板预算；整机测温误差包含贴附/温差/滞后，不等于IC准确度；电池测点及总线/关机隔离待设计",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TMP117",
+      "source_ids": [
+        "B222"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "E17",
+      "name": "电池表面温度遥测组件（不替代包内NTC）",
+      "manufacturer_part": "TMP117 WSON candidate; custom sensor board TBD",
+      "quantity": 1,
+      "selection_status": "IC_CANDIDATE_BOARD_AND_ATTACHMENT_OPEN",
+      "verified_parameters": "独立温度测量候选；用不同I2C地址与机芯测点区分，避免直接加载充电TS网络",
+      "unresolved": "实际PCB/固定位置/热滞后/开短路与失联检测/断电回灌待设计；尚未加入P0.2装配，不能以IC精度当整包温度精度",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TMP117",
+      "source_ids": [
+        "B222"
+      ],
+      "price": null,
+      "checked_date": "2026-11-28",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      }
+    },
+    {
+      "id": "E18",
+      "name": "关机充电资格与电压检测前端（候选电路分组，非现成模块）",
+      "manufacturer_part": "4x TI TLV6700DDCR + TPS3808G30DBVR; passive MPNs/PCB TBD",
+      "quantity": 1,
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      },
+      "selection_status": "CM1_INTEGRATED_IN_IP1_REFERENCE_NOT_RELEASED",
+      "verified_parameters": "独立7页KiCad子电路，5个IC、21个阻值候选和5个电容候选，另1个逻辑边界符号；检测VBUS_RAW/VBUS_PROTECTED/CHG_IN及CC/USB控制电源；固定资格延时180/300/420ms min/typ/max",
+      "unresolved": "CM1已合入IP1参考图，接口扇出使上拉改10k；13组伪正常观察反例、器件/线束故障、精确无源MPN、布局及实测电热继续开放",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TLV6700/part-details/TLV6700DDCR",
+      "source_ids": [
+        "BM01",
+        "B225",
+        "B211"
+      ],
+      "price": null,
+      "checked_date": "2026-11-29"
+    },
+    {
+      "id": "E19",
+      "name": "本地确认恢复的充电会话锁存（候选电路分组，非现成模块）",
+      "manufacturer_part": "TLV6700DDCR x2; TPS3808G30DBVR x3; SN74LVC1G74DCUR; LVC2G08 x3 / 2G32 / 2G14 / 2G00; passive MPNs/PCB TBD",
+      "quantity": 1,
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      },
+      "selection_status": "CS1_INTEGRATED_IN_IP1_REFERENCE_NOT_RELEASED",
+      "verified_parameters": "43个候选/逻辑边界实例、12IC、独立7页原理图；低压/请求撤销资格后需现有本地开关OFF→ON；异常恢复或电源恢复本身不重新授权（理想器件图模型范围）",
+      "unresolved": "已合入IP1、健康与阶段节点已有门电路来源；特定健康线卡高反例有旁路处理，公共健康/传感故障、异步竞争、精确无源MPN、PCB/电热及恢复策略定稿仍开放",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/SN74LVC1G74/part-details/SN74LVC1G74DCUR",
+      "source_ids": [
+        "BM01",
+        "B225",
+        "B226",
+        "B229",
+        "B230",
+        "B231",
+        "B235"
+      ],
+      "price": null,
+      "checked_date": "2026-11-29"
+    },
+    {
+      "id": "E20",
+      "name": "IP1新增阶段时序与健康逻辑（验证参考分组，非现成模块）",
+      "manufacturer_part": "UIP1-UIP30: LVC gates/phase DFFs/TPS3808 qualification and timeout candidates; does not duplicate E08/E18/E19 source parts",
+      "quantity": 1,
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      },
+      "selection_status": "REFERENCE_IMPLEMENTATION_SIZE_COST_OPEN",
+      "verified_parameters": "新增30IC及对应CIP/RIP候选；完整参考合图302实例/79IC，原先JCM/JCS逻辑边界已移除；输入/通路/CE请求独立记忆；固定最低1.5A Rp预算候选",
+      "unresolved": "79IC参考不等于产品选型；330nF延时及电源建立条件为敏感性假设，真实Ceff/时序/热待验证；实际PCB、成本、紧凑控制替代、精确MPN及封装未定",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TPS3808",
+      "source_ids": [
+        "B225",
+        "B226",
+        "B229",
+        "B230",
+        "B231",
+        "B235",
+        "B224"
+      ],
+      "price": null,
+      "checked_date": "2026-11-29"
+    },
+    {
+      "id": "E21",
+      "name": "RC1独立USB优先控制供电评估（未接入标准版）",
+      "manufacturer_part": "TPS2116DRLR + LTC2937IUHE#PBF + split TLV704/TPS2553 aux + TCA9406 I2C + 3x TPS2553 host branches (PS1 bench); passive/connector MPNs TBD",
+      "quantity": 0,
+      "evaluation_quantity": 1,
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 0
+      },
+      "selection_status": "RC1_SUPPLY_IN_CB1_UNPOWERED_BENCH_NOT_PRODUCT_RELEASED",
+      "verified_parameters": "PS1在CSQ1(50IC)上拆分独立辅助供电(U5专供CC<20mA；UAUX1 TLV704+UAUX2 TPS2553 RILIM=210kΩ将控制域浪涌硬钳位至110-150mA，两路启动超150mA均降至0/135)、新增TCA9406(VCCA=3.3V<=VCCB=5.0V，关机高阻Ioff<=2uA)及3路TPS2553主机分支(MCU 1.2-1.375A/音频0.475-0.565A/舵机0.475-0.565A)；总计56IC/32页，MAIN_5V两项ERC警告合法消除（ERC 1错/2警告）；R39/RIP1/RRC4/RRC5均DNP，标准版装配数量仍为0",
+      "unresolved": "PS1为独立收敛分支，当前主电源仍为IP1；TLV704在4.48V/35℃/150mA压差与毛绒温升、VBUS TVS、机壳屏蔽(CHASSIS_TBD)、LTC2937烧录工装、LP954896电池恢复许可及三路同时满载电池电流预算仍待闭合",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TPS2116/part-details/TPS2116DRLR",
+      "source_ids": [
+        "BR01",
+        "BR02",
+        "B224",
+        "B225",
+        "B226",
+        "B228",
+        "B229",
+        "B230",
+        "B231",
+        "B232",
+        "B235",
+        "B236",
+        "BM01"
+      ],
+      "price": null,
+      "checked_date": "2026-11-30"
+    }
+  ],
+  "power_summary": {
+    "revision": "IP1",
+    "instances": 302,
+    "nets": 187,
+    "erc_errors": 0,
+    "erc_warnings": 4,
+    "host_assertions": 740,
+    "fault_input_combinations": 11
+  },
+  "geometry_summary": {
+    "status": "PASS",
+    "scope": "15 STEP/DXF hole correspondences and 2 STEP round-trips; no assembly fit claim",
+    "mounting_holes": 2,
+    "electrical_holes": 13,
+    "dxf_units_declared": 0,
+    "dxf_unit_calibration": "undeclared; calibrated as inch by 1.6 x 0.6 board and PDF 1600 x 600 mil",
+    "vendor_family_bbox_mm": [
+      40.6400002,
+      15.240000199999999,
+      5.4848001
+    ],
+    "config_sha256": "654cac065f8229567d89f551bbb9b8724ab057377cdcb4bf98ae70357955fefb",
+    "exports": [
+      {
+        "file": "output/cad/components_B2_completion/pololu_U3V70x_FAMILY_VENDOR.step",
+        "sha256": "fb3b9f2c8ea2826511dbc4ffa5246459df30cfd5b691ec8f4bdcf392715baece",
+        "bbox_mm": [
+          40.6400002,
+          15.240000199999999,
+          5.4848001
+        ],
+        "solids": 4,
+        "roundtrip_error_mm": 0.0,
+        "limitation": "Family with trimmer; not exact #2891 populated revision"
+      },
+      {
+        "file": "output/cad/components_B2_completion/pololu_U3V70x_PCB_15_HOLES.step",
+        "sha256": "5a63471cb6531803274901500298f8f60a75520ec7b2197bda97fb6cb4d86f86",
+        "bbox_mm": [
+          40.64,
+          15.24,
+          1.5748
+        ],
+        "solids": 1,
+        "roundtrip_error_mm": 0.0,
+        "limitation": "Source-derived PCB and holes only, no components or harness"
+      }
+    ],
+    "source_hashes": {
+      "research/b2_completion/sources/pololu_dimensions.pdf": "2fbc45278f464458e2ffe3154168317d6ccfffa3577921ea0ae172368e75e626",
+      "research/b2_completion/sources/pololu_drill.dxf": "0ad2149233fb793c29c53b37ecab95cfc44a91cd568390d95da82475262bd416",
+      "research/b2_completion/sources/pololu_family.step": "0407ad51b9083b7e6f0e6d02d9d6311db355d28cf553f6c322a61f9e6924682d"
+    }
+  },
+  "limitations": [
+    "Host assertions and ERC do not prove physical protection or a functioning charger.",
+    "Current integrated reference is not product-released; default charge authorization remains DNP.",
+    "New component models are not integrated into P0.2 assemblies.",
+    "Professional review and physical tests remain B7; no safety approval is issued."
+  ]
+}

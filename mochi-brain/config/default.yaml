@@ -1,0 +1,30 @@
+log_level: INFO
+data_dir: data
+event_queue_size: 32
+event_timeout_s: 1.0
+provider:
+  mode: mock
+  timeout_s: 3.0
+  max_retries: 1
+  retry_delay_s: 0.02
+  mock_delay_s: 0.06
+turn_timeout_s: 60
+persona:
+  warmth: 0.8
+  liveliness: 0.6
+  curiosity: 0.7
+  playfulness: 0.35
+  initiative: 0.2
+  response_length: balanced
+library:
+  allow_external_documents: false
+  allow_external_memories: false
+  max_saved_turns: 500
+body:
+  enabled: false
+  allow_motion_requests: false
+  simulated: true
+  telemetry_timeout_s: 5
+  cancel_timeout_s: 2
+owner:
+  enabled: false

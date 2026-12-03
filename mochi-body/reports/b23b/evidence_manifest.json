@@ -1,0 +1,265 @@
+{
+  "scope": "Artifact integrity only; no safety approval",
+  "files": [
+    {
+      "file": "electronics/power_network_B23b.json",
+      "sha256": "d31d878e3942db1ceda30ae0b995eaa75285c04c2296e9e567e537cba364a41d"
+    },
+    {
+      "file": "config/continuity_B23b.json",
+      "sha256": "79651be41f51e57cf2d3dc7a0ce5e88ee82c814b4fcb17b9ab2ca6b55980f040"
+    },
+    {
+      "file": "research/b23b/pin_audit.json",
+      "sha256": "459598499428f7107a7a4618fabbb5408da8af9a5f6be8dee99869552ac4115c"
+    },
+    {
+      "file": "research/b23b/download_manifest.json",
+      "sha256": "e5f75cfe2878b8cd4a56d383d5f9e4924a41682ae44e2aa4b5cbcaf0e83f30f3"
+    },
+    {
+      "file": "reports/b23b/continuity_checks.json",
+      "sha256": "16ca53b90dc27731d37a12996e5372a888488b760939ff7514c675b22c81f08e"
+    },
+    {
+      "file": "reports/b23b/loop_ranges.csv",
+      "sha256": "c9cafaa8b24f8a7ceffd4558a31b70d02354370d738daa0351e02c870e585053"
+    },
+    {
+      "file": "reports/b23b/fault_recovery.csv",
+      "sha256": "f49990de65e5196dcfd19cf8cade0ffb46c9321f43cc6354ff0b9dc9fdc3910d"
+    },
+    {
+      "file": "reports/b23b/event_trace.csv",
+      "sha256": "e327294c510bf530595763ec503e4d28c2865e016ba7cc01fc1405a0df037450"
+    },
+    {
+      "file": "reports/b23b/candidate_instances.csv",
+      "sha256": "44b079b28b5147a2dc0ff897da47ce465def483571a28ae1eadd77890e7b5523"
+    },
+    {
+      "file": "reports/b23b/kicad_verification.json",
+      "sha256": "9093a6e8c56a5964df6e1d631b69cb83f5380b055d2269888eb92f683563ad6d"
+    },
+    {
+      "file": "reports/b23b/kicad_erc.json",
+      "sha256": "a1c6a4270d44dedf7bfd88a767b7c4c790d3539f3b93c180e04013773251996b"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/actual_netlist.xml",
+      "sha256": "3bc880664980ea45276cf98acdf1d2a4f8ac2b368b96d7e66d35db77e6e6bd9a"
+    },
+    {
+      "file": "reports/B23b_continuity_review.md",
+      "sha256": "a03da50dcefdfbe790ba114aca024b18210af743b61ddf5c4b41d910a1bc68de"
+    },
+    {
+      "file": "output/B23b_POWER_REVIEW.html",
+      "sha256": "37508766ca48cfe51ea6916bb0d6b81d5a975dc284440044a4b45af7b2a4fd54"
+    },
+    {
+      "file": "scripts/build_power_network_B23b.py",
+      "sha256": "4cb4781932696be5258b29f4763e9c75d732203899a1909c94ee82fc47668e24"
+    },
+    {
+      "file": "scripts/check_continuity_B23b.py",
+      "sha256": "7c0b2aa396bb6fae64993f2ececd29801518a895bc29dcdba610a9333faf02e0"
+    },
+    {
+      "file": "scripts/build_kicad_power_B23b.py",
+      "sha256": "437625a883c675db0fe356a51dd039f26f4ee6db37a2455d2f1fdc683cad3bce"
+    },
+    {
+      "file": "scripts/run_kicad_power_checks_B23b.py",
+      "sha256": "8a49c04fac3ad5ad05d36c975c29bf17b53f9d1ec1c1568fe93c511b5a6162b7"
+    },
+    {
+      "file": "scripts/render_continuity_B23b.py",
+      "sha256": "04ccb7e9bf80a3f97f0297cdc77237a62a0f35cbe6dbd181e7d04a78dedff64d"
+    },
+    {
+      "file": "scripts/build_kicad_power_B22.py",
+      "sha256": "89a1423ee1b7cac688149e48756ea3e8ed36c95d4e2cff3d1b8618630cbaed5d"
+    },
+    {
+      "file": "scripts/build_kicad_power_B23.py",
+      "sha256": "4d95b9169a1d1d9426d3ad3155d038684ebd2677d6e4f7c0e365e80c92e52467"
+    },
+    {
+      "file": "electronics/kicad_B23b/01_charger.kicad_sch",
+      "sha256": "df30a22fe384f58182e20e6b0a8f5e76069ab90bdee24ad5ba24d27a93d22e81"
+    },
+    {
+      "file": "electronics/kicad_B23b/02_input.kicad_sch",
+      "sha256": "ddc521f23025c23d001da756d45be174c81d089758a5ffcc91af9e822fd1077b"
+    },
+    {
+      "file": "electronics/kicad_B23b/03_safety.kicad_sch",
+      "sha256": "216bc2ab408be3c8c33377e0b339a67ca658ed0704b998947ebd4a72484dc85d"
+    },
+    {
+      "file": "electronics/kicad_B23b/04_ports.kicad_sch",
+      "sha256": "dc2ccb343822d090ce6ee67da231e0fd9fc0638fd7e6852767770951ffeedd0d"
+    },
+    {
+      "file": "electronics/kicad_B23b/05_switch_rx.kicad_sch",
+      "sha256": "0cd15314e077f42c50b18a62e08a0b6754207c80849d4ff9a27fd01ff7157328"
+    },
+    {
+      "file": "electronics/kicad_B23b/06_switch_eol.kicad_sch",
+      "sha256": "4885cd876292e43f8141f6c9cdccf15d1a3c9af57bde66c1d86bace031ff2564"
+    },
+    {
+      "file": "electronics/kicad_B23b/07_health.kicad_sch",
+      "sha256": "40783116ca54318bf997482ced6b3dcfcb4aa98606bb5cded80e46f02bfc478f"
+    },
+    {
+      "file": "electronics/kicad_B23b/08_run.kicad_sch",
+      "sha256": "9e9a20193bebb06dc56f90437c7338ed6c19f0657b87675a11e68071fde74a6d"
+    },
+    {
+      "file": "electronics/kicad_B23b/09_pack.kicad_sch",
+      "sha256": "9fd3ea5327413e50c5811a30482f5c9dad9dcce4e8aafcaf4d20a23a2300c90d"
+    },
+    {
+      "file": "electronics/kicad_B23b/10_core.kicad_sch",
+      "sha256": "3f9d02f3a357f41072235db1cfca81b48739e635fa2d977fb72dfdf9b0ea7126"
+    },
+    {
+      "file": "electronics/kicad_B23b/11_windows.kicad_sch",
+      "sha256": "b9656eadc0ca2797db166e7c60388b3cfbc1b50cd13fd143955faeb84c353669"
+    },
+    {
+      "file": "electronics/kicad_B23b/12_qual.kicad_sch",
+      "sha256": "83ea4a376283747175a659f955ad9a24a42e6f8daae47eb09c503c1d9713a875"
+    },
+    {
+      "file": "electronics/kicad_B23b/Mochi_B23b.kicad_sym",
+      "sha256": "a3ded999d5067bf9c8ed72c1471f9fbb6c114546dae09d1b0ba9276d09a4b726"
+    },
+    {
+      "file": "electronics/kicad_B23b/mochi_power_B23b.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_B23b/mochi_power_B23b.kicad_sch",
+      "sha256": "534bfd20ba324c14a605e0123f9cda459d48653182507db6cba3dbbd7eb05fad"
+    },
+    {
+      "file": "electronics/kicad_B23b/sym-lib-table",
+      "sha256": "b1cdfa117a1c500c62b46ccb70bdfada16d1184a9a7c69c4a716f7b78b217220"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Charger - implementation OPEN.png",
+      "sha256": "495ec0cc8680a0938f1e2c628055f1676bdbc2a609990bfe29f4b6586e0e17d4"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Fault recovery requalification.png",
+      "sha256": "164bcad5acea527b75e8d030667ebdfc5fcdbc3acfb6be9f5b4d828902c5aa0f"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Main cutoff and local edge arm.png",
+      "sha256": "601747ab50c8456eb509358f6c9f72019a2e574513cac949abf574d34a870685"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-OFF-seen and run health.png",
+      "sha256": "cdd05bd3e1563478269cc3441bd3f3a26cb0180bf48df75310e69cf4b5079604"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Power ports and CC candidate.png",
+      "sha256": "132d991125db87c3ec9ebc843bcefecd3e6fd926cdf40be38fe296367ec8693b"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE CORE energized health.png",
+      "sha256": "f8948097d8320d3c194d7d536ed1d4d1580063b10a295dc957ed9e2df634c58e"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE PACK energized health.png",
+      "sha256": "8db3082370a17c9a2bade01182508521a1e79793ee7054f32ded6254260912db"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE switch - permanent EOL.png",
+      "sha256": "4b54e2ce98490cf0480170e89b718186f4e74d7f8e20bfd7c177c7c9b3235c7a"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Ratiometric window comparators.png",
+      "sha256": "64ab3f368c1da4a38a6a1e7837d12485b98b471479fcac413b71e21be616440e"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Run enable and raw USB veto.png",
+      "sha256": "adede3488e71ae941c61be15a864b86a2ba6134b5eedb924ac76123870e6a296"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Switch receiver and filter.png",
+      "sha256": "8d31acd1e8b200a8456eb9dbce471ecc444d82163ad7f7ae4b5f6125a7f5c34c"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-USB input - qualification OPEN.png",
+      "sha256": "13a1edc515d22e789af5cb8c98ea32ccd52b81a7d675a340e1306ff416e9422e"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b.png",
+      "sha256": "e90370b44792bfaec9bda793a8c90b0c63b240680deeb1121137c46881a79bf8"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Charger - implementation OPEN.svg",
+      "sha256": "503060df47b0d8191a19d18404d2dee1e9efac122f311bad9b8fbb79164fdb7a"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Fault recovery requalification.svg",
+      "sha256": "2a089d11feb3884fb7ed5cf54ae136feb31ebad5735fb0c299ee3de8db791dab"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Main cutoff and local edge arm.svg",
+      "sha256": "58ac232c75a6e91bd3d704e578e9ecf9418708f015d6f09144b2cf3f670edd4c"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-OFF-seen and run health.svg",
+      "sha256": "cc2b1f78246107722b4be74f4d1e37b61a7bcc2a59527ccce275842b1af5baa5"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Power ports and CC candidate.svg",
+      "sha256": "ad2c5dd1730c4d4443e26b5e950bd07aaa84565f7972e95e5a237cf2a1bc0259"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE CORE energized health.svg",
+      "sha256": "a2c44ece9efe55d0185c931d6067139ad0bff89a98950e170e4c6305ef5db5cc"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE PACK energized health.svg",
+      "sha256": "2f589c028be5d9c1e615c79514d328a292ed23b1a6a9c09b4af76e781a60f97e"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE switch - permanent EOL.svg",
+      "sha256": "4f4bf20bdaf464659ad89a97cbee3181801f0b184729c36f1abf0b84f2c537ad"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Ratiometric window comparators.svg",
+      "sha256": "75af57294577162cad01892603253957b50ba50377a49008d89f1d492e9e4614"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Run enable and raw USB veto.svg",
+      "sha256": "5534dc9548cf21dc39b8d4e48d1bc4043ddc57369253c87132069f7d02080751"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-Switch receiver and filter.svg",
+      "sha256": "28a0d21116ccd9f76c297b0736aed38bd14f6f8bb9e5b9cf96b92ce4e16831c3"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b-USB input - qualification OPEN.svg",
+      "sha256": "8142515e72e634010d663a4f9ae5656c9fbe21a7e208bb8e64d51f0b6f729454"
+    },
+    {
+      "file": "output/electronics/kicad_B23b/mochi_power_B23b.svg",
+      "sha256": "a1dd1855206ec612481d789f976bb3a1e82942a290564b187dce934696368d79"
+    },
+    {
+      "file": "output/electronics/B23b/loop_ranges.png",
+      "sha256": "ce92f77392d7508855f9068c0e7b13c6d18c8cc2a684b6ff70734e2760b3dd99"
+    },
+    {
+      "file": "output/electronics/B23b/loop_ranges.svg",
+      "sha256": "b36591f5a13d6f315310791e7e1db58ee68ee673dfdc3c45bd0f13ffa9d7bac7"
+    }
+  ]
+}

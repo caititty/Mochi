@@ -1,0 +1,712 @@
+{
+  "$defs": {
+    "DocumentDelete": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "document_delete",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "version"
+      ],
+      "title": "DocumentDelete",
+      "type": "object"
+    },
+    "DocumentImport": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "document_import",
+          "title": "Op",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "text": {
+          "maxLength": 12000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "allow_external": {
+          "default": false,
+          "title": "Allow External",
+          "type": "boolean"
+        },
+        "expected_version": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected Version"
+        },
+        "category": {
+          "default": "general",
+          "enum": [
+            "general",
+            "study",
+            "work",
+            "life"
+          ],
+          "title": "Category",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "name",
+        "text"
+      ],
+      "title": "DocumentImport",
+      "type": "object"
+    },
+    "DocumentList": {
+      "additionalProperties": false,
+      "properties": {
+        "offset": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "op": {
+          "const": "document_list",
+          "title": "Op",
+          "type": "string"
+        },
+        "category": {
+          "default": "all",
+          "enum": [
+            "all",
+            "general",
+            "study",
+            "work",
+            "life"
+          ],
+          "title": "Category",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op"
+      ],
+      "title": "DocumentList",
+      "type": "object"
+    },
+    "DocumentPermission": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "document_permission",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "allow_external": {
+          "title": "Allow External",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "version",
+        "allow_external"
+      ],
+      "title": "DocumentPermission",
+      "type": "object"
+    },
+    "DocumentRead": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "document_read",
+          "title": "Op",
+          "type": "string"
+        },
+        "citation": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Citation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "citation"
+      ],
+      "title": "DocumentRead",
+      "type": "object"
+    },
+    "HistoryDelete": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "history_delete",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "id"
+      ],
+      "title": "HistoryDelete",
+      "type": "object"
+    },
+    "HistoryList": {
+      "additionalProperties": false,
+      "properties": {
+        "offset": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "op": {
+          "const": "history_list",
+          "title": "Op",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op"
+      ],
+      "title": "HistoryList",
+      "type": "object"
+    },
+    "HistoryRead": {
+      "additionalProperties": false,
+      "properties": {
+        "offset": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "op": {
+          "const": "history_read",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "id"
+      ],
+      "title": "HistoryRead",
+      "type": "object"
+    },
+    "KnowledgeQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "knowledge_query",
+          "title": "Op",
+          "type": "string"
+        },
+        "query": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Query",
+          "type": "string"
+        },
+        "external": {
+          "default": false,
+          "title": "External",
+          "type": "boolean"
+        },
+        "rerank": {
+          "default": false,
+          "title": "Rerank",
+          "type": "boolean"
+        },
+        "category": {
+          "default": "all",
+          "enum": [
+            "all",
+            "general",
+            "study",
+            "work",
+            "life"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "answer_style": {
+          "anyOf": [
+            {
+              "enum": [
+                "extract",
+                "strict_cite",
+                "explain",
+                "quiz"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Answer Style"
+        },
+        "custom_prompt": {
+          "default": "",
+          "maxLength": 300,
+          "title": "Custom Prompt",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "query"
+      ],
+      "title": "KnowledgeQuery",
+      "type": "object"
+    },
+    "MCPRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "mcp_request",
+          "title": "Op",
+          "type": "string"
+        },
+        "request": {
+          "additionalProperties": true,
+          "title": "Request",
+          "type": "object"
+        }
+      },
+      "required": [
+        "op",
+        "request"
+      ],
+      "title": "MCPRequest",
+      "type": "object"
+    },
+    "MemoryAdd": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_add",
+          "title": "Op",
+          "type": "string"
+        },
+        "kind": {
+          "default": "semantic",
+          "enum": [
+            "semantic",
+            "event"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "key": {
+          "maxLength": 80,
+          "minLength": 1,
+          "title": "Key",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Content",
+          "type": "string"
+        },
+        "importance": {
+          "default": 0.6,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Importance",
+          "type": "number"
+        }
+      },
+      "required": [
+        "op",
+        "key",
+        "content"
+      ],
+      "title": "MemoryAdd",
+      "type": "object"
+    },
+    "MemoryDecision": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_decide",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "confirm": {
+          "title": "Confirm",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "revision",
+        "confirm"
+      ],
+      "title": "MemoryDecision",
+      "type": "object"
+    },
+    "MemoryDelete": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_delete",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "revision"
+      ],
+      "title": "MemoryDelete",
+      "type": "object"
+    },
+    "MemoryEdit": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_edit",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "content": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "revision",
+        "content"
+      ],
+      "title": "MemoryEdit",
+      "type": "object"
+    },
+    "MemoryList": {
+      "additionalProperties": false,
+      "properties": {
+        "offset": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "op": {
+          "const": "memory_list",
+          "title": "Op",
+          "type": "string"
+        },
+        "status": {
+          "default": "all",
+          "enum": [
+            "all",
+            "candidate",
+            "conflict",
+            "confirmed",
+            "rejected",
+            "superseded"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op"
+      ],
+      "title": "MemoryList",
+      "type": "object"
+    },
+    "MemorySearch": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_search",
+          "title": "Op",
+          "type": "string"
+        },
+        "query": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Query",
+          "type": "string"
+        },
+        "since": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Since"
+        },
+        "until": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Until"
+        }
+      },
+      "required": [
+        "op",
+        "query"
+      ],
+      "title": "MemorySearch",
+      "type": "object"
+    },
+    "ReminderAdd": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "reminder_add",
+          "title": "Op",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "due_at": {
+          "format": "date-time",
+          "title": "Due At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "title",
+        "due_at"
+      ],
+      "title": "ReminderAdd",
+      "type": "object"
+    },
+    "ReminderDecision": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "enum": [
+            "reminder_confirm",
+            "reminder_cancel",
+            "reminder_ack"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "id"
+      ],
+      "title": "ReminderDecision",
+      "type": "object"
+    },
+    "ReminderList": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "reminder_list",
+          "title": "Op",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op"
+      ],
+      "title": "ReminderList",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "document_delete": "#/$defs/DocumentDelete",
+      "document_import": "#/$defs/DocumentImport",
+      "document_list": "#/$defs/DocumentList",
+      "document_permission": "#/$defs/DocumentPermission",
+      "document_read": "#/$defs/DocumentRead",
+      "history_delete": "#/$defs/HistoryDelete",
+      "history_list": "#/$defs/HistoryList",
+      "history_read": "#/$defs/HistoryRead",
+      "knowledge_query": "#/$defs/KnowledgeQuery",
+      "mcp_request": "#/$defs/MCPRequest",
+      "memory_add": "#/$defs/MemoryAdd",
+      "memory_decide": "#/$defs/MemoryDecision",
+      "memory_delete": "#/$defs/MemoryDelete",
+      "memory_edit": "#/$defs/MemoryEdit",
+      "memory_list": "#/$defs/MemoryList",
+      "memory_search": "#/$defs/MemorySearch",
+      "reminder_ack": "#/$defs/ReminderDecision",
+      "reminder_add": "#/$defs/ReminderAdd",
+      "reminder_cancel": "#/$defs/ReminderDecision",
+      "reminder_confirm": "#/$defs/ReminderDecision",
+      "reminder_list": "#/$defs/ReminderList"
+    },
+    "propertyName": "op"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/MemoryList"
+    },
+    {
+      "$ref": "#/$defs/MemoryAdd"
+    },
+    {
+      "$ref": "#/$defs/MemoryDecision"
+    },
+    {
+      "$ref": "#/$defs/MemoryEdit"
+    },
+    {
+      "$ref": "#/$defs/MemoryDelete"
+    },
+    {
+      "$ref": "#/$defs/MemorySearch"
+    },
+    {
+      "$ref": "#/$defs/HistoryList"
+    },
+    {
+      "$ref": "#/$defs/HistoryRead"
+    },
+    {
+      "$ref": "#/$defs/HistoryDelete"
+    },
+    {
+      "$ref": "#/$defs/DocumentList"
+    },
+    {
+      "$ref": "#/$defs/DocumentImport"
+    },
+    {
+      "$ref": "#/$defs/DocumentDelete"
+    },
+    {
+      "$ref": "#/$defs/DocumentPermission"
+    },
+    {
+      "$ref": "#/$defs/DocumentRead"
+    },
+    {
+      "$ref": "#/$defs/KnowledgeQuery"
+    },
+    {
+      "$ref": "#/$defs/ReminderList"
+    },
+    {
+      "$ref": "#/$defs/ReminderAdd"
+    },
+    {
+      "$ref": "#/$defs/ReminderDecision"
+    },
+    {
+      "$ref": "#/$defs/MCPRequest"
+    }
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

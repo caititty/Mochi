@@ -1,0 +1,621 @@
+{
+  "scope": "CSQ1 compact LTC2937 convergence bench; retained RRC4 ERC error, no safety or auxiliary-source approval",
+  "files": [
+    {
+      "file": "config/compact_sequencer_B2.json",
+      "sha256": "08f6cb0f55f1363f94005949df52b87b5d262e6a531af5ac0fcd740a0a7250fb"
+    },
+    {
+      "file": "electronics/compact_sequencer_B2.json",
+      "sha256": "6d85312911f32fdb06bf9e29262f0ef4ac142521eda215db33f20293c5288f79"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/01_sheet.kicad_sch",
+      "sha256": "c6f084f345c6733dec12872044372d0ec0d8067ce8654cc7bf53bbea446b093f"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/02_sheet.kicad_sch",
+      "sha256": "94d122a2f965603e78a89c2fb7e285b84fa13cefb352ea4508fd1ae26252bb35"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/03_sheet.kicad_sch",
+      "sha256": "4e60745af5fdb72901a51bd9609ccb81bb1a8c266ccd55a45cc9c37f570bbfac"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/04_sheet.kicad_sch",
+      "sha256": "f9dbb7b7f4026cfbd73982a518aff2c08e88b6ad50ccc024cf0493b67d061e60"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/05_sheet.kicad_sch",
+      "sha256": "d25fdd095612a1e8be984c17073f9f95e2377fee12f77014d49570b95d2ec1d4"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/06_sheet.kicad_sch",
+      "sha256": "88139598e8691ece6d8e155e4e08f574f0d0ee1d208e668d44dc1e97da7d90cb"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/07_sheet.kicad_sch",
+      "sha256": "9af5fb4cb0d5e3a9d0381f42fb79bb0878f3fe05809c40efe9433172203d761d"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/08_sheet.kicad_sch",
+      "sha256": "429823744ce35be73bbf13d9f223d791a188a50fe9364ea64760248d26a556e9"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/09_sheet.kicad_sch",
+      "sha256": "c147b981be3f25e5419d073b760c4747413beffb8460d5e0c32afa63861dd03e"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/10_sheet.kicad_sch",
+      "sha256": "bc4ef3a76d1d1a3a542da7f9a65b08405a1ea59ca82c6143d5a0701f1905cf07"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/11_sheet.kicad_sch",
+      "sha256": "24fbce276c49ea96d159f340fc8de72da4da14779c36d972701475495c9e6d15"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/12_sheet.kicad_sch",
+      "sha256": "04594857b8760de036d99263a8c95c347c9abc2775a6594c6cd5d73b1ef0575d"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/13_sheet.kicad_sch",
+      "sha256": "3bf1e6340e4ebb2f41cbb2e2d49ab318fbc13ff1ff665d4ab4683ca933998b8c"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/14_sheet.kicad_sch",
+      "sha256": "c9fbd5c84772fe91079ba58fa4479659f07d93369742d9b16f1ca67ebc7b356f"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/15_sheet.kicad_sch",
+      "sha256": "7ad7b96b6fc040512dc7b137a479f56dc42a982278b4d2c858d78075111fd787"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/16_sheet.kicad_sch",
+      "sha256": "a8a120b44774cee28bdb9946aaf1b041adaad928e2b0affd78cbe60f683d5729"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/17_sheet.kicad_sch",
+      "sha256": "41634474ab6d8b84e539b4f6c120e3e61a858f826b0334c9cf537d0dce3e29ee"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/18_sheet.kicad_sch",
+      "sha256": "b869c76109174079b1b13852ce771a41ba76a5ff51eb50d31bfc9b9267458c40"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/19_sheet.kicad_sch",
+      "sha256": "b4fd728a443b9db4557cda1f5225412a4074495efc55db66bf86c3adb3e4f011"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/20_sheet.kicad_sch",
+      "sha256": "6fa171ffe856ff7a67ebcbcda13e04346a696c468b65ec222165a5cdd0132973"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/21_sheet.kicad_sch",
+      "sha256": "844a44d9ef84ccac5b5ce634dd83d3b98f2e26b2fc42ced1c76745d5f58c9c8d"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/22_sheet.kicad_sch",
+      "sha256": "bf977daa6fda5b6f475a9d671ab8d34d9a6a10ad8b1726eb294525f6d807413e"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/23_sheet.kicad_sch",
+      "sha256": "880facd944e5e16aa84d7dc4be6ee3b7410c49c2a7cad82454310f4bc94cd7ec"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/24_sheet.kicad_sch",
+      "sha256": "de1c943a7891a392943941c05d9073d172add04c9f0a90fc60b675d1c0ce29d5"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/25_sheet.kicad_sch",
+      "sha256": "125aa22f7cecde29ab9c422bcd6e1af5e86abf8ad62e44fc3ab710220c3eee67"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/26_sheet.kicad_sch",
+      "sha256": "7840256ba536d62fc6558578b9c0ba905847c0e07177b7af69bb16fb09750e26"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/27_sheet.kicad_sch",
+      "sha256": "063c67513537f12cff6a283d8267b307ed1a837950a633ed66de05846bf3fdcb"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/Mochi_CSQ1.kicad_sym",
+      "sha256": "8d8ebdfe7b8433a4715c219c7a5fe5619beffda71a2641fa7d4afbb7749ffcb2"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_prl",
+      "sha256": "1f24451fb28ee2b5d4d89a8d1bd5a0a0cc4b1f5da49d727b2a6e2f1d95ce2d6b"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_sch",
+      "sha256": "6c402965cef9a82a87b12de2d5fbb33c4d6e602a280e934c79c852656b9acf21"
+    },
+    {
+      "file": "electronics/kicad_compact_sequencer_B2/sym-lib-table",
+      "sha256": "5bdc0e013c32f6156e5f1168c4142b2c38b35183e7d759ba5513655a59cf9fe8"
+    },
+    {
+      "file": "electronics/power_network_B24.json",
+      "sha256": "d6ce2640579ab68c84a739c074ee254b229d17fed3feaa5bdab12fdcd4904238"
+    },
+    {
+      "file": "electronics/recovery_B2.json",
+      "sha256": "c6181007848a8a5bf01a4b0a480b41dbd5c133d87aeb81d4d7462c9a0e1467de"
+    },
+    {
+      "file": "output/B2_COMPACT_SEQUENCER_REVIEW.html",
+      "sha256": "15d1431ead211f5cdf4ac136d2b93e942da98d330edf126bd1caa390bd021dfa"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].png",
+      "sha256": "b6e10806df00e238d0351198ec3768252fd20a53a3f7a0a8fd4f8d3b560735f9"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [1].svg",
+      "sha256": "c368f4693e7eab526d32cd4ab8400212443a4a012107d187a9c4c9cc43e3967e"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].png",
+      "sha256": "c995156a420130b676c6ebdd0e59c695cdc0019678cf3549c38f9bc5953f36d4"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 LTC2937 6-channel sequencer and monitors [2].svg",
+      "sha256": "0aa9630e7e0dca8765142e39a85c6a5c577a5ee700d4c31865a2e7f7500bd032"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 dual-path battery qual and external health cutoff.png",
+      "sha256": "11d1f7666271d10bccba3237a4073141c025c444ab38ad1901c394dd60b3b1fb"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 dual-path battery qual and external health cutoff.svg",
+      "sha256": "1c3376d7f32b1657d6ec5032cef93fde9b03e2aa3b1bab4a2d0dfbea53bfcab7"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 independent CC source qualifier.png",
+      "sha256": "83c2002455aa18cdd5489eb49b36679ca01c420db19e7e340bff2358d286af22"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 independent CC source qualifier.svg",
+      "sha256": "0989cb9cfcfc6e3a3fb0e4af16288a5eff123a55fc42bed530afe15437d059c8"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 isolated auxiliary MUX (RC1).png",
+      "sha256": "d608c1d0b2b223f9a3ff6a6c8e396e9d9d6ddbd29e43c959a42518ffa43a0104"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 isolated auxiliary MUX (RC1).svg",
+      "sha256": "043b78ad058d9fa281fbc7d993d7b9251774d3869469177d49ceab9d4bfbf404"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [1].png",
+      "sha256": "441c320734fcc35f71157e54e7924579aeb7622fbcd7129cde723faccba44750"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [1].svg",
+      "sha256": "97a09f3e38ad7e37647167b83bc799d4bee4bb71cf5e7de2c3e9396fa4ebc5df"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [2].png",
+      "sha256": "6cd4e37119aef2ceb2ca7eb1ab75818f0de2e7b7ea8e6919c353fe6ad095c844"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-CSQ1 local-confirm arm latch and independent enable gates [2].svg",
+      "sha256": "5f3852f5220eb0df76344ab001b440ee5db827d33a404b7cb9462b03d1aace55"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charge CE candidate - controller OPEN.png",
+      "sha256": "ab66a8e82134837691112c0808f0c25a0e66d0d67805c1bd8b5e43adcb6a32c4"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charge CE candidate - controller OPEN.svg",
+      "sha256": "6e18a7fb495b5226967313aa968cff5cef93ec219d91760e97b9b49bb02c0f9f"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [1].png",
+      "sha256": "6fd2b274565738f1a8d57bcfb67d4919d68c661d4abcd5c307871d4ff63d5ae5"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [1].svg",
+      "sha256": "c53b139275be46e97ff7421d5531692ae99c1cc7e61637c465418905339ee815"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [2].png",
+      "sha256": "1ba5fd815c563a83be862160ed7e18be7a02172b74c06d0a43a101a768e3a46b"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Charger - implementation OPEN [2].svg",
+      "sha256": "2d6d50a5b88d9a03173b3d386bd45dad0a820ce63d55404ccd80b06188b6e37c"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Fault recovery requalification.png",
+      "sha256": "36fe8b0892b53dfd69a9293914c24b0b326bd242f82fcd5c7d5ff73d01a83fc1"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Fault recovery requalification.svg",
+      "sha256": "2af0d54b18520e4be226174c4fbdfbf2d54756b53c703ce3e9cf0493983a8ddc"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [1].png",
+      "sha256": "97901dc4dad79eea047fe1861287182a203f7a825f980c18e4d6f1dc0670bb15"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [1].svg",
+      "sha256": "a603866574df67ae592e9eec42384010c3b9f5420112a29783427b48e7a3ee5c"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [2].png",
+      "sha256": "3d5c98d98335a26d2dce41b19123f524c25536181fe33a739d377addd2298ec2"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Main cutoff and local edge arm [2].svg",
+      "sha256": "440abac513de7496148f66ee034683dcd0377689ae5bcd41267212b136e2a52e"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Normal-wiring boundary assumptions.png",
+      "sha256": "5cc5ec4d9a2357aced72fa78d4aa4ddfb4ac0ee36a7ae04e6795648a5700064c"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Normal-wiring boundary assumptions.svg",
+      "sha256": "bf442c4f2383c09420deeba1d3697ed214b57f49e2a097ed80007e8f188ea34b"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-OFF-seen and run health.png",
+      "sha256": "ec840b288b900d2b6a91a7a1d206a303219ed0066c224e797259b7554d79c4bd"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-OFF-seen and run health.svg",
+      "sha256": "2b7651a328696d503cb94d61e4e2643d8ab15dbc56ab2c71a83dc23900a0f202"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Power ports and CC candidate.png",
+      "sha256": "5c2a83e66d03a7cd4f03d580973f7aed642d302ddb98725a8d412717f5fdc4d2"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Power ports and CC candidate.svg",
+      "sha256": "0a794c35c18cb4753857d9ff8c2ae2041488e99146417cee074c2c9a361d421f"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [1].png",
+      "sha256": "4500155b2163e24162ee671a4c0e277136780eb9b577b3e0e66f623eb714b8c8"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [1].svg",
+      "sha256": "02a09c85a01684729aa9b379816fd2ec7cc53a71e32db40aef86a75123df6fc9"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [2].png",
+      "sha256": "a6275e10d15dcc6b326d6bacbba9e5e51e7a1e3e4eb266ba46bbc88b83dd14e1"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE CORE energized health [2].svg",
+      "sha256": "e1c3aafbf18d032607d71c3908ba155944b1bb6009e118b233bd2b442ef96c9c"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [1].png",
+      "sha256": "30c51bd696c0d08633c6937677af827a3f36b58ed6684740b55f5fa6aff3b06c"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [1].svg",
+      "sha256": "406350aa7f19cb0ef06987f5550e0b1b7fa49152656af41f5374a820b1cfe883"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [2].png",
+      "sha256": "0523a6f392b16aa723571ea3de8f7bda8dd76a651a616dcb446d929f68c03548"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE PACK energized health [2].svg",
+      "sha256": "65655d3a0ee24c3afea694e480a2abab013c44ea956f69ec0ea14c4008ebcde8"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE switch - permanent EOL.png",
+      "sha256": "911bcc786c444de9665cf1ededa8430e4793a2370e8518b6b36cc46df0fdb564"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-REMOTE switch - permanent EOL.svg",
+      "sha256": "fbad445e476cf82334cade83fa097b7f755cb8639a4a7ce6f34becac0df96750"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [1].png",
+      "sha256": "d6eb7f339035439c50d78272462a7b125d3bc974bff633b85459983f40388573"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [1].svg",
+      "sha256": "9b9efd0b1a746f79106600774612f3de91f0063108af2f7b151552e6951c7f8c"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [2].png",
+      "sha256": "217f1c3cf2447d1368f902b2f1936ccd2f8caf06154af2236888b837ad4bfc00"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Ratiometric window comparators [2].svg",
+      "sha256": "db73ce525b1f8595a6058efbbae2d47a8d71a7a6bb50cd1ef538eb10dd8de1d7"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Run enable and raw USB veto.png",
+      "sha256": "dc04ab0e6e110d29ee55441be1dd8d51fb565e36a258ea4b2312cff84f30d736"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Run enable and raw USB veto.svg",
+      "sha256": "f37cdf28e7cab3ac497142f5bb57bb9bb677ffafc0c3ade58b68afa761a2273c"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Switch receiver and filter.png",
+      "sha256": "6f1a502133ab48a3490427b45864d03d881c62f3f4f17add4810ce7b5df59d65"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-Switch receiver and filter.svg",
+      "sha256": "b5ece025964dfdc48fbf0c1bfde514448ade7c1260c38e2ec40c8a930908950f"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [1].png",
+      "sha256": "b9604d4fb84c1863cd695774af02c90eadbb99ac8fd2fb2b31abc8e381d383de"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [1].svg",
+      "sha256": "a5860ad7dee117b3e671cc27b5437601ebde4a7c92768961c7ca33d15d403b42"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [2].png",
+      "sha256": "2e50dcf6bc86c7708b812c92a79f70b5661efa0c8c0d64003a44de5c025828a0"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2-USB input - qualification OPEN [2].svg",
+      "sha256": "de8477442bbc00cda1cb29b1df43bee3821d63363f8643680d41cc3e88e31061"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2.png",
+      "sha256": "83b4a59dd1bf13f2d0623413cefa0c54df082181902cde45da35c9b3a4cc49b2"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/mochi_compact_sequencer_B2.svg",
+      "sha256": "400aee74549f9d447bb63f9410ccaf6188b7800828e3a99cc89c10c6658b8a26"
+    },
+    {
+      "file": "output/electronics/compact_sequencer_B2/netlist.xml",
+      "sha256": "3f365f93ed7f15b68786f682ca8452f161c89cf56185e456a30e634fcf193265"
+    },
+    {
+      "file": "reports/B2_compact_sequencer_review.md",
+      "sha256": "35f864b1af6d0f0e8808650af9f6f1584b76d235c5f250882459b9c96d5cecf1"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/IC_current_ledger.csv",
+      "sha256": "6260ef803410a59170c352ecdb1fc81a6e8b271bd12bcc7a25fb8231f8056320"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/LDO_thermal_pressure.csv",
+      "sha256": "75c88dc6cfeba251e32328665a4c5101257c7f404f095ffdb23692aa8f4f711e"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/LVC_inputs.csv",
+      "sha256": "8b9f9b2dcb47ce4eaea8e1c16fa99976b2042755bef296d85d82ed809ae5cfb2"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/capacitance_ledger.csv",
+      "sha256": "92b7e9713dade05dc6ab74ecc0da1e57689a5efca81b4d354e8c9a73a91bfb3c"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/checks.json",
+      "sha256": "579e9ed9c5b41cea37e3add41cf58fe0c705244c5543a9ee94cb53cf5bbd5c00"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/current_pressure.csv",
+      "sha256": "e2a484c55cde9c1091b2c6459e25671deeec781487fcd1cddd82e3c5e889c14d"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/enable_cutset.csv",
+      "sha256": "9a380f2bf9d254cc24bbea3d6208b645ec81679c8a4dda07b0b10928808e14a0"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/erc.json",
+      "sha256": "7ddd76918acaa5b1c2076cf613dc32507c6357ecd94f8a837ff113c64645703b"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/migration_plan.csv",
+      "sha256": "49b7b4f8c7cbf5fff79544284cd9fd31014aba68e081a04f830d831358831204"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/native_execution.json",
+      "sha256": "32d698e326b5743480f36f114b4943782b75ec79a6484eaa31cf655bef8bcfec"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/native_verification.json",
+      "sha256": "0748d9ba1515f0d8033d678f240caac63f5a3ff389296e7794670c2ca113353c"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/nominal_trace.csv",
+      "sha256": "8430232b87df0586dc12ccb36dedbe6a671ee4aaf0e8c1a04579dd613f6b1e20"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/resistor_pressure_branches.csv",
+      "sha256": "8ad5d647a350bd1d0edc3358a3d8c9250b337837851ff5b6fc1ae615c22d4f9a"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/sheet_index.json",
+      "sha256": "3899eebb107ad984b7d3e6a5b32c8818b0d4d0ef388a11ee98c95c646c748f09"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/startup_pressure.csv",
+      "sha256": "6d2f66744982ffcc080d769bb32df1e33724adb3bba6162afde8be7b245815fe"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/threshold_corners.csv",
+      "sha256": "4101f8c5def70ec02a1e58036988c0520f01ad72888a086ab0459702abf265fb"
+    },
+    {
+      "file": "reports/compact_sequencer_B2/timing_corners.csv",
+      "sha256": "bb54031d048c5b30cd6c92c117076331c014d6313e08218f0fcd123436470065"
+    },
+    {
+      "file": "research/b2/sources/tmp390.pdf",
+      "sha256": "49bba45b91c8e4671d75692696c183eebd4f075ee674be362d84286b41389a95"
+    },
+    {
+      "file": "research/b2/sources/tusb320lai.pdf",
+      "sha256": "62f7b3f65338e25ebd6fd46ef04474ba806b06b1cc04bc0b3d7b8191b01ca87d"
+    },
+    {
+      "file": "research/b22/sources/sn74lvc1g06.pdf",
+      "sha256": "cd5a6836d22be6b78edced8422d4b903db2c7b8abbfe7cf45d76e14bbe63a275"
+    },
+    {
+      "file": "research/b22/sources/sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a"
+    },
+    {
+      "file": "research/b22/sources/sn74lvc2g08.pdf",
+      "sha256": "75dff6a7b9ba988865b776e0f7c5dd2855f13f64f05bfcda3b1baec886007199"
+    },
+    {
+      "file": "research/b22/sources/sn74lvc2g14.pdf",
+      "sha256": "a38d473910e6ebc719730b0d8f3ec71672daa02bc51cf0eb4e74b8067974068b"
+    },
+    {
+      "file": "research/b22/sources/sn74lvc2g32.pdf",
+      "sha256": "6a22b3c7445d250e3e9e4f335e5bc9cff1aee0b3d3a1184a9a4a62f32b48f71c"
+    },
+    {
+      "file": "research/b22/sources/tlv704.pdf",
+      "sha256": "4e3d09609c7cbe65cc991e6fd37e3ab07b0a2bbd0fedfd6c913e51541dfa7158"
+    },
+    {
+      "file": "research/b22/sources/tps3808.pdf",
+      "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83"
+    },
+    {
+      "file": "research/b23/sources/sn74lvc2g00.pdf",
+      "sha256": "e15782a519f712eed3d794da178f8ca94af402b7960e71ae5ce192729a74a564"
+    },
+    {
+      "file": "research/b23b/sources/tlv7044.pdf",
+      "sha256": "6dc3780f7b59b4ba9e26c9f8f088e409ddef650e43cb07c5ed0c1dc4d8c95e60"
+    },
+    {
+      "file": "research/charge_monitor_B2/sources/tlv6700.pdf",
+      "sha256": "b97ac5c46caafd69bb762ee3da123e7906fb68394f552455a51b41385890c2fc"
+    },
+    {
+      "file": "research/compact_sequencer_B2/bom_overrides.json",
+      "sha256": "071905883674b540e28e5e14e3c9f34fed54b7d3b3ab12e6710991e2622b0ed2"
+    },
+    {
+      "file": "research/compact_sequencer_B2/pin_audit.json",
+      "sha256": "9a3d65512d683893570c57b338dbb9690912336a170c08df547713168b2e38d6"
+    },
+    {
+      "file": "research/compact_sequencer_B2/source_manifest.json",
+      "sha256": "d2fde6a41e76f320de6ff0f7a2d9c72adc8119b1c3554a0659090410d9d70414"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B211_tusb320lai.txt",
+      "sha256": "bdd6e25585189665a9a3a71934ca7575a7a3037e1595bf67719a28d4d6b59872"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B213_tmp390.txt",
+      "sha256": "e01097db01902861562ae82164c9fbc63015de3c8f2bbb521b9c2b8380addeb8"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B225_tps3808.txt",
+      "sha256": "f3224c790e13595a8abe0d295b71801c955c08cc28c24d7f8adb34d851e563d3"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B226_sn74lvc1g74.txt",
+      "sha256": "077821c3d5ab487b9b3c3d50bf683b0ee2d8c0f5e4dad4a081ec147ebec2daf6"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B228_tlv704.txt",
+      "sha256": "159e8153230270d32adfb2b25d64758886e777972ae7bb27e29c970fd0924f59"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B229_sn74lvc2g08.txt",
+      "sha256": "37e25b58defb573534e0b61c7ed3eff1be10f20541fefacca205264d2e77da5f"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B230_sn74lvc2g32.txt",
+      "sha256": "b7e9a639ceeb3df1cf9cd09049c20c3537dd690ba29bc2641260ec12f994f129"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B231_sn74lvc2g14.txt",
+      "sha256": "5e9d9d445fe6f7a6c48fd5084a84d4aa805b047fd2c9f1c9cddb7b3f12549216"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B232_sn74lvc1g06.txt",
+      "sha256": "90a6e90f6194b12330485eff1648bbd977d7d37ec82faf28d0ddb59ad8f9f678"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B235_sn74lvc2g00.txt",
+      "sha256": "40023c5620c8b429125444e0c67598480a3e32fa6b59fdb7f0b1470d3ed344c5"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/B240_tlv7044.txt",
+      "sha256": "7434bf2ee0c4982fbcbc8b4fca07de4d5c9dade07a60bf5f940b2937eb357d24"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/BM01_tlv6700.txt",
+      "sha256": "59bc083104a660b608e25b796fb092652f367a615ec7f0d5e688d9e6d6959ff1"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/BR01_tps2116.txt",
+      "sha256": "bf6e6a7fe42496317b0703c7d96ff28c6500d45ca932d46dfcec994ac5ce50a9"
+    },
+    {
+      "file": "research/compact_sequencer_B2/text/BR02_LTC2937.txt",
+      "sha256": "ea465533a7784bcefafa5714a363dbd53b796ec3ca2b84f01d7f9953db2a9774"
+    },
+    {
+      "file": "research/recovery_B2/sources/LTC2937.pdf",
+      "sha256": "1b17111e6cd0438f997646ac6e72f6f99c35bfd6eee599b544e57ec503c4b417"
+    },
+    {
+      "file": "research/recovery_B2/sources/tps2116.pdf",
+      "sha256": "5babd88afb84e2e65c9c0da23b75f85758c0c730e34102a0fb746ac9573ed1d5"
+    },
+    {
+      "file": "scripts/build_compact_sequencer_B2.py",
+      "sha256": "cdeeb8cfc57830549d1d7981803d2669d2aefa0fa7e304663f2d6a78e56de751"
+    },
+    {
+      "file": "scripts/build_kicad_compact_sequencer_B2.py",
+      "sha256": "244b5d59b3b9ecf00af8141676e84bacbe754b4d990d2c15dd07c598be0f54cf"
+    },
+    {
+      "file": "scripts/build_kicad_power_B22.py",
+      "sha256": "89a1423ee1b7cac688149e48756ea3e8ed36c95d4e2cff3d1b8618630cbaed5d"
+    },
+    {
+      "file": "scripts/build_kicad_power_B23.py",
+      "sha256": "4d95b9169a1d1d9426d3ad3155d038684ebd2677d6e4f7c0e365e80c92e52467"
+    },
+    {
+      "file": "scripts/build_kicad_power_B24.py",
+      "sha256": "4d0993a02e92a6b012402d4e28785d7122cd7d77ddb4f03577d0695ea15d4e11"
+    },
+    {
+      "file": "scripts/build_kicad_power_integration_B2.py",
+      "sha256": "0da9ad9e65f43c9f6e2ab39436f799646becbc66179827b779ea75871f6dd443"
+    },
+    {
+      "file": "scripts/check_compact_sequencer_B2.py",
+      "sha256": "87f78aba0b6404388df7816a26a0be38e604608f7891ee41dc850698fd935c89"
+    },
+    {
+      "file": "scripts/compact_sequencer_model_B2.py",
+      "sha256": "414d779b57905c675c97e5a83f079505191027ed047855c23796be74d347967f"
+    },
+    {
+      "file": "scripts/kicad_network_review.py",
+      "sha256": "0c5b0622c84a093432ae7fc7eafce65ddc2c799d966d0a6b738cca120547bbb7"
+    },
+    {
+      "file": "scripts/prepare_compact_sources_B2.py",
+      "sha256": "3d20ba500e7b6aa5e477882d5ff7df2038468b16859f3df7d9326cb8c49b037e"
+    },
+    {
+      "file": "scripts/write_compact_sequencer_report_B2.py",
+      "sha256": "83e5cf2709b320ad4661f34a1c5f9a298396607cff54f679c9c59eefc8e98229"
+    }
+  ]
+}

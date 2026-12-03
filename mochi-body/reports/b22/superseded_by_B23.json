@@ -1,0 +1,6 @@
+{
+  "status": "SUPERSEDED_DO_NOT_USE",
+  "current_report": "reports/B23_power_design_review.md",
+  "reason": "Incorrect source pin identities in U7/U8/U9/U10; unsupported below-500mA BQ ILIM candidate. Old ERC/connectivity checks do not validate function.",
+  "old_evidence_preserved": true
+}

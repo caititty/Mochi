@@ -1,0 +1,426 @@
+{
+  "status": "PASS",
+  "scope": "export integrity only, not design/manufacture validation",
+  "failures": [],
+  "parts": [
+    {
+      "name": "mcu",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 6.266915384731331e-16
+    },
+    {
+      "name": "display",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 3.7591812254701546e-16
+    },
+    {
+      "name": "mic",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 3.439841028518061e-16
+    },
+    {
+      "name": "amp",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 3.552713678800501e-15,
+      "relative_volume_error": 4.004998116045537e-16
+    },
+    {
+      "name": "speaker",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    },
+    {
+      "name": "servo",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 1.4210854715202004e-14,
+      "relative_volume_error": 5.7943409481998015e-16
+    },
+    {
+      "name": "battery",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    },
+    {
+      "name": "charger",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    },
+    {
+      "name": "boost",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 7.105427357601002e-15,
+      "relative_volume_error": 2.103831335756619e-16
+    },
+    {
+      "name": "gauge",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    },
+    {
+      "name": "touch",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 1.7406048164699583e-16
+    },
+    {
+      "name": "usb",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    },
+    {
+      "name": "battery_tray",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 1.2890045909856754e-14,
+      "stl": {
+        "triangles": 684,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "name": "battery_lid",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 8.85975302935343e-15,
+      "stl": {
+        "triangles": 320,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "name": "bottom_cover",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 1.5040568094740936e-14,
+      "stl": {
+        "triangles": 1456,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "name": "frame",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 2.5417726366761645e-14,
+      "stl": {
+        "triangles": 3372,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "name": "screen_bracket",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 2.6548749692546008e-14,
+      "stl": {
+        "triangles": 608,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "name": "servo_cradle",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0,
+      "stl": {
+        "triangles": 72,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "name": "speaker_retainer",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 0.0,
+      "relative_volume_error": 2.2307070042079017e-14,
+      "stl": {
+        "triangles": 560,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "name": "mask_bezel",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 7.105427357601002e-15,
+      "relative_volume_error": 2.453837548087717e-14,
+      "stl": {
+        "triangles": 608,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "name": "usb_bezel",
+      "valid_after_import": true,
+      "max_bbox_error_mm": 1.7763568394002505e-15,
+      "relative_volume_error": 1.7709408006319622e-14,
+      "stl": {
+        "triangles": 320,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    }
+  ],
+  "assembly_valid_after_import": true,
+  "assembly_solid_count": 133,
+  "files": [
+    {
+      "file": "output/cad/mochi_assembly_P01.step",
+      "bytes": 2804033,
+      "sha256": "982453fd49699b3f45096c2f4903d50d6bccf7332c4b8e54d3dc236e999d95ac"
+    },
+    {
+      "file": "output/cad/mochi_review_volumes_P01.step",
+      "bytes": 2969229,
+      "sha256": "0598248007620a8834c8736092879133019f7ad1da9e96cd076e2c8469c6b424"
+    },
+    {
+      "file": "output/cad/model_manifest.json",
+      "bytes": 13788,
+      "sha256": "ea167a5c7f23d3ffba01986b18fd0c64c32e6b90edaa286ec98c12867a8cc6f2"
+    },
+    {
+      "file": "output/cad/parts_step/amp.step",
+      "bytes": 149507,
+      "sha256": "32fdfc34919ca34370a50d6740d32d492b64984b7932eac14c088c2c96646e21"
+    },
+    {
+      "file": "output/cad/parts_step/battery.step",
+      "bytes": 15483,
+      "sha256": "8c6626b2ee96a1d8115a75ff493373229c988a206d655fdc73ad758eaffeae6a"
+    },
+    {
+      "file": "output/cad/parts_step/battery_lid.step",
+      "bytes": 46605,
+      "sha256": "8eb67c200048f42f6174e3c8c6612c438924de14572e67dfe5f9da44c0c604b9"
+    },
+    {
+      "file": "output/cad/parts_step/battery_tray.step",
+      "bytes": 128944,
+      "sha256": "5e4013e5806579043680aedb7383e9c6cc4d18b19795377deca6c4a6039621b7"
+    },
+    {
+      "file": "output/cad/parts_step/boost.step",
+      "bytes": 32834,
+      "sha256": "08b5c8b9dccd42e319d6df8a460ac5295e69889a5557178f676eb061dc82e457"
+    },
+    {
+      "file": "output/cad/parts_step/bottom_cover.step",
+      "bytes": 61807,
+      "sha256": "00963ed798e557c424e67ae78fe6b268d077f113dd4a92d02ec26a5cf7a892d8"
+    },
+    {
+      "file": "output/cad/parts_step/charger.step",
+      "bytes": 15484,
+      "sha256": "de226a340eaa12e3185b48c6a3bfce75c515492b542a1943a5cff031301b96e8"
+    },
+    {
+      "file": "output/cad/parts_step/display.step",
+      "bytes": 740624,
+      "sha256": "0ea502042834343dd2f2e5500acd69ad52b748e1bd32ca2a0e9f0e55b7ca59ed"
+    },
+    {
+      "file": "output/cad/parts_step/frame.step",
+      "bytes": 323947,
+      "sha256": "af998637321a1f83554491bcdc9fe448be6bd324c87080a5395a4d6d43f0dc36"
+    },
+    {
+      "file": "output/cad/parts_step/gauge.step",
+      "bytes": 32940,
+      "sha256": "4e8115c7c0cbaede7c46ae727ddcd3a62fdd9a3fa034a934960edff62c5b30d6"
+    },
+    {
+      "file": "output/cad/parts_step/mask_bezel.step",
+      "bytes": 61354,
+      "sha256": "1c30d870914f194bd336f8e0b9118d2e3649ce92981890ed8363e8bebe63c74d"
+    },
+    {
+      "file": "output/cad/parts_step/mcu.step",
+      "bytes": 792113,
+      "sha256": "62566a391251f5ccf3be6dced0264b66e033293af5e96399f33b04d2063e8eaa"
+    },
+    {
+      "file": "output/cad/parts_step/mic.step",
+      "bytes": 133293,
+      "sha256": "142195cd39b900689a6e02bfb1c62006bee35715ee2fb63ceece56a74b1e19c0"
+    },
+    {
+      "file": "output/cad/parts_step/screen_bracket.step",
+      "bytes": 61333,
+      "sha256": "45dad15debdda09cdf8b830b9b64e58571d6c82cae9f7dd055e5ba23b7501438"
+    },
+    {
+      "file": "output/cad/parts_step/servo.step",
+      "bytes": 38618,
+      "sha256": "c766cc14f29c70442ab46bdb4cc25b627611c6d4a6bd9a05c50d036248c297c3"
+    },
+    {
+      "file": "output/cad/parts_step/servo_cradle.step",
+      "bytes": 60551,
+      "sha256": "a32e2c5bc9c19c2e9dd7584662234211348fbf68687dbfdd148b13147d429b3e"
+    },
+    {
+      "file": "output/cad/parts_step/speaker.step",
+      "bytes": 5655,
+      "sha256": "35b87bd44b2ce314ab5862527f45ad24b919a34013774a753974768f0293c7c8"
+    },
+    {
+      "file": "output/cad/parts_step/speaker_retainer.step",
+      "bytes": 9307,
+      "sha256": "5ff128ea770dddb103571dc41051ca7065e9f599b42e99a874a3bf7858700098"
+    },
+    {
+      "file": "output/cad/parts_step/touch.step",
+      "bytes": 83335,
+      "sha256": "96eb0cfa8f1b9c6afad6423c58c50e0bee4193adfe5e1737b4a13001437fe410"
+    },
+    {
+      "file": "output/cad/parts_step/usb.step",
+      "bytes": 15537,
+      "sha256": "7ffcb81a29599db2fd2f29b95769324c4aed9f45fa4827181d846bc10bd1a68a"
+    },
+    {
+      "file": "output/cad/parts_step/usb_bezel.step",
+      "bytes": 46416,
+      "sha256": "1f03fa4dbc3adb87adff1eab4cbb6e81ad1ab2d9e5d0f87a3d79288d40829f1c"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/battery_lid.stl",
+      "bytes": 16084,
+      "sha256": "1c2482e1f3cdcea836446c57770541e0793c7e6ca3b1c29a2492715378e02f6f"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/battery_tray.stl",
+      "bytes": 34284,
+      "sha256": "5f830ecf1e37009cc289de268e8816745325568732a91c3594c445f10eb41fca"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/bottom_cover.stl",
+      "bytes": 72884,
+      "sha256": "b3a3a41c490db742c82c1cbddcf7586fc7248ef97a138758452b9be1b14bbfcb"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/frame.stl",
+      "bytes": 168684,
+      "sha256": "a7acd8cb066c05d8af176ef310b39724d58088b42040c6bb2e9c7d981657b2ee"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/mask_bezel.stl",
+      "bytes": 30484,
+      "sha256": "5e58049f5a93a0dfc15002a909ef986548a48de9c860a0e746788fe7f0b39cb2"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/screen_bracket.stl",
+      "bytes": 30484,
+      "sha256": "41b6425ce4edfed083a4d580ac6543252fdef2eb427148657f205ae38909b92f"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/servo_cradle.stl",
+      "bytes": 3684,
+      "sha256": "a5d4b081174b5aaba955941c03b88bbbb7d0fc1145ab049cf3bf9d1df096f82e"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/speaker_retainer.stl",
+      "bytes": 28084,
+      "sha256": "d800055923703555262dd28a96262d59e07d2c2c5b2ee995d71f4ead7b81d124"
+    },
+    {
+      "file": "output/cad/print_concepts_stl/usb_bezel.stl",
+      "bytes": 16084,
+      "sha256": "c76911a032ccd04cc8daf42da1ef435bcd4d86ab7097163f5216d3b32f4d4a49"
+    },
+    {
+      "file": "output/cad/wireless/ec200u.step",
+      "bytes": 15885,
+      "sha256": "bcb0d8e55834a9d08f3322fb9dee819f241a0686164bab295c0a831e22947dc0"
+    },
+    {
+      "file": "output/cad/wireless/lte_antenna_allocation.step",
+      "bytes": 15550,
+      "sha256": "b6a9f80cb9b0826a31520eac6b3826b9160c6b2c2e8ff2f574b033beb8ef98bf"
+    },
+    {
+      "file": "output/cad/wireless/lte_bracket.step",
+      "bytes": 78555,
+      "sha256": "079d093900f590855bb2c78aa7bb0dde863c96eb60b677fcaf8a9882732f94fe"
+    },
+    {
+      "file": "output/cad/wireless/lte_bracket_CONCEPT.stl",
+      "bytes": 229684,
+      "sha256": "473a9933cd67079e590d101710b05bb2f84647946dc7e8c42a812e881633b3e7"
+    },
+    {
+      "file": "output/cad/wireless/lte_carrier.step",
+      "bytes": 30750,
+      "sha256": "a1e021ad54b1e7d18fe244054739c5f94de6c562908c2bab351c4ba8a19901f5"
+    },
+    {
+      "file": "output/cad/wireless/lte_level_shifters.step",
+      "bytes": 15810,
+      "sha256": "8d82c69c9dbc509176853f87643dff343980a8c39f16ce57b842561f113605f3"
+    },
+    {
+      "file": "output/cad/wireless/lte_power_parts.step",
+      "bytes": 15838,
+      "sha256": "68d3c8214127bca14e70df8e8d5bb09e2db14cac570011ee42a58d02a976160e"
+    },
+    {
+      "file": "output/cad/wireless/lte_service_connector.step",
+      "bytes": 15876,
+      "sha256": "1d22d96ab078f4d5642ad66a2862a06813aaa4c53b0323122c2d75fce04a4b8c"
+    },
+    {
+      "file": "output/cad/wireless/manifest.json",
+      "bytes": 3806,
+      "sha256": "4a8de53f558c370eef11835471795ef6ac686a01311baed4d63b09b8de2499d5"
+    },
+    {
+      "file": "output/cad/wireless/mochi_4g_clearance_review_P02.step",
+      "bytes": 3278312,
+      "sha256": "ddcb7e33423ee5e9d70373446c9d05abb8e5a9e845b45f202ba213a531802df5"
+    },
+    {
+      "file": "output/cad/wireless/mochi_4g_expansion_eval_P02.step",
+      "bytes": 3048020,
+      "sha256": "1cf6a5a15fccfe8df444f1d4a8b94276daaad93ef80a9609ed2e699fe9a9e5d1"
+    },
+    {
+      "file": "output/cad/wireless/mochi_wifi_ble_P02.step",
+      "bytes": 2821545,
+      "sha256": "b457ddef4ea3dd65e6d0058107d3ef869d7d07a03406941ef479e04054b8643f"
+    },
+    {
+      "file": "output/cad/wireless/mochi_wifi_ble_reservation_review_P02.step",
+      "bytes": 3109226,
+      "sha256": "b01cf0821b4b9dfe630a3ea80584dd01c00c231443129db774703699ec930bfc"
+    },
+    {
+      "file": "output/cad/wireless/nano_sim_holder.step",
+      "bytes": 15906,
+      "sha256": "4d61761a28b3bfe22b848c0ac1856f13ae5ec33eaadbb5196af8f3eb6bc832b8"
+    }
+  ]
+}

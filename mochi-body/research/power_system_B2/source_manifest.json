@@ -1,0 +1,140 @@
+{
+  "sources": [
+    {
+      "id": "B209",
+      "file": "research/b2/sources/bq25895.pdf",
+      "sha256": "2667a8d185cbf9138aed63f47616d35c0d0d29da877702b32b301caa55f8d404",
+      "text_file": "research/power_system_B2/text/B209_bq25895.txt",
+      "text_sha256": "87ecd56af24dfdcf2f6ae1f4442e26da87c576afcb777c088f2878bde2483278",
+      "url": "https://www.ti.com/lit/ds/symlink/bq25895.pdf"
+    },
+    {
+      "id": "B211",
+      "file": "research/b2/sources/tusb320lai.pdf",
+      "sha256": "62f7b3f65338e25ebd6fd46ef04474ba806b06b1cc04bc0b3d7b8191b01ca87d",
+      "text_file": "research/power_system_B2/text/B211_tusb320lai.txt",
+      "text_sha256": "bdd6e25585189665a9a3a71934ca7575a7a3037e1595bf67719a28d4d6b59872",
+      "url": "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf"
+    },
+    {
+      "id": "B213",
+      "file": "research/b2/sources/tmp390.pdf",
+      "sha256": "49bba45b91c8e4671d75692696c183eebd4f075ee674be362d84286b41389a95",
+      "text_file": "research/power_system_B2/text/B213_tmp390.txt",
+      "text_sha256": "e01097db01902861562ae82164c9fbc63015de3c8f2bbb521b9c2b8380addeb8",
+      "url": "https://www.ti.com/lit/ds/symlink/tmp390.pdf"
+    },
+    {
+      "id": "B224",
+      "file": "research/b22/sources/tps2553.pdf",
+      "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+      "text_file": "research/power_system_B2/text/B224_tps2553.txt",
+      "text_sha256": "76ab45d40bb29e7a1f1982dd3457b0851a095570f4866e9ba417c02f87ab542b",
+      "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf"
+    },
+    {
+      "id": "B225",
+      "file": "research/b22/sources/tps3808.pdf",
+      "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83",
+      "text_file": "research/power_system_B2/text/B225_tps3808.txt",
+      "text_sha256": "f3224c790e13595a8abe0d295b71801c955c08cc28c24d7f8adb34d851e563d3",
+      "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf"
+    },
+    {
+      "id": "B226",
+      "file": "research/b22/sources/sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a",
+      "text_file": "research/power_system_B2/text/B226_sn74lvc1g74.txt",
+      "text_sha256": "077821c3d5ab487b9b3c3d50bf683b0ee2d8c0f5e4dad4a081ec147ebec2daf6",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf"
+    },
+    {
+      "id": "B228",
+      "file": "research/b22/sources/tlv704.pdf",
+      "sha256": "4e3d09609c7cbe65cc991e6fd37e3ab07b0a2bbd0fedfd6c913e51541dfa7158",
+      "text_file": "research/power_system_B2/text/B228_tlv704.txt",
+      "text_sha256": "159e8153230270d32adfb2b25d64758886e777972ae7bb27e29c970fd0924f59",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv704.pdf"
+    },
+    {
+      "id": "B229",
+      "file": "research/b22/sources/sn74lvc2g08.pdf",
+      "sha256": "75dff6a7b9ba988865b776e0f7c5dd2855f13f64f05bfcda3b1baec886007199",
+      "text_file": "research/power_system_B2/text/B229_sn74lvc2g08.txt",
+      "text_sha256": "37e25b58defb573534e0b61c7ed3eff1be10f20541fefacca205264d2e77da5f",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf"
+    },
+    {
+      "id": "B230",
+      "file": "research/b22/sources/sn74lvc2g32.pdf",
+      "sha256": "6a22b3c7445d250e3e9e4f335e5bc9cff1aee0b3d3a1184a9a4a62f32b48f71c",
+      "text_file": "research/power_system_B2/text/B230_sn74lvc2g32.txt",
+      "text_sha256": "b7e9a639ceeb3df1cf9cd09049c20c3537dd690ba29bc2641260ec12f994f129",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g32.pdf"
+    },
+    {
+      "id": "B231",
+      "file": "research/b22/sources/sn74lvc2g14.pdf",
+      "sha256": "a38d473910e6ebc719730b0d8f3ec71672daa02bc51cf0eb4e74b8067974068b",
+      "text_file": "research/power_system_B2/text/B231_sn74lvc2g14.txt",
+      "text_sha256": "5e9d9d445fe6f7a6c48fd5084a84d4aa805b047fd2c9f1c9cddb7b3f12549216",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
+    },
+    {
+      "id": "B232",
+      "file": "research/b22/sources/sn74lvc1g06.pdf",
+      "sha256": "cd5a6836d22be6b78edced8422d4b903db2c7b8abbfe7cf45d76e14bbe63a275",
+      "text_file": "research/power_system_B2/text/B232_sn74lvc1g06.txt",
+      "text_sha256": "90a6e90f6194b12330485eff1648bbd977d7d37ec82faf28d0ddb59ad8f9f678",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf"
+    },
+    {
+      "id": "B235",
+      "file": "research/b23/sources/sn74lvc2g00.pdf",
+      "sha256": "e15782a519f712eed3d794da178f8ca94af402b7960e71ae5ce192729a74a564",
+      "text_file": "research/power_system_B2/text/B235_sn74lvc2g00.txt",
+      "text_sha256": "40023c5620c8b429125444e0c67598480a3e32fa6b59fdb7f0b1470d3ed344c5",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g00.pdf"
+    },
+    {
+      "id": "B236",
+      "file": "research/b23/sources/tca9406.pdf",
+      "sha256": "fdb80d682fbacd5ef18cbafc57e4d9375a295daa38da33721af6e055f8a7da61",
+      "text_file": "research/power_system_B2/text/B236_tca9406.txt",
+      "text_sha256": "be101a9e9e0cf9ca7a8e24aa54300da538ba9390b0b3aebab2615aae2b2cd3a5",
+      "url": "https://www.ti.com/lit/ds/symlink/tca9406.pdf"
+    },
+    {
+      "id": "B240",
+      "file": "research/b23b/sources/tlv7044.pdf",
+      "sha256": "6dc3780f7b59b4ba9e26c9f8f088e409ddef650e43cb07c5ed0c1dc4d8c95e60",
+      "text_file": "research/power_system_B2/text/B240_tlv7044.txt",
+      "text_sha256": "7434bf2ee0c4982fbcbc8b4fca07de4d5c9dade07a60bf5f940b2937eb357d24",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv7044.pdf"
+    },
+    {
+      "id": "BM01",
+      "file": "research/charge_monitor_B2/sources/tlv6700.pdf",
+      "sha256": "b97ac5c46caafd69bb762ee3da123e7906fb68394f552455a51b41385890c2fc",
+      "text_file": "research/power_system_B2/text/BM01_tlv6700.txt",
+      "text_sha256": "59bc083104a660b608e25b796fb092652f367a615ec7f0d5e688d9e6d6959ff1",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv6700.pdf"
+    },
+    {
+      "id": "BR01",
+      "file": "research/recovery_B2/sources/tps2116.pdf",
+      "sha256": "5babd88afb84e2e65c9c0da23b75f85758c0c730e34102a0fb746ac9573ed1d5",
+      "text_file": "research/power_system_B2/text/BR01_tps2116.txt",
+      "text_sha256": "bf6e6a7fe42496317b0703c7d96ff28c6500d45ca932d46dfcec994ac5ce50a9",
+      "url": "https://www.ti.com/lit/ds/symlink/tps2116.pdf"
+    },
+    {
+      "id": "BR02",
+      "file": "research/recovery_B2/sources/LTC2937.pdf",
+      "sha256": "1b17111e6cd0438f997646ac6e72f6f99c35bfd6eee599b544e57ec503c4b417",
+      "text_file": "research/power_system_B2/text/BR02_LTC2937.txt",
+      "text_sha256": "ea465533a7784bcefafa5714a363dbd53b796ec3ca2b84f01d7f9953db2a9774",
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC2937.pdf"
+    }
+  ]
+}

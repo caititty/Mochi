@@ -1,0 +1,137 @@
+{
+  "scope": "Review artifact integrity only",
+  "files": [
+    {
+      "file": "electronics/power_network_B24.json",
+      "sha256": "d6ce2640579ab68c84a739c074ee254b229d17fed3feaa5bdab12fdcd4904238"
+    },
+    {
+      "file": "reports/B24_charge_review.md",
+      "sha256": "a5a406f55d1be40b78093307e2504e71fc4d563e0d7683b83a9b50afd82b967c"
+    },
+    {
+      "file": "output/B24_POWER_REVIEW.html",
+      "sha256": "46bc899005b8f06efab3adc32db1de7be48b161be45d15d8fe845fa043f84ce1"
+    },
+    {
+      "file": "reports/b24/charge_review_checks.json",
+      "sha256": "4461af97aafb5f0739a95a37d975864d8674d7f51dc7ab5c964c00913df317cb"
+    },
+    {
+      "file": "reports/b24/charge_tests.json",
+      "sha256": "0070f613130d4a927ff8ce4c39f87c7b1465ab2aea22be6baaca550fdcc0dcfb"
+    },
+    {
+      "file": "reports/b24/charge_trace.csv",
+      "sha256": "7c28faa321fb8c31fc5b817ea90b58fcddf2e26be0b120308330a3b694c44f52"
+    },
+    {
+      "file": "reports/b24/kicad_verification.json",
+      "sha256": "049c002a73ac9ac56fc590325cf16cf6dbcb387ffc495f68201d7bbea0647a52"
+    },
+    {
+      "file": "reports/b24/kicad_erc.json",
+      "sha256": "31bedbfcd4b1832cd40b981fdef34afec9fba2a5a6ec0176cd0856f0511755a5"
+    },
+    {
+      "file": "reports/b24/candidate_instances.csv",
+      "sha256": "a4f0344cb7ace4d6836aa24d5f49fcf75dbf588fab89fc84313cab936f6f7932"
+    },
+    {
+      "file": "research/b24/pin_audit.json",
+      "sha256": "4ff5cac2c0a42867f3a0702c101757d06ee80c6207ccc65c2c6d24e928a8cd21"
+    },
+    {
+      "file": "firmware/body/include/charge_sequence_model.hpp",
+      "sha256": "1b47472928c994509110c92dbe779a9fc83391c9258a9ae06e83c64010816725"
+    },
+    {
+      "file": "firmware/body/tests/charge_sequence_checks.cpp",
+      "sha256": "576322fdac61fc33091244ab02c8318d0c9f0a2ecd584c086235cbceda8b3898"
+    },
+    {
+      "file": "scripts/build_charge_network_B24.py",
+      "sha256": "84a3c8772c59423c741a818ad550e7fdf49b13fc6d2b3905146406535603e33b"
+    },
+    {
+      "file": "scripts/test_charge_sequence.py",
+      "sha256": "e5ed02ba4f0ecf781fb75b7d0c40441c55d532e412cff66c8d45e31fd6800f2b"
+    },
+    {
+      "file": "scripts/build_kicad_power_B24.py",
+      "sha256": "4d0993a02e92a6b012402d4e28785d7122cd7d77ddb4f03577d0695ea15d4e11"
+    },
+    {
+      "file": "scripts/run_kicad_power_checks_B24.py",
+      "sha256": "4daee8d1a2ae6b1d0b01274609cdb79beec6fcd1819b1e635af5e9e2bd09eec3"
+    },
+    {
+      "file": "scripts/review_charge_B24.py",
+      "sha256": "5ee58340a5befffd558a8ecf7db36dc6de7cf078cd3efadaeaed7bdee7ea0aac"
+    },
+    {
+      "file": "electronics/kicad_B24/01_charger.kicad_sch",
+      "sha256": "c8b7361dfcc5f61ee12cbbc9ca45456b5662d4e568d00436f4036b0c90236882"
+    },
+    {
+      "file": "electronics/kicad_B24/02_input.kicad_sch",
+      "sha256": "a55027e0455784f108a838aa60eed3893328cbf35c49c0affb552f5748046568"
+    },
+    {
+      "file": "electronics/kicad_B24/03_safety.kicad_sch",
+      "sha256": "724c7903f2a59a50e2990f09f03907122e88fc885d3a5be739829c07201307ec"
+    },
+    {
+      "file": "electronics/kicad_B24/04_ports.kicad_sch",
+      "sha256": "1884d0391c47852b0d9b29f56e33adab7e732cd37b4269a92b60cc81dcf0982f"
+    },
+    {
+      "file": "electronics/kicad_B24/05_switch_rx.kicad_sch",
+      "sha256": "20f9a17ac4948e0aa08fb68c9856a3444456fef7d2276952eec9430bf0c130f3"
+    },
+    {
+      "file": "electronics/kicad_B24/06_switch_eol.kicad_sch",
+      "sha256": "bc816279f29e3be127c94218b9fc003e77c5861e6c81d9f517796a6ccf1229db"
+    },
+    {
+      "file": "electronics/kicad_B24/07_health.kicad_sch",
+      "sha256": "3e03012b2337f48818625f9c73f66b63473f9a876cb20a68f9a03583b1d7c91c"
+    },
+    {
+      "file": "electronics/kicad_B24/08_run.kicad_sch",
+      "sha256": "5bd80f060fc7deede2dd3e9a4bf6ccc0c47995e34543f6d84d96cc76e571863a"
+    },
+    {
+      "file": "electronics/kicad_B24/09_pack.kicad_sch",
+      "sha256": "9311a567f2e44e442f92b0464263225aff4389e050e06b6838a237cd0f431e6e"
+    },
+    {
+      "file": "electronics/kicad_B24/10_core.kicad_sch",
+      "sha256": "645d9e456caa0545c9d68316ac276da46d0be125c3ce724217e2f32e8121f532"
+    },
+    {
+      "file": "electronics/kicad_B24/11_windows.kicad_sch",
+      "sha256": "1a538fd8d392217428ef8e74314e017caf110f85e29f0198433b6947a6244108"
+    },
+    {
+      "file": "electronics/kicad_B24/12_qual.kicad_sch",
+      "sha256": "0b0b8d741f72b9245f8a4669a4d5f1bf9a0219e8faa17bec8149c959cc97c4d4"
+    },
+    {
+      "file": "electronics/kicad_B24/13_ce.kicad_sch",
+      "sha256": "8abfe7b780c62b6e56d520678743029918d9f7b4c6a11665e7bc5643b133d17a"
+    },
+    {
+      "file": "electronics/kicad_B24/Mochi_B24.kicad_sym",
+      "sha256": "f4c7b7e10b8d3cda1a089143d4ec16607fd7fb08288ecb191d26d9ac3d193425"
+    },
+    {
+      "file": "electronics/kicad_B24/mochi_power_B24.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_B24/mochi_power_B24.kicad_sch",
+      "sha256": "58bfb986862bc3fe6272a0a22cb0aa7fa5fcc986af7c1a7de5b9221913797adc"
+    }
+  ]
+}

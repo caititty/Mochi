@@ -1,0 +1,649 @@
+{
+  "scope": "Reference artifact integrity, not electrical/safety approval",
+  "files": [
+    {
+      "file": "config/B2_current_power.json",
+      "sha256": "35d33ca8e1757ba876677fbc5f6ebd1431e8b30063e2848d87b537ea003b77b9"
+    },
+    {
+      "file": "config/power_integration_B2.json",
+      "sha256": "5c1318a58e4a617ccde615781aeba20ef05a05dc62423ef4e8b934f06a28c63a"
+    },
+    {
+      "file": "config/power_integration_groups_B2.json",
+      "sha256": "6eb9773e6e2aeff139918bcb37f6db1affacd55627f857d65e986dd4dc0b282f"
+    },
+    {
+      "file": "electronics/charge_monitor_B2.json",
+      "sha256": "f7de96f6d666b4ff4197984b85fefae0920b136204d09a4edc1ae77d8280389f"
+    },
+    {
+      "file": "electronics/charge_session_B2.json",
+      "sha256": "1fa43e63f0ef21f2d67c7e7d59eeb4b6b6f644850195d32ed3b734dbbb47b97a"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/01_sheet.kicad_sch",
+      "sha256": "bacd29af2d76c394ca5e614c719a9b2ca84914563e25c06635b30611517939d4"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/02_sheet.kicad_sch",
+      "sha256": "f8ad3618aebdb122dc45351986b9a9b3d306608bce6bc661e9c1dd26a4affa34"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/03_sheet.kicad_sch",
+      "sha256": "c76d08cab5c36643dedb4948d902701228238cd536502b20ca669e94edd2a325"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/04_sheet.kicad_sch",
+      "sha256": "1cbf99e4e7bf0b97bd15a49fc0db58bd7d102f096a5f2f21717018d9f79ce97e"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/05_sheet.kicad_sch",
+      "sha256": "6603ebcfdc72f466004950fc9c113be37da2dc50cd761cfb256b9426065ad246"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/06_sheet.kicad_sch",
+      "sha256": "bc39f28e702d8d5efecbce895f83960cb1db228deb1bbb7d91194b68e7a6aad7"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/07_sheet.kicad_sch",
+      "sha256": "daf73c0e4e616d5628ba4ab3bea20f56e290bc90803c641d523bad9287e355bb"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/08_sheet.kicad_sch",
+      "sha256": "b063bc9e0ede61ac5f7190f0e417acce011772989a09e84c83b87e080de5ae43"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/09_sheet.kicad_sch",
+      "sha256": "3ece881a9e439175ccba20ce158810e639c5d9d50881aba7e0d8aa79e37eedbb"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/10_sheet.kicad_sch",
+      "sha256": "c432dbfeaffd993f7cd8be36912089dca153864cb89350fb3f09aeb89af146dc"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/11_sheet.kicad_sch",
+      "sha256": "eac2390cded8ff30f59576933fad61bc3caf2f7f34db6c9f05c906ceaddc892c"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/12_sheet.kicad_sch",
+      "sha256": "a7f449cb63b4c982b07fd4c7dec6e43b8e09eae610c3060b83f2594391b4cd1f"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/13_sheet.kicad_sch",
+      "sha256": "5396b96ecbe741c7288a2a00ce5710c1696c6f499f4da8ada709bf5e2f31bbd2"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/14_sheet.kicad_sch",
+      "sha256": "fff7b455aa002987f47ce7b54ac5f34c52d310232692951ccad4ca4138d4e584"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/15_sheet.kicad_sch",
+      "sha256": "45e0c7aa20fdefde572bb64c082ae9d29e3f21b823ec462a415416fda7acad5f"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/16_sheet.kicad_sch",
+      "sha256": "5b3e4dd8ce96f78ea7e0fad56785e62e640a1c091c895e58ecb1440fe9b40add"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/17_sheet.kicad_sch",
+      "sha256": "7988c35d005075f412d68fcde0aa80607f57ac8ed3cd360c3b34a99915afb798"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/18_sheet.kicad_sch",
+      "sha256": "e70d30fb45c8289bbaed614e740285841e9a20fcd375cb273fe080660844c38d"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/19_sheet.kicad_sch",
+      "sha256": "cf716ae5e1974774ec4d4f273a44ba864322b0a644b3911852c64a0e68578f72"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/20_sheet.kicad_sch",
+      "sha256": "fbf5c1a90107364e2c3b45fcf3deca38187ec9fd85bfa964888a949edf96d0c0"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/21_sheet.kicad_sch",
+      "sha256": "b73bc7bf7740e0363b2c4f2aac30e97a98efccedd6da84f99151b852ce597fd4"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/22_sheet.kicad_sch",
+      "sha256": "1dd8098da53bbd16b267f6df005ae1d4d2e321cda373b598f7ccabe838ce4901"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/23_sheet.kicad_sch",
+      "sha256": "0fa42da65d44eefbff30831473e69b4ff8189691ee517ab4f861f5c56b33a5ad"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/24_sheet.kicad_sch",
+      "sha256": "aafeb3bc91ebcde7c5aaa83379f1461ced60aaaaa07c091c64cd3b73d751a1c2"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/25_sheet.kicad_sch",
+      "sha256": "5417dd8960d62b9988bbd1a1d167461eeb9dacf513febf43dbab88d33e5e5a03"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/26_sheet.kicad_sch",
+      "sha256": "ed0fda4a9710511c1967dda3e4616b4bca7f28ef414f42bae53230ae6016bea3"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/27_sheet.kicad_sch",
+      "sha256": "156c450ed4d26746c44681719ae564170a0f973221ab4fcdb3286ef79f9239f7"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/28_sheet.kicad_sch",
+      "sha256": "4693d08145d90fd5f2c6009f3235929be8deded740ed50fdfab6b3d9f050250e"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/29_sheet.kicad_sch",
+      "sha256": "c059fec7d39ec1baaf1b753a8d323089765be972530fffd47d9b1decde96af75"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/30_sheet.kicad_sch",
+      "sha256": "fb65bdc0c24b24dcc778eb9c1da30eb28ec562fef912009b7ac4b17ffc79fcaa"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/31_sheet.kicad_sch",
+      "sha256": "f82a9a4c5e601d80b3cfc52783f799797614f7d79a83c0ae96e454da1eafef6f"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/32_sheet.kicad_sch",
+      "sha256": "767d2431f0f7e8d9cf4892a0454166e2debf2cc063bc1946d0165c3dce39b999"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/33_sheet.kicad_sch",
+      "sha256": "18f8c6a905df0116a59358d5130d0df2287de5a9ce38aaf95a2547c1a2a2cd04"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/34_sheet.kicad_sch",
+      "sha256": "97ddcef98298c7f2d18c50746cf4341d0c4286fbd80de3769d4102972bda2a0c"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/35_sheet.kicad_sch",
+      "sha256": "9d2370037616eec59b531fa96f9171c96404c41e31ab922c35f12690c2f5e682"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/36_sheet.kicad_sch",
+      "sha256": "caa37fdb8a43ed99742547e1cff3bf2118b28a40786328eccd7740639713291f"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/37_sheet.kicad_sch",
+      "sha256": "94e68de8d2c6f19640f977ba74a5bfb610a14a1e0d1009b4db2ba4521cef12e1"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/38_sheet.kicad_sch",
+      "sha256": "4df5b1d980809e0cb94c3a3ca1aa78a42aac3c3cbd1912f8dd9435057677e359"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/Mochi_IP1.kicad_sym",
+      "sha256": "01ea743a2c0225eee7bc75e72d36c9c4f0d15d0577539e4688775ba2d45dc285"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_prl",
+      "sha256": "1761633e6c5a4c3ce3457af6284a61039e4f144d04beda90c40109b1b5d72263"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_sch",
+      "sha256": "f1f4794a5a70ec7ec328280d5006f506a6817a4739a8f43bbc68abfc2d65656e"
+    },
+    {
+      "file": "electronics/kicad_power_integration_B2/sym-lib-table",
+      "sha256": "899f7726a682eb632e3761dfbb2f385909af22332a31e77ef87109463e5ccbf5"
+    },
+    {
+      "file": "electronics/power_integration_B2.json",
+      "sha256": "0590d5cd04b2ac1274109f6f078fddf8932cb85208d98ade93e78cd5b46a27c3"
+    },
+    {
+      "file": "electronics/power_network_B24.json",
+      "sha256": "d6ce2640579ab68c84a739c074ee254b229d17fed3feaa5bdab12fdcd4904238"
+    },
+    {
+      "file": "output/B2_POWER_INTEGRATION_REVIEW.html",
+      "sha256": "2e4a6398d3d0c095886a1894305607bf4b7f5d86184a1b896b7075d02d970457"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 cc.png",
+      "sha256": "66cdf408708ecdc7ce953758c7098b3f41cb81984d47456de5d8d67ca07982d4"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 cc.svg",
+      "sha256": "6134cb34ba9b840af14edd9dbb6f81055e86da7b509d9a33ba6838bff529c5a2"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 charger.png",
+      "sha256": "5ef68ada25ef6e8b9c513951c3c2cd1a33b97625564928a140990c88258f66bd"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 charger.svg",
+      "sha256": "2504d3ff1b951c2fe46aa1aef28087a4ad9932c8cfe7290e96dc48dabd8f1b2a"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 protected.png",
+      "sha256": "cc10d5933b499a2bfc802152d935e4caa24da8b056faa1c34465df6496b52ae1"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 protected.svg",
+      "sha256": "31993a6dd1cf305f2d6364cd3e1f96345affd14b4e64abc85d9b9fd7b49191c8"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 qualifier.png",
+      "sha256": "0408284bcda20f0c66a015e40a40a7633598fbf70a7770915b0835febbcf2e3c"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 qualifier.svg",
+      "sha256": "e21cfbc5c6e51b550c62c1f76736367752837498ae64e0befab25eeb91d38312"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 raw.png",
+      "sha256": "4a3ef03b545209f47b03c010097e3940e233d943d5e7ba920d73c7610fdad39c"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CM1 raw.svg",
+      "sha256": "41a9ce9b50fa08e9f255b808932a854115c3c93aec39f317211034d729eb3041"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 authorization.png",
+      "sha256": "df509b34430b7ad909ab6a49d34daccbe70e05a033c0ebb96f10509a0b803657"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 authorization.svg",
+      "sha256": "9da9beb0367f599c12f13da066151d69a6aae566fa995ee659f8a87ff4b016af"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 low_voltage.png",
+      "sha256": "5db70e332501e2abd7dd4b72211e579de1b442b74862f8f1e74f207da796f77d"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 low_voltage.svg",
+      "sha256": "9f3c7aabe3ab31a257f29d544aa9a0e1c187f4e001b170ac22b0e2769f6d41ac"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 quiet_qualification.png",
+      "sha256": "a6ccb086f6c2116399d49c209a173f07c91474ace72a4adaabed5e847a90c7f3"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 quiet_qualification.svg",
+      "sha256": "385a8227d191fbbd1905e995059b3403b8caa5868f417b24d2acc74ef2b31935"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 requests.png",
+      "sha256": "2f6a50b3ee5645e0d5dd0c3bcfdb6925aac6712d89b972f1858d509123d4d3ec"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 requests.svg",
+      "sha256": "9219251958b9816fe2691c142617c60b7c03398a1b8682844c6e7617c2aafd75"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 session_latch.png",
+      "sha256": "48409f616ea11a107762964c123b278cd41600d091f2b4e0f9cc9d03f94e9d03"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-CS1 session_latch.svg",
+      "sha256": "428a869053011dd41f3383f9e2208f1115f58a69fa4d529d5a495720e17720f3"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Charge CE candidate - controller OPEN.png",
+      "sha256": "7d95942ce35ec8cac47d075e367b99f34078d21e0a8fa8bee995d481ce013465"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Charge CE candidate - controller OPEN.svg",
+      "sha256": "0c0718906a279d6903975aa737d40a6ef046339d889817b84477bff90f56170e"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Charger - implementation OPEN [1].png",
+      "sha256": "bbc7185bbd96644c8b6682646c603035be3d17929a5af0bcc5cc14cb35a0bb5e"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Charger - implementation OPEN [1].svg",
+      "sha256": "9333dd68ca8428f2bb61e696801c13634152ee4b28f8f957670895244594d617"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Charger - implementation OPEN [2].png",
+      "sha256": "db07fc1becbe47e76affc29bad1e7c11375dc16b8522278e9da17040e62dda23"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Charger - implementation OPEN [2].svg",
+      "sha256": "00df12a280bfd62cb1ee4a4515c29bebb6b6a2b87d2a507c2c822df94df41b5f"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Fault recovery requalification.png",
+      "sha256": "e10a34323bcbc75c77001e20433b407eb65bdb1f3048a3ddd210ffa5efeeb17f"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Fault recovery requalification.svg",
+      "sha256": "3859983cb9394a1cb800ccab4dc26befd48fbaddd542d1886df702b1be9c029f"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latch capture and real enables [1].png",
+      "sha256": "253fb58fb4da4af02153da6650211a80cb23b4da7fed599e5c7e2727b27bcd22"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latch capture and real enables [1].svg",
+      "sha256": "c0db698cdfdcc6185710da4b48d1f7e1adf143372bf7a6ff9777b461ba804bf1"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latch capture and real enables [2].png",
+      "sha256": "6eaf72925661be0c543425ff2b81626226be95092f38a7673d2f0e53abfff2a1"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latch capture and real enables [2].svg",
+      "sha256": "dcf6d88b084fbe5088c79ef929dbe0985326acde976e2cf81c7e4fd7dad0620a"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latched requests.png",
+      "sha256": "0504f8acfe095a1530b25e7acdd2c7c85ca34749ae436efc40a2fc19918147b5"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 latched requests.svg",
+      "sha256": "d7f4b9e86e399d108c612c07d3f0a180a00080dc7216c238a9f47bec995c48c8"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 qualification and timeout [1].png",
+      "sha256": "9f7a8f49e8311a2205c8c1f31e5d901a1a3d3878b0767ddc28b99888ff7de129"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 qualification and timeout [1].svg",
+      "sha256": "14e5f88ef6be241a6cc160c62c9826c9ce4116e0c3d45de767c1e1dc12d493b0"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 qualification and timeout [2].png",
+      "sha256": "ac173b5a2a1524ff8e77481d6bb9be38e68b31c7a9728935484c7c65be8f27c1"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 qualification and timeout [2].svg",
+      "sha256": "1180db21cc9475b3772c4f5915a9c75e68b808e074dde392afccefaaa1624159"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 stage-dependent health [1].png",
+      "sha256": "8d60cd2e414d838b25787f0c13af9a252bc00909dfc0ee95f7a37a8bbbfda46e"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 stage-dependent health [1].svg",
+      "sha256": "0ef68ff8c97616e6b095e401cb8513dc1e3a31fb51ef0a5a968a238f5b7dab77"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 stage-dependent health [2].png",
+      "sha256": "50c48c6c74d1cd3a3c69566fcbbcf86f40857f4db0bc51bacd088c5c02ca52c6"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 stage-dependent health [2].svg",
+      "sha256": "3d4431f1d0f4856cbb389d3f6b28676b7746a90080abe92f394f894d324d157c"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 static physical health.png",
+      "sha256": "c804600051c49ab86cfe4b8068f7845287e75abf018efd39da4f8155462e7ce0"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-IP1 static physical health.svg",
+      "sha256": "9d46e100bace3a1e54f4955068274571c3db41d63d3db6279a39d3bce6010ea0"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Main cutoff and local edge arm [1].png",
+      "sha256": "67f0431cd8887fae604bceafa75c7d84a79dc3aa882a13638595e9e66d54ee00"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Main cutoff and local edge arm [1].svg",
+      "sha256": "ea3bb1575e5db1f5f9e3ecfd93481b91b81fa84db139cd5218c57f562f257312"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Main cutoff and local edge arm [2].png",
+      "sha256": "97c92aa2eb908cc07c3f983df138dca880aa1c378542e76e47387d66c04e0cc5"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Main cutoff and local edge arm [2].svg",
+      "sha256": "0ebb6a0e693f98e13eaa2118f8def18e3e370b1d15667b0f6760d76adac45bb4"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Normal-wiring supply assumptions.png",
+      "sha256": "5f5815c362e48b6f2c2daf476c10b59d1462edf1843d445ad600b7dd56c2e05b"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Normal-wiring supply assumptions.svg",
+      "sha256": "9069cee08e3b53bcf69a2a2707eee09dc319246763b9faf524b4a78d629ef878"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-OFF-seen and run health.png",
+      "sha256": "8ba281b63b1c279cbb463602918b710a93aa1b307343eeba0470c5e55b6a822d"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-OFF-seen and run health.svg",
+      "sha256": "1f17f1ee72ad4df7473f9d145940d3f24e935fb05e7adddc8be2fbaf249aa292"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Power ports and CC candidate.png",
+      "sha256": "6e53ee8e7776e251664b80c9778e0381aeee214d712a88fdf81e133cfadae856"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Power ports and CC candidate.svg",
+      "sha256": "e1964c4b498449839bf98392c872fc698fb4d22773ba02bc4414d056624f47dc"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE CORE energized health [1].png",
+      "sha256": "9fea7ba27d37a379f63fed9612261536bc8206176f7bf0d66fb566078b4a7e7b"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE CORE energized health [1].svg",
+      "sha256": "dc3e5c552b6bd498e0ee270ccde6fa9d2d5c024276d9e7127f5c293ce4be44d6"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE CORE energized health [2].png",
+      "sha256": "f2c29bc9d423bdc5ac35ae17538a391e42172398af65e7fd1ab755ade203a4eb"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE CORE energized health [2].svg",
+      "sha256": "aafe3f23a1bb2dcb6cc8a346ab3a8c3b59286d775aead6b25f73cc2e2ced66f0"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE PACK energized health [1].png",
+      "sha256": "588996af8c921e28b33cefe010ffb8993e566c6222671708058d4e6dc6ed8529"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE PACK energized health [1].svg",
+      "sha256": "813609702a40c0790238ea99467125599b343a2936ff66f88d090ceaaa0e88c6"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE PACK energized health [2].png",
+      "sha256": "579aad643cd99ff4c69750f7d93e88fdde047ad0e48ff9a36311d9e9c26be814"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE PACK energized health [2].svg",
+      "sha256": "3bdbc886adc8fabf9a14e0da24f33cfc1e9666f126673b0f58b092e2341d108e"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE switch - permanent EOL.png",
+      "sha256": "55b61fbd7451958f0d4f841dfff8d88155a5e309ee19b5e105c0d471ac26ae5d"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-REMOTE switch - permanent EOL.svg",
+      "sha256": "26e95c7e108c44d41fc9ab936fd0d547711fcfcd3cb0408a13fbabd592619b11"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Ratiometric window comparators [1].png",
+      "sha256": "4c09a79cd33579de599a70386dec3cab2fd85bf2c6cf9b33002c068f924a02d9"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Ratiometric window comparators [1].svg",
+      "sha256": "5533a025c5f72a8b3ae82132f2a4aeba3432e1a047ffde22034343ec4bd1089e"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Ratiometric window comparators [2].png",
+      "sha256": "16dd122c6807b88fd535b02523e7d59654b3ca11ae234d17783416427bac8450"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Ratiometric window comparators [2].svg",
+      "sha256": "e69546ce5715b0d7a52d1fc40a5d48d497958b0bb9382edd8800fa7d6ba15e74"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Run enable and raw USB veto.png",
+      "sha256": "ec63f0714fe5a0b2c7612b92d9d124134811307875d7043847f17e1fdf7d8e85"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Run enable and raw USB veto.svg",
+      "sha256": "40749193e6d5867f0fdaa9d0ae4a395cfe7a9f7e56032d0271b0705827e476a3"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Switch receiver and filter.png",
+      "sha256": "c8d548b0eb0623e0ac124661e8aecd5b87f13f506f1492ef771f726c12c3bd9c"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-Switch receiver and filter.svg",
+      "sha256": "5e7234ae26dd8cd6de17f71180addf1041361c0c85e51cfdad49b3fd4bf4dd00"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-USB input - qualification OPEN [1].png",
+      "sha256": "66207acce08670ffa3994c85be392f56d37296c1806fbc07ceffde5fccf4281b"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-USB input - qualification OPEN [1].svg",
+      "sha256": "fe1284f73b9464a4a235f181719415fdca68ff6aa5e6cbd30c9e46bf8e1b0a14"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-USB input - qualification OPEN [2].png",
+      "sha256": "85133e8c72223db90b9aac07ebd8d7f77509c06ce1a1c00c388be8d5b1229fcf"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2-USB input - qualification OPEN [2].svg",
+      "sha256": "4b18ae093b772c7acb5b8c187ccf880e322923fd8ba8f2d996d7aeb12a2143a6"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2.png",
+      "sha256": "a8d4f66f967b6490f34289f54d495b0b65025030afd1e71f38665d31ccb57ff4"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/mochi_power_integration_B2.svg",
+      "sha256": "12750984f73206d6196bdacec780eadf7a2746886f256b5fa3eea9561efef457"
+    },
+    {
+      "file": "output/electronics/power_integration_B2/netlist.xml",
+      "sha256": "28a02fce0bf6492f17b0170ac9f754036bc6bf92d4b8011d1bd5af08ca33a2ae"
+    },
+    {
+      "file": "reports/B2_power_integration_review.md",
+      "sha256": "3dc3fa479bc4258314218b127b1ea637f565448c4aa1648ded5be8a2166d9408"
+    },
+    {
+      "file": "reports/power_integration_B2/checks.json",
+      "sha256": "ea515cd41e41ed64a7f86f44b117b6dd52da79cdd93c118c924457a537e0564b"
+    },
+    {
+      "file": "reports/power_integration_B2/erc.json",
+      "sha256": "08a2bc3810547dcd88fddcfde37adddf00fdba610eae73017edc302694558a41"
+    },
+    {
+      "file": "reports/power_integration_B2/history/README.md",
+      "sha256": "3f45c008bcd417398560a48c59dc22537eb7a45593a30e7b3cfc1fee2c649a30"
+    },
+    {
+      "file": "reports/power_integration_B2/history/checks_180nF.json",
+      "sha256": "b2e5993c72df2f5757a0d1f7e05ab87bee03f47fdfb15d45b3085bab80a82f39"
+    },
+    {
+      "file": "reports/power_integration_B2/history/corrected_180nF_network.json",
+      "sha256": "48bfbcc69137e21278d7c53c497df06380f1e4dac23ed6c8b74f594fc1a6faba"
+    },
+    {
+      "file": "reports/power_integration_B2/history/corrected_180nF_parameters.json",
+      "sha256": "d7a736d0f8d31f4f3cdec2a6b97c8ff5a294110249bb56d8f3d46a80a441f185"
+    },
+    {
+      "file": "reports/power_integration_B2/history/corrected_180nF_summary.json",
+      "sha256": "9e3f41428d7df21c5c474903a10e98bf2eca76cd21afac517decd21f9b54c929"
+    },
+    {
+      "file": "reports/power_integration_B2/history/corrected_180nF_timing.csv",
+      "sha256": "4017563e8c5d0cfbed65ef80f0456222cedbd53a2c9acf07d9bebaeaca53d9d3"
+    },
+    {
+      "file": "reports/power_integration_B2/history/network_180nF.json",
+      "sha256": "b254ce3ca5175e47e33e13f29a797fe6cdd182761f00ca8c5b875c99313a031c"
+    },
+    {
+      "file": "reports/power_integration_B2/history/parameters_180nF.json",
+      "sha256": "e2aed4ee7a16d27fc01a14a6155952857ef66e3832171e0f8c9212551bc51d22"
+    },
+    {
+      "file": "reports/power_integration_B2/history/timing_corners_180nF.csv",
+      "sha256": "4017563e8c5d0cfbed65ef80f0456222cedbd53a2c9acf07d9bebaeaca53d9d3"
+    },
+    {
+      "file": "reports/power_integration_B2/integration_trace.csv",
+      "sha256": "8da848efd40f38be0d5acea50b207ce66f74a7d56d165ec1e620590f63a00b8f"
+    },
+    {
+      "file": "reports/power_integration_B2/native_verification.json",
+      "sha256": "fd9b6615e9858933549859b2fd2a4e0bb0128d2c9ac618aff172131182f4c224"
+    },
+    {
+      "file": "reports/power_integration_B2/stalled_timing_corners.csv",
+      "sha256": "d4f027f2edb28bad9d1fdb99a0c0eca8ab789f6dc403cf05d071da4f8c1e7d8f"
+    },
+    {
+      "file": "reports/power_integration_B2/tests.json",
+      "sha256": "10b5a54eeab18aa3788abe40ab27e3941f3f5be8d037ef9932f4fb66279bbdaa"
+    },
+    {
+      "file": "reports/power_integration_B2/timing_corners.csv",
+      "sha256": "0de3a1ad767dd4b610937f4a6da4ce1fc7f571c62b50f7232d9f48a605af2396"
+    },
+    {
+      "file": "research/charge_session_B2/pin_audit.json",
+      "sha256": "fc47aa9088029f721e2b44885aedd1ad06f4fac67a2060e97bec1698c183019c"
+    },
+    {
+      "file": "research/power_integration_B2/bom_overrides.json",
+      "sha256": "cc82a9cc2a4bebe529b050c716c66eb6932893aefa409018179118c15557d6d9"
+    },
+    {
+      "file": "scripts/build_kicad_charge_monitor_B2.py",
+      "sha256": "f9fe25150a1670d4638415d47bd407956a93ec48e0a31f521406ebf6b8c25f7e"
+    },
+    {
+      "file": "scripts/build_kicad_charge_session_B2.py",
+      "sha256": "c724e3e82958df818cad81429f59031cb0dc9f7e54b4b6f1ba657c335f804b87"
+    },
+    {
+      "file": "scripts/build_kicad_power_B22.py",
+      "sha256": "89a1423ee1b7cac688149e48756ea3e8ed36c95d4e2cff3d1b8618630cbaed5d"
+    },
+    {
+      "file": "scripts/build_kicad_power_B23.py",
+      "sha256": "4d95b9169a1d1d9426d3ad3155d038684ebd2677d6e4f7c0e365e80c92e52467"
+    },
+    {
+      "file": "scripts/build_kicad_power_B24.py",
+      "sha256": "4d0993a02e92a6b012402d4e28785d7122cd7d77ddb4f03577d0695ea15d4e11"
+    },
+    {
+      "file": "scripts/build_kicad_power_integration_B2.py",
+      "sha256": "0da9ad9e65f43c9f6e2ab39436f799646becbc66179827b779ea75871f6dd443"
+    },
+    {
+      "file": "scripts/build_power_integration_B2.py",
+      "sha256": "4d72b6647d6302b10dba2b8c3766a5ee2316e2a405e25514ff4a03d3644afbc6"
+    },
+    {
+      "file": "scripts/check_power_integration_B2.py",
+      "sha256": "5fa9ecb19df43c150cb9f6d64d14a8d58aef9c63afc5773fb7cb17a5b31dcc84"
+    },
+    {
+      "file": "scripts/kicad_network_review.py",
+      "sha256": "0c5b0622c84a093432ae7fc7eafce65ddc2c799d966d0a6b738cca120547bbb7"
+    },
+    {
+      "file": "scripts/power_integration_model_B2.py",
+      "sha256": "2131dd0a017d4fde1e0464649eb4f92326c2347528e70028f12417d69130b3f0"
+    },
+    {
+      "file": "scripts/review_timeout_history_B2.py",
+      "sha256": "38e1a2bbf8ea3eab8c3d88ed52ff21ce61ae331a77e6483699985cd5b53b829b"
+    },
+    {
+      "file": "scripts/write_power_integration_report_B2.py",
+      "sha256": "74b55984d7b3862c0a003e774faa2891885c2fb4b230625a86e3014fbe676e0f"
+    }
+  ]
+}

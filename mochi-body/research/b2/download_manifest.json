@@ -1,0 +1,258 @@
+{
+  "fetched_at": "2026-11-28T11:27:04.354247+08:00",
+  "scope": "public technical documents, no software installed or executed",
+  "files": [
+    {
+      "id": "B201",
+      "title": "LiPol LP954896 published pack drawing",
+      "url": "https://www.lipolbattery.com/LiPo-Battery-Datahseet/LiPo_Battery_LP954896_3.7V_5000mAh.pdf",
+      "file": "research/b2/sources/LP954896.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 794774,
+      "sha256": "6826816037dcd216c801a6be7c2ce40cbaf91243db8af079d7834ff1d95ab276"
+    },
+    {
+      "id": "B202",
+      "title": "LiPol LP954896 product page",
+      "url": "https://www.lipoly-battery.com/lipoly-battery-lp954896-3-7v-5000mah-18-5wh-with-pcm-10k-ntc/",
+      "file": "research/b2/sources/LP954896_product.html",
+      "kind": "html",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 315282,
+      "sha256": "e043732aeb09cb9cee4991b75f0e78f06f0b381999d21a8a456504bc55b8854f"
+    },
+    {
+      "id": "B203",
+      "title": "Waveshare DEV-KIT official mechanical archive",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-N8R8_20260110.zip",
+      "file": "research/b2/sources/waveshare_mechanical.zip",
+      "kind": "zip",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 2851212,
+      "sha256": "2edf965c20a7e3804b379e76ec2e432db10e8079f784f1db89f613527af99932"
+    },
+    {
+      "id": "B204",
+      "title": "Waveshare DEV-KIT schematic",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-N8R8-schematic.pdf",
+      "file": "research/b2/sources/waveshare_schematic.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 438419,
+      "sha256": "73285a0b5c8f3603b73a6cb07be95146f5bb9f707fbea6d5aafb04d410ceb7b8"
+    },
+    {
+      "id": "B205",
+      "title": "Adafruit MAX98357A mono PCB",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/master/Adafruit%20MAX98357%20Breakout.brd",
+      "file": "research/b2/sources/MAX98357A_mono.brd",
+      "kind": "xml",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 130239,
+      "sha256": "de54250dee04ac9aa117992ecf2da398a11785ee4310fdfde1480231e2b54f84"
+    },
+    {
+      "id": "B206",
+      "title": "Adafruit MAX17048 PCB",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX17048-PCB/main/Adafruit-MAX17048-STEMMA.brd",
+      "file": "research/b2/sources/MAX17048.brd",
+      "kind": "xml",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 256985,
+      "sha256": "01830495f0e61780aba63709bdb3ba2ddadd4f3bf83ce6022c07f68072542906"
+    },
+    {
+      "id": "B207",
+      "title": "Adafruit MAX98357A vendor STEP",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit_CAD_Parts/main/3006%20MAX98357/3006%20MAX98357.step",
+      "file": "research/b2/sources/MAX98357A_vendor.step",
+      "kind": "step",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 296260,
+      "sha256": "bdc3c4c3dcbb7402eb73427a87efb1fe99a8b674fa7217ac56fc2315b027ec93"
+    },
+    {
+      "id": "B208",
+      "title": "Adafruit MAX17048 vendor STEP",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit_CAD_Parts/main/5580%20MAX17048/5580%20MAX17048.step",
+      "file": "research/b2/sources/MAX17048_vendor.step",
+      "kind": "step",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 710978,
+      "sha256": "acc003d40a01eeeb7e5f63c9f6da4e4e87a5113dcc4a02990f2f26b7df2e7971"
+    },
+    {
+      "id": "B209",
+      "title": "TI BQ25895 datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/bq25895.pdf",
+      "file": "research/b2/sources/bq25895.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 2681280,
+      "sha256": "2667a8d185cbf9138aed63f47616d35c0d0d29da877702b32b301caa55f8d404"
+    },
+    {
+      "id": "B210",
+      "title": "TI BQ25895 EVM schematic and board reference",
+      "url": "https://www.ti.com/lit/ug/sluuba2b/sluuba2b.pdf",
+      "file": "research/b2/sources/bq25895_evm.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 3043757,
+      "sha256": "fa94ffe0689307ce52becc9344327e425b54641bea5e962f0b5b5238d633f185"
+    },
+    {
+      "id": "B211",
+      "title": "TI TUSB320LAI CC controller",
+      "url": "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf",
+      "file": "research/b2/sources/tusb320lai.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 1313743,
+      "sha256": "62f7b3f65338e25ebd6fd46ef04474ba806b06b1cc04bc0b3d7b8191b01ca87d"
+    },
+    {
+      "id": "B212",
+      "title": "TI TPS25947 eFuse",
+      "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+      "file": "research/b2/sources/tps25947.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 5316794,
+      "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+    },
+    {
+      "id": "B213",
+      "title": "TI TMP390 hardware thermal switch",
+      "url": "https://www.ti.com/lit/ds/symlink/tmp390.pdf",
+      "file": "research/b2/sources/tmp390.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 893291,
+      "sha256": "49bba45b91c8e4671d75692696c183eebd4f075ee674be362d84286b41389a95"
+    },
+    {
+      "id": "B214",
+      "title": "Adafruit MAX98357 PCB license",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/master/license.txt",
+      "file": "research/b2/sources/MAX98357_license.txt",
+      "kind": "text",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 22597,
+      "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89"
+    },
+    {
+      "id": "B215",
+      "title": "Adafruit MAX98357 attribution",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/master/README.md",
+      "file": "research/b2/sources/MAX98357_README.md",
+      "kind": "text",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 2287,
+      "sha256": "8076b4135fa98679b5b955b582881c7833388dfedd202abb2bfc36dc255b0c0a"
+    },
+    {
+      "id": "B216",
+      "title": "Adafruit MAX17048 PCB license",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX17048-PCB/main/license.txt",
+      "file": "research/b2/sources/MAX17048_license.txt",
+      "kind": "text",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 22239,
+      "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74"
+    },
+    {
+      "id": "B217",
+      "title": "Adafruit MAX17048 attribution",
+      "url": "https://raw.githubusercontent.com/adafruit/Adafruit-MAX17048-PCB/main/README.md",
+      "file": "research/b2/sources/MAX17048_README.md",
+      "kind": "text",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 2566,
+      "sha256": "a9fe64cce5090457db400ef0f49a320edd24a928bc06a9b3364f5fa8592fd34a"
+    },
+    {
+      "id": "B218",
+      "title": "GlobTek alternate 5000mAh protected pack",
+      "url": "https://spec.globtek.info/spec/pdf/BL5000C21701S1PFTM104IBC1NN",
+      "file": "research/b2/sources/globtek_5000.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 563202,
+      "sha256": "429f1be58d0e85ecba5c8752a1df18db8bda889b9facadbeb5f1fb66f25f06be"
+    },
+    {
+      "id": "B219",
+      "title": "TI BQ25606 autonomous charger candidate",
+      "url": "https://www.ti.com/lit/ds/symlink/bq25606.pdf",
+      "file": "research/b2/sources/bq25606.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 3597506,
+      "sha256": "11de1af8dc190c6cba93da6f5bc58f43c1077a7130a263e08b18b055da7e1f8d"
+    },
+    {
+      "id": "B220",
+      "title": "GCT USB4105 manufacturer drawing",
+      "url": "https://gct.co/files/drawings/usb4105.pdf",
+      "file": "research/b2/sources/usb4105.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 164547,
+      "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5"
+    },
+    {
+      "id": "B221",
+      "title": "DFRobot DFR0030 manufacturer wiki",
+      "url": "https://wiki.dfrobot.com/dfr0030/",
+      "file": "research/b2/sources/DFR0030.html",
+      "kind": "html",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 88737,
+      "sha256": "7d70a893ff6134f63174c5a9cca23ef1007b323730dbcbf9f97bd255d3380bfb"
+    },
+    {
+      "id": "B222",
+      "title": "TI TMP117 telemetry sensor candidate",
+      "url": "https://www.ti.com/lit/ds/symlink/tmp117.pdf",
+      "file": "research/b2/sources/tmp117.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 1717888,
+      "sha256": "78212e91e478035a91165397a8de8a90bfc776759dc445243c033537f0c4b789"
+    },
+    {
+      "id": "B223",
+      "title": "DFRobot DFR0030 TTP223 schematic",
+      "url": "https://dfimg.dfrobot.com/wiki/17370/DFR0030_capacitive-touch-sensor_schematics_V1.0.pdf",
+      "file": "research/b2/sources/DFR0030_schematic.pdf",
+      "kind": "pdf",
+      "status": "ARCHIVED",
+      "bytes": 37563,
+      "sha256": "ae130e1b2d60e6f1f05cea7b5677c91e9b9c269bfb1640bf9fe1422d2d168b13"
+    }
+  ]
+}

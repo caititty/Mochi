@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checks": 2123,
+  "fault_combinations": 256,
+  "scope": "host behavior only; synthetic timing, no GPIO or hardware validation",
+  "compile_command": [
+    "/usr/bin/clang++",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-I/Users/kkie/toyPrograms/Mochi/mochi-body/firmware/body/include",
+    "/Users/kkie/toyPrograms/Mochi/mochi-body/firmware/body/tests/charge_sequence_checks.cpp",
+    "-o",
+    "/Users/kkie/toyPrograms/Mochi/mochi-body/tmp/body/charge_sequence_checks"
+  ],
+  "trace": "reports/b24/charge_trace.csv"
+}

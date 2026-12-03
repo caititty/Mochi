@@ -1,0 +1,36 @@
+{
+  "revision":"B2-IP1-integrated-reference",
+  "checked_date":"2026-11-29",
+  "items":{
+    "E08":{
+      "manufacturer_part":"BQ25895RTWR + independent input/path/CE gate drivers; IP1 integrated reference",
+      "selection_status":"INTEGRATED_REFERENCE_CHARGE_AUTH_DNP_NOT_RELEASED",
+      "verified_parameters":"IP1将B2.4主电源、CM1检测及CS1锁存合图；加入记忆请求、轨资格、阶段超时、健康聚合和实际三路门驱动；RIP1充电授权及R39运行授权保持DNP",
+      "unresolved":"非产品定稿；79IC参考架构的面积/成本/静态功耗未闭合；公共故障、实际限流瞬态、BQ/NTC行为、电池版本及电气时序待专业与实物验证"
+    },
+    "E18":{
+      "selection_status":"CM1_INTEGRATED_IN_IP1_REFERENCE_NOT_RELEASED",
+      "unresolved":"CM1已合入IP1参考图，接口扇出使上拉改10k；13组伪正常观察反例、器件/线束故障、精确无源MPN、布局及实测电热继续开放"
+    },
+    "E19":{
+      "selection_status":"CS1_INTEGRATED_IN_IP1_REFERENCE_NOT_RELEASED",
+      "unresolved":"已合入IP1、健康与阶段节点已有门电路来源；特定健康线卡高反例有旁路处理，公共健康/传感故障、异步竞争、精确无源MPN、PCB/电热及恢复策略定稿仍开放"
+    }
+  },
+  "new_items":[
+    {
+      "id":"E20",
+      "name":"IP1新增阶段时序与健康逻辑（验证参考分组，非现成模块）",
+      "manufacturer_part":"UIP1-UIP30: LVC gates/phase DFFs/TPS3808 qualification and timeout candidates; does not duplicate E08/E18/E19 source parts",
+      "quantity":1,
+      "variant_quantities":{"wifi_ble_standard":1,"lte_counterfactual_evaluation":1},
+      "selection_status":"REFERENCE_IMPLEMENTATION_SIZE_COST_OPEN",
+      "verified_parameters":"新增30IC及对应CIP/RIP候选；完整参考合图302实例/79IC，原先JCM/JCS逻辑边界已移除；输入/通路/CE请求独立记忆；固定最低1.5A Rp预算候选",
+      "unresolved":"79IC参考不等于产品选型；330nF延时及电源建立条件为敏感性假设，真实Ceff/时序/热待验证；实际PCB、成本、紧凑控制替代、精确MPN及封装未定",
+      "purchase_or_inquiry_url":"https://www.ti.com/product/TPS3808",
+      "source_ids":["B225","B226","B229","B230","B231","B235","B224"],
+      "price":null,
+      "checked_date":"2026-11-29"
+    }
+  ]
+}

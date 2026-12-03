@@ -1,0 +1,814 @@
+{
+  "status": "CHECKS_PASS_DESIGN_OPEN",
+  "scope": "Manufacturer pin identity and conditional settled Boolean logic only; no analog or safety validation",
+  "source_sha256": "e49abf37412e1fdf07fed946b91b83ada1eb89c7faea85076f85dd5986ca4451",
+  "audited_instances": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10",
+    "U11",
+    "U12",
+    "U13",
+    "U14",
+    "U15",
+    "U16",
+    "U17",
+    "U18",
+    "U19",
+    "Q1",
+    "D1"
+  ],
+  "B22_invalid_pin_instances": [
+    "U7",
+    "U8",
+    "U9",
+    "U10"
+  ],
+  "fault_boolean_combinations": 32,
+  "checks": [
+    {
+      "check": "U1 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U2 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U3 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U4 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U5 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U6 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U7 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U8 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U9 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U10 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U11 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U12 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U13 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U14 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U15 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U16 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U17 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U18 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "U19 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "Q1 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "D1 manufacturer pin table",
+      "pass": true
+    },
+    {
+      "check": "BQ25895RTWR source integrity",
+      "pass": true
+    },
+    {
+      "check": "TPS259470LRPWR source integrity",
+      "pass": true
+    },
+    {
+      "check": "TPS2553DBVR source integrity",
+      "pass": true
+    },
+    {
+      "check": "TLV70433DBVR source integrity",
+      "pass": true
+    },
+    {
+      "check": "TUSB320LAIRWBR source integrity",
+      "pass": true
+    },
+    {
+      "check": "TPS3808G01DBVR source integrity",
+      "pass": true
+    },
+    {
+      "check": "TMP390A2DRLR source integrity",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC1G74DCUR source integrity",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC2G08DCUR source integrity",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC2G00DCUR source integrity",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC1G17DBVR source integrity",
+      "pass": true
+    },
+    {
+      "check": "MMBT3904LT1G source integrity",
+      "pass": true
+    },
+    {
+      "check": "TPD2E2U06DCKR source integrity",
+      "pass": true
+    },
+    {
+      "check": "old pin errors are detected, not copied forward",
+      "pass": true
+    },
+    {
+      "check": "U7.3 corrected connection",
+      "pass": true
+    },
+    {
+      "check": "U7.5 corrected connection",
+      "pass": true
+    },
+    {
+      "check": "U8.2 corrected connection",
+      "pass": true
+    },
+    {
+      "check": "U8.3 corrected connection",
+      "pass": true
+    },
+    {
+      "check": "U9.2 corrected connection",
+      "pass": true
+    },
+    {
+      "check": "U9.3 corrected connection",
+      "pass": true
+    },
+    {
+      "check": "U10.5 corrected connection",
+      "pass": true
+    },
+    {
+      "check": "U10.3 corrected connection",
+      "pass": true
+    },
+    {
+      "check": "BQ ILIM candidate supports >=500mA at screening low corner",
+      "pass": true
+    },
+    {
+      "check": "old 1kohm ILIM candidate is invalid",
+      "pass": true
+    },
+    {
+      "check": "physical RUN release defaults absent",
+      "pass": true
+    },
+    {
+      "check": "boot ON cannot arm",
+      "pass": true
+    },
+    {
+      "check": "local OFF then ON arms",
+      "pass": true
+    },
+    {
+      "check": "raw USB veto cuts run and boost",
+      "pass": true
+    },
+    {
+      "check": "USB removal cannot restart ON switch",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (False, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (False, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (False, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (False, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "fixture armed (True, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "fault veto (True, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "no automatic fault recovery (True, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "local recovery (True, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "declared unpopulated release blocks run",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 0",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 1",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 2",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 3",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 4",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 5",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 6",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 7",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 8",
+      "pass": true
+    },
+    {
+      "check": "single contact bounce 9",
+      "pass": true
+    },
+    {
+      "check": "known switch-common open hazard reproduced",
+      "pass": true
+    }
+  ],
+  "known_unresolved_faults": {
+    "switch_common_open_retains_run": true,
+    "health_continuity_not_modeled": true
+  },
+  "safety_acceptance": false,
+  "analog_simulation_executed": false,
+  "arithmetic": {
+    "BQ_ILIM_screening_A": [
+      0.5245557668349616,
+      0.5877483443708609,
+      0.6522175396347581
+    ],
+    "closed_switch_pullup_current_at_4p2V_A": 0.00042,
+    "USB_NPN_collector_pullup_at_4p2V_A": 8.936170212765958e-05,
+    "USB_NPN_base_current_at_4p35V_assumed_VBE0p95_A": 3.27037703770377e-05
+  },
+  "failures": []
+}

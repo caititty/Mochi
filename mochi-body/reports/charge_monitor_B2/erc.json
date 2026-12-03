@@ -1,0 +1,50 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T11:13:46",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/31263bc9-294a-5f6d-98b6-6158470a9082",
+            "violations": []
+        },
+        {
+            "path": "/raw/",
+            "uuid_path": "/31263bc9-294a-5f6d-98b6-6158470a9082/e0f89c25-07ae-5c7d-9326-0f435d45c0c2",
+            "violations": []
+        },
+        {
+            "path": "/protected/",
+            "uuid_path": "/31263bc9-294a-5f6d-98b6-6158470a9082/5faae1ba-659d-5dcd-838e-baffd3a08f17",
+            "violations": []
+        },
+        {
+            "path": "/charger/",
+            "uuid_path": "/31263bc9-294a-5f6d-98b6-6158470a9082/61b48d34-68ae-5b8a-b553-442689599f96",
+            "violations": []
+        },
+        {
+            "path": "/cc/",
+            "uuid_path": "/31263bc9-294a-5f6d-98b6-6158470a9082/4ce048ed-5d31-59f0-ab0c-eb7a06b23421",
+            "violations": []
+        },
+        {
+            "path": "/qualifier/",
+            "uuid_path": "/31263bc9-294a-5f6d-98b6-6158470a9082/7dbbd71c-0be2-5119-8bec-cbd2e0ef69db",
+            "violations": []
+        },
+        {
+            "path": "/boundary/",
+            "uuid_path": "/31263bc9-294a-5f6d-98b6-6158470a9082/c26befcd-4692-5358-97dd-f6b2a25dd7d4",
+            "violations": []
+        }
+    ],
+    "source": "mochi_charge_monitor_B2.kicad_sch"
+}

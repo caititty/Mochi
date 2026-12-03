@@ -1,0 +1,82 @@
+{
+  "scope": "Conditional DC limits, not measured or transient results",
+  "channels": [
+    {
+      "name": "CM_RAW_UV",
+      "rising_input_V": [
+        4.424582220329672,
+        4.53560239984985
+      ],
+      "falling_input_V": [
+        4.323965636913088,
+        4.490720718168168
+      ]
+    },
+    {
+      "name": "CM_RAW_OV",
+      "rising_input_V": [
+        5.530467535714287,
+        5.669767764514515
+      ],
+      "falling_input_V": [
+        5.404701301948053,
+        5.613663660410411
+      ]
+    },
+    {
+      "name": "CM_PROTECTED_UV",
+      "rising_input_V": [
+        4.250800242197803,
+        4.357376413973974
+      ],
+      "falling_input_V": [
+        4.154135746693307,
+        4.314258255815815
+      ]
+    },
+    {
+      "name": "CM_PROTECTED_OV",
+      "rising_input_V": [
+        5.530467535714287,
+        5.669767764514515
+      ],
+      "falling_input_V": [
+        5.404701301948053,
+        5.613663660410411
+      ]
+    },
+    {
+      "name": "CM_CHARGER_UV",
+      "rising_input_V": [
+        4.250800242197803,
+        4.357376413973974
+      ],
+      "falling_input_V": [
+        4.154135746693307,
+        4.314258255815815
+      ]
+    },
+    {
+      "name": "CM_CHARGER_OV",
+      "rising_input_V": [
+        5.530467535714287,
+        5.669767764514515
+      ],
+      "falling_input_V": [
+        5.404701301948053,
+        5.613663660410411
+      ]
+    },
+    {
+      "name": "CM_CC_SUPPLY_UV",
+      "rising_input_V": [
+        3.085671070631869,
+        3.1624521904879876
+      ],
+      "falling_input_V": [
+        3.0155035281743263,
+        3.1311576559534533
+      ]
+    }
+  ]
+}

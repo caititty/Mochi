@@ -1,0 +1,475 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "configuration current",
+      "passed": true
+    },
+    {
+      "check": "candidate mux pins match source fixture",
+      "passed": true
+    },
+    {
+      "check": "VIN1 USB priority and MODE tie",
+      "passed": true
+    },
+    {
+      "check": "both mux output pins join",
+      "passed": true
+    },
+    {
+      "check": "protected terminal only, no cell bypass",
+      "passed": true
+    },
+    {
+      "check": "isolation link stays DNP",
+      "passed": true
+    },
+    {
+      "check": "recovery approval remains false",
+      "passed": true
+    },
+    {
+      "check": "complete archive BR01",
+      "passed": true
+    },
+    {
+      "check": "complete archive BR02",
+      "passed": true
+    },
+    {
+      "check": "complete archive BR03",
+      "passed": true
+    },
+    {
+      "check": "native connectivity_match",
+      "passed": true
+    },
+    {
+      "check": "native instances_match",
+      "passed": true
+    },
+    {
+      "check": "native explicit_no_connects_match",
+      "passed": true
+    },
+    {
+      "check": "native exclusions_and_ignored_checks_empty",
+      "passed": true
+    },
+    {
+      "check": "native ERC no errors/warnings",
+      "passed": true
+    },
+    {
+      "check": "native output DNP preserved",
+      "passed": true
+    },
+    {
+      "check": "native mux pin names match source fixture",
+      "passed": true
+    },
+    {
+      "check": "USB lower exploratory voltage exceeds all PR1 corners",
+      "passed": true
+    },
+    {
+      "check": "USB can power mux with zero protected port in declared static model",
+      "passed": true
+    },
+    {
+      "check": "battery-only mux selection in declared model",
+      "passed": true
+    },
+    {
+      "check": "gap scan retains brownout counterexamples",
+      "passed": true
+    },
+    {
+      "check": "inrush scan retains overload pressure cases",
+      "passed": true
+    },
+    {
+      "check": "IP1 controls undefined without battery supply",
+      "passed": true
+    },
+    {
+      "check": "real IP1 run UV blocks all charge gates even with candidate external supply",
+      "passed": true
+    },
+    {
+      "check": "request-only cut-set combinations",
+      "passed": true
+    },
+    {
+      "check": "transition scenarios",
+      "passed": true
+    }
+  ],
+  "source_pin_fixture": {
+    "1": "GND",
+    "2": "VOUT",
+    "3": "VIN1",
+    "4": "PR1",
+    "5": "MODE",
+    "6": "VIN2",
+    "7": "VOUT",
+    "8": "ST"
+  },
+  "PR1_trip_min_V": 2.5253879207920793,
+  "PR1_trip_max_V": 3.0814527272727275,
+  "threshold_corners": 24,
+  "supply_cases": 1008,
+  "gap_cases": 27,
+  "inrush_cases": 9,
+  "gap_brownout_pressure_cases": 7,
+  "inrush_over_150mA_pressure_cases": 4,
+  "request_cutset_cases": 256,
+  "transition_scenarios": [
+    {
+      "name": "held ON never arms on power up, pack fixture=False",
+      "passed": true
+    },
+    {
+      "name": "held ON never arms on power up, pack fixture=True",
+      "passed": true
+    },
+    {
+      "name": "current missing pack evidence blocks physical and remote request",
+      "passed": true
+    },
+    {
+      "name": "power stops request; return/remote held ON cannot restart",
+      "passed": true
+    },
+    {
+      "name": "usb stops request; return/remote held ON cannot restart",
+      "passed": true
+    },
+    {
+      "name": "thermal stops request; return/remote held ON cannot restart",
+      "passed": true
+    },
+    {
+      "name": "ntc stops request; return/remote held ON cannot restart",
+      "passed": true
+    },
+    {
+      "name": "hardware_health stops request; return/remote held ON cannot restart",
+      "passed": true
+    },
+    {
+      "name": "deadline from request start stops and latches",
+      "passed": true
+    },
+    {
+      "name": "powered USB absent OFF followed by fresh edge can request again in approved fixture",
+      "passed": true
+    },
+    {
+      "name": "completed stops without requesting run",
+      "passed": true
+    },
+    {
+      "name": "local_off stops without requesting run",
+      "passed": true
+    },
+    {
+      "name": "remote input has no effect on any cut-set row",
+      "passed": true
+    }
+  ],
+  "IP1_low_supply_observation": {
+    "logic_power_valid": false,
+    "INPUT_ALLOW_HW": null,
+    "CHARGE_PATH_ALLOW_HW": null,
+    "CHARGE_CE_ALLOW_HW": null
+  },
+  "IP1_UV_charge_cutset": {
+    "IP_HARD_GUARD": false,
+    "CS_HEALTH_OK": false,
+    "IP_DRIVER_HEALTH": false,
+    "INPUT_ALLOW_HW": false,
+    "CHARGE_PATH_ALLOW_HW": false,
+    "CHARGE_CE_ALLOW_HW": false
+  },
+  "IP1_direct_battery_capacitance_sum_F": 1.66e-05,
+  "IP1_direct_battery_caps": [
+    {
+      "ref": "C5",
+      "value_F": 1e-05
+    },
+    {
+      "ref": "C14",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C15",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C16",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C17",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C18",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C19",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C20",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C21",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C22",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C23",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C26",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C34",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C35",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C36",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C37",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C38",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C39",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C40",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "C41",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCM1",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCM3",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCM4",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCM2",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCM5",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS1",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS2",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS3",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS4",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS5",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS6",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS7",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS8",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS9",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS10",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS11",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CCS12",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP1",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP2",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP3",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP4",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP5",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP6",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP7",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP8",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP9",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP11",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP13",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP14",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP15",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP16",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP17",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP18",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP19",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP20",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP21",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP22",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP23",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP24",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP25",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP26",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP27",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP28",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP29",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP30",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP31",
+      "value_F": 1e-07
+    },
+    {
+      "ref": "CIP32",
+      "value_F": 1e-07
+    }
+  ],
+  "battery_domain_pin_count": 196,
+  "IP1_network_sha256": "0590d5cd04b2ac1274109f6f078fddf8932cb85208d98ade93e78cd5b46a27c3",
+  "limits": [
+    "Candidate supply remains isolated and not integrated. No recovery charge hardware implemented.",
+    "Request model does not simulate CE, cell current/voltage, PCM, NTC or actual temperature.",
+    "Typical timings and exploratory droop/inrush equations are not guaranteed transient results.",
+    "All pack recovery evidence is missing; hypothetical True fixtures do not change project approval."
+  ]
+}

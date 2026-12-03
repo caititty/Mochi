@@ -1,0 +1,37 @@
+{
+  "brain_version": "0.7.3",
+  "date": "2026-11-30",
+  "status": "LOCAL_CANDIDATE_SNAPSHOT_PENDING_BRAIN_RECONFIRMATION",
+  "user_handoff_hashes_matched": false,
+  "protocol_frozen": false,
+  "files": [
+    {
+      "file": "protocol/brain_073_reference/body-hello.schema.json",
+      "source": "../mochi-brain/protocol/body-hello.schema.json",
+      "sha256": "8176bef2527718415a06cea0859375fd8e1d1c861605b46d3057a2861e931b84",
+      "user_handoff_sha256": "97d8087e2bb14066098918df9882b628eba0d390d5121c67d91e582e5820cc0f",
+      "matches_user_handoff": false
+    },
+    {
+      "file": "protocol/brain_073_reference/body-status.schema.json",
+      "source": "../mochi-brain/protocol/body-status.schema.json",
+      "sha256": "0256c51e22a1dff29dbac26d5b6505fc41cbd55c473c97c0ed291ba2483e16a7",
+      "user_handoff_sha256": "0256c51e22a1dff29dbac26d5b6505fc41cbd55c473c97c0ed291ba2483e16a7",
+      "matches_user_handoff": true
+    },
+    {
+      "file": "protocol/brain_073_reference/uplink.schema.json",
+      "source": "../mochi-brain/protocol/uplink.schema.json",
+      "sha256": "b879f12d080e5a502bdb3f78206f36c9edad0ceb00b59841ed878aafa027dbb1",
+      "user_handoff_sha256": "b879f12d080e5a502bdb3f78206f36c9edad0ceb00b59841ed878aafa027dbb1",
+      "matches_user_handoff": true
+    },
+    {
+      "file": "protocol/brain_073_reference/downlink.schema.json",
+      "source": "../mochi-brain/protocol/downlink.schema.json",
+      "sha256": "135ec9844d860e5efff0438684dbade1939a6118cec833ae6c8274c438feb747",
+      "user_handoff_sha256": "5fb8c00a97dbbd644174bb9b35081fd1c2300e3f0e97a4e78f98007c6bdd1e40",
+      "matches_user_handoff": false
+    }
+  ]
+}

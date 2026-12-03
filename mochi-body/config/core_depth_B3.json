@@ -1,0 +1,308 @@
+{
+  "revision": "B3-CD1",
+  "date": "2026-11-30",
+  "units": "mm",
+  "release_status": "CANDIDATE_CORE_DEPTH_LAYOUT_NOT_FINAL_RELEASE",
+  "baseline_comparison": "config/design.json",
+  "coordinate_system": {
+    "X": "right",
+    "Y": "rear",
+    "Z": "up",
+    "origin": "body datum bottom centre"
+  },
+  "provenance_rule": "Exterior plush datum (150x136x150 mm) is strictly unchanged from P0.1. B2-verified part outlines (LP954896, Pololu U3V70F5, Waveshare ESP32-S3, DFR0030, MAX98357A, MAX17048, CMS-28588N-L152, ER-TFTM024IPS-3, SG90) replace stale P0.1 placeholders where available; unresolved mounting holes, swelling, harness bend radii and custom PS1 PCB dimensions remain explicit candidate allocations.",
+  "body": {
+    "datum_size": [150, 136, 150],
+    "center": [0, 0, 75],
+    "minimum_soft_layer": 8,
+    "soft_layer_sensitivity": [8, 12, 16],
+    "face_bay_size": [88, 29, 68],
+    "face_bay_center": [0, -49, 88],
+    "face_bay_corner": 14,
+    "mask_size": [82, 1.4, 58],
+    "mask_center": [0, -63.3, 88],
+    "mask_corner": 17,
+    "window_size": [52, 1.8, 40],
+    "window_corner": 3,
+    "tail_puff_radius": 11,
+    "initial_core_box": [112, 90, 110],
+    "initial_battery_void": [105, 70, 18],
+    "note": "Identical exterior datum to P0.1; zero expansion of outer plush envelope."
+  },
+  "fit": {
+    "general_clearance": 0.6,
+    "assembly_allowance_each_side": 0.5,
+    "overlap_volume_tolerance": 0.01,
+    "near_pair_threshold": 1.0,
+    "mesh_linear_tolerance": 0.18,
+    "mesh_angular_tolerance": 0.18
+  },
+  "mechanical": {
+    "tray_outer": [103, 56, 17],
+    "tray_center": [0, -3.5, 61.0],
+    "tray_corner": 11,
+    "tray_wall": 2,
+    "tray_void": [99.6, 52.0, 15],
+    "tray_void_corner": 4.5,
+    "battery_reserved_height": 15,
+    "lid_size": [103, 56, 2],
+    "lid_center": [0, -3.5, 70.5],
+    "lid_corner": 11,
+    "bottom_size": [103, 56, 2],
+    "bottom_center": [0, -3.5, 51.0],
+    "bottom_corner": 20,
+    "base_screw_xy": [[-45, -13], [45, -13], [-45, 7], [45, 7]],
+    "screw_clearance_diameter": 2.4,
+    "screw_boss_outer_diameter": 6,
+    "frame_size": [106, 62, 3],
+    "frame_center": [0, -5, 73.0],
+    "frame_corner": 18,
+    "frame_board_slot": [29, 17, 6],
+    "frame_board_slot_center": [0, -12.5, 73.0],
+    "post_centers": [[-44, -25], [45, 4]],
+    "post_radius": 3,
+    "post_z_range": [73.5, 93],
+    "vent_slot_size": [14, 3],
+    "vent_slot_x": [-30, -10, 10, 30],
+    "vent_slot_y": [-30, 20],
+    "duct_size": [10, 10, 36],
+    "duct_center": [44, -10, 95],
+    "screen_bracket_outer": [80, 4, 63],
+    "screen_bracket_center": [0, -46, 88],
+    "screen_bracket_corner": 10,
+    "screen_bracket_inner": [70, 6, 54],
+    "screen_bracket_inner_corner": 3,
+    "screen_retention": "edge clamp concept; no final drilling based on unconfirmed hole details",
+    "servo_cradle_outer": [28, 30, 17],
+    "servo_cradle_center": [5.7, 7.5, 89],
+    "servo_cradle_inner": [23.8, 30.5, 12.9],
+    "servo_cradle_wall": 2,
+    "servo_tab_relief": [34, 4.2, 14],
+    "speaker_ring_outer_radius": 16.0,
+    "speaker_ring_inner_radius": 14.3,
+    "speaker_ring_depth": 2.5,
+    "speaker_ring_center": [35.5, -5, 105],
+    "usb_aperture": [13, 8, 5],
+    "usb_aperture_center": [18, -28.0, 51.0],
+    "usb_corner": 2,
+    "usb_tray_cut": [13, 6, 12],
+    "usb_tray_cut_center": [18, -30.5, 55.5],
+    "usb_battery_divider": [15, 1, 12],
+    "usb_battery_divider_center": [18, -28.5, 58.5],
+    "frame_harness_cut": [9, 9, 6],
+    "frame_harness_cut_center": [-32, -31, 73.0],
+    "usb_bezel_outer": [24, 14, 4],
+    "usb_bezel_center": [0, 0, 2],
+    "usb_bezel_corner": 4,
+    "usb_bezel_cut": [13, 8, 6],
+    "usb_plug_keepout": [22, 14, 35],
+    "usb_plug_center": [0, 0, -18],
+    "battery_extraction_distance": 100,
+    "fastener_note": "M2-class provisional clearances; screw lengths, inserts and boss loads remain open B3/BODY-005 items."
+  },
+  "motion": {
+    "pivot": [0, 25.5, 89],
+    "axis": [0, 1, 0],
+    "lever_length": 30,
+    "lever_radius": 2,
+    "link_rear_y": 54.0,
+    "command_angle_deg": [-25, 25],
+    "sample_step_deg": 1,
+    "shaft_extension_radius": 2.0,
+    "shaft_extension_length": 28.5,
+    "uncertainty": "Rigid linkage concept with rear shaft extension from compressed core (Y=25.5 to Y=54.0); actual SG90 spline, coupling and soft tail stiffness require B3/B7 verification."
+  },
+  "components": [
+    {
+      "id": "mcu",
+      "bom": "E01",
+      "label": "Waveshare ESP32-S3-DEV-KIT-N16R8 proxy (B2 outline)",
+      "position": [0, -12.5, 103.3],
+      "color": "#287d60",
+      "detail_status": "63.3x25.4x1.6 PCB + 13.35mm family STEP envelope from B2; exact N16R8 SKU revision pending",
+      "primitives": [
+        {"id": "pcb", "type": "box", "size": [25.4, 1.6, 63.3], "center": [0, 0, 0], "evidence": "S02 / B2 family drawing"},
+        {"id": "wroom", "type": "box", "size": [18, 3.1, 25.5], "center": [0, 2.35, 16.1], "evidence": "S01 outline", "color": "#b6bcc0"},
+        {"id": "usb_debug", "type": "box", "size": [9, 7, 3.4], "center": [0, 2.7, -29.2], "evidence": "assumed connector envelope", "color": "#aeb8bb"}
+      ],
+      "headers": [
+        {"id": "left", "count": 22, "rows": 1, "pitch": 2.54, "start": [-11.4, -4.4, -26.6], "step_axis": "Z", "pin_axis": "Y", "pin_length": 8, "pin_width": 0.64},
+        {"id": "right", "count": 22, "rows": 1, "pitch": 2.54, "start": [11.4, -4.4, -26.6], "step_axis": "Z", "pin_axis": "Y", "pin_length": 8, "pin_width": 0.64}
+      ],
+      "holes": null
+    },
+    {
+      "id": "display",
+      "bom": "E02",
+      "label": "ER-TFTM024IPS-3 landscape proxy",
+      "position": [0, -53, 88],
+      "color": "#266d91",
+      "detail_status": "PCB/AA confirmed; no-touch options & hole mapping pending",
+      "primitives": [
+        {"id": "pcb", "type": "box", "size": [72.7, 1.6, 56], "center": [0, 0, 0], "evidence": "S03 p6/7"},
+        {"id": "panel_stack", "type": "box", "size": [59.26, 7.6, 42.72], "center": [0, -4.6, 0], "evidence": "S03 p7 conservative stack", "color": "#252936"},
+        {"id": "active_area", "type": "box", "size": [48.96, 0.15, 36.72], "center": [0, -8.475, 0], "evidence": "S03 p6 AA", "color": "#3d185c"},
+        {"id": "rear_component_space", "type": "box", "size": [20, 5.5, 26], "center": [20, 3.55, 0], "evidence": "assumed rear socket space", "color": "#45575a"}
+      ],
+      "headers": [
+        {"id": "jp1", "count": 20, "rows": 2, "pitch": 2.54, "start": [-33.0, 5.35, -24.13], "step_axis": "Z", "row_axis": "X", "pin_axis": "Y", "pin_length": 9.1, "pin_width": 0.64}
+      ],
+      "holes": null
+    },
+    {
+      "id": "mic",
+      "bom": "E03",
+      "label": "INMP441 module ALLOCATION",
+      "position": [-34, -20, 102],
+      "color": "#d88738",
+      "detail_status": "IC only verified; breakout module TBD",
+      "primitives": [
+        {"id": "pcb", "type": "box", "size": [18, 1.6, 16], "center": [0, 0, 0], "evidence": "ALLOCATION not sourced PCB"},
+        {"id": "inmp441", "type": "box", "size": [4.72, 1, 3.76], "center": [0, 1.3, 0], "evidence": "S04 IC only", "color": "#aeb8bb"}
+      ],
+      "headers": [
+        {"id": "io", "count": 6, "rows": 1, "pitch": 2.54, "start": [-6.35, 4, -6], "step_axis": "X", "pin_axis": "Y", "pin_length": 7, "pin_width": 0.64}
+      ],
+      "holes": null
+    },
+    {
+      "id": "amp",
+      "bom": "E04",
+      "label": "Adafruit MAX98357A #3006 proxy (relocated right below speaker)",
+      "position": [27, -23, 81],
+      "color": "#286f9d",
+      "detail_status": "19.4x17.8 outline verified; 2024 terminal block height conservatively allocated; relocated near speaker to shorten BTL harness",
+      "primitives": [
+        {"id": "pcb", "type": "box", "size": [19.4, 17.8, 1.6], "center": [0, 0, 0], "evidence": "S05 / B2"},
+        {"id": "terminal", "type": "box", "size": [10, 7, 8], "center": [0, 4.5, 4.8], "evidence": "ALLOCATION 2024 terminal height", "color": "#6c9f63"}
+      ],
+      "headers": [
+        {"id": "io", "count": 7, "rows": 1, "pitch": 2.54, "start": [-7.62, -6, 4.8], "step_axis": "X", "pin_axis": "Z", "pin_length": 8, "pin_width": 0.64}
+      ],
+      "holes": null
+    },
+    {
+      "id": "speaker",
+      "bom": "E05",
+      "label": "Same Sky CMS-28588N-L152 speaker proxy",
+      "position": [32, -5, 105],
+      "color": "#40444e",
+      "detail_status": "28+/-0.2 x 5.5+/-0.2 confirmed from S06",
+      "primitives": [
+        {"id": "body", "type": "cylinder", "radius": 14, "length": 5.5, "axis": "X", "center": [0, 0, 0], "evidence": "S06 p2"}
+      ],
+      "headers": [],
+      "holes": []
+    },
+    {
+      "id": "servo",
+      "bom": "E06",
+      "label": "TowerPro SG90 body proxy (shifted forward -16.5mm)",
+      "position": [5.7, 7.5, 89],
+      "color": "#5e81bb",
+      "detail_status": "23x12.2x29 body confirmed; tabs/shaft/travel assumed; shifted forward so shaft tip stays <= Y=26.0mm",
+      "primitives": [
+        {"id": "body", "type": "box", "size": [23, 29, 12.2], "center": [0, 0, 0], "evidence": "S07 body rotated 90deg about X"},
+        {"id": "tabs", "type": "box", "size": [32.3, 3, 12.2], "center": [0, 11, 0], "evidence": "ALLOCATION", "color": "#8ba2c8"},
+        {"id": "shaft", "type": "cylinder", "radius": 2.5, "length": 3.5, "axis": "Y", "center": [-5.7, 16.25, 0], "evidence": "ALLOCATION shaft rear face Y=25.5mm", "color": "#d2d2cd"}
+      ],
+      "headers": [],
+      "holes": null
+    },
+    {
+      "id": "battery",
+      "bom": "E07",
+      "label": "LP954896 5000mAh max-tolerance + swelling allowance proxy",
+      "position": [0, -2.5, 62.2],
+      "color": "#b593cb",
+      "detail_status": "LP954896 drawing FD_2532_70: 96+/-1 x 48+/-0.5 x 9.5+/-0.3 -> modeled at 97.0x48.5x12.0mm (incl +2.2mm swelling/pad budget); procurement revision & NTC/PCM still open",
+      "primitives": [
+        {"id": "pouch", "type": "box", "size": [97.0, 48.5, 12.0], "center": [0, 0, 0], "evidence": "LP954896 max tol + 2.2mm Z swelling/pad allocation"},
+        {"id": "ntc_and_connector_allowance", "type": "box", "size": [6, 10, 10], "center": [50, 0, 0], "evidence": "ALLOCATION 3-wire pack lead exit", "virtual": true}
+      ],
+      "headers": [],
+      "holes": []
+    },
+    {
+      "id": "power_pcb",
+      "bom": "E08/E21",
+      "label": "PS1 integrated charger + LTC2937 + protection + host-branch PCB ALLOCATION",
+      "position": [-31, 4, 91.5],
+      "color": "#d88738",
+      "detail_status": "ALLOCATION 38x30x9mm double-sided SMD board budget (1140mm2) for PS1 56-IC candidate; actual PCB layout not routed yet",
+      "primitives": [
+        {"id": "allocation", "type": "box", "size": [38, 30, 9], "center": [0, 0, 0], "evidence": "ALLOCATION for PS1 power-control PCB; replaces P0.1 40x25x8 charger box"}
+      ],
+      "headers": [],
+      "holes": null
+    },
+    {
+      "id": "boost",
+      "bom": "E09",
+      "label": "Pololu U3V70F5 #2891 proxy (B2 verified 40.64x15.24x5.485)",
+      "position": [-32.5, 12, 79.5],
+      "color": "#327c56",
+      "detail_status": "B2 cross-checked PDF/DXF/STEP: 40.64x15.24x5.485mm family max envelope; fixed F5 revision matching pending",
+      "primitives": [
+        {"id": "pcb", "type": "box", "size": [40.64, 15.24, 1.58], "center": [0, 0, -1.95], "evidence": "BC01/BC02/BC03 B2 cross-checked"},
+        {"id": "components", "type": "box", "size": [34, 13, 3.91], "center": [0, 0, 0.79], "evidence": "Family STEP 5.485mm conservative envelope"}
+      ],
+      "headers": [],
+      "holes": null
+    },
+    {
+      "id": "gauge",
+      "bom": "E10",
+      "label": "Adafruit MAX17048 #5580 proxy",
+      "position": [-32, 3, 102],
+      "color": "#287d60",
+      "detail_status": "25.7x20.3x7.2 outline verified; JST-PH height & revision matching pending",
+      "primitives": [
+        {"id": "pcb", "type": "box", "size": [25.7, 20.3, 1.6], "center": [0, 0, -2.8], "evidence": "S10"},
+        {"id": "connector_envelope", "type": "box", "size": [25.7, 9, 5.6], "center": [0, 0, 0.8], "evidence": "ALLOCATION within 7.2mm height", "color": "#d0d4cb"}
+      ],
+      "headers": [],
+      "holes": null
+    },
+    {
+      "id": "touch",
+      "bom": "E11",
+      "label": "DFRobot DFR0030 / TTP223-BA6 proxy (B2 22x30mm outline)",
+      "position": [-36, -1, 111.5],
+      "color": "#d88738",
+      "detail_status": "B2 verified DFR0030 22x30mm PCB (larger than P0.1 16x12mm); hole positions & through-plush sensitivity pending",
+      "primitives": [
+        {"id": "pcb", "type": "box", "size": [22, 30, 1.6], "center": [0, 0, 0], "evidence": "DFR0030 B2 schematic/outline"},
+        {"id": "electrode", "type": "box", "size": [14, 14, 0.2], "center": [0, 0, 0.9], "evidence": "ALLOCATION", "color": "#cba566"}
+      ],
+      "headers": [
+        {"id": "io", "count": 3, "rows": 1, "pitch": 2.54, "start": [-2.54, -12, -3.5], "step_axis": "X", "pin_axis": "Z", "pin_length": 5, "pin_width": 0.64}
+      ],
+      "holes": null
+    },
+    {
+      "id": "usb",
+      "bom": "E12",
+      "label": "USB-C charge inlet ALLOCATION",
+      "position": [0, 0, 6],
+      "color": "#d88738",
+      "detail_status": "external bottom-facing inlet concept; unchanged from P0.1",
+      "primitives": [
+        {"id": "receptacle", "type": "box", "size": [9.5, 3.7, 7], "center": [0, 0, 0], "evidence": "ALLOCATION"}
+      ],
+      "headers": [],
+      "holes": null
+    }
+  ],
+  "wire_corridors": [
+    {"id": "screen_harness", "size": [8, 6, 50], "center": [-32, -40.1, 88], "allowed": ["display"], "note": "header mating and bend volume"},
+    {"id": "battery_harness", "size": [8, 12, 18], "center": [47, -2.5, 65], "allowed": ["battery", "battery_tray", "battery_lid", "frame"], "note": "dedicated tray exit slot"},
+    {"id": "servo_harness", "size": [8, 12, 10], "center": [26, 12, 83], "allowed": ["servo", "servo_cradle"], "note": "servo lead routing corridor"}
+  ],
+  "antenna": {
+    "source": "S11",
+    "offset_from_module_center": [0, 0, 9.75],
+    "keepout_size": [48, 33.1, 36],
+    "note": "18x6 antenna section plus 15mm margins all directions"
+  }
+}

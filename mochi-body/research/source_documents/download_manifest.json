@@ -1,0 +1,60 @@
+{
+  "checked_date": "2026-11-27",
+  "transport": "system curl, TLS verification enabled",
+  "files": [
+    {
+      "file": "display_ER-TFTM024IPS-3.pdf",
+      "url": "https://www.buydisplay.com/download/manual/ER-TFTM024IPS-3_Datasheet.pdf",
+      "status": "downloaded",
+      "bytes": 1963918,
+      "sha256": "4df4c93a649c2f7d76b58680f22726043a1d423f5227cee612ee924d4487d527"
+    },
+    {
+      "file": "esp32_s3_wroom.pdf",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "status": "downloaded",
+      "bytes": 1280501,
+      "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435"
+    },
+    {
+      "file": "INMP441.pdf",
+      "url": "https://invensense.tdk.com/wp-content/uploads/2015/02/INMP441.pdf",
+      "status": "failed",
+      "error": "Response was not PDF"
+    },
+    {
+      "file": "BQ25895.pdf",
+      "url": "https://www.ti.com/lit/ds/symlink/bq25895.pdf",
+      "status": "downloaded",
+      "bytes": 2681280,
+      "sha256": "2667a8d185cbf9138aed63f47616d35c0d0d29da877702b32b301caa55f8d404"
+    },
+    {
+      "file": "speaker_CMS-28588N-L152.pdf",
+      "url": "https://www.sameskydevices.com/product/resource/cms-28588n-l152.pdf",
+      "status": "downloaded",
+      "bytes": 412374,
+      "sha256": "c79fee43a36d86bf02447aae1ce850e1f01d6b8f957b071db9c517dba4b6140c"
+    },
+    {
+      "file": "battery_DNK806090.pdf",
+      "url": "https://www.dnkpower.com/wp-content/uploads/2023/11/DNK806090-3.7V-5000mAh-Lipo-Battery-Specification.pdf",
+      "status": "failed",
+      "error": "Response was not PDF"
+    },
+    {
+      "file": "esp32_board_dimensions.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-S3-DEV-KIT-N8R8-details-size-de1bb65d3985c613f06a65417479c2c5.webp",
+      "status": "downloaded",
+      "bytes": 48232,
+      "sha256": "a68452945a7b357ed10b22a77e5d1eb184d259a063b50e48ade352fa27b2a15e"
+    },
+    {
+      "file": "TTP223-BA6.pdf",
+      "url": "https://www.tontek.com.tw/uploads/product/243/TTP223-BA6_V2.1_EN.pdf",
+      "status": "downloaded",
+      "bytes": 251549,
+      "sha256": "9b3adc3dcc42b9f5ce7bc36e406892c9a0134b88919d3e6fc1b8e1eb583ed9b8"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "status": "CONNECTIVITY_PASS_DESIGN_OPEN",
+  "scope": "Native parse/export, exact pin-net comparison and unwaived ERC; no functional or safety approval",
+  "native_version": "10.0.8",
+  "components_compared": 63,
+  "named_nets_compared": 53,
+  "network_sha256": "427834153fc4cba3a4ec52e24f6cb56d171b67b31f8d1ea1bf12d15bc7976468",
+  "connectivity_mismatches": [],
+  "unexpected_components": [],
+  "virtual_external_supply_flags": [],
+  "erc_errors": 0,
+  "erc_warnings": 14,
+  "erc_types": {
+    "isolated_pin_label": 7,
+    "single_global_label": 7
+  },
+  "erc_exclusions_empty": true,
+  "erc_ignored_checks_empty": true,
+  "native_erc_exit_code": 5,
+  "native_project_files": [
+    {
+      "file": "electronics/kicad_B22/01_charger.kicad_sch",
+      "sha256": "25bb047caa0bdaced00d3c497f61adbaf34d2e660602c241c7285613dce3273e"
+    },
+    {
+      "file": "electronics/kicad_B22/02_input.kicad_sch",
+      "sha256": "86e17025a196775b7c78047eac7674c49e45a18e3cbf06591817b901fe76f7fa"
+    },
+    {
+      "file": "electronics/kicad_B22/03_safety.kicad_sch",
+      "sha256": "c596679a1aed1e7a72461ee1bdcbec903133d74e1285b34296bd795f8f5f7dcc"
+    },
+    {
+      "file": "electronics/kicad_B22/04_interfaces.kicad_sch",
+      "sha256": "61e2cc178d58a1f6e831a3cb6aa0d9695fc22608a56ebbe76389f9414a9652f9"
+    },
+    {
+      "file": "electronics/kicad_B22/Mochi_B22.kicad_sym",
+      "sha256": "99e6c32ed6640a04405716b3278b65429c415c930165e716d64738fe0aea199b"
+    },
+    {
+      "file": "electronics/kicad_B22/mochi_power_B22.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_B22/mochi_power_B22.kicad_sch",
+      "sha256": "405c0bc4a6dc942092b9c71e7620068b101b9c8233b3880222f2642fdc0bb77e"
+    }
+  ],
+  "design_open_blocks": [
+    {
+      "id": "HW_LOGIC",
+      "ports": [
+        "INPUT_ALLOW_HW",
+        "CHARGE_ALLOW_HW",
+        "RUN_ALLOW_HW",
+        "BOOST_ALLOW_HW",
+        "RUN_CLEAR_N_HW",
+        "LOCAL_ON_DEBOUNCED"
+      ],
+      "state": "NOT_IMPLEMENTED",
+      "default": "all enables pulled down; latch clear implementation must be completed before hardware use"
+    },
+    {
+      "id": "CC_ESD",
+      "ports": [
+        "CC1_RAW",
+        "CC1_PROTECTED",
+        "CC2_RAW",
+        "CC2_PROTECTED"
+      ],
+      "state": "PART_AND_COORDINATION_NOT_SELECTED"
+    },
+    {
+      "id": "VBUS_TVS",
+      "ports": [
+        "VBUS_RAW",
+        "GND"
+      ],
+      "state": "PART_AND_COORDINATION_NOT_SELECTED"
+    },
+    {
+      "id": "I2C_ISOLATION",
+      "ports": [
+        "CHG_SCL_ISOLATED",
+        "CHG_SDA_ISOLATED"
+      ],
+      "state": "PART_AND_BACKPOWER_PATH_NOT_SELECTED"
+    },
+    {
+      "id": "SHIELD_TERMINATION",
+      "ports": [
+        "CHASSIS_TBD"
+      ],
+      "state": "EMI_ESD_CONNECTION_NOT_SELECTED"
+    }
+  ]
+}

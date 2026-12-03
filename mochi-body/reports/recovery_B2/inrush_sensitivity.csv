@@ -1,0 +1,10 @@
+load_A,effective_total_capacitance_F,capacitor_current_typ_tss_A,conditional_total_A,exceeds_TLV704_nameplate_150mA,formula_scope
+0.01,1e-05,0.025384615384615387,0.03538461538461539,False,constant-load C*dV/dt using typical tSS; not actual regulator startup
+0.01,5e-05,0.12692307692307692,0.13692307692307693,False,constant-load C*dV/dt using typical tSS; not actual regulator startup
+0.01,0.0001,0.25384615384615383,0.26384615384615384,True,constant-load C*dV/dt using typical tSS; not actual regulator startup
+0.02,1e-05,0.025384615384615387,0.045384615384615384,False,constant-load C*dV/dt using typical tSS; not actual regulator startup
+0.02,5e-05,0.12692307692307692,0.1469230769230769,False,constant-load C*dV/dt using typical tSS; not actual regulator startup
+0.02,0.0001,0.25384615384615383,0.27384615384615385,True,constant-load C*dV/dt using typical tSS; not actual regulator startup
+0.05,1e-05,0.025384615384615387,0.07538461538461538,False,constant-load C*dV/dt using typical tSS; not actual regulator startup
+0.05,5e-05,0.12692307692307692,0.1769230769230769,True,constant-load C*dV/dt using typical tSS; not actual regulator startup
+0.05,0.0001,0.25384615384615383,0.3038461538461538,True,constant-load C*dV/dt using typical tSS; not actual regulator startup

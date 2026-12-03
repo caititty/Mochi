@@ -1,0 +1,131 @@
+{
+  "revision": "B5-IDF1",
+  "date": "2026-11-30",
+  "status": "TARGET_BUILD_AND_WOKWI_PASS_PHYSICAL_B7_OPEN",
+  "toolchain": {
+    "date": "2026-11-30",
+    "isolation": "All ESP-IDF, Xtensa toolchain, CMake, Ninja and Wokwi CLI binaries are isolated under mochi-body/tools/ and excluded by .gitignore.",
+    "esp_idf": {
+      "version": "ESP-IDF v5.4.5",
+      "path": "tools/esp-idf/esp-idf-v5.4.5",
+      "archive_sha256": "185095836b4df35dfd66d38f462aeab116cfcabd766b3149f256e6be689ce0da"
+    },
+    "compiler": "xtensa-esp-elf-g++ (crosstool-NG esp-14.2.0_20260121) 14.2.0",
+    "cmake": "cmake version 3.30.2",
+    "ninja": "1.12.1",
+    "wokwi_cli": {
+      "version": "0.29.1 (0aa185144b92)",
+      "path": "tools/wokwi/wokwi-cli",
+      "sha256": "94da96ee53af922506f0e4d3eb9bec0684a786c8fe27dc114cc84d27f653eb3d"
+    }
+  },
+  "artifacts": {
+    "app_bin": {
+      "file": "firmware/esp32s3_app/build/mochi_body_esp32s3.bin",
+      "bytes": 1092656,
+      "sha256": "f1952c2215acea7fed294c4cf16d0686b15167d75f666fc3daec7b5d3bbc6572"
+    },
+    "merged_bin": {
+      "file": "firmware/esp32s3_app/build/mochi_body_esp32s3_merged.bin",
+      "bytes": 1158192,
+      "sha256": "a4313fdf2719ce8ef69609c57814a006328fdca8510691c48e9c04fe0cd8dbc4"
+    },
+    "elf": {
+      "file": "firmware/esp32s3_app/build/mochi_body_esp32s3.elf",
+      "bytes": 13123116,
+      "sha256": "33b244e3352499d718e5e495d1c520b8c8a406da0bf21a0ae7d68f70d3215662"
+    }
+  },
+  "memory_usage": {
+    "total_size_bytes": 1092518,
+    "used_dram_bytes": 0,
+    "dram_total_bytes": null,
+    "raw": {
+      "dram_data": 0,
+      "dram_bss": 0,
+      "dram_rodata": 0,
+      "dram_other": 0,
+      "used_dram": 0,
+      "dram_total": 0,
+      "used_dram_ratio": 0,
+      "dram_remain": 0,
+      "iram_vectors": 1027,
+      "iram_text": 15356,
+      "iram_other": 0,
+      "used_iram": 16383,
+      "iram_total": 16384,
+      "used_iram_ratio": 0.99993896484375,
+      "iram_remain": 1,
+      "diram_data": 21768,
+      "diram_bss": 19040,
+      "diram_text": 98163,
+      "diram_vectors": 0,
+      "diram_rodata": 0,
+      "diram_other": 0,
+      "diram_total": 341760,
+      "used_diram": 138971,
+      "used_diram_ratio": 0.4066333099250936,
+      "diram_remain": 202789,
+      "flash_code": 788828,
+      "flash_rodata": 167120,
+      "flash_other": 256,
+      "used_flash_non_ram": 956204,
+      "total_size": 1092518
+    }
+  },
+  "ble_codec_checks": {
+    "passed": 24,
+    "failed": 0
+  },
+  "brain_wss_checks": {
+    "passed": 32,
+    "failed": 0
+  },
+  "wokwi_live_run": {
+    "executed": true,
+    "status": "PASS",
+    "exit_code": 0,
+    "target_result_line": "I (5327) mochi_body_app: MOCHI_TARGET_RESULT: status=PASS passed=13 failed=0 elapsed_us=4357827 free_heap=176148 stack_hwm=3420 ble_gatt=1 wifi_sta=1",
+    "log_file": "reports/body_firmware_B5/wokwi_run.log",
+    "log_sha256": "41f54f55826a14faff876bfa1ff4bece7fd1d55182049384c9c16c599a5d9e00"
+  },
+  "checks": [
+    {
+      "check": "ESP-IDF v5.4.5 real esp32s3 build succeeds with -Wall -Wextra -Werror",
+      "passed": true
+    },
+    {
+      "check": "Wokwi merged 4MB flash image generated cleanly",
+      "passed": true
+    },
+    {
+      "check": "Standard edition compiles with 4G/LTE strictly disabled (CONFIG_MOCHI_ENABLE_LTE_4G not set)",
+      "passed": true
+    },
+    {
+      "check": "NimBLE LE Secure Connections enabled and Legacy pairing disabled",
+      "passed": true
+    },
+    {
+      "check": "Wi-Fi STA, mbedTLS, and 5s Task Watchdog enabled in target sdkconfig",
+      "passed": true
+    },
+    {
+      "check": "Target BLE framing & strict cJSON security codec tests pass",
+      "passed": true
+    },
+    {
+      "check": "Target Brain WSS adapter (RFC6455/hello/cancel_ack/ControlGate) tests pass",
+      "passed": true
+    },
+    {
+      "check": "Wokwi project (wokwi.toml, diagram.json, scenario.yaml) matches compiled ESP32-S3 outputs",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Wokwi ESP32-S3 does not emulate BLE radio or mobile LESC/MITM pairing; NimBLE GATT registration is verified on-target (ble_gatt=1) while mobile pairing/RF remain B7.",
+    "Real I2S speaker/mic acoustics, MAX17048/NTC I2C calibration (hardware probe returns present=0 -> fail-safe BootNeutral in main loop), Wi-Fi/BLE RF coexistence throughput, and physical safety protection remain B7.",
+    "Host-side Body x Brain 0.8.0 live WSS integration passed 8/8 (reports/B5_body_brain_joint_review.md) and ESP32-S3 target firmware now compiles esp_brain_wss.hpp (esp-tls + RFC 6455 + cancel_ack); real ESP32-S3 LAN WSS bench over Mac Wi-Fi (SNTP + ECDSA P-256 CA) remains B7 because Wokwi-GUEST cannot route to host LAN."
+  ]
+}

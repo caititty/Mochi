@@ -1,0 +1,304 @@
+{
+  "status": "DEPTH_DIAGNOSIS_ONLY_NOT_LAYOUT_APPROVAL",
+  "source": "config/design.json",
+  "source_sha256": "c9d6aaadb669253c318d20411482ca2080bae909b0e50cb8124c98ef64d12112",
+  "baseline_revision": "P0.1",
+  "front_y_mm": -64.0,
+  "rear_y_mm": 43.5,
+  "depth_mm": 107.5,
+  "target_mm": 90,
+  "rear_limit_mm": 26.0,
+  "excess_mm": 17.5,
+  "parts": [
+    {
+      "part": "mcu",
+      "xmin": -12.7,
+      "xmax": 12.7,
+      "ymin": -5.4,
+      "ymax": 9.2,
+      "zmin": 76.0,
+      "zmax": 139.3,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "display",
+      "xmin": -36.35,
+      "xmax": 36.35,
+      "ymin": -61.55,
+      "ymax": -43.1,
+      "zmin": 60.0,
+      "zmax": 116.0,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "mic",
+      "xmin": -49.0,
+      "xmax": -31.0,
+      "ymin": -19.8,
+      "ymax": -11.5,
+      "zmin": 99.0,
+      "zmax": 115.0,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "amp",
+      "xmin": -43.7,
+      "xmax": -24.3,
+      "ymin": -20.9,
+      "ymax": -3.099999999999998,
+      "zmin": 88.2,
+      "zmax": 97.8,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "speaker",
+      "xmin": 31.25,
+      "xmax": 36.75,
+      "ymin": -19.0,
+      "ymax": 9.0,
+      "zmin": 97.0,
+      "zmax": 125.0,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "servo",
+      "xmin": -10.45,
+      "xmax": 21.849999999999998,
+      "ymin": 9.5,
+      "ymax": 43.5,
+      "zmin": 84.9,
+      "zmax": 97.10000000000001,
+      "forward_shift_lower_bound_mm": 17.5
+    },
+    {
+      "part": "battery",
+      "xmin": -46.0,
+      "xmax": 46.0,
+      "ymin": -30.0,
+      "ymax": 30.0,
+      "zmin": 54.0,
+      "zmax": 62.0,
+      "forward_shift_lower_bound_mm": 4.0
+    },
+    {
+      "part": "charger",
+      "xmin": -54.0,
+      "xmax": -14.0,
+      "ymin": 4.5,
+      "ymax": 29.5,
+      "zmin": 89.0,
+      "zmax": 97.0,
+      "forward_shift_lower_bound_mm": 3.5
+    },
+    {
+      "part": "boost",
+      "xmin": -50.3,
+      "xmax": -9.699999999999996,
+      "ymin": 20.4,
+      "ymax": 35.6,
+      "zmin": 81.7,
+      "zmax": 86.3,
+      "forward_shift_lower_bound_mm": 9.600000000000001
+    },
+    {
+      "part": "gauge",
+      "xmin": -39.85,
+      "xmax": -14.15,
+      "ymin": -0.15000000000000036,
+      "ymax": 20.15,
+      "zmin": 107.4,
+      "zmax": 114.6,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "touch",
+      "xmin": -45.0,
+      "xmax": -29.0,
+      "ymin": -9.0,
+      "ymax": 3.0,
+      "zmin": 114.0,
+      "zmax": 121.9,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "battery_tray",
+      "xmin": -54.5,
+      "xmax": 54.5,
+      "ymin": -37.0,
+      "ymax": 37.0,
+      "zmin": 51.0,
+      "zmax": 73.0,
+      "forward_shift_lower_bound_mm": 11.0
+    },
+    {
+      "part": "battery_lid",
+      "xmin": -54.5,
+      "xmax": 54.5,
+      "ymin": -37.0,
+      "ymax": 37.0,
+      "zmin": 73.0,
+      "zmax": 75.0,
+      "forward_shift_lower_bound_mm": 11.0
+    },
+    {
+      "part": "bottom_cover",
+      "xmin": -55.0,
+      "xmax": 55.0,
+      "ymin": -39.0,
+      "ymax": 39.0,
+      "zmin": 48.0,
+      "zmax": 50.0,
+      "forward_shift_lower_bound_mm": 13.0
+    },
+    {
+      "part": "frame",
+      "xmin": -56.0,
+      "xmax": 56.0,
+      "ymin": -43.0,
+      "ymax": 43.0,
+      "zmin": 75.0,
+      "zmax": 109.0,
+      "forward_shift_lower_bound_mm": 17.0
+    },
+    {
+      "part": "screen_bracket",
+      "xmin": -40.0,
+      "xmax": 40.0,
+      "ymin": -48.0,
+      "ymax": -44.0,
+      "zmin": 56.5,
+      "zmax": 119.5,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "servo_cradle",
+      "xmin": -8.8,
+      "xmax": 20.2,
+      "ymin": 7.5,
+      "ymax": 40.5,
+      "zmin": 82.5,
+      "zmax": 99.5,
+      "forward_shift_lower_bound_mm": 14.5
+    },
+    {
+      "part": "speaker_retainer",
+      "xmin": 36.25,
+      "xmax": 38.75,
+      "ymin": -21.5,
+      "ymax": 11.5,
+      "zmin": 94.5,
+      "zmax": 127.5,
+      "forward_shift_lower_bound_mm": 0
+    },
+    {
+      "part": "mask_bezel",
+      "xmin": -41.0,
+      "xmax": 41.0,
+      "ymin": -64.0,
+      "ymax": -62.599999999999994,
+      "zmin": 59.0,
+      "zmax": 117.0,
+      "forward_shift_lower_bound_mm": 0
+    }
+  ],
+  "blockers": [
+    {
+      "part": "servo",
+      "xmin": -10.45,
+      "xmax": 21.849999999999998,
+      "ymin": 9.5,
+      "ymax": 43.5,
+      "zmin": 84.9,
+      "zmax": 97.10000000000001,
+      "forward_shift_lower_bound_mm": 17.5
+    },
+    {
+      "part": "frame",
+      "xmin": -56.0,
+      "xmax": 56.0,
+      "ymin": -43.0,
+      "ymax": 43.0,
+      "zmin": 75.0,
+      "zmax": 109.0,
+      "forward_shift_lower_bound_mm": 17.0
+    },
+    {
+      "part": "servo_cradle",
+      "xmin": -8.8,
+      "xmax": 20.2,
+      "ymin": 7.5,
+      "ymax": 40.5,
+      "zmin": 82.5,
+      "zmax": 99.5,
+      "forward_shift_lower_bound_mm": 14.5
+    },
+    {
+      "part": "bottom_cover",
+      "xmin": -55.0,
+      "xmax": 55.0,
+      "ymin": -39.0,
+      "ymax": 39.0,
+      "zmin": 48.0,
+      "zmax": 50.0,
+      "forward_shift_lower_bound_mm": 13.0
+    },
+    {
+      "part": "battery_tray",
+      "xmin": -54.5,
+      "xmax": 54.5,
+      "ymin": -37.0,
+      "ymax": 37.0,
+      "zmin": 51.0,
+      "zmax": 73.0,
+      "forward_shift_lower_bound_mm": 11.0
+    },
+    {
+      "part": "battery_lid",
+      "xmin": -54.5,
+      "xmax": 54.5,
+      "ymin": -37.0,
+      "ymax": 37.0,
+      "zmin": 73.0,
+      "zmax": 75.0,
+      "forward_shift_lower_bound_mm": 11.0
+    },
+    {
+      "part": "boost",
+      "xmin": -50.3,
+      "xmax": -9.699999999999996,
+      "ymin": 20.4,
+      "ymax": 35.6,
+      "zmin": 81.7,
+      "zmax": 86.3,
+      "forward_shift_lower_bound_mm": 9.600000000000001
+    },
+    {
+      "part": "battery",
+      "xmin": -46.0,
+      "xmax": 46.0,
+      "ymin": -30.0,
+      "ymax": 30.0,
+      "zmin": 54.0,
+      "zmax": 62.0,
+      "forward_shift_lower_bound_mm": 4.0
+    },
+    {
+      "part": "charger",
+      "xmin": -54.0,
+      "xmax": -14.0,
+      "ymin": 4.5,
+      "ymax": 29.5,
+      "zmin": 89.0,
+      "zmax": 97.0,
+      "forward_shift_lower_bound_mm": 3.5
+    }
+  ],
+  "exterior_modified": false,
+  "parts_moved": false,
+  "full_design_verified": false,
+  "limitations": [
+    "Original concept geometry only, not CB1 PCB or final selected parts.",
+    "Forward shifts are necessary individual bounds for a fixed front datum, not a simultaneous feasible layout.",
+    "Cavity, harness, thermal, antenna, servo sweep and disassembly require full revalidation after any layout change."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "checks": 43,
+  "result": "PASS",
+  "scope": "portable policy core; no radio/crypto/hardware",
+  "command": [
+    "/usr/bin/clang++",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-I/Users/kkie/toyPrograms/Mochi/mochi-body/firmware/body/include",
+    "/Users/kkie/toyPrograms/Mochi/mochi-body/firmware/body/tests/host_checks.cpp",
+    "-o",
+    "/Users/kkie/toyPrograms/Mochi/mochi-body/tmp/body/host_checks"
+  ],
+  "limitations": [
+    "No ESP-IDF build, BLE radio, SRP/LESC, WSS server or modem was exercised.",
+    "Sensor limits are synthetic fixtures, not hardware safety recommendations."
+  ]
+}

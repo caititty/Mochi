@@ -1,0 +1,27 @@
+# Python / Node / OS / Cache
+.venv/
+.cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+node_modules/
+tmp/
+.DS_Store
+
+# Secrets & local private credentials (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.key
+certs/
+
+# Large local toolchains & firmware build outputs
+mochi-body/tools/kicad/
+mochi-body/tools/esp-idf/
+mochi-body/tools/espressif/
+mochi-body/tools/wokwi/
+mochi-body/firmware/esp32s3_app/build/
+mochi-body/firmware/esp32s3_app/build_desktop_kit/
+mochi-body/firmware/esp32s3_app/sdkconfig.desktop_kit.generated
+mochi-body/firmware/esp32s3_app/sdkconfig.old

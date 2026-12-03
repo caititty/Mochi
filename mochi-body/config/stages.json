@@ -1,0 +1,789 @@
+{
+  "project": "mochi-body",
+  "updated": "2026-11-30",
+  "current_stage": "B2",
+  "completion_rule": "Only mark complete when every acceptance item is met and review evidence is available; concept completion does not approve manufacture or safety.",
+  "stages": [
+    {
+      "id": "B0",
+      "name": "工程隔离与开发基线",
+      "track": "standard",
+      "status": "complete",
+      "depends_on": [],
+      "goal": "Body独立存放、运行和验收，明确与Brain及共享原图的边界。",
+      "acceptance": [
+        {
+          "criterion": "源文件、环境、缓存及输出已归入mochi-body；原图保持共享引用",
+          "state": "met",
+          "evidence": [
+            "reports/reorganization_manifest.json",
+            "docs/PROJECT_SCOPE.md"
+          ]
+        },
+        {
+          "criterion": "迁移后CAD与Body宿主机测试可独立运行，不借用Brain环境",
+          "state": "met",
+          "evidence": [
+            "reports/environment.json",
+            "reports/body_host_tests.json",
+            "reports/body_protocol_tests.json"
+          ]
+        },
+        {
+          "criterion": "建立阶段目标、缺口与验收口径；记录迁移范围和Brain快照差异，不覆盖Brain独立开发",
+          "state": "met",
+          "evidence": [
+            "config/stages.json",
+            "reports/project_check.json"
+          ]
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "B1",
+      "name": "可复现概念样机与接口草案",
+      "track": "standard",
+      "status": "complete",
+      "depends_on": [
+        "B0"
+      ],
+      "goal": "提供可重建、可检查且显式记录假设的身体概念基线。",
+      "acceptance": [
+        {
+          "criterion": "厂家来源、确认值与假设分开；参数CAD及概念STEP/STL可读取",
+          "state": "met",
+          "evidence": [
+            "research/BOM.md",
+            "config/design.json",
+            "cad/build.py",
+            "reports/export_verification.json"
+          ]
+        },
+        {
+          "criterion": "几何预检、无线候选及条件电流/续航/热分析有原始结果与限制",
+          "state": "met",
+          "evidence": [
+            "reports/geometry_check.md",
+            "reports/wireless_geometry.json",
+            "reports/wireless_power_thermal.md"
+          ]
+        },
+        {
+          "criterion": "本地安全/网络策略、分片与Schema草案具备宿主机测试，明确Mock边界",
+          "state": "met",
+          "evidence": [
+            "firmware/body/README.md",
+            "reports/body_host_tests.json",
+            "reports/body_framing_tests.json",
+            "reports/body_protocol_tests.json",
+            "docs/wireless_simulation_plan.md"
+          ]
+        }
+      ],
+      "gaps": [],
+      "limitations": [
+        "仅概念基线验收；未冻结器件、实际孔位、真实线束或全部固定。",
+        "107.5mm机芯深度超过90mm内部目标；12/16mm填充情景未通过。",
+        "策略与条件模型通过不代表完整固件、实际温升或产品安全。"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "标准版选型与电源方案冻结",
+      "track": "standard",
+      "status": "active",
+      "depends_on": [
+        "B1"
+      ],
+      "goal": "在不采购硬件的前提下，取得足以驱动详细CAD与电源设计的准确器件资料。",
+      "acceptance": [
+        {
+          "criterion": "统一BOM与来源目录已建立，未确认项可追踪",
+          "state": "met",
+          "evidence": [
+            "research/BOM.md",
+            "research/sources.json",
+            "reports/research_findings.md",
+            "reports/B2_selection_review.md",
+            "research/b2/download_manifest.json",
+            "research/b22/download_manifest.json",
+            "research/b23/download_manifest.json",
+            "research/b23b/download_manifest.json",
+            "research/b2_completion/download_manifest.json",
+            "reports/B2_completion_review.md",
+            "reports/B2_charge_monitor_review.md",
+            "reports/charge_monitor_B2/checks.json",
+            "reports/B2_charge_session_review.md",
+            "reports/charge_session_B2/checks.json",
+            "reports/B2_power_integration_review.md",
+            "reports/power_integration_B2/checks.json",
+            "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_pro",
+            "config/B2_current_power.json",
+            "reports/B2_recovery_review.md",
+            "reports/recovery_B2/checks.json",
+            "electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_pro",
+            "config/recovery_B2.json",
+            "reports/B2_control_domain_review.md",
+            "reports/control_domain_B2/checks.json",
+            "electronics/kicad_control_domain_B2/mochi_control_domain_B2.kicad_pro",
+            "config/control_domain_B2.json",
+            "reports/B2_compact_sequencer_review.md",
+            "reports/compact_sequencer_B2/checks.json",
+            "electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_pro",
+            "config/compact_sequencer_B2.json",
+            "reports/B2_power_system_review.md",
+            "reports/power_system_B2/checks.json",
+            "electronics/kicad_power_system_B2/mochi_power_system_B2.kicad_pro",
+            "config/power_system_B2.json",
+            "reports/B2_power_system_v2_review.md",
+            "reports/power_system_v2_B2/checks.json",
+            "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_pro",
+            "config/power_system_v2_B2.json"
+          ]
+        },
+        {
+          "criterion": "5000mAh组包的准确型号、PCM/NTC、尺寸、最大电流和保护资料闭合",
+          "state": "open",
+          "evidence": [
+            "reports/power_risks.md",
+            "config/power_B2.json",
+            "docs/B2_supplier_questions.md",
+            "research/b2_completion/battery_candidates.json"
+          ]
+        },
+        {
+          "criterion": "充电、升压、检测及USB-C电路明确型号、额定值、功率路径和故障保护，形成可评审原理图",
+          "state": "open",
+          "evidence": [
+            "electronics/wireless_power_plan.md",
+            "electronics/power_architecture_B2.md",
+            "reports/b2/power_screening.json",
+            "electronics/power_network_B22.json",
+            "reports/B22_power_design_review.md",
+            "reports/b22/network_checks.json",
+            "reports/b22/power_model_tests.json",
+            "electronics/kicad_B22/mochi_power_B22.kicad_sch",
+            "reports/b22/kicad_verification.json",
+            "reports/b22/kicad_erc.json",
+            "electronics/power_network_B23.json",
+            "electronics/kicad_B23/mochi_power_B23.kicad_sch",
+            "research/b23/pin_audit.json",
+            "reports/B23_power_design_review.md",
+            "reports/b23/logic_checks.json",
+            "reports/b23/kicad_verification.json",
+            "electronics/power_network_B23b.json",
+            "electronics/kicad_B23b/mochi_power_B23b.kicad_sch",
+            "research/b23b/pin_audit.json",
+            "reports/B23b_continuity_review.md",
+            "reports/b23b/continuity_checks.json",
+            "reports/b23b/kicad_verification.json",
+            "electronics/power_network_B24.json",
+            "electronics/kicad_B24/mochi_power_B24.kicad_sch",
+            "reports/B24_charge_review.md",
+            "reports/b24/charge_tests.json",
+            "reports/B2_charge_monitor_review.md",
+            "reports/charge_monitor_B2/checks.json",
+            "reports/B2_charge_session_review.md",
+            "reports/charge_session_B2/checks.json",
+            "reports/B2_power_integration_review.md",
+            "reports/power_integration_B2/checks.json",
+            "electronics/kicad_power_integration_B2/mochi_power_integration_B2.kicad_pro",
+            "config/B2_current_power.json",
+            "reports/B2_recovery_review.md",
+            "reports/recovery_B2/checks.json",
+            "electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_pro",
+            "config/recovery_B2.json",
+            "reports/B2_control_domain_review.md",
+            "reports/control_domain_B2/checks.json",
+            "electronics/kicad_control_domain_B2/mochi_control_domain_B2.kicad_pro",
+            "config/control_domain_B2.json",
+            "reports/B2_compact_sequencer_review.md",
+            "reports/compact_sequencer_B2/checks.json",
+            "electronics/kicad_compact_sequencer_B2/mochi_compact_sequencer_B2.kicad_pro",
+            "config/compact_sequencer_B2.json",
+            "reports/B2_power_system_review.md",
+            "reports/power_system_B2/checks.json",
+            "electronics/kicad_power_system_B2/mochi_power_system_B2.kicad_pro",
+            "config/power_system_B2.json",
+            "reports/B2_power_system_v2_review.md",
+            "reports/power_system_v2_B2/checks.json",
+            "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_pro",
+            "config/power_system_v2_B2.json"
+          ]
+        },
+        {
+          "criterion": "精确板型、孔位、接口、线束尺寸及采购/询价入口闭合；未知价格不填造数",
+          "state": "open",
+          "evidence": [
+            "research/bom.json",
+            "research/b2/component_library.json",
+            "reports/b2/component_library_verification.json",
+            "reports/b2_completion/component_verification.json"
+          ]
+        }
+      ],
+      "gaps": [
+        "BODY-001",
+        "BODY-002",
+        "BODY-003"
+      ],
+      "progress_note": "当前主电源仍为IP1（302实例/79IC、ERC0错4警告）。CSQ1将充控收敛至50IC；PS1拆分U5/UAUX1/UAUX2并将两路启动超150mA降至0/135，新增TCA9406隔离与3路主机分支；最新PS2独立分支新增USB-C外壳1MΩ||4.7nF RC泄放、12V截止VBUS_TVS钳位与TMP390远端滞回审计（256实例/56IC/33页，原生ERC首次收敛至1错/0警告，R39/RIP1/RRC4/RRC5仍DNP）。20V滥用保险丝、具体TVS料号、TLV704 4.48V/35℃压差、LP954896外部资料与B7实测仍待闭合，B2仍1项满足、3项开放。",
+      "progress_report": "B2_completion_review.md",
+      "substage_delivery": {
+        "id": "B2.4",
+        "status": "partial_host_contract_and_ce_candidate",
+        "scope_only": true,
+        "safety_approval": false,
+        "goal": "分离输入/通路/CE使能，建立源资格、异常锁存和真实拔出恢复语义；独立硬件实现仍待闭合。",
+        "evidence": [
+          "reports/B24_charge_review.md",
+          "reports/B2_completion_review.md",
+          "reports/b2_completion/acceptance.json"
+        ]
+      },
+      "previous_substage_delivery": {
+        "id": "B2.3b",
+        "status": "conditional_virtual_checks_complete",
+        "goal": "在声明范围的静态线缆故障模型中撤销运行许可，恢复保持ON不自动启动，并保留未覆盖的器件故障。",
+        "scope_only": true,
+        "safety_approval": false,
+        "evidence": [
+          "reports/B23b_continuity_review.md",
+          "reports/b23b/continuity_checks.json",
+          "reports/b23b/kicad_verification.json"
+        ]
+      },
+      "latest_design_delivery": {
+        "id": "PS3",
+        "status": "tps7b8133_bourns_fuse_smbj12a_rrc1130_zero_warning_open",
+        "scope_only": true,
+        "safety_approval": false,
+        "physical_hardware_built": false,
+        "main_power_integrated": false,
+        "current_main_power_revision": "IP1",
+        "native_erc_errors": 1,
+        "native_erc_warnings": 0,
+        "evidence": [
+          "reports/B2_power_system_v3_review.md",
+          "reports/power_system_v3_B2/checks.json",
+          "electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_pro",
+          "config/power_system_v3_B2.json",
+          "research/b2_sourcing/download_manifest.json"
+        ]
+      },
+      "previous_design_delivery": {
+        "id": "PS2",
+        "status": "port_tvs_shield_rc_zero_warning_bench_design_open",
+        "scope_only": true,
+        "safety_approval": false,
+        "physical_hardware_built": false,
+        "main_power_integrated": false,
+        "current_main_power_revision": "IP1",
+        "native_erc_errors": 1,
+        "native_erc_warnings": 0,
+        "evidence": [
+          "reports/B2_power_system_v2_review.md",
+          "reports/power_system_v2_B2/checks.json",
+          "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_pro",
+          "config/power_system_v2_B2.json"
+        ]
+      }
+    },
+    {
+      "id": "B3",
+      "name": "详细机械与虚拟装配闭合",
+      "track": "standard",
+      "status": "partial",
+      "depends_on": [
+        "B2"
+      ],
+      "goal": "保持原外观和尺寸，让真实选型件具有完整固定、走线和可维护的装配路径。",
+      "acceptance": [
+        {
+          "criterion": "概念装配、代理件、静态/活动范围及通道预检已有基线",
+          "state": "met",
+          "evidence": [
+            "reports/geometry_check.json",
+            "docs/assembly_concept.md",
+            "output/cad/mochi_assembly_P01.step"
+          ]
+        },
+        {
+          "criterion": "闭合107.5mm深度与90mm目标的差异，验证选定填充厚度及最坏公差；不能擅自扩大外观",
+          "state": "open",
+          "evidence": [
+            "reports/geometry_check.md",
+            "reports/core_depth_diagnosis.md",
+            "reports/core_depth/diagnosis.json",
+            "reports/B3_core_depth_review.md",
+            "reports/core_depth_B3/checks.json",
+            "config/core_depth_B3.json",
+            "output/cad/core_depth_B3/mochi_core_depth_B3_CD1.step"
+          ]
+        },
+        {
+          "criterion": "真实接口/孔位、全部紧固承力、舵盘/线束弯曲、USB定位、天线净空与拆装路径完成并复检",
+          "state": "open",
+          "evidence": [
+            "docs/modeling.md",
+            "reports/wireless_geometry.json",
+            "reports/B3_mechanical_detail_review.md",
+            "reports/mechanical_detail_B3/checks.json",
+            "output/cad/core_depth_B3_MD1/mochi_core_B3_MD1.step",
+            "reports/B3_rrc1130_mechanical_review.md",
+            "reports/mechanical_detail_B3/rrc1130_checks.json",
+            "output/cad/core_rrc1130_B3_MD2/mochi_core_rrc1130_B3_MD2.step"
+          ]
+        },
+        {
+          "criterion": "详细版参数源、装配STEP及打印件STL与报告一一对应，检查通过且无未处置机械阻断项",
+          "state": "open",
+          "evidence": [
+            "reports/export_verification.json"
+          ]
+        }
+      ],
+      "gaps": [
+        "BODY-004",
+        "BODY-005"
+      ],
+      "progress_note": "新增B3-CD1机芯深度压缩候选布局：保持150×136×150mm原外观及前面板基准不变，引入LP954896(97×48.5×12mm含膨胀)、Pololu U3V70F5、DFR0030(22×30mm)与PS1板预算，将机芯深度由107.5mm压至90.0mm（106×90×84.95mm），13/13三维检查通过（0静态交叠、0天线净空侵入、0通道/摆动/托盘抽拔阻挡、8mm与12mm填充零突出；16mm受97mm电芯弦宽限制保留8处突出）。紧固/线束弯曲/最终PCB尺寸及B4散热仍待闭合。"
+    },
+    {
+      "id": "B4",
+      "name": "供电与散热虚拟验证",
+      "track": "standard",
+      "status": "partial",
+      "depends_on": [
+        "B2",
+        "B3"
+      ],
+      "goal": "使用有来源的输入及不确定性范围，找出电池、电源与毛绒隔热的设计风险。",
+      "acceptance": [
+        {
+          "criterion": "峰值电流、续航及集总热敏感性脚本可运行，负载/热阻假设明确标记",
+          "state": "met",
+          "evidence": [
+            "config/wireless_analysis.json",
+            "scripts/analyze_wireless.py",
+            "reports/wireless_power_thermal.md"
+          ]
+        },
+        {
+          "criterion": "输入更新为所选器件/材料的可信范围，包含电池内阻、效率、线阻与同时峰值的最坏组合",
+          "state": "open",
+          "evidence": [
+            "reports/power_risks.md",
+            "config/power_thermal_B4.json",
+            "reports/B4_power_thermal_review.md",
+            "reports/power_thermal_B4/peak_sag_matrix.csv"
+          ]
+        },
+        {
+          "criterion": "25/30/35℃ × 待机/语音/关机充电 × 封闭/自然通风及堵塞退化，完成稳态/瞬态分析和风险处置",
+          "state": "open",
+          "evidence": [
+            "reports/wireless_power_thermal.md",
+            "reports/B4_power_thermal_review.md",
+            "reports/power_thermal_B4/steady_thermal_matrix.csv",
+            "reports/power_thermal_B4/fault_thermal_matrix.csv"
+          ]
+        },
+        {
+          "criterion": "按所选电池/器件限制评估裕量，保留专业评审及实测项，不能以条件模型签发安全结论",
+          "state": "open",
+          "evidence": [
+            "reports/power_risks.md",
+            "reports/B4_power_thermal_review.md",
+            "reports/power_thermal_B4/checks.json"
+          ]
+        }
+      ],
+      "gaps": [
+        "BODY-006",
+        "BODY-007"
+      ]
+    },
+    {
+      "id": "B5",
+      "name": "Body固件与模拟闭环",
+      "track": "standard",
+      "status": "partial",
+      "depends_on": [
+        "B2"
+      ],
+      "goal": "建立可编译的身体固件与可复现模拟，让远程意图始终服从本地安全状态。",
+      "acceptance": [
+        {
+          "criterion": "NetworkManager、ControlGate、BLE分片及管理Schema的宿主机测试通过",
+          "state": "met",
+          "evidence": [
+            "reports/body_host_tests.json",
+            "reports/body_framing_tests.json",
+            "reports/body_protocol_tests.json",
+            "firmware/body/tests/test_ble_framing.py"
+          ]
+        },
+        {
+          "criterion": "ESP-IDF应用真实构建；显示/触摸/舵机/音频/传感适配、状态机及安全停机具备测试证据",
+          "state": "open",
+          "evidence": [
+            "firmware/body/README.md",
+            "firmware/body/include/peripheral_hal.hpp",
+            "firmware/body/include/body_state_machine.hpp",
+            "firmware/esp32s3_app/CMakeLists.txt",
+            "firmware/esp32s3_app/main/main.cpp",
+            "firmware/esp32s3_app/main/esp_peripherals.hpp",
+            "reports/B5_firmware_core_review.md",
+            "reports/B5_esp32s3_target_review.md",
+            "reports/body_firmware_B5/checks.json",
+            "reports/body_firmware_B5/esp32s3_build_checks.json"
+          ]
+        },
+        {
+          "criterion": "Wi-Fi配网/重连/WSS、BLE发现绑定/GATT及鉴权接口实现；不支持的射频/加密边界明确分列",
+          "state": "open",
+          "evidence": [
+            "docs/BLE_interface.md",
+            "docs/wireless_architecture.md",
+            "docs/BRAIN_HANDOFF.md",
+            "docs/body_brain_bridge.md",
+            "reports/brain_handoff_check.json",
+            "docs/BODY_TO_BRAIN_REPLY_073.md",
+            "reports/native_host/with_tls.json",
+            "protocol/body/host-hello.example.json",
+            "protocol/brain_073_reference/manifest.json",
+            "reports/B5_native_host_review.md",
+            "firmware/esp32s3_app/main/esp_wireless.hpp",
+            "firmware/esp32s3_app/main/ble_framing_codec.hpp",
+            "firmware/esp32s3_app/main/esp_brain_wss.hpp",
+            "reports/B5_esp32s3_target_review.md",
+            "reports/B5_body_brain_joint_review.md",
+            "reports/native_host/joint_brain_080.json"
+          ]
+        },
+        {
+          "criterion": "提交并运行Wokwi工程，测试动画/舵机/触摸/故障与离线；Body夹具契约闭环及Brain版本适配有独立结果",
+          "state": "open",
+          "evidence": [
+            "docs/wireless_simulation_plan.md",
+            "docs/body_brain_bridge.md",
+            "docs/BRAIN_HANDOFF.md",
+            "reports/brain_handoff_check.json",
+            "docs/BODY_TO_BRAIN_REPLY_073.md",
+            "reports/native_host/with_tls.json",
+            "protocol/body/host-hello.example.json",
+            "protocol/brain_073_reference/manifest.json",
+            "reports/B5_native_host_review.md",
+            "reports/B5_body_brain_joint_review.md",
+            "reports/native_host/joint_brain_080.json",
+            "firmware/wokwi/wokwi.toml",
+            "firmware/wokwi/diagram.json",
+            "firmware/wokwi/scenario.yaml",
+            "firmware/wokwi/README.md",
+            "reports/body_firmware_B5/esp32s3_build_checks.json",
+            "reports/body_firmware_B5/wokwi_run.log"
+          ]
+        }
+      ],
+      "gaps": [
+        "BODY-008",
+        "BODY-009",
+        "BODY-010",
+        "BODY-014"
+      ],
+      "progress_note": "已完成两项核心联调闭环：(1) Body宿主机参考客户端（body-host/0.1.0）与真实mochi-brain 0.8.0跨进程TLS 1.2+ /ws/body互测8/8全通过（reports/B5_body_brain_joint_review.md，含明文/不可信CA/错误密钥拦截、hello绑定、body_status/text_input严格additionalProperties:false校验、动作安全拒绝physical_actions=0、cancel→cancel_ack屏障与断线重连epoch递增）；(2) ESP32-S3目标固件新增esp_brain_wss.hpp（基于ESP-IDF esp-tls+mbedtls+cJSON实现RFC 6455 WSS与cancel_ack/ControlGate绑定），实编1,092,656字节app零警告，BLE/cJSON 24/24 + Brain WSS 32/32 PASS，并重跑Wokwi ESP32-S3云端实跑13/13片上场景PASS（free_heap=176148B、stack_hwm=3420B、Wi-Fi+NimBLE GATT就绪）。实体板卡LAN WSS联调、真实I2S音频、BLE手机射频配对与协议双方正式冻结仍保留B7/开放。",
+      "joint_brain_delivery": {
+        "id": "B5-JOINT-080",
+        "status": "host_cross_process_wss_pass_and_esp32s3_adapter_built_physical_b7_open",
+        "body_version": "body-host/0.1.0",
+        "brain_version": "0.8.0",
+        "cases_passed": 8,
+        "cases_total": 8,
+        "physical_actions": 0,
+        "protocol_frozen": false,
+        "joint_confirmation": false,
+        "evidence": [
+          "reports/B5_body_brain_joint_review.md",
+          "reports/native_host/joint_brain_080.json",
+          "scripts/test_body_brain_joint_B5.py",
+          "firmware/esp32s3_app/main/esp_brain_wss.hpp",
+          "firmware/esp32s3_app/tests/brain_wss_checks.cpp"
+        ]
+      },
+      "target_firmware_delivery": {
+        "id": "B5-IDF1",
+        "status": "esp32s3_target_and_live_wokwi_pass_physical_b7_open",
+        "esp_idf_version": "v5.4.5",
+        "wokwi_cli_version": "0.29.1",
+        "target_firmware_built": true,
+        "wokwi_live_run_executed": true,
+        "wokwi_live_run_passed": true,
+        "evidence": [
+          "reports/B5_esp32s3_target_review.md",
+          "reports/body_firmware_B5/esp32s3_build_checks.json",
+          "reports/body_firmware_B5/wokwi_run.log",
+          "reports/body_firmware_B5/toolchain_environment.json",
+          "firmware/esp32s3_app/CMakeLists.txt",
+          "firmware/wokwi/wokwi.toml"
+        ]
+      },
+      "latest_software_delivery": {
+        "id": "body-host/0.1.0",
+        "status": "host_text_only_WSS_cancel_reference_pending_joint_test",
+        "target_firmware_built": false,
+        "Brain_service_contacted": false,
+        "physical_actions": 0,
+        "protocol_frozen": false,
+        "evidence": [
+          "docs/BODY_TO_BRAIN_REPLY_073.md",
+          "reports/native_host/with_tls.json",
+          "reports/B5_native_host_review.md",
+          "protocol/body/host-hello.example.json",
+          "protocol/brain_073_reference/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "B6",
+      "name": "原始外观还原与虚拟样机交付",
+      "track": "standard",
+      "status": "partial",
+      "depends_on": [
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "goal": "严格还原原始奶油团子小狗外观，形成完整可复现的虚拟交付包。",
+      "acceptance": [
+        {
+          "criterion": "对照原始参考图建立毛绒、垂耳、薄荷蝴蝶结、黑面罩和紫色眼睛的可编辑外观模型",
+          "state": "open",
+          "evidence": [
+            "references/01_Original_Multiangle.png",
+            "references/02_Original_Six_Views_and_Expressions.png",
+            "config/appearance_B6.json",
+            "cad/build_appearance_B6.py",
+            "output/cad/appearance_B6/mochi_appearance_B6_AP1.step",
+            "reports/appearance_B6/checks.json"
+          ]
+        },
+        {
+          "criterion": "输出正/侧/背/顶/底、剖视及爆炸图，并与内部结构一致；工程投影不冒充外观渲染",
+          "state": "open",
+          "evidence": [
+            "output/appearance_B6/contact_sheet_7views.png",
+            "output/appearance_B6/01_front.png",
+            "output/appearance_B6/06_cutaway_with_B3_MD1.png",
+            "output/appearance_B6/07_exploded_with_B3_MD1.png"
+          ]
+        },
+        {
+          "criterion": "标准版交付包含最终BOM、源文件、STEP/STL、固件模拟、装配及检查报告，清单校验与重建说明完整",
+          "state": "open",
+          "evidence": [
+            "reports/B6_virtual_delivery_review.md",
+            "output/VIRTUAL_DELIVERY_PACKAGE.html",
+            "reports/delivery_package_B6/manifest.json"
+          ]
+        }
+      ],
+      "gaps": [
+        "BODY-011",
+        "BODY-012"
+      ],
+      "progress_note": "交付B6-AP1可编辑奶油团子外观CadQuery模型与B6-DP1标准版虚拟样机总包：体宽149.63mm、含焦糖垂耳164.9mm、含薄荷蝴蝶结高161.02mm、不含尾深135.6mm，与B3-MD1内部机芯（89.64mm）一致输出全部7视图、可重导入STEP（28实体）与43项SHA256交付清单。因B2–B5前置外部/工具链门槛与B7实物毛绒版型未闭环，B6严格维持partial而非complete。"
+    },
+    {
+      "id": "B7",
+      "name": "后续专业评审与实体测试",
+      "track": "later_physical",
+      "status": "deferred",
+      "depends_on": [
+        "B6"
+      ],
+      "goal": "后续另行授权硬件采购后，完成专业电池/充电评审、实测温升与机电耐久验证。",
+      "acceptance": [
+        {
+          "criterion": "专业电池、电源与充电安全评审和硬件异常保护测试",
+          "state": "deferred",
+          "evidence": [
+            "reports/power_risks.md"
+          ]
+        },
+        {
+          "criterion": "环境温升/充电/堵塞、峰值供电、射频/天线、机构动作/耐久及拆装实测",
+          "state": "deferred",
+          "evidence": [
+            "docs/wireless_simulation_plan.md"
+          ]
+        }
+      ],
+      "gaps": [
+        "BODY-015"
+      ]
+    },
+    {
+      "id": "X1",
+      "name": "4G扩展预留与可行性闭合",
+      "track": "optional_4g",
+      "status": "partial",
+      "depends_on": [
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "goal": "V1不安装4G；独立验证未来扩展能否保持原尺寸、供电与散热预算。",
+      "acceptance": [
+        {
+          "criterion": "两版CAD、三载板候选、SIM/天线/拆卸预算及独立电源/UART方案已建立",
+          "state": "met",
+          "evidence": [
+            "config/wireless.json",
+            "output/cad/wireless/mochi_wifi_ble_P02.step",
+            "output/cad/wireless/mochi_4g_expansion_eval_P02.step",
+            "reports/4g_feasibility.md"
+          ]
+        },
+        {
+          "criterion": "最终模块频段/运营商、载板/SIM/天线/接头/电源件准确选型并重新进行几何及电热分析",
+          "state": "open",
+          "evidence": [
+            "reports/4g_feasibility.md",
+            "electronics/wireless_power_plan.md"
+          ]
+        },
+        {
+          "criterion": "得出带限制的扩展结论；不满足时给出原尺寸内候选修改方案，不擅自扩大身体",
+          "state": "open",
+          "evidence": [
+            "reports/4g_feasibility.md"
+          ]
+        }
+      ],
+      "gaps": [
+        "BODY-013"
+      ],
+      "limitations": [
+        "当前前部布局只是预算代理体下的几何候选；不等于实际天线、供电或热验证通过。",
+        "本阶段是虚拟可行性；真实网络/RF与峰值电流测试仍在B7。"
+      ]
+    }
+  ],
+  "backlog": [
+    {
+      "id": "BODY-001",
+      "stage": "B2",
+      "priority": "P0",
+      "title": "闭合LP954896电池版本及NTC/PCM疑点",
+      "done_when": "准确SKU、供应商图纸、NTC曲线/公差、保护额定值与尺寸均有来源，不能用无NTC替代。"
+    },
+    {
+      "id": "BODY-002",
+      "stage": "B2",
+      "priority": "P0",
+      "title": "冻结充电/升压/USB-C及硬件保护方案",
+      "done_when": "准确厂家引脚/功率路径与额定值闭合；完成充电资格、硬件许可、线束/传感失效诊断及保护隔离；全部候选故障整改后复检，并标明待专业评审。"
+    },
+    {
+      "id": "BODY-003",
+      "stage": "B2",
+      "priority": "P0",
+      "title": "匹配板卡修订、接口和准确订货选项",
+      "done_when": "逐件尺寸、孔位、排针/插头、线缆及最大功耗有图纸来源；替换CAD占位值。"
+    },
+    {
+      "id": "BODY-004",
+      "stage": "B3",
+      "priority": "P0",
+      "title": "解决机芯深度及填充层冲突",
+      "done_when": "在原始外观尺寸约束内达到声明的内部目标；若90mm目标需调整，先提交候选布局及填充/热影响，不自行视作通过。"
+    },
+    {
+      "id": "BODY-005",
+      "stage": "B3",
+      "priority": "P1",
+      "title": "完成固定、线束、公差与拆装路径",
+      "done_when": "全部实体件有承力/紧固路径，真实线束与工具空间可用，舵机全范围/USB/天线/机芯拆出逐项复检。"
+    },
+    {
+      "id": "BODY-006",
+      "stage": "B4",
+      "priority": "P1",
+      "title": "补全可信供电与热输入",
+      "done_when": "所选器件功耗/效率、电池内阻、材料/填充导热、接触与通风边界有来源或清晰上下界。"
+    },
+    {
+      "id": "BODY-007",
+      "stage": "B4",
+      "priority": "P1",
+      "title": "完成规定工况与故障电热分析",
+      "done_when": "覆盖三环境/三状态/两结构及通风退化、同时峰值和瞬态，风险整改后重算；不伪造实测结论。"
+    },
+    {
+      "id": "BODY-008",
+      "stage": "B5",
+      "priority": "P1",
+      "title": "建立实际ESP-IDF应用及外设适配",
+      "done_when": "工具链安装先获授权；目标固件构建成功，显示/动作/输入/音频/传感器状态机与持续安全停机可测试。"
+    },
+    {
+      "id": "BODY-009",
+      "stage": "B5",
+      "priority": "P1",
+      "title": "实现网络管理和BLE管理接口",
+      "done_when": "配网、绑定、鉴权、重连、离线与控制拒绝路径有代码和分层测试；无线/手机实测另列B7。"
+    },
+    {
+      "id": "BODY-010",
+      "stage": "B5",
+      "priority": "P1",
+      "title": "建立并运行Wokwi工程",
+      "done_when": "包含工程配置和运行日志，动画/舵机/触摸/故障情景可复现，所有不支持外设明确Mock。"
+    },
+    {
+      "id": "BODY-011",
+      "stage": "B6",
+      "priority": "P2",
+      "title": "按原图重建毛绒外观",
+      "done_when": "可编辑外观源与七类视图齐全，奶油/焦糖/薄荷/紫色眼睛等风格符合原图。"
+    },
+    {
+      "id": "BODY-012",
+      "stage": "B6",
+      "priority": "P2",
+      "title": "收拢完整虚拟交付包",
+      "done_when": "B2至B5验收完成，文件清单、版本/哈希、重建命令、装配和全部剩余实测项一致。"
+    },
+    {
+      "id": "BODY-013",
+      "stage": "X1",
+      "priority": "P1",
+      "title": "闭合4G扩展真实件与电热/RF预算",
+      "done_when": "实际SKU/运营商/载板/天线和独立支路明确；重新比较空间/峰值/续航/温升并给出条件可行或修改方案。"
+    },
+    {
+      "id": "BODY-014",
+      "stage": "B5",
+      "priority": "P1",
+      "title": "冻结Body与Brain消息边界并建立Body夹具",
+      "done_when": "版本映射/错误语义与动作状态有Body独立验证；如后续联合测试，单列版本和结果，不混用两边评测。"
+    },
+    {
+      "id": "BODY-015",
+      "stage": "B7",
+      "priority": "later",
+      "title": "专业评审和实物验证",
+      "done_when": "后续获采购授权后另行实施；在此之前不能声称可生产、已安全或实际续航/温升达标。"
+    }
+  ],
+  "next_focus": [
+    "BODY-001",
+    "BODY-002",
+    "BODY-003",
+    "BODY-004"
+  ],
+  "execution_priority": "BODY_STANDARD_DELIVERY_FIRST",
+  "external_integration_policy": "Brain integration deferred until Body standalone work is ready; retain interface contracts, do not expand Brain features or count Brain tests."
+}

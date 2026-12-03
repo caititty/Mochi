@@ -1,0 +1,86 @@
+{
+  "units": "mm",
+  "release_status": "SOURCE_LIBRARY_ONLY_NOT_ASSEMBLY_RELEASE",
+  "mcu_pcb": {
+    "size": [
+      63.3,
+      25.4,
+      1.6
+    ],
+    "hole_xy": [
+      [
+        1.8,
+        1.8
+      ],
+      [
+        1.8,
+        23.6
+      ],
+      [
+        61.5,
+        1.8
+      ],
+      [
+        61.5,
+        23.6
+      ]
+    ],
+    "hole_diameter": 2,
+    "source_ids": [
+      "B203"
+    ]
+  },
+  "vendor_models": [
+    {
+      "name": "mcu_family_vendor",
+      "path": "research/b2/sources/waveshare_mechanical/devkit_vendor.step",
+      "source_ids": [
+        "B203"
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "translation_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "amp_vendor_revision_unmatched",
+      "path": "research/b2/sources/MAX98357A_vendor.step",
+      "source_ids": [
+        "B207"
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "translation_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "fuel_gauge_vendor",
+      "path": "research/b2/sources/MAX17048_vendor.step",
+      "source_ids": [
+        "B208"
+      ],
+      "rotation_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "translation_mm": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

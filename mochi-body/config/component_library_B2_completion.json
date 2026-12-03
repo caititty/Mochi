@@ -1,0 +1,19 @@
+{
+  "units": "mm",
+  "status": "SOURCE_GEOMETRY_ONLY_NOT_ASSEMBLY_RELEASE",
+  "pololu": {
+    "part": "U3V70F5 #2891; manufacturer geometry covers U3V70x family",
+    "source_ids": ["BC01", "BC02", "BC03"],
+    "pcb_size_mm": [40.64, 15.24, 1.5748],
+    "mounting_holes_xy_mm": [[2.159, 13.081], [38.481, 2.159]],
+    "power_pad_holes_xy_mm": [[2.54, 2.54], [2.54, 7.54], [38.1, 7.7], [38.1, 12.7]],
+    "mounting_and_power_drill_mm": 2.1844,
+    "header_holes_xy_mm": [[5.08, 1.27], [5.08, 3.81], [5.08, 6.35], [5.08, 8.89], [5.08, 11.43], [35.56, 6.35], [35.56, 8.89], [35.56, 11.43], [35.56, 13.97]],
+    "header_drill_mm": 1.016,
+    "drill_position_tolerance_mm": 0.1,
+    "edge_tolerance_mm": 0.3,
+    "dxf_units": "undeclared; calibrated as inch by 1.6 x 0.6 board and PDF 1600 x 600 mil",
+    "dxf_to_mm": 25.4,
+    "note": "Coordinates use vendor STEP/DXF: long edge X, short edge Y. Four power pads are electrical holes, not additional mounting holes. The family STEP contains a trimmer, not established as fitted on #2891. No pin header, wire routing, thermal or product revision approval."
+  }
+}

@@ -1,0 +1,1612 @@
+{
+  "format_version": 1,
+  "scope": "Brain draft contract examples; not firmware acceptance",
+  "credentials_included": false,
+  "hardware_tested": false,
+  "protocol_frozen": false,
+  "cases": [
+    {
+      "id": "hello.full",
+      "schema": "body-hello",
+      "valid": true,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.no-actuators",
+      "schema": "body-hello",
+      "valid": true,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "cancel_ack": true,
+          "actions": [],
+          "expressions": [],
+          "input_text": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.cancel-false",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": false
+        }
+      }
+    },
+    {
+      "id": "hello.reject.cancel-numeric",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": 1
+        }
+      }
+    },
+    {
+      "id": "hello.reject.nod",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "nod"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.rest",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "rest"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.duration-2001",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 2001,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.duration-3000",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 3000,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.duplicate-action",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "wag_tail"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.duplicate-expression",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral",
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.neutral-missing",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "smile"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.duplicate-touch",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head",
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.duplicate-rate",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            16000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.pcm-no-envelope",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": null,
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.output-no-envelope",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": null,
+          "input_pcm": false,
+          "output_sample_rates": [
+            16000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.opus-envelope",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "opus",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.odd-pcm-budget",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 641,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.small-json-budget",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 1024,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.reject.lowlevel-field",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true,
+          "gpio": 12
+        }
+      }
+    },
+    {
+      "id": "hello.reject.cancel-missing",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640
+        }
+      }
+    },
+    {
+      "id": "hello.reject.virtual-id",
+      "schema": "body-hello",
+      "valid": false,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "virtual-device",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "actions": [
+            "wag_tail",
+            "blink_request"
+          ],
+          "expressions": [
+            "neutral"
+          ],
+          "input_text": true,
+          "touch_areas": [
+            "head"
+          ],
+          "audio_envelope": "mochi-pcm-v1",
+          "input_pcm": true,
+          "output_sample_rates": [
+            16000,
+            24000
+          ],
+          "max_action_ms": 1200,
+          "max_intensity": 0.3,
+          "max_json_bytes": 16384,
+          "max_pcm_bytes": 640,
+          "cancel_ack": true
+        }
+      }
+    },
+    {
+      "id": "hello.input-only",
+      "schema": "body-hello",
+      "valid": true,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "cancel_ack": true,
+          "actions": [],
+          "expressions": [],
+          "input_text": true,
+          "input_pcm": true,
+          "audio_envelope": "mochi-pcm-v1"
+        }
+      }
+    },
+    {
+      "id": "hello.output-only",
+      "schema": "body-hello",
+      "valid": true,
+      "value": {
+        "type": "hello",
+        "protocol_version": "0.1-draft",
+        "transport_profile": "mochi-body-v1-draft",
+        "device_id": "body:fixture-001",
+        "firmware_version": "contract-fixture-only",
+        "body_context": {
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1
+        },
+        "capabilities": {
+          "cancel_ack": true,
+          "actions": [],
+          "expressions": [],
+          "input_text": true,
+          "output_sample_rates": [
+            24000
+          ],
+          "audio_envelope": "mochi-pcm-v1"
+        }
+      }
+    },
+    {
+      "id": "status.unknown-values",
+      "schema": "body-status",
+      "valid": true,
+      "value": {
+        "protocol_version": "body-mgmt/0.2-draft",
+        "boot_nonce": "00000000000000000000000000000000",
+        "session_nonce": "11111111111111111111111111111111",
+        "session_epoch": 1,
+        "uptime_ms": 1000,
+        "battery": {
+          "soc_percent": null,
+          "charging_state": "unknown",
+          "temperature_C": null,
+          "sample_age_ms": null
+        },
+        "core_temperature_C": null,
+        "core_sample_age_ms": null,
+        "wifi": {
+          "state": "unprovisioned",
+          "rssi_dbm": null,
+          "profile_type": "unknown"
+        },
+        "lte": {
+          "state": "not_present",
+          "rat": null,
+          "rssi_dbm": null,
+          "rsrp_dbm": null,
+          "rsrq_db": null,
+          "sinr_db": null
+        },
+        "active_transport": "offline",
+        "device_state": "idle",
+        "requested_volume_percent": 50,
+        "applied_volume_percent": 0,
+        "requested_brightness_percent": 50,
+        "applied_brightness_percent": 0,
+        "firmware_version": "P0.2-host-design",
+        "safety_latched": false,
+        "safety_events": [],
+        "safety_events_dropped": 0,
+        "action": {
+          "state": "idle",
+          "source": null,
+          "seq": null,
+          "command_id": null
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "status.dual-sensors",
+      "schema": "body-status",
+      "valid": true,
+      "value": {
+        "protocol_version": "body-mgmt/0.2-draft",
+        "boot_nonce": "00000000000000000000000000000000",
+        "session_nonce": "11111111111111111111111111111111",
+        "session_epoch": 1,
+        "uptime_ms": 1000,
+        "battery": {
+          "soc_percent": 80,
+          "charging_state": "not_charging",
+          "temperature_C": 28,
+          "sample_age_ms": 0
+        },
+        "core_temperature_C": 30,
+        "core_sample_age_ms": 0,
+        "wifi": {
+          "state": "unprovisioned",
+          "rssi_dbm": null,
+          "profile_type": "unknown"
+        },
+        "lte": {
+          "state": "not_present",
+          "rat": null,
+          "rssi_dbm": null,
+          "rsrp_dbm": null,
+          "rsrq_db": null,
+          "sinr_db": null
+        },
+        "active_transport": "wifi",
+        "device_state": "idle",
+        "requested_volume_percent": 50,
+        "applied_volume_percent": 0,
+        "requested_brightness_percent": 50,
+        "applied_brightness_percent": 0,
+        "firmware_version": "P0.2-host-design",
+        "safety_latched": false,
+        "safety_events": [],
+        "safety_events_dropped": 0,
+        "action": {
+          "state": "idle",
+          "source": null,
+          "seq": null,
+          "command_id": null
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "status.reject.safety_latched",
+      "schema": "body-status",
+      "valid": false,
+      "value": {
+        "protocol_version": "body-mgmt/0.2-draft",
+        "boot_nonce": "00000000000000000000000000000000",
+        "session_nonce": "11111111111111111111111111111111",
+        "session_epoch": 1,
+        "uptime_ms": 1000,
+        "battery": {
+          "soc_percent": null,
+          "charging_state": "unknown",
+          "temperature_C": null,
+          "sample_age_ms": null
+        },
+        "core_temperature_C": null,
+        "core_sample_age_ms": null,
+        "wifi": {
+          "state": "unprovisioned",
+          "rssi_dbm": null,
+          "profile_type": "unknown"
+        },
+        "lte": {
+          "state": "not_present",
+          "rat": null,
+          "rssi_dbm": null,
+          "rsrp_dbm": null,
+          "rsrq_db": null,
+          "sinr_db": null
+        },
+        "active_transport": "offline",
+        "device_state": "idle",
+        "requested_volume_percent": 50,
+        "applied_volume_percent": 0,
+        "requested_brightness_percent": 50,
+        "applied_brightness_percent": 0,
+        "firmware_version": "P0.2-host-design",
+        "safety_latched": "false",
+        "safety_events": [],
+        "safety_events_dropped": 0,
+        "action": {
+          "state": "idle",
+          "source": null,
+          "seq": null,
+          "command_id": null
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "status.reject.uptime_ms",
+      "schema": "body-status",
+      "valid": false,
+      "value": {
+        "protocol_version": "body-mgmt/0.2-draft",
+        "boot_nonce": "00000000000000000000000000000000",
+        "session_nonce": "11111111111111111111111111111111",
+        "session_epoch": 1,
+        "uptime_ms": true,
+        "battery": {
+          "soc_percent": null,
+          "charging_state": "unknown",
+          "temperature_C": null,
+          "sample_age_ms": null
+        },
+        "core_temperature_C": null,
+        "core_sample_age_ms": null,
+        "wifi": {
+          "state": "unprovisioned",
+          "rssi_dbm": null,
+          "profile_type": "unknown"
+        },
+        "lte": {
+          "state": "not_present",
+          "rat": null,
+          "rssi_dbm": null,
+          "rsrp_dbm": null,
+          "rsrq_db": null,
+          "sinr_db": null
+        },
+        "active_transport": "offline",
+        "device_state": "idle",
+        "requested_volume_percent": 50,
+        "applied_volume_percent": 0,
+        "requested_brightness_percent": 50,
+        "applied_brightness_percent": 0,
+        "firmware_version": "P0.2-host-design",
+        "safety_latched": false,
+        "safety_events": [],
+        "safety_events_dropped": 0,
+        "action": {
+          "state": "idle",
+          "source": null,
+          "seq": null,
+          "command_id": null
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "status.reject.core_temperature_C",
+      "schema": "body-status",
+      "valid": false,
+      "value": {
+        "protocol_version": "body-mgmt/0.2-draft",
+        "boot_nonce": "00000000000000000000000000000000",
+        "session_nonce": "11111111111111111111111111111111",
+        "session_epoch": 1,
+        "uptime_ms": 1000,
+        "battery": {
+          "soc_percent": null,
+          "charging_state": "unknown",
+          "temperature_C": null,
+          "sample_age_ms": null
+        },
+        "core_temperature_C": 126,
+        "core_sample_age_ms": null,
+        "wifi": {
+          "state": "unprovisioned",
+          "rssi_dbm": null,
+          "profile_type": "unknown"
+        },
+        "lte": {
+          "state": "not_present",
+          "rat": null,
+          "rssi_dbm": null,
+          "rsrp_dbm": null,
+          "rsrq_db": null,
+          "sinr_db": null
+        },
+        "active_transport": "offline",
+        "device_state": "idle",
+        "requested_volume_percent": 50,
+        "applied_volume_percent": 0,
+        "requested_brightness_percent": 50,
+        "applied_brightness_percent": 0,
+        "firmware_version": "P0.2-host-design",
+        "safety_latched": false,
+        "safety_events": [],
+        "safety_events_dropped": 0,
+        "action": {
+          "state": "idle",
+          "source": null,
+          "seq": null,
+          "command_id": null
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "uplink.body-status",
+      "schema": "uplink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": null,
+        "message_id": "817bd622-78e6-5e6f-99b5-2a4903440c87",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "body_status",
+        "payload": {
+          "protocol_version": "body-mgmt/0.2-draft",
+          "boot_nonce": "00000000000000000000000000000000",
+          "session_nonce": "11111111111111111111111111111111",
+          "session_epoch": 1,
+          "uptime_ms": 1000,
+          "battery": {
+            "soc_percent": null,
+            "charging_state": "unknown",
+            "temperature_C": null,
+            "sample_age_ms": null
+          },
+          "core_temperature_C": null,
+          "core_sample_age_ms": null,
+          "wifi": {
+            "state": "unprovisioned",
+            "rssi_dbm": null,
+            "profile_type": "unknown"
+          },
+          "lte": {
+            "state": "not_present",
+            "rat": null,
+            "rssi_dbm": null,
+            "rsrp_dbm": null,
+            "rsrq_db": null,
+            "sinr_db": null
+          },
+          "active_transport": "offline",
+          "device_state": "idle",
+          "requested_volume_percent": 50,
+          "applied_volume_percent": 0,
+          "requested_brightness_percent": 50,
+          "applied_brightness_percent": 0,
+          "firmware_version": "P0.2-host-design",
+          "safety_latched": false,
+          "safety_events": [],
+          "safety_events_dropped": 0,
+          "action": {
+            "state": "idle",
+            "source": null,
+            "seq": null,
+            "command_id": null
+          },
+          "simulated": true
+        }
+      }
+    },
+    {
+      "id": "downlink.action",
+      "schema": "downlink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "854c5c27-c160-526e-a853-63ad2b447013",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action",
+        "payload": {
+          "name": "wag_tail",
+          "intensity": 0.3,
+          "duration_ms": 500
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "downlink.reject.lowlevel-action",
+      "schema": "downlink",
+      "valid": false,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "4a067826-e0d8-5785-8489-a77a28df4d3a",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action",
+        "payload": {
+          "name": "wag_tail",
+          "duration_ms": 500,
+          "pwm": 0.5
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "uplink.action-result.completed",
+      "schema": "uplink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "891b3be9-1394-57d9-9d76-ab8b0ec27dff",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action_result",
+        "payload": {
+          "command_id": "22222222-2222-4222-8222-222222222222",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "uplink.action-result.rejected",
+      "schema": "uplink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "cd84e540-5f34-5539-803d-2076ce0f2660",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action_result",
+        "payload": {
+          "command_id": "22222222-2222-4222-8222-222222222222",
+          "status": "rejected"
+        }
+      }
+    },
+    {
+      "id": "uplink.action-result.cancelled",
+      "schema": "uplink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "0bfdb96b-348d-538d-86c2-6fa643abe14f",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action_result",
+        "payload": {
+          "command_id": "22222222-2222-4222-8222-222222222222",
+          "status": "cancelled"
+        }
+      }
+    },
+    {
+      "id": "uplink.action-result.timeout",
+      "schema": "uplink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "c15be944-04f6-5d56-807f-e3fe0c44ca4c",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action_result",
+        "payload": {
+          "command_id": "22222222-2222-4222-8222-222222222222",
+          "status": "timeout"
+        }
+      }
+    },
+    {
+      "id": "uplink.action-result.accepted",
+      "schema": "uplink",
+      "valid": false,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "0e3a5295-a7b1-5638-bf33-70c124d1d45a",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action_result",
+        "payload": {
+          "command_id": "22222222-2222-4222-8222-222222222222",
+          "status": "accepted"
+        }
+      }
+    },
+    {
+      "id": "uplink.action-result.running",
+      "schema": "uplink",
+      "valid": false,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "38e6fea8-64f4-55b6-afba-872e32b5a21b",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action_result",
+        "payload": {
+          "command_id": "22222222-2222-4222-8222-222222222222",
+          "status": "running"
+        }
+      }
+    },
+    {
+      "id": "downlink.cancel.turn",
+      "schema": "downlink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "33333333-3333-4333-8333-333333333333",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "cancel",
+        "payload": {
+          "reason": "user",
+          "scope": "turn",
+          "command_id": null
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "uplink.cancel-ack.turn",
+      "schema": "uplink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "709d7d0b-c3f2-5c11-a59d-cada2106f5a9",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "cancel_ack",
+        "payload": {
+          "cancel_id": "33333333-3333-4333-8333-333333333333",
+          "scope": "turn",
+          "command_id": null
+        }
+      }
+    },
+    {
+      "id": "downlink.cancel.action",
+      "schema": "downlink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "33333333-3333-4333-8333-333333333333",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "cancel",
+        "payload": {
+          "reason": "user",
+          "scope": "action",
+          "command_id": "22222222-2222-4222-8222-222222222222"
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "uplink.cancel-ack.action",
+      "schema": "uplink",
+      "valid": true,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "7e20201d-29cc-561c-b8bc-457e263f3ddd",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "cancel_ack",
+        "payload": {
+          "cancel_id": "33333333-3333-4333-8333-333333333333",
+          "scope": "action",
+          "command_id": "22222222-2222-4222-8222-222222222222"
+        }
+      }
+    },
+    {
+      "id": "downlink.cancel.reject.missing-command",
+      "schema": "downlink",
+      "valid": false,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "baf5ca7b-4fba-5521-967c-fe16283f71eb",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "cancel",
+        "payload": {
+          "reason": "user",
+          "scope": "action"
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "downlink.cancel.reject.null-command",
+      "schema": "downlink",
+      "valid": false,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "9a4106a9-dbb5-59c1-948e-4f658b702c74",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "cancel",
+        "payload": {
+          "reason": "user",
+          "scope": "action",
+          "command_id": null
+        },
+        "simulated": true
+      }
+    },
+    {
+      "id": "uplink.reject.cancel-ack-invalid-uuid",
+      "schema": "uplink",
+      "valid": false,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "9d0f1f11-cd32-5a89-aec7-95c6766c164a",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "cancel_ack",
+        "payload": {
+          "cancel_id": "bad",
+          "scope": "turn"
+        }
+      }
+    },
+    {
+      "id": "uplink.reject.action-result-extra-reason",
+      "schema": "uplink",
+      "valid": false,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "message_id": "a9da1669-bfad-5ac5-aeb7-b1e19897c05e",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action_result",
+        "payload": {
+          "command_id": "22222222-2222-4222-8222-222222222222",
+          "status": "rejected",
+          "reason": "unreviewed"
+        }
+      }
+    },
+    {
+      "id": "uplink.reject.action-result-no-turn",
+      "schema": "uplink",
+      "valid": false,
+      "value": {
+        "protocol_version": "0.1-draft",
+        "device_id": "body:fixture-001",
+        "session_id": "44444444-4444-4444-8444-444444444444",
+        "turn_id": null,
+        "message_id": "c96b41dc-4465-525e-94bf-88acced25c2a",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "type": "action_result",
+        "payload": {
+          "command_id": "22222222-2222-4222-8222-222222222222",
+          "status": "completed"
+        }
+      }
+    }
+  ],
+  "pcm_cases": [
+    {
+      "id": "pcm.silence-10ms",
+      "valid": true,
+      "hex": "4d43484901010000111111111111411181111111111111110000000000000000000001400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "expected": {
+        "turn_id": "11111111-1111-4111-8111-111111111111",
+        "sequence": 0,
+        "timestamp_ms": 0,
+        "payload_bytes": 320
+      }
+    },
+    {
+      "id": "pcm.reject.truncated",
+      "valid": false,
+      "hex": "4d4348490101000011111111"
+    },
+    {
+      "id": "pcm.reject.wrong-magic",
+      "valid": false,
+      "hex": "4641494c01010000111111111111411181111111111111110000000000000000000001400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "pcm.reject.wrong-version",
+      "valid": false,
+      "hex": "4d43484902010000111111111111411181111111111111110000000000000000000001400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "pcm.reject.wrong-length",
+      "valid": false,
+      "hex": "4d4348490101000011111111111141118111111111111111000000000000000000000140000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "pcm.reject.reserved",
+      "valid": false,
+      "hex": "4d43484901010001111111111111411181111111111111110000000000000000000001400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "session_cases": [
+    {
+      "id": "session.context-epoch",
+      "patch": {
+        "session_epoch": 2
+      },
+      "close_code": 1008
+    },
+    {
+      "id": "session.clock-rollback",
+      "patch": {
+        "uptime_ms": 999
+      },
+      "close_code": 1008
+    },
+    {
+      "id": "session.execution-mode",
+      "patch": {
+        "simulated": false
+      },
+      "close_code": 1008
+    },
+    {
+      "id": "session.old-identity",
+      "kind": "old-session",
+      "error": "identity_mismatch"
+    },
+    {
+      "id": "session.unknown-action",
+      "kind": "unknown-action",
+      "error": "unknown_action"
+    },
+    {
+      "id": "session.cancel-ack",
+      "kind": "cancel-barrier"
+    },
+    {
+      "id": "session.cancel-timeout",
+      "kind": "cancel-timeout",
+      "close_code": 1011
+    }
+  ]
+}

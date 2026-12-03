@@ -1,0 +1,8 @@
+{
+  "status": "CONDITIONAL_HISTORY_SCAN_ONLY",
+  "source_CT_ohm": 100000,
+  "timeout_CT_F": 1.8e-07,
+  "cases": 36,
+  "early_timeout_or_no_charge_cases": 7,
+  "scope": "Recomputed ideal control graph after CT repair. Test-only release fixture. No native or hardware result."
+}

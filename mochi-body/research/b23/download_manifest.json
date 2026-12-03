@@ -1,0 +1,45 @@
+{
+  "scope": "public manufacturer documents; no software installation",
+  "files": [
+    {
+      "id": "B235",
+      "title": "TI dual NAND gate",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g00.pdf",
+      "file": "research/b23/sources/sn74lvc2g00.pdf",
+      "kind": "pdf",
+      "status": "ARCHIVED",
+      "bytes": 766778,
+      "sha256": "e15782a519f712eed3d794da178f8ca94af402b7960e71ae5ce192729a74a564"
+    },
+    {
+      "id": "B236",
+      "title": "TI powered-off I2C translator",
+      "url": "https://www.ti.com/lit/ds/symlink/tca9406.pdf",
+      "file": "research/b23/sources/tca9406.pdf",
+      "kind": "pdf",
+      "status": "ARCHIVED",
+      "bytes": 917164,
+      "sha256": "fdb80d682fbacd5ef18cbafc57e4d9375a295daa38da33721af6e055f8a7da61"
+    },
+    {
+      "id": "B237",
+      "title": "onsemi USB presence NPN candidate",
+      "url": "https://www.onsemi.com/pdf/datasheet/mmbt3904lt1-d.pdf",
+      "file": "research/b23/sources/mmbt3904.pdf",
+      "kind": "pdf",
+      "status": "ARCHIVED",
+      "bytes": 316927,
+      "sha256": "bd951679d798d00f69bba96478b94383aaaf5ec6f1e8252cdde2ab2411b612aa"
+    },
+    {
+      "id": "B238",
+      "title": "TI CC shunt ESD candidate",
+      "url": "https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf",
+      "file": "research/b23/sources/tpd2e2u06.pdf",
+      "kind": "pdf",
+      "status": "ARCHIVED",
+      "bytes": 785929,
+      "sha256": "a133b86ea3d3c3d34667339b92d3b5e98d541d10e9775d63e7cdfa153794f4ed"
+    }
+  ]
+}

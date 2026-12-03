@@ -1,0 +1,49 @@
+{
+  "scope": "B4-TH1 conditional coupled PS1+B3 thermal/transient/fault/sag analysis; not physical thermal or safety approval",
+  "files": [
+    {
+      "file": "config/power_thermal_B4.json",
+      "sha256": "1406bc1e3a79f26f489822c945c2cdecbc488ed350d4eeb9cae58f2c002bdfc9"
+    },
+    {
+      "file": "output/B4_POWER_THERMAL_REVIEW.html",
+      "sha256": "8c70ca3ecf90bf7c7ec4e9949d32629eb97d0af7c70e2869ad73c782ed5d3b82"
+    },
+    {
+      "file": "output/thermal_B4_TH1/peak_voltage_sag.png",
+      "sha256": "95e5a1616b1a406a4b2aa180132925f1dcc1efb8bdcdb7aafb3a770a5ca48f75"
+    },
+    {
+      "file": "output/thermal_B4_TH1/steady_vs_ambient.png",
+      "sha256": "07de3a6bee7902a25b3c039f5fc7648fbfcaae98f0c8bbc4fec6d27b1a3f1cda"
+    },
+    {
+      "file": "output/thermal_B4_TH1/transient_35C_profiles.png",
+      "sha256": "88e24394dab0bf43abeb46d6a1eed23eb7198cd9ac2c8761ccb0214f0a505842"
+    },
+    {
+      "file": "reports/B4_power_thermal_review.md",
+      "sha256": "acba32e856b00cee4bb41567c049aecc0079d9d6f3ad657dedb8aa62d9eddfdd"
+    },
+    {
+      "file": "reports/power_thermal_B4/checks.json",
+      "sha256": "9b8c3ea97e589c0887715b48996b8aa439172f2c9eebe4067794e836dffa8748"
+    },
+    {
+      "file": "reports/power_thermal_B4/fault_thermal_matrix.csv",
+      "sha256": "05147db96e1c08887e9c5a9df2dcd365503b9422039c279e49b032a246fa916e"
+    },
+    {
+      "file": "reports/power_thermal_B4/peak_sag_matrix.csv",
+      "sha256": "e78cbefa7692f94caf8db7f901765e9a72da7e87cb2170a326c6a6a9b02fdf46"
+    },
+    {
+      "file": "reports/power_thermal_B4/steady_thermal_matrix.csv",
+      "sha256": "b16ed1bace699cbce61c6771320004c5d724f3514b952b23c2c3f91f4346d2ee"
+    },
+    {
+      "file": "scripts/analyze_power_thermal_B4.py",
+      "sha256": "3b3af4d13c35c3005f36326fc59f2ba17cd1ba0781cc57bf638be62f4617e78d"
+    }
+  ]
+}

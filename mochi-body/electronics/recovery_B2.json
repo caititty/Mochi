@@ -1,0 +1,194 @@
+{
+  "revision": "RC1",
+  "components": [
+    {
+      "ref": "URC1",
+      "role": "supply_mux",
+      "pins": {
+        "1": "GND",
+        "2": "AUX_MUX_OUT",
+        "3": "VUSB_3V3",
+        "4": "AUX_PR1",
+        "5": "VUSB_3V3",
+        "6": "VBAT_PROT",
+        "7": "AUX_MUX_OUT",
+        "8": "AUX_USB_STATUS"
+      },
+      "part": "TPS2116DRLR",
+      "source_ids": [
+        "BR01"
+      ],
+      "pin_names": {
+        "1": "GND",
+        "2": "VOUT",
+        "3": "VIN1",
+        "4": "PR1",
+        "5": "MODE",
+        "6": "VIN2",
+        "7": "VOUT",
+        "8": "ST"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED"
+    },
+    {
+      "ref": "RRC1",
+      "role": "resistor",
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "AUX_PR1"
+      },
+      "part": null,
+      "source_ids": [],
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED",
+      "value_ohm": 180000,
+      "tolerance_fraction": 0.01
+    },
+    {
+      "ref": "RRC2",
+      "role": "resistor",
+      "pins": {
+        "1": "AUX_PR1",
+        "2": "GND"
+      },
+      "part": null,
+      "source_ids": [],
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED",
+      "value_ohm": 100000,
+      "tolerance_fraction": 0.01
+    },
+    {
+      "ref": "RRC3",
+      "role": "resistor",
+      "pins": {
+        "1": "AUX_MUX_OUT",
+        "2": "AUX_USB_STATUS"
+      },
+      "part": null,
+      "source_ids": [],
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED",
+      "value_ohm": 10000,
+      "tolerance_fraction": 0.01
+    },
+    {
+      "ref": "RRC4",
+      "role": "resistor",
+      "pins": {
+        "1": "AUX_MUX_OUT",
+        "2": "AON_CTRL_CANDIDATE"
+      },
+      "part": null,
+      "source_ids": [],
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED",
+      "value_ohm": 0,
+      "tolerance_fraction": 0.01,
+      "population": "DNP"
+    },
+    {
+      "ref": "CRC1",
+      "role": "capacitor",
+      "pins": {
+        "1": "VUSB_3V3",
+        "2": "GND"
+      },
+      "part": null,
+      "source_ids": [],
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-06,
+      "voltage_rating_V": 10,
+      "exact_MPN": null,
+      "effective_capacitance_unverified": true
+    },
+    {
+      "ref": "CRC2",
+      "role": "capacitor",
+      "pins": {
+        "1": "VBAT_PROT",
+        "2": "GND"
+      },
+      "part": null,
+      "source_ids": [],
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-06,
+      "voltage_rating_V": 10,
+      "exact_MPN": null,
+      "effective_capacitance_unverified": true
+    },
+    {
+      "ref": "CRC3",
+      "role": "capacitor",
+      "pins": {
+        "1": "AUX_MUX_OUT",
+        "2": "GND"
+      },
+      "part": null,
+      "source_ids": [],
+      "pin_names": {
+        "1": "1",
+        "2": "2"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED",
+      "value_F": 1e-05,
+      "voltage_rating_V": 10,
+      "exact_MPN": null,
+      "effective_capacitance_unverified": true
+    },
+    {
+      "ref": "JRC1",
+      "role": "logical_boundary",
+      "pins": {
+        "USB": "VUSB_3V3",
+        "BAT": "VBAT_PROT",
+        "GND": "GND",
+        "AON": "AON_CTRL_CANDIDATE",
+        "STATUS": "AUX_USB_STATUS"
+      },
+      "part": null,
+      "source_ids": [],
+      "pin_names": {
+        "USB": "USB",
+        "BAT": "BAT",
+        "GND": "GND",
+        "AON": "AON",
+        "STATUS": "STATUS"
+      },
+      "selection_status": "STANDALONE_CANDIDATE_NOT_RELEASED",
+      "virtual": true
+    }
+  ],
+  "main_power_integrated": false,
+  "config_sha256": "935b6544b431b8e46e8fef0441a695bf1532f7cf3f82e8e96660a513dfe7c05a",
+  "physical_hardware_built": false,
+  "output_link_population": "DNP",
+  "charge_permission_hardware_implemented": false,
+  "safety_approval": false,
+  "limitations": [
+    "Supply-only candidate. Does not bypass UV_RUN or implement cell recovery.",
+    "JRC1 is a logical boundary, not a selected connector. VUSB_3V3 is an external assumption.",
+    "Only the mux power path has specified reverse blocking; signal and NTC paths remain open.",
+    "VOUT pin 7 is passive in ERC because it is the same internal output as pin 2; both are connected."
+  ]
+}

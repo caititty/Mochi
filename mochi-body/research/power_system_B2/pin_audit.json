@@ -1,0 +1,44 @@
+{
+  "revision": "PS1",
+  "checked_date": "2026-11-30",
+  "note": "Independent pin-audit fixtures transcribed from archived official TI datasheets (TCA9406 SCPS221G p.5, TPS2553 SLVS841G p.4, TLV704 SLVSB66 p.4); never auto-generated from builder script.",
+  "devices": {
+    "TCA9406DCUR": {
+      "source_id": "B236",
+      "package": "US8 (DCU) 8-Pin",
+      "pins": {
+        "1": "SDA_B",
+        "2": "GND",
+        "3": "VCCA",
+        "4": "SDA_A",
+        "5": "SCL_A",
+        "6": "OE",
+        "7": "VCCB",
+        "8": "SCL_B"
+      }
+    },
+    "TPS2553DBVR": {
+      "source_id": "B224",
+      "package": "SOT-23-6 (DBV)",
+      "pins": {
+        "1": "IN",
+        "2": "GND",
+        "3": "EN",
+        "4": "FAULT",
+        "5": "ILIM",
+        "6": "OUT"
+      }
+    },
+    "TLV70433DBVR": {
+      "source_id": "B228",
+      "package": "SOT-23-5 (DBV)",
+      "pins": {
+        "1": "GND",
+        "2": "IN",
+        "3": "OUT",
+        "4": "NC1",
+        "5": "NC2"
+      }
+    }
+  }
+}

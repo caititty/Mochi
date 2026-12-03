@@ -1,0 +1,179 @@
+{
+  "status": "PASS",
+  "date": "2026-11-30",
+  "checks": [
+    {
+      "check": "Brain metadata versions consistent",
+      "passed": true
+    },
+    {
+      "check": "Brain reference matches current Body status.schema.json",
+      "passed": true
+    },
+    {
+      "check": "Brain reference matches current Body status.example.json",
+      "passed": true
+    },
+    {
+      "check": "Brain reference matches current Body command.schema.json",
+      "passed": true
+    },
+    {
+      "check": "Brain reference matches current Body command.example.json",
+      "passed": true
+    },
+    {
+      "check": "Brain reference matches current Body gatt.json",
+      "passed": true
+    },
+    {
+      "check": "Body example accepted by both status schemas",
+      "passed": true
+    },
+    {
+      "check": "unknown telemetry stays null in both schemas",
+      "passed": true
+    },
+    {
+      "check": "both reject bad battery soc_percent",
+      "passed": true
+    },
+    {
+      "check": "both reject bad battery sample_age_ms",
+      "passed": true
+    },
+    {
+      "check": "both reject invented remote safety field",
+      "passed": true
+    },
+    {
+      "check": "Brain synthetic hello conforms to JSON schema only",
+      "passed": true
+    },
+    {
+      "check": "exported hello schema limitations remain visible",
+      "passed": true
+    },
+    {
+      "check": "readiness does not claim frozen joint hardware compatibility",
+      "passed": true
+    }
+  ],
+  "brain_version": "0.7.2",
+  "brain_native_profile": "mochi-body-v1-draft",
+  "Body_protocol": "body-mgmt/0.2-draft",
+  "source_fingerprints": [
+    {
+      "file": "mochi-brain/pyproject.toml",
+      "sha256": "4f8150bed02876120d814640d5ac6a1b0ccdc48b44e928b4afe99ee2ad473248"
+    },
+    {
+      "file": "mochi-brain/protocol/body-readiness.json",
+      "sha256": "dbc7df169a4fa7e24327b43b623adfd31f67452d6f6daeb4e30e40515f289a66"
+    },
+    {
+      "file": "mochi-body/protocol/body/status.schema.json",
+      "sha256": "af9ed1bc92d2d3e21453bc512c89c70b16493850d86390d104fdc67eeef9d115"
+    },
+    {
+      "file": "mochi-brain/protocol/body-reference/status.schema.json",
+      "sha256": "af9ed1bc92d2d3e21453bc512c89c70b16493850d86390d104fdc67eeef9d115"
+    },
+    {
+      "file": "mochi-body/protocol/body/status.example.json",
+      "sha256": "07fb046d7b7659d290230b9e81fd2fe87f17ab5994ccc2d03379a5308332bfcb"
+    },
+    {
+      "file": "mochi-brain/protocol/body-reference/status.example.json",
+      "sha256": "07fb046d7b7659d290230b9e81fd2fe87f17ab5994ccc2d03379a5308332bfcb"
+    },
+    {
+      "file": "mochi-body/protocol/body/command.schema.json",
+      "sha256": "7ea4ba41dc0cc974dce6d47e4441e9139581453b560cb2547b02eff32a769abd"
+    },
+    {
+      "file": "mochi-brain/protocol/body-reference/command.schema.json",
+      "sha256": "7ea4ba41dc0cc974dce6d47e4441e9139581453b560cb2547b02eff32a769abd"
+    },
+    {
+      "file": "mochi-body/protocol/body/command.example.json",
+      "sha256": "9806227c120d449a03a53b15fa65ada39de80e41c71f6f7b477e85f49dfadd37"
+    },
+    {
+      "file": "mochi-brain/protocol/body-reference/command.example.json",
+      "sha256": "9806227c120d449a03a53b15fa65ada39de80e41c71f6f7b477e85f49dfadd37"
+    },
+    {
+      "file": "mochi-body/protocol/body/gatt.json",
+      "sha256": "7696a5a212103905d2f955cddc4892cccba6f1cafb09deb7a1ba739de973e6a0"
+    },
+    {
+      "file": "mochi-brain/protocol/body-reference/gatt.json",
+      "sha256": "7696a5a212103905d2f955cddc4892cccba6f1cafb09deb7a1ba739de973e6a0"
+    },
+    {
+      "file": "mochi-body/protocol/body/status.example.json",
+      "sha256": "07fb046d7b7659d290230b9e81fd2fe87f17ab5994ccc2d03379a5308332bfcb"
+    },
+    {
+      "file": "mochi-body/protocol/body/status.schema.json",
+      "sha256": "af9ed1bc92d2d3e21453bc512c89c70b16493850d86390d104fdc67eeef9d115"
+    },
+    {
+      "file": "mochi-brain/protocol/body-status.schema.json",
+      "sha256": "0256c51e22a1dff29dbac26d5b6505fc41cbd55c473c97c0ed291ba2483e16a7"
+    },
+    {
+      "file": "mochi-brain/evaluation/fixtures/body-hello.json",
+      "sha256": "4048fe30de012e6ea2ec8c6a5f93049a0beb2e5af571f8a33248226b862302f3"
+    },
+    {
+      "file": "mochi-brain/protocol/body-hello.schema.json",
+      "sha256": "97d8087e2bb14066098918df9882b628eba0d390d5121c67d91e582e5820cc0f"
+    },
+    {
+      "file": "mochi-brain/app/gateway/body_models.py",
+      "sha256": "5d0fda2001b2ff04348999b1144aa4c0f67540995429c2bd8a578d19431554ee"
+    },
+    {
+      "file": "mochi-brain/protocol/body-integration.md",
+      "sha256": "97682b5d953d9cabe64fbc487c0827f098638db3b8d06ff425077f0248e17527"
+    }
+  ],
+  "hello_schema_runtime_gaps": [
+    {
+      "field": "cancel_ack",
+      "test_value": false,
+      "accepted_by_exported_schema": true,
+      "runtime_constraint_evidence": "Brain app/gateway/body_models.py BodyHello.body_contract, read-only source inspection; NOT executed"
+    },
+    {
+      "field": "actions",
+      "test_value": [
+        "nod"
+      ],
+      "accepted_by_exported_schema": true,
+      "runtime_constraint_evidence": "Brain app/gateway/body_models.py BodyHello.body_contract, read-only source inspection; NOT executed"
+    },
+    {
+      "field": "max_action_ms",
+      "test_value": 3000,
+      "accepted_by_exported_schema": true,
+      "runtime_constraint_evidence": "Brain app/gateway/body_models.py BodyHello.body_contract, read-only source inspection; NOT executed"
+    }
+  ],
+  "body_WSS_implemented": false,
+  "body_cancel_ack_implemented": false,
+  "joint_confirmation": false,
+  "end_to_end_tested": false,
+  "hardware_tested": false,
+  "scope": "Read-only snapshot and selected JSON schema fixtures; no network, Brain import, runtime-validator execution or full compatibility proof",
+  "executable": "/Users/kkie/toyPrograms/Mochi/mochi-body/.venv/bin/python",
+  "remaining": [
+    "Body trusted transport/session/clock adapter",
+    "Body cancellation queues and truthful capability advertisement",
+    "Action mapping and local reviewed limits",
+    "Audio buffering/playback acknowledgements",
+    "Joint positive/negative network tests with pinned revisions"
+  ]
+}

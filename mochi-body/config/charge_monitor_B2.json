@@ -1,0 +1,53 @@
+{
+  "revision": "CM1",
+  "date": "2026-11-29",
+  "status": "DISCONNECTED_CANDIDATE_NOT_RELEASED",
+  "battery_domain_V": [3.0, 4.2],
+  "resistor_tolerance_fraction": 0.001,
+  "output_pullup_ohm": 100000,
+  "external_output_load_assumption_A": 0.000001,
+  "reference_rising_V": [0.396, 0.400, 0.404],
+  "reference_falling_V": [0.387, 0.3945, 0.400],
+  "reference_source": "BM01 p5; full-temperature limits, condition VDD=1.8V and 18V",
+  "sense_bias_sweep_A": [-0.000000025, 0, 0.000000025],
+  "sense_bias_note": "BM01 INA+ +/-25nA at VI=6.5V; INB- +/-15nA at VI=0.1V. +/-25nA on both channels is a conditional screening bound, not a new guaranteed specification at every sense voltage.",
+  "monitors": [
+    {"ref":"UCM1","id":"raw","input":"VBUS_RAW","output":"CM_SOURCE_STATIC_OK","uv_top_ohm":102000,"uv_bottom_ohm":10000,"ov_top_ohm":130000,"ov_bottom_ohm":10000},
+    {"ref":"UCM3","id":"protected","input":"VBUS_PROTECTED","output":"CM_PROTECTED_READY","uv_top_ohm":97600,"uv_bottom_ohm":10000,"ov_top_ohm":130000,"ov_bottom_ohm":10000},
+    {"ref":"UCM4","id":"charger","input":"CHG_IN","output":"CM_CHARGER_READY","uv_top_ohm":97600,"uv_bottom_ohm":10000,"ov_top_ohm":130000,"ov_bottom_ohm":10000}
+  ],
+  "cc": {
+    "supply":"VUSB_3V3",
+    "supply_uv_top_ohm":68100,
+    "supply_uv_bottom_ohm":10000,
+    "cc_out1_net":"CC_OUT1_N",
+    "sense_top_ohm":10000,
+    "sense_bottom_ohm":10000,
+    "existing_R18_ohm":10000,
+    "existing_R18_tolerance_fraction":0.01,
+    "output_low_max_V":0.4,
+    "output_low_test_current_A":0.0016,
+    "off_leakage_stress_A":[-0.000020,0,0.000020],
+    "off_leakage_note":"Project sensitivity sweep, not a guaranteed TUSB320 OUT1 leakage specification.",
+    "valid_supply_scenarios_V":[3.234,3.3,3.366],
+    "policy":"OUT1 low qualifies 1.5A or 3A only; OUT1 high rejects default/unattached. No 1.5A-versus-3A change latch is implemented."
+  },
+  "qualification": {
+    "part":"TPS3808G30DBVR",
+    "threshold_V":2.79,
+    "threshold_tolerance_fraction":0.015,
+    "hysteresis_max_fraction":0.025,
+    "CT_to_VBAT_ohm":100000,
+    "delay_min_typ_max_ms":[180,300,420],
+    "delay_source":"B225 p7, CT tied to VDD through allowed 40k-200k; switch characteristics assume 100k output pullup and 50pF load",
+    "maximum_propagation_delay_guaranteed":false
+  },
+  "limits": [
+    "All outputs are observations, not charging permits. Existing INPUT_ALLOW_HW/CHARGE_PATH_ALLOW_HW/CHARGE_CE_ALLOW_HW stay undriven and pulled down.",
+    "This subcircuit is not merged into the B2.4 full power schematic, PCB, mechanical assembly or calibrated thermal analysis.",
+    "VBAT domain below 3.0V, missing/disconnected PCM and recovery charging are not qualified.",
+    "Comparator/CC stuck signals and divider faults can mimic validity. No single-fault safety claim.",
+    "Delay and threshold bounds are conditional analyses; no SPICE, transient, EMC or physical validation.",
+    "Package pin maps are reviewed; exact passive MPNs, footprints, PCB routing, connectors, purchase availability and price remain open."
+  ]
+}

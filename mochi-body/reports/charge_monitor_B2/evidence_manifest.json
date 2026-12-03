@@ -1,0 +1,185 @@
+{
+  "scope": "Source/artifact integrity, not safety approval",
+  "files": [
+    {
+      "file": "config/charge_monitor_B2.json",
+      "sha256": "7c00e31bd6108e24eb8da5ea6e12c9f6f4b34155ac0c26d92dec8c7cf3411bb4"
+    },
+    {
+      "file": "docs/charge_monitor_interface_B2.md",
+      "sha256": "9cecd1fe77cba6903b64da89273ed87c5aa91f220164e7c8c9a787625109e3d3"
+    },
+    {
+      "file": "electronics/charge_monitor_B2.json",
+      "sha256": "f7de96f6d666b4ff4197984b85fefae0920b136204d09a4edc1ae77d8280389f"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/01_raw.kicad_sch",
+      "sha256": "b036907f2022d7113f384f2f285ce0ac0c5061277d1e15f86757b80bc372291a"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/02_protected.kicad_sch",
+      "sha256": "38bd1127e88943cb697c9f0b272a7fe0e294e01b16cfa2f808746196bee650bb"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/03_charger.kicad_sch",
+      "sha256": "b98ddf560488626005f62b48705d63526e09ff8568fad4fa37894d741dea4dca"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/04_cc.kicad_sch",
+      "sha256": "6006e2316cafa9ed9665977b63b0c49c8476b243abc3b5ef5df614c09028e895"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/05_qualifier.kicad_sch",
+      "sha256": "1c49b27e3158b1db3a5a57c375571c69d055ef69164bc9cb829805053a1479c6"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/06_boundary.kicad_sch",
+      "sha256": "be1c815ea094b41ccca88459daf352e063ee00d924f58919309020a6f191f786"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/Mochi_CM1.kicad_sym",
+      "sha256": "bb83cc98415ef6b84d8e6f8780aa780e76a99fda33157e35bc4980707755cb92"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/mochi_charge_monitor_B2.kicad_prl",
+      "sha256": "e5438267951583dfca2268c3763e804587f378408b4fd554705fa2938cb87b01"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/mochi_charge_monitor_B2.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/mochi_charge_monitor_B2.kicad_sch",
+      "sha256": "cc516a4fa75916fc9f89c64ae54fad06f01cd02308d651aa9364fad13e3be39e"
+    },
+    {
+      "file": "electronics/kicad_charge_monitor_B2/sym-lib-table",
+      "sha256": "0422c2a3bbeb0989fdfc4ffd03044f1ae2db399e5471a6a3174417d593e39a72"
+    },
+    {
+      "file": "electronics/power_network_B24.json",
+      "sha256": "d6ce2640579ab68c84a739c074ee254b229d17fed3feaa5bdab12fdcd4904238"
+    },
+    {
+      "file": "output/B2_CHARGE_MONITOR_REVIEW.html",
+      "sha256": "1affa184c9d2711475c14a0d18fa569ed291ac1a94d6ae9c98b52977ad8b7d45"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-boundary.png",
+      "sha256": "d434911ac43f03089063b4695771e2b3dcc4bdefc159057e145876080a255c94"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-boundary.svg",
+      "sha256": "544ee9cff756cb822d4f9145b1fbd6698e3e9bc75f7913146f99168b2df64139"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-cc.png",
+      "sha256": "773c52ec0eb9fdbc4bd3d718fcb109007287680b89f96fde013774a01204032e"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-cc.svg",
+      "sha256": "265e7fdd8314920d2c92f2cc831b5f247e9ae528923fde0402ed7ab7ae7d674a"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-charger.png",
+      "sha256": "c91aba21a136424a5e2ca20a73edcf829485bee8ea9ae78623f034dde80f19ed"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-charger.svg",
+      "sha256": "0af3208b8c7f130befbf07751475c979c2cbe1d12e0c935892bf2b4fcfed8c6e"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-protected.png",
+      "sha256": "91d01f7d7b86a0a6c2e1e4761f505a11f9cb82653e35e425f2e77cd751e7b4ab"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-protected.svg",
+      "sha256": "dbbedc3cf3cb029bea5c52cb513e21ddca68c44d91b38f0f3a7edbd78688112d"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-qualifier.png",
+      "sha256": "93caa41b9b6c49b0963a4755f21d99b5441cb1e4c05a5ceb3255232caeba8175"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-qualifier.svg",
+      "sha256": "24fd5510f6c0dc7cd2870f3ee11c4c99dc9a599c84ec4c079ce41ce550d359f4"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-raw.png",
+      "sha256": "88e8cc432cbc51d2730931ed31a06d4cf83aea1d2daec5e588288a7c6f7f9811"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2-raw.svg",
+      "sha256": "c4b8d5aabfea8bdc870b37e12f5f8a00bff69c0d76a077c5af04d3d68411066d"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2.png",
+      "sha256": "de77af1c64fcc4c0de26d2c2566aa8daab95df281a1e58a580824d051a100e6f"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/mochi_charge_monitor_B2.svg",
+      "sha256": "b733a8100757cbd41cc1e123454647658f41825e8dc24d9e8d4e07682bdd42fa"
+    },
+    {
+      "file": "output/electronics/charge_monitor_B2/netlist.xml",
+      "sha256": "ac5fcad6e81b9f4ebe043e17954ccda489094d80240b3ef98837bbefd83c9d7b"
+    },
+    {
+      "file": "reports/B2_charge_monitor_review.md",
+      "sha256": "d31c7533703004990713f98a93c6d44951863cbd48cc78c3de338993ce16d2e5"
+    },
+    {
+      "file": "reports/charge_monitor_B2/checks.json",
+      "sha256": "2b8e90ab774373147ffaedc32cb9c2cc74eda095f24fc2b0b64f333e80950610"
+    },
+    {
+      "file": "reports/charge_monitor_B2/erc.json",
+      "sha256": "5a1965f2852ff9bf623fcf78d17e014188c67ce999529344c46d5901dc764fee"
+    },
+    {
+      "file": "reports/charge_monitor_B2/qualification_trace.csv",
+      "sha256": "fdd08ac1e6d56429c1ef87968d3b23d22da791f5b44b015a870a767465ca855e"
+    },
+    {
+      "file": "reports/charge_monitor_B2/resistor_faults.csv",
+      "sha256": "a5d91c9c84e78bc5ff2496d30ea14cf5ad1c5d164a9b8febd0bf28e6944a87d4"
+    },
+    {
+      "file": "reports/charge_monitor_B2/threshold_bounds.json",
+      "sha256": "5a0c5cede6ec3ac933e90a38c780a40af41d6f42a1e3a908a99fb72ba61ff2e0"
+    },
+    {
+      "file": "research/charge_monitor_B2/bom_overrides.json",
+      "sha256": "36ae4fd49492335ea950a2d5385fecdbe6a13aed1017b07e08611e46465a61b0"
+    },
+    {
+      "file": "research/charge_monitor_B2/download_manifest.json",
+      "sha256": "52ce9628664ee4a348992858dc24cbbad229b7db9e01f0738f3f7b2191887c7c"
+    },
+    {
+      "file": "research/charge_monitor_B2/pin_audit.json",
+      "sha256": "1227f712f07d1cc726bf15ccc0b028f613ccd64e9c917184ebe37e94d6fa6bf9"
+    },
+    {
+      "file": "scripts/build_charge_monitor_B2.py",
+      "sha256": "d6be032b9382fe74bbcde953fc500a8e94c512ef27a9b025af19de9d5a01a050"
+    },
+    {
+      "file": "scripts/build_kicad_charge_monitor_B2.py",
+      "sha256": "f9fe25150a1670d4638415d47bd407956a93ec48e0a31f521406ebf6b8c25f7e"
+    },
+    {
+      "file": "scripts/build_kicad_power_B22.py",
+      "sha256": "89a1423ee1b7cac688149e48756ea3e8ed36c95d4e2cff3d1b8618630cbaed5d"
+    },
+    {
+      "file": "scripts/check_charge_monitor_B2.py",
+      "sha256": "afd32f55db64e7ac0bf442afb609d0c18f5562600ef910d19aa9111fecffd7e5"
+    },
+    {
+      "file": "scripts/write_charge_monitor_report_B2.py",
+      "sha256": "b935b977e059fff318c0214dad525774e3c4f2351a6ddd7d05d230ab4bfef688"
+    }
+  ]
+}

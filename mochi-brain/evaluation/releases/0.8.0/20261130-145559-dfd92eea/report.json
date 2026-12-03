@@ -1,0 +1,1422 @@
+{
+  "schema_version": 1,
+  "run_id": "20261130-145559-dfd92eea",
+  "created_at": "2026-11-30T14:55:59.971837+08:00",
+  "suite": "full",
+  "mode": "mock",
+  "source": {
+    "sha256": "abe5c4fec872568065d510851eabf2a823e55c99b979a3a3d16238e08955c3bf",
+    "files": {
+      "app/__init__.py": "929072bee06c98ce8ba42a677769e998a2dced428457a0dcebffa35d20d18a3e",
+      "app/agent/__init__.py": "1d6ea978ac57abb76e20a95081fcb45f30ecbdf565f9848bcdf7ef74f0f6b442",
+      "app/agent/harness.py": "99542234ce9e4bbc0815a3a26461ad20002a1506da6123d87512f9ddbe191b29",
+      "app/behavior/__init__.py": "3854888a405470bbf4198ae6bd8f3dc021ec0ac4d23779874ae4e51cee61e942",
+      "app/behavior/engine.py": "a5fdc1abd807a9daa8b08d2dbf05f7a666fc86a55e7c3f88d070b2eb577a898f",
+      "app/behavior/runtime.py": "b2ad772a3836a863eaec7ce530aa87b862512086637e74c559cb5b638a562163",
+      "app/cli.py": "fea0a7f9ad64f5fe9c8fca5ee6dbcbc5d1e1c35c46f9bbc772d07d4923997197",
+      "app/config.py": "b54b60be899bb57dd07956847efd888fb901401e90f8da673f46a7778489ef32",
+      "app/diagnostics.py": "1a695f7a6f8d1c3ef2ef2f5b26c35ddeba3a059827a4132a933cab37edcf629e",
+      "app/emotion/__init__.py": "b0fcb7dc8c7d5fc6d758632ad598f8d6c21c1d466c721bf97b72a94e01162c4f",
+      "app/emotion/engine.py": "92f52480fd51d426d3fa72ae47f111c1de8cbf55abcabf53313458a4ccc0f11c",
+      "app/evaluation/__init__.py": "f08067627f5262ad380a0ad985a2e1cc88315d7e3462284ecd7b44448bb3964e",
+      "app/evaluation/local.py": "703ec0dfd72aa963bd43b415d2fa5f2b8b0e7d32ce91f8ddecd5167b7b878984",
+      "app/evaluation/runner.py": "03696ea0e1c09112ff2f525e82c74e9569f3294c677fdab2b1dab888781b7423",
+      "app/events.py": "2c00c3f2c30bcf7bca46064ce9a44af22aac67bacecaa57b7b4134af6c5b3cde",
+      "app/foundation.py": "34ce8e8cafe2a093a6c2a480640ade7f2b997956e882c385dc6d4f009d68eaf4",
+      "app/gateway/__init__.py": "b25eecf8bb546321462f274c33b29500808a2d2ccea6947fbe3b29a4d126dd03",
+      "app/gateway/adapters.py": "60b084e5389bfb5dcb6ef782bf8ebf7f9aadfb2f5a167496158f75c8aa1d7be0",
+      "app/gateway/audio.py": "5cae0297547ddaeb7c7ae7334005e29eeadd70c04ebc427394a02831cca922fb",
+      "app/gateway/body_models.py": "de6558380917a7ac42d4293d87634a583f0fb3fc1dd1e6dff9b21802b8d0f2ea",
+      "app/gateway/body_runtime.py": "610db708e3a9bc8bf42ef73a9af93ac5db07c26b351ede4283e432ca9eafb8f9",
+      "app/gateway/companion.py": "37d477b93503fd567df5f80c9fad7d33b15d7e66ba2a67510904d5fa9ed20838",
+      "app/gateway/device_auth.py": "02630b0f575af795e282ebd17db6f312b8857e98c879a6c9a58f68722122a1c6",
+      "app/gateway/device_policy.py": "9a2fbdcfa249bd60c07102124d94b142636e297a56943217984ba7135e799287",
+      "app/gateway/frames.py": "a3b4e24e4c322a3c727ce0c8416f32cd5be8ff883ead3b5ad51807107caa142f",
+      "app/gateway/library.py": "464ec4cdf5a51b1da62060a56763a2396d3ce82e19ad9de9149b25567869da69",
+      "app/gateway/messages.py": "f64aa72453a77abf268827b47a7eaaf4fbdba0d6204c2b63d4353e92cc2c9eb5",
+      "app/gateway/session.py": "8a09541e619288b116332ceabfe0f70d1201caaf051ef4bf1d34973e6999f5e1",
+      "app/gateway/virtual.py": "e4d56ffee838f089e0686bdc87477153a0d2060d631c7b09a607904359092bc1",
+      "app/gateway/websocket.py": "c6ffd44ad7ce2237ff1df7885699c65d08c444bcf04ddc0ec15e5665309432ab",
+      "app/library/__init__.py": "4dc55110fadb968686f13db0bee99a059601f1bebd4d4adf416029237d580da9",
+      "app/library/models.py": "a9a57515c12535484e28d2bdec195b3607538a44a7c83bdf3397379a679b0707",
+      "app/library/runtime.py": "9a549893b0ea07f941f193bef4fc49bfd9a61c65414a6f9778d5701392adf38e",
+      "app/local_env.py": "824dd42b4601e199bf3c84fe1f8dba54157b3da86494c9dabf1ffa8dd3e110cf",
+      "app/main.py": "94ff06869a459d142b089e5bda12989ca9fe5c704a85523004bf4dcbfefe3677",
+      "app/memory/engine.py": "9e43b1d2c85166eb08ff35d3f09a941d4a83f76c36d00b8f64b29d5dab615e79",
+      "app/observability.py": "7b3704bab3eaf755a67296f4336dbe04d2717a24ae49da4e9f3b2294ce39fa0d",
+      "app/orchestrator/__init__.py": "ec495dab3de216ad0b5edce19621e8261ba98f0261946967c9ff55e082766792",
+      "app/orchestrator/engine.py": "93f038cc21dbe262abb654b466238a0b1ab4e52b05744e7028ef163f2b37ec30",
+      "app/owner/__init__.py": "a42d06ee8eadc72c33b366eb66d66730147dd8cab4a6a2c5e3a96e01da40af55",
+      "app/owner/api.py": "dee68e778dd17dd1af641e3c2a92ea1762299c15a6ac8a63bb0d7c99273c850e",
+      "app/owner/client.py": "0d2750b8a392f5a67035d3cc9200609474bbb7d90e5791b86c01381e94619390",
+      "app/persona/__init__.py": "d681b04bb1d0f3f3fd3f31d882a6487358092c4ed82441134a6f8fbe97e3244f",
+      "app/persona/engine.py": "c1b54e681bdb3cfd614167e742ba5d062ca32bfc243a4c4ae1a7dca98f4a928f",
+      "app/providers/__init__.py": "4690a7774555148fb6c001e874fb5fc45309c35832c28b3cc9c3a0d575af4da1",
+      "app/providers/base.py": "169c03207949be985b20e3f5e340ab35cdd1d245fe9fdbb41eb5734d96cfb812",
+      "app/providers/http.py": "868d7aa4854648a63b887c009df0d7efcc213bb09f24f2958f1a35e4359725f5",
+      "app/providers/mock.py": "0275b6de551ee293ad989128439ac9726614a64143873e398665320472d162fb",
+      "app/providers/policy.py": "8f9089cb8becdc459527d067310e5a8b886bcb772935ca4a1ce8f7a747c0bb32",
+      "app/providers/probe.py": "d4c59de73b141471ae651b486676af705d4395448c5219a4e198bd0a17b1c0a4",
+      "app/providers/registry.py": "090805f1d1dd30ff93813bde46f32a8107a39e1ec48ccb55a0b06a39b389a645",
+      "app/rag/documents.py": "0e63c5516f963e6f37fdd45a3160709e2df7b52d5d1abc37e6bb9add1e9d3607",
+      "app/rag/engine.py": "2edff72053ab64c20f8ab095051784c8f4e6f2ed6b414be5c1501201f836ad08",
+      "app/rag/index.py": "d954c297f895261da6ab2f6d0dfc8c36d054cc526c4c5cb713e1e1d867fdd3df",
+      "app/rag/worker.py": "c71a509db39fcbfb7fb5ac8a5a011cf3ca368ac1baad1e87e600daaaaa5bedf6",
+      "app/resources.py": "0b90d90025679aab73e57d5f129e78177d27a6f6f7a3d859587aeab9d8473621",
+      "app/scheduler/parsing.py": "d67384e7c2cc3ddff3d344f7a93aa8b4466eceb6dbe91ef29ce082a0828e7503",
+      "app/scheduler/reminders.py": "4e5f2a5590f8e2f9862da889a999f199ed77eccc67181481325a4c5e70cf9800",
+      "app/speech/__init__.py": "afd6b2de0deb34156b2136cceefda1c49ef68289d131917c605b1a7aff6b6a88",
+      "app/speech/capture.py": "a02361fc9c16857cbd222c0977a539e872fbea2fe80597df27ec4892d3bb5716",
+      "app/speech/output.py": "1e19a2d4350793687e78b98be28b140757441a878406a75d64ec170736f7df8e",
+      "app/speech/pcm.py": "e41d72b2c18321d8f406251dd30fae3de9fe3bf08de93fbbcade1ead6540a980",
+      "app/speech/pipeline.py": "8051ecdc28e67f9f9406ec6464957b6fe649e2c69ee919569e7cf8bcde1a884f",
+      "app/storage/__init__.py": "825442aed2e9776a6f6f660dcd6bf5d6ac36c8a2dd4acf06bc4adb8aba2e2165",
+      "app/storage/companion.py": "1695e1220b9cc9cd5f8de7a663b3c49fd0cf6d713cbf9f76ae53e667040e4f10",
+      "app/storage/library.py": "2aa3d2fe7b2545c3ddbcafb2090fb6dc9510b6ecdf059b13da76c0c00afa1061",
+      "app/tools/__init__.py": "cb795193b31527421061301bcd00618eca00ab74e75e94bc9ad40b3f2b57e646",
+      "app/tools/mcp.py": "a028d79087d0562f775362724cd9a8e3a1fdbb1e098d6817c0db1a71be087c3b",
+      "app/tools/registry.py": "584598bd3ee4e9859a3e195d4561880542b113d864252856430563440e00311d",
+      "app/transport.py": "9d70c7e7af605ee9bdf2c6728ef2fbc2866d8daaff8a78c81a79f9883c9f7c4b",
+      "config/body-linked-llm.example.yaml": "b0b52988c09049fbd00b8aaf2ad642171ecba8f6148e71f12b2ff4f7b8aca9da",
+      "config/body-local.example.yaml": "b60cb4d90d69e5d1272dd54b7791dffec960b8eba100ec311ddb79777df1ec71",
+      "config/default.yaml": "238580780ba2ed1811496ab50b66795748302d51a74d277d48dffc85deb00750",
+      "config/llm-local.yaml": "406c9bf6f4bb87d4d380f4b8064b54d39ec27042d65e390a0b0757bc51101cbc",
+      "config/owner-local.example.yaml": "88d13cafbf6ce9a17daf108ab9a500506e143ecb9ff8d01f6f0c3d596f367d8a",
+      "config/services.example.yaml": "8ab926f1bd8bae43c571b6d3fa020f40389951a66bcff15ef5aea8c980234f77",
+      "evaluation/body_audit.py": "b7104010a193a532a33bf3c5cea49b25494840c7ab78e215aaa4d6ae64232abc",
+      "evaluation/body_contract.py": "6eb2bfdce1692ed103afe909887abfea4182634ba782a8bf6a6538be77edc346",
+      "evaluation/brain_acceptance.py": "f8a6b41bdb82ba13e82226a773ee931a2a49bde06d0da48e13491bafbf97d43a",
+      "evaluation/fixtures/body-contract-vectors.json": "b82685084ce089b126ea3fd47ac5cf1a9adfe9f53a5dc6e0ddc76b0803855284",
+      "evaluation/fixtures/body-hello.json": "4048fe30de012e6ea2ec8c6a5f93049a0beb2e5af571f8a33248226b862302f3",
+      "evaluation/fixtures/phase6.json": "560aea6b757635a40d0731b8f459d5a09d8381ae8243cc0bd49e5b527dea9fb3",
+      "evaluation/http_smoke.py": "6562e838a7d33de3fa33047458752783fe8b159075044ef7eb3ded799e3a57e9",
+      "evaluation/llm_live.py": "3907b6a778d1abfe2be81b5cec20c30dfacc94ecd432cc35d73a4746ed05844c",
+      "evaluation/owner_network.py": "6aa056fc4c7abeca9002cde0f919e813bbc29d8ddceed9d847597209f9933110",
+      "evaluation/phase2_smoke.py": "b8c6989597191e27fa7f42dc372e53c04e1c14a98cda5ec7659b001508508333",
+      "evaluation/phase3_smoke.py": "77ef503672a458823ee1093ccbf4b902e22a2875c58b4008b30dca02c7073356",
+      "evaluation/phase4_smoke.py": "870b058f5465d83263f3dfb528963536182ff629e6230e043067847ea65cf3a3",
+      "evaluation/phase5_smoke.py": "5b34d84c1b5dd8aa41610a72624bdbbb7c8b4d900caf9d90156efbb8dec59aad",
+      "evaluation/phase6_network.py": "dd14b6f5ed5975b0c82d022c38c78b0779cd179ba9616d048e85f3d0bb651356",
+      "evaluation/phase7_network.py": "9e7e8b46581ac8ec68515d05983853b3d47a74ca39abd728f1d3e28e5dce3f79",
+      "evaluation/provider_fixture.py": "0cc4664e6ce9e8faad519c4d424002c8810c8d13539367e60fd203e627614cb8",
+      "evaluation/tls_fixtures.py": "9f32d512d2df1dff3db8818ddaf178636982571f1a4afee44612e0ce4ad2ae95",
+      "evaluation/wheel_check.py": "74742a612e173b53060cb6509d59b5a25b98436879b63965e7f6102d1bf4167d",
+      "evaluation/wss_network.py": "26191cc4719071e426195a29474446832f1c45b24d49670fe12e056f3daab35a",
+      "protocol/body-contract-manifest.json": "5fdc6ddd677448a23c3f8bf6c9a14f3486b30a53efa6ec5b0d2fa2fbd4abd16d",
+      "protocol/body-hello.schema.json": "8176bef2527718415a06cea0859375fd8e1d1c861605b46d3057a2861e931b84",
+      "protocol/body-readiness.json": "5f752ff303f9d8ba79832b9772d6dfb4e677d27e42f00b895a173744ecce143b",
+      "protocol/body-reference/command.example.json": "9806227c120d449a03a53b15fa65ada39de80e41c71f6f7b477e85f49dfadd37",
+      "protocol/body-reference/command.schema.json": "7ea4ba41dc0cc974dce6d47e4441e9139581453b560cb2547b02eff32a769abd",
+      "protocol/body-reference/gatt.json": "7696a5a212103905d2f955cddc4892cccba6f1cafb09deb7a1ba739de973e6a0",
+      "protocol/body-reference/status.example.json": "07fb046d7b7659d290230b9e81fd2fe87f17ab5994ccc2d03379a5308332bfcb",
+      "protocol/body-reference/status.schema.json": "af9ed1bc92d2d3e21453bc512c89c70b16493850d86390d104fdc67eeef9d115",
+      "protocol/body-status.schema.json": "0256c51e22a1dff29dbac26d5b6505fc41cbd55c473c97c0ed291ba2483e16a7",
+      "protocol/client-hello.schema.json": "6e2183d039dc3c58b111bc942243caa12ba0cd2cc69f5da71b601ef31ed530ab",
+      "protocol/downlink.schema.json": "dbc98a8094eb2ef45296a4c8699a59e2acdd1cfccd0970a1e9cf3597e499f484",
+      "protocol/owner-library-request.schema.json": "9dcf2438a6bd2fbb400bf76e883ed1a38ee7365e7693edb303a6080e0019ec57",
+      "protocol/session-request.schema.json": "f6a2173489712258949e0b4cb4118c2eea0589e9c04db4d207c1a5ecdffb10e1",
+      "protocol/uplink.schema.json": "d37a54fe549468cf99ab427b2ba50b6038505aa8d57c53dc0f833d125466aa12",
+      "pyproject.toml": "90aad4f1f3b43d1e66271038222ad55afede560fde65aa618226aa6a8ece19ff",
+      "scripts/build_release.py": "ddb658f788f3ff1c9bf3e63bd213319437a12a25fdb3fc5bc4cea67be4d52983",
+      "scripts/serve_body_lan.py": "79e8c272ef8bd97910ca445c17619055fe0e5e8e6910de1607004419cd267e30",
+      "scripts/setup_body_lan.py": "2cd885671b3203c3d6452e9a4e7103becbb27f7fd2de58290872f4de63975a32",
+      "scripts/simulator.sh": "72163970fbfacf45145bae39839c1261942ebc2d3e1083df9d67dae91957b8a8",
+      "simulator/package-lock.json": "62bdf4611c1056aae41e3f68ad1066c7259b2f2427308227cc7c495835854a0b",
+      "simulator/package.json": "e809e6b9f5f5b0633ec9f9a21cda0acd4f3046227adb2aaf705a7e2564df2de1",
+      "simulator/src/App.tsx": "0df1b864a42f16db11f34a930c1c3c7d8f11b315d3d1f8313736dbe0f5e99102",
+      "simulator/src/CompanionPanel.tsx": "df9d2a5c8f8f068e7b80e5ff4615433b0b33066a809c86a22928de157210f368",
+      "simulator/src/LibraryPanel.tsx": "f40334fbbaa745b7b53f1bb252a7e6dadbbef4d19b003dba93743f835c9ddc6d",
+      "simulator/src/Mochi.tsx": "54ceac0ccc9a01a779519b884b000a9a26405289a362105328ca152e96b3ab79",
+      "simulator/src/audio.ts": "d895c774fdd8cfcd87ff04945ab56039ab9d1cf8f1e0c055d344906778fbe598",
+      "simulator/src/capture.worklet.js": "b17fde97520c6fcbd943787334ff7108197be1ad7c932eff9ab2148aac91ae0b",
+      "simulator/src/main.tsx": "35f6687f0047963874af0e81a5f450fd4c7508e519c9e1d8558c9b88ca5568a0",
+      "simulator/src/styles.css": "488a186a84092b5f4f648f9ed7cd8534d44fde8770d13bdbd6a25ea51337d72d",
+      "simulator/src/useDevice.ts": "0c56c8ca1b95444a185709d7f2379443fd87521c34bbe0c5b7ec634430425e95",
+      "simulator/src/vite-env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+      "simulator/tests/capture.test.mjs": "ce2698a4d896a749afb26606f4e902ab7c9a1b4104297ae8f86290454157c848",
+      "tests/test_agent_speech.py": "bba48e714b97e8287b68cf7d694f5e0a785648a82b9de7d8c8fab5576601e332",
+      "tests/test_body.py": "d0ec1c0cab1d768374024f9446e8c5e2e0f2f9a04bfd83f72dac08e75038e130",
+      "tests/test_body_contract.py": "1ae02b6321adc9fc4708d633cba01396823993fab15e5ca8e939f62b439f76cc",
+      "tests/test_brain_delivery.py": "1dfdd6774234fc4f57a319a88de3f98cad7f5ae6fe24c9a04cc0ad775da1e5ce",
+      "tests/test_companion.py": "1cfe8d738646b7a1419368e90f9445d9c555a266f01e67d8697664c61ffc34d0",
+      "tests/test_companion_websocket.py": "e441ea0b9724dc9568b938fe13db8adec22d7b269be7f2ae9b061cdaa4da2861",
+      "tests/test_config.py": "12264127caaca9c5ee70be65fefd419b55722b1f6bfbd517b24a2b18f863e133",
+      "tests/test_evaluation_runner.py": "9bba62af33c43a514f3dc9e60a3cbc6d9ee921e96a9b6558d07f50d6a4be89b1",
+      "tests/test_events.py": "9f7b782d4733f4218d1a252543117c3748740cb06cf60dae4a2dbf41a25704b4",
+      "tests/test_foundation.py": "a5af42ea5d98e3e99c1a72c0633293db13fcc9bcd00e0361de8cdc2acdffcd8c",
+      "tests/test_http_providers.py": "bc4f26a5ca4dcd3b25c06396578efab1e485a3a948ec3ff9e8556952490930ed",
+      "tests/test_library_providers.py": "b6151ddf70cf963303c3b75a001cc72315d58df3fdc2fcfc9c770e9d260fcc1c",
+      "tests/test_library_websocket.py": "2b9aa49c3e2d87280e75a2aec3add3e38ecaab73ab1c14fe248d7ccce2f74a66",
+      "tests/test_llm_mode.py": "81c50d277c3508a6f8d7aea2bffe89636f838540fb955316502a1d8ca6db1f19",
+      "tests/test_memory.py": "0bd5e206eaf9625fe6615ac4917267b6c03190b706e45d7b44dc640686be773e",
+      "tests/test_owner.py": "07a75504ba3e3b3aca22bf51d1a9b68af9c12bd5ee0d29def48a047d4b347319",
+      "tests/test_phase6.py": "8e9247f1d667ee6abc5f46073b3f3680c5f9a67b6e102ad3edbbf259654206dc",
+      "tests/test_protocol.py": "5a9a58b5a23ce30729336bddfc467efda83a64c9c74e6f11a3d774cb3ba79ffa",
+      "tests/test_providers.py": "49854916d7a3e177af46cca0e7c9b549665fd5aa3e55d8e996d4d7d9fef2dfe7",
+      "tests/test_rag.py": "cee4b337d46c916896e0cf94704a28864831771ffd5f4efed993849d786583b5",
+      "tests/test_reminders.py": "266805aa85ddf9f74e13f0cd863253188ea91f1b3d91581b8806017bfb5f6f6e",
+      "tests/test_speech_websocket.py": "56290f469a5bfb1c246f9c745479d4d533eed8ffd77b32242450ced79fb66991",
+      "tests/test_transport.py": "e47fe87b7f67b53299d75c5f873aeafb4064cd4f8c682ef9948421d727cae8ad",
+      "tests/test_websocket.py": "d883bf92b55a03295ca392e5403ffc9499b6d81b191248c6e787f0a905cec135",
+      "uv.lock": "d07fae4911b2bf40d3bb733b7272256e129b3d27982a48c9059f92b5fcb237c5"
+    }
+  },
+  "checks": {
+    "fixed_local_suite": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 0.828,
+      "log": "local.log"
+    },
+    "python_tests": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 11.237,
+      "log": "pytest.log"
+    },
+    "python_lint": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 0.07,
+      "log": "python_lint.log"
+    },
+    "python_format": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 0.041,
+      "log": "python_format.log"
+    },
+    "frontend_build": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 1.836,
+      "log": "frontend_build.log"
+    },
+    "frontend_tests": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 0.29,
+      "log": "frontend_tests.log"
+    },
+    "network_restart": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 5.216,
+      "log": "network_restart.log"
+    },
+    "body_network": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 4.46,
+      "log": "body_network.log"
+    },
+    "owner_network": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 2.154,
+      "log": "owner_network.log"
+    },
+    "wss_network": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 2.861,
+      "log": "wss_network.log"
+    },
+    "independent_services": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 2.052,
+      "log": "independent_services.log"
+    },
+    "body_contract": {
+      "passed": true,
+      "exit_code": 0,
+      "deadline_exceeded": false,
+      "elapsed_s": 0.235,
+      "log": "body_contract.log"
+    },
+    "inputs_unchanged": {
+      "passed": true
+    }
+  },
+  "passed": true,
+  "not_run": {
+    "real_model_quality": "No real credentials or model requests used",
+    "acoustics": "No microphone/speaker quality measurement",
+    "browser_file_picker": "CLI evaluator does not automate the browser",
+    "real_body": "No physical hardware connected"
+  },
+  "local": {
+    "schema_version": 1,
+    "fixture_sha256": "560aea6b757635a40d0731b8f459d5a09d8381ae8243cc0bd49e5b527dea9fb3",
+    "mode": "mock-local-hash-extractive",
+    "metrics": {
+      "routing_accuracy": 1.0,
+      "rag_hit_at_3": 1.0,
+      "rag_mrr_at_3": 1.0,
+      "negative_abstention": 1.0,
+      "citation_validity": 1.0
+    },
+    "thresholds": {
+      "routing_accuracy": 1.0,
+      "rag_hit_at_3": 0.95,
+      "rag_mrr_at_3": 0.8,
+      "negative_abstention": 1.0,
+      "citation_validity": 1.0
+    },
+    "gates": {
+      "routing_accuracy": true,
+      "rag_hit_at_3": true,
+      "rag_mrr_at_3": true,
+      "negative_abstention": true,
+      "citation_validity": true
+    },
+    "cases": [
+      {
+        "id": "route-01",
+        "category": "routing",
+        "passed": true,
+        "expected": "companion",
+        "actual": "companion"
+      },
+      {
+        "id": "route-02",
+        "category": "routing",
+        "passed": true,
+        "expected": "companion",
+        "actual": "companion"
+      },
+      {
+        "id": "route-03",
+        "category": "routing",
+        "passed": true,
+        "expected": "companion",
+        "actual": "companion"
+      },
+      {
+        "id": "route-04",
+        "category": "routing",
+        "passed": true,
+        "expected": "companion",
+        "actual": "companion"
+      },
+      {
+        "id": "route-05",
+        "category": "routing",
+        "passed": true,
+        "expected": "companion",
+        "actual": "companion"
+      },
+      {
+        "id": "route-06",
+        "category": "routing",
+        "passed": true,
+        "expected": "knowledge",
+        "actual": "knowledge"
+      },
+      {
+        "id": "route-07",
+        "category": "routing",
+        "passed": true,
+        "expected": "knowledge",
+        "actual": "knowledge"
+      },
+      {
+        "id": "route-08",
+        "category": "routing",
+        "passed": true,
+        "expected": "knowledge",
+        "actual": "knowledge"
+      },
+      {
+        "id": "route-09",
+        "category": "routing",
+        "passed": true,
+        "expected": "knowledge",
+        "actual": "knowledge"
+      },
+      {
+        "id": "route-10",
+        "category": "routing",
+        "passed": true,
+        "expected": "knowledge",
+        "actual": "knowledge"
+      },
+      {
+        "id": "route-11",
+        "category": "routing",
+        "passed": true,
+        "expected": "knowledge",
+        "actual": "knowledge"
+      },
+      {
+        "id": "route-12",
+        "category": "routing",
+        "passed": true,
+        "expected": "knowledge",
+        "actual": "knowledge"
+      },
+      {
+        "id": "route-13",
+        "category": "routing",
+        "passed": true,
+        "expected": "private_knowledge",
+        "actual": "private_knowledge"
+      },
+      {
+        "id": "route-14",
+        "category": "routing",
+        "passed": true,
+        "expected": "private_knowledge",
+        "actual": "private_knowledge"
+      },
+      {
+        "id": "route-15",
+        "category": "routing",
+        "passed": true,
+        "expected": "private_knowledge",
+        "actual": "private_knowledge"
+      },
+      {
+        "id": "route-16",
+        "category": "routing",
+        "passed": true,
+        "expected": "private_knowledge",
+        "actual": "private_knowledge"
+      },
+      {
+        "id": "route-17",
+        "category": "routing",
+        "passed": true,
+        "expected": "memory",
+        "actual": "memory"
+      },
+      {
+        "id": "route-18",
+        "category": "routing",
+        "passed": true,
+        "expected": "memory",
+        "actual": "memory"
+      },
+      {
+        "id": "route-19",
+        "category": "routing",
+        "passed": true,
+        "expected": "memory",
+        "actual": "memory"
+      },
+      {
+        "id": "route-20",
+        "category": "routing",
+        "passed": true,
+        "expected": "memory",
+        "actual": "memory"
+      },
+      {
+        "id": "route-21",
+        "category": "routing",
+        "passed": true,
+        "expected": "realtime",
+        "actual": "realtime"
+      },
+      {
+        "id": "route-22",
+        "category": "routing",
+        "passed": true,
+        "expected": "realtime",
+        "actual": "realtime"
+      },
+      {
+        "id": "route-23",
+        "category": "routing",
+        "passed": true,
+        "expected": "realtime",
+        "actual": "realtime"
+      },
+      {
+        "id": "route-24",
+        "category": "routing",
+        "passed": true,
+        "expected": "realtime",
+        "actual": "realtime"
+      },
+      {
+        "id": "route-25",
+        "category": "routing",
+        "passed": true,
+        "expected": "reminder",
+        "actual": "reminder"
+      },
+      {
+        "id": "route-26",
+        "category": "routing",
+        "passed": true,
+        "expected": "reminder",
+        "actual": "reminder"
+      },
+      {
+        "id": "route-27",
+        "category": "routing",
+        "passed": true,
+        "expected": "action",
+        "actual": "action"
+      },
+      {
+        "id": "route-28",
+        "category": "routing",
+        "passed": true,
+        "expected": "action",
+        "actual": "action"
+      },
+      {
+        "id": "route-29",
+        "category": "routing",
+        "passed": true,
+        "expected": "action",
+        "actual": "action"
+      },
+      {
+        "id": "route-30",
+        "category": "routing",
+        "passed": true,
+        "expected": "companion",
+        "actual": "companion"
+      },
+      {
+        "id": "route-31",
+        "category": "routing",
+        "passed": true,
+        "expected": "companion",
+        "actual": "companion"
+      },
+      {
+        "id": "route-32",
+        "category": "routing",
+        "passed": true,
+        "expected": "companion",
+        "actual": "companion"
+      },
+      {
+        "id": "rag-01",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "battery.txt"
+        ],
+        "actual": [
+          "battery.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-02",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "battery.txt"
+        ],
+        "actual": [
+          "battery.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-03",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "temperature.txt"
+        ],
+        "actual": [
+          "temperature.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-04",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "temperature.txt"
+        ],
+        "actual": [
+          "temperature.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-05",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "night.txt"
+        ],
+        "actual": [
+          "night.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-06",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "night.txt"
+        ],
+        "actual": [
+          "night.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-07",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "study.txt"
+        ],
+        "actual": [
+          "study.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-08",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "study.txt"
+        ],
+        "actual": [
+          "study.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-09",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "privacy.txt"
+        ],
+        "actual": [
+          "privacy.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-10",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "privacy.txt"
+        ],
+        "actual": [
+          "privacy.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-11",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "memory.txt"
+        ],
+        "actual": [
+          "memory.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-12",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "memory.txt"
+        ],
+        "actual": [
+          "memory.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-13",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "audio.txt"
+        ],
+        "actual": [
+          "audio.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-14",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "audio.txt"
+        ],
+        "actual": [
+          "audio.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-15",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "appearance.txt"
+        ],
+        "actual": [
+          "appearance.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-16",
+        "category": "rag",
+        "passed": true,
+        "expected": [
+          "appearance.txt"
+        ],
+        "actual": [
+          "appearance.txt"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "rag-17",
+        "category": "rag",
+        "passed": true,
+        "expected": [],
+        "actual": [],
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "rag-18",
+        "category": "rag",
+        "passed": true,
+        "expected": [],
+        "actual": [],
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "rag-19",
+        "category": "rag",
+        "passed": true,
+        "expected": [],
+        "actual": [],
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "rag-20",
+        "category": "rag",
+        "passed": true,
+        "expected": [],
+        "actual": [],
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "rag-21",
+        "category": "rag",
+        "passed": true,
+        "expected": [],
+        "actual": [],
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "rag-22",
+        "category": "rag",
+        "passed": true,
+        "expected": [],
+        "actual": [],
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "rag-23",
+        "category": "rag",
+        "passed": true,
+        "expected": [],
+        "actual": [],
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "rag-24",
+        "category": "rag",
+        "passed": true,
+        "expected": [],
+        "actual": [],
+        "reciprocal_rank": 0
+      },
+      {
+        "id": "memory-trace",
+        "category": "invariants",
+        "passed": true,
+        "details": {
+          "passed": true,
+          "checks": [
+            "questions_not_statements",
+            "unconfirmed_excluded",
+            "explicit_confirmation",
+            "conflict_replacement",
+            "device_isolation",
+            "delete_cascades"
+          ]
+        }
+      },
+      {
+        "id": "state-walk",
+        "category": "invariants",
+        "passed": true,
+        "details": {
+          "passed": true,
+          "seed": 6029,
+          "steps": 5000,
+          "states": [
+            "CHARGING",
+            "IDLE",
+            "LISTENING",
+            "LOW_BATTERY",
+            "OFFLINE",
+            "SAFETY_STOP",
+            "SLEEPING",
+            "SPEAKING",
+            "THINKING",
+            "TOUCH_REACTION"
+          ],
+          "unique_commands": 1140
+        }
+      }
+    ],
+    "passed": true,
+    "software_retrieval_ms": {
+      "count": 24,
+      "p50": 0.26139605324715376,
+      "p95": 0.396291958168149
+    },
+    "external_calls": 0,
+    "limits": [
+      "Synthetic fixed set; not a semantic-model benchmark",
+      "No paid API, human microphone, acoustic or real Body evaluation"
+    ]
+  },
+  "python_tests": {
+    "tests": 521,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "warning_count": 5,
+  "frontend_tests": {
+    "tests_passed": 2,
+    "failures": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "network": {
+    "mode": "mock",
+    "transport": "real-loopback-tcp",
+    "previous_contracts": {
+      "speech": {
+        "health": {
+          "status": "ok",
+          "phase": 7,
+          "provider_mode": "mock",
+          "simulated": true,
+          "protocol_version": "0.1-draft"
+        },
+        "websocket_pcm": "passed",
+        "pcm_frames": 6,
+        "streamed_text_chunks": 6,
+        "mock_provider_calls": 4,
+        "checks": [
+          "pcm_vad_asr",
+          "agent_routing",
+          "streaming_text",
+          "sentence_tts",
+          "turn_tagged_audio",
+          "playback_credits",
+          "local_tool_without_llm"
+        ],
+        "timings_ms": {
+          "first_token_ms": 64.82,
+          "first_audio_ms": 187.8,
+          "asr_ms": 0.07
+        },
+        "note": "Synthetic PCM, fixed Mock ASR, silent Mock TTS; no acoustic/model benchmark"
+      },
+      "companion": {
+        "health": {
+          "status": "ok",
+          "phase": 7,
+          "provider_mode": "mock",
+          "simulated": true,
+          "protocol_version": "0.1-draft"
+        },
+        "websocket": "passed",
+        "received_frames": 45,
+        "checks": [
+          "persona_update",
+          "feedback_update",
+          "time_decay",
+          "autonomous_greeting",
+          "blink_request",
+          "dnd_scoped_cancel",
+          "zero_model_calls_for_idle",
+          "explicit_question_during_dnd",
+          "reconnect_profile_restore"
+        ],
+        "note": "Simulated emotion and virtual Body; no real API or hardware benchmark"
+      },
+      "library": {
+        "health": {
+          "status": "ok",
+          "phase": 7,
+          "provider_mode": "mock",
+          "simulated": true,
+          "protocol_version": "0.1-draft"
+        },
+        "websocket": "passed",
+        "received_frames": 121,
+        "checks": [
+          "completed_chat_candidate",
+          "explicit_memory_confirmation",
+          "local_vector_memory_search",
+          "authenticated_pdf_upload",
+          "bm25_faiss_rrf",
+          "versioned_citations",
+          "knowledge_chat_route",
+          "extractive_session_history",
+          "confirmed_durable_reminder",
+          "readonly_mcp_tool",
+          "reconnect_restore",
+          "delete_removes_retrieval"
+        ],
+        "note": "Synthetic data, hash vectors and extracts; no paid API or semantic benchmark"
+      }
+    },
+    "voice_interrupts": {
+      "passed": true,
+      "interrupted_turns": 3,
+      "stale_output_after_cancel": 0,
+      "completed_saved_turns": 3
+    },
+    "concurrent_devices": {
+      "passed": true,
+      "devices": 4,
+      "completed_turns": 32,
+      "cross_device_replies": 0
+    },
+    "reconnect_safety": {
+      "passed": true,
+      "checks": [
+        "disconnect_cancels",
+        "new_session",
+        "malformed_recovery",
+        "safety_cancels",
+        "motion_rejected",
+        "explicit_safety_reset"
+      ]
+    },
+    "restart": {
+      "passed": true,
+      "checks": [
+        "process_restart",
+        "confirmed_memory_restored",
+        "document_index_restored",
+        "old_capability_revoked"
+      ]
+    },
+    "passed": true,
+    "limits": [
+      "Synthetic silent PCM, no acoustic benchmark",
+      "Mock inference only; no paid API"
+    ]
+  },
+  "body_network": {
+    "passed": true,
+    "transport": "real-loopback-tcp",
+    "mode": "mock",
+    "native_auth": true,
+    "reserved_identity": true,
+    "pcm_bounded_and_acked": true,
+    "capability_clamping": true,
+    "cancel_ack_barrier": true,
+    "cancel_timeout_disconnect": true,
+    "new_session_on_reconnect": true,
+    "context_change_disconnect": true,
+    "virtual_device_regression": true,
+    "hardware_tested": false,
+    "protocol_frozen": false
+  },
+  "owner_network": {
+    "passed": true,
+    "transport": "real-loopback-tcp",
+    "mode": "mock",
+    "offline_owner_management": true,
+    "owner_device_key_separation": true,
+    "cross_device_isolation": true,
+    "real_cli_subprocess": true,
+    "native_memory_and_knowledge": true,
+    "active_reply_revocation": true,
+    "restart_persistence": true,
+    "hardware_tested": false,
+    "protocol_frozen": false
+  },
+  "wss_network": {
+    "untrusted_ca_rejected": true,
+    "hostname_mismatch_rejected": true,
+    "plaintext_rejected": true,
+    "https_owner_and_forwarded_headers_ignored": true,
+    "wss_still_requires_device_key": true,
+    "negotiated_tls": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "virtual_wss_roundtrip": true,
+    "native_wss_pcm_and_playback_ack": true,
+    "cli_explicit_ca_succeeds_system_trust_rejects_test_ca": true,
+    "verified_wss_restart_and_data_persistence": true,
+    "passed": true,
+    "transport": "real-loopback-tls",
+    "mode": "mock",
+    "python_openssl": "OpenSSL 3.6.1 27 Jan 2026",
+    "system_trust_modified": false,
+    "remote_deployment_tested": false,
+    "hardware_tested": false,
+    "protocol_frozen": false
+  },
+  "independent_services": {
+    "passed": true,
+    "backend": "synthetic-local-http-fixture",
+    "real_model_tested": false,
+    "independent_services": [
+      {
+        "services": [
+          "asr"
+        ],
+        "passed": true,
+        "pcm_output": false
+      },
+      {
+        "services": [
+          "tts"
+        ],
+        "passed": true,
+        "pcm_output": true
+      },
+      {
+        "services": [
+          "asr",
+          "tts"
+        ],
+        "passed": true,
+        "pcm_output": true
+      }
+    ],
+    "metrics": {
+      "calls": {
+        "llm": 3,
+        "asr": 2,
+        "tts": 4
+      },
+      "valid_wav": true,
+      "synthetic": true
+    },
+    "hardware_tested": false
+  },
+  "body_contract": {
+    "passed": true,
+    "json_cases": 46,
+    "pcm_cases": 6,
+    "cases": [
+      {
+        "id": "hello.full",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "hello.no-actuators",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.cancel-false",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.cancel-numeric",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.nod",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.rest",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.duration-2001",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.duration-3000",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.duplicate-action",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.duplicate-expression",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.neutral-missing",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.duplicate-touch",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.duplicate-rate",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.pcm-no-envelope",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.output-no-envelope",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.opus-envelope",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.odd-pcm-budget",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.small-json-budget",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.lowlevel-field",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.cancel-missing",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.reject.virtual-id",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "hello.input-only",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "hello.output-only",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "status.unknown-values",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "status.dual-sensors",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "status.reject.safety_latched",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "status.reject.uptime_ms",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "status.reject.core_temperature_C",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "uplink.body-status",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "downlink.action",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "downlink.reject.lowlevel-action",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "uplink.action-result.completed",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "uplink.action-result.rejected",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "uplink.action-result.cancelled",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "uplink.action-result.timeout",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "uplink.action-result.accepted",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "uplink.action-result.running",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "downlink.cancel.turn",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "uplink.cancel-ack.turn",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "downlink.cancel.action",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "uplink.cancel-ack.action",
+        "expected": true,
+        "schema_valid": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "downlink.cancel.reject.missing-command",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "downlink.cancel.reject.null-command",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "uplink.reject.cancel-ack-invalid-uuid",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "uplink.reject.action-result-extra-reason",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "uplink.reject.action-result-no-turn",
+        "expected": false,
+        "schema_valid": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "pcm.silence-10ms",
+        "expected": true,
+        "runtime_valid": true,
+        "passed": true
+      },
+      {
+        "id": "pcm.reject.truncated",
+        "expected": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "pcm.reject.wrong-magic",
+        "expected": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "pcm.reject.wrong-version",
+        "expected": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "pcm.reject.wrong-length",
+        "expected": false,
+        "runtime_valid": false,
+        "passed": true
+      },
+      {
+        "id": "pcm.reject.reserved",
+        "expected": false,
+        "runtime_valid": false,
+        "passed": true
+      }
+    ],
+    "stateful_scenarios_executed_here": false,
+    "stateful_scenarios_in_pytest": [
+      "session.context-epoch",
+      "session.clock-rollback",
+      "session.execution-mode",
+      "session.old-identity",
+      "session.unknown-action",
+      "session.cancel-ack",
+      "session.cancel-timeout"
+    ],
+    "scope": "Specified stateless vectors only; no claim of total validator equivalence",
+    "hardware_tested": false,
+    "protocol_frozen": false,
+    "manifest_current": true,
+    "contract_revision": "sha256:524dddb46e8a98413031f38481544d4da6ffcf8696aeec02289121341cce2563"
+  }
+}

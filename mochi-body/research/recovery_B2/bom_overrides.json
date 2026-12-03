@@ -1,0 +1,20 @@
+{
+  "revision":"B2-IP1-with-RC1-standalone-evaluation",
+  "checked_date":"2026-11-29",
+  "items":{},
+  "new_items":[{
+    "id":"E21",
+    "name":"RC1独立USB优先控制供电评估（未接入标准版）",
+    "manufacturer_part":"TPS2116DRLR; RRC/CRC exact passive MPNs and PCB TBD",
+    "quantity":0,
+    "evaluation_quantity":1,
+    "variant_quantities":{"wifi_ble_standard":0,"lte_counterfactual_evaluation":0},
+    "selection_status":"STANDALONE_EVALUATION_NOT_INTEGRATED_OUTPUT_DNP",
+    "verified_parameters":"厂家DRL引脚、1.6–5.5V输入及PR1参考0.92/1.00/1.08V已核对；芯片本体标称2.1×1.6mm不是载板尺寸；RC1单页供电候选9实例/1IC，输出RRC4不装配",
+    "unresolved":"未集成IP1；196处电池域引脚须逐项分类；运行欠压仍阻断充电；准确组包是否允许恢复/零伏充电、NTC返回、热与电气瞬态不明；不替换现有79IC架构；价格未询",
+    "purchase_or_inquiry_url":"https://www.ti.com/product/TPS2116/part-details/TPS2116DRLR",
+    "source_ids":["BR01","BR02","BR03","B209","B228"],
+    "price":null,
+    "checked_date":"2026-11-29"
+  }]
+}

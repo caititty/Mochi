@@ -1,0 +1,32 @@
+{
+  "checked_date": "2026-11-27",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python": "3.12.13 (main, Mar  3 2026, 12:39:30) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "executable": "/Users/kkie/toyPrograms/Mochi/.venv/bin/python",
+  "packages": {
+    "cadquery": "2.6.1",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0"
+  },
+  "cad_desktop_apps": [],
+  "commands": {
+    "uv": "/opt/homebrew/bin/uv",
+    "blender": null,
+    "FreeCAD": null,
+    "openscad": null,
+    "arduino-cli": null,
+    "pio": null,
+    "wokwi-cli": null,
+    "clang++": "/usr/bin/clang++"
+  },
+  "installation_authorization": "User explicitly approved project-local CadQuery environment only.",
+  "installation_scope": [
+    ".venv/",
+    ".cache/uv/"
+  ],
+  "system_changes": "None requested or performed",
+  "pdf_tools": "Read-only bundled runtime pypdf + Poppler; Fontconfig config/cache written only in project tmp/."
+}

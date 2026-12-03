@@ -1,0 +1,45 @@
+{
+  "fetched_at": "2026-11-29T07:54:17.455038+00:00",
+  "files": [
+    {
+      "id": "BC01",
+      "title": "Pololu U3V70x dimension diagram",
+      "url": "https://www.pololu.com/file/0J1560/step-up-voltage-regulator-u3v70x-dimensions.pdf",
+      "file": "research/b2_completion/sources/pololu_dimensions.pdf",
+      "checked_date": "2026-11-29",
+      "status": "ARCHIVED",
+      "bytes": 150310,
+      "sha256": "2fbc45278f464458e2ffe3154168317d6ccfffa3577921ea0ae172368e75e626"
+    },
+    {
+      "id": "BC02",
+      "title": "Pololu U3V70x family STEP",
+      "url": "https://www.pololu.com/file/0J1561/step-up-voltage-regulator-u3v70x.step",
+      "file": "research/b2_completion/sources/pololu_family.step",
+      "checked_date": "2026-11-29",
+      "status": "ARCHIVED",
+      "bytes": 4557671,
+      "sha256": "0407ad51b9083b7e6f0e6d02d9d6311db355d28cf553f6c322a61f9e6924682d"
+    },
+    {
+      "id": "BC03",
+      "title": "Pololu U3V70x drill guide",
+      "url": "https://www.pololu.com/file/0J1559/reg21a-drill.dxf",
+      "file": "research/b2_completion/sources/pololu_drill.dxf",
+      "checked_date": "2026-11-29",
+      "status": "ARCHIVED",
+      "bytes": 46147,
+      "sha256": "0ad2149233fb793c29c53b37ecab95cfc44a91cd568390d95da82475262bd416"
+    },
+    {
+      "id": "BC04",
+      "title": "Huawen INP905590P5000D1 pack sheet hosted on TI forum",
+      "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/196/LiPo-905590P5000_2D002D002D00_0611-2020.pdf",
+      "file": "research/b2_completion/sources/huawen_5000.pdf",
+      "checked_date": "2026-11-29",
+      "status": "ARCHIVED",
+      "bytes": 994459,
+      "sha256": "2a4fdf71eace2d167f33166a4cd7d5b91329ffdff02d2ca827655d92d8f1c048"
+    }
+  ]
+}

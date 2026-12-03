@@ -1,0 +1,80 @@
+{
+  "revision": "B5-JOINT-080",
+  "date": "2026-11-30",
+  "status": "PASS",
+  "passed": 8,
+  "total": 8,
+  "body": {
+    "version": "body-host/0.1.0",
+    "reference_manifest_sha256": "7fe2a4949b0a7ac3aa9ad11a39b98ee3d53e3df3405f0ae2f9e3bc319aa2ef1f",
+    "native_py_sha256": "dc9fcfaa30eb88a8678360a710feda2564ee2a3dbea7845294afd23f40065051",
+    "wss_client_py_sha256": "585448f4fe8f64f5b402f4659384fc7fb272f68235da2b01547818f444fbeb1c"
+  },
+  "brain": {
+    "version": "0.8.0",
+    "contract_revision": "sha256:524dddb46e8a98413031f38481544d4da6ffcf8696aeec02289121341cce2563",
+    "envelope": "0.1-draft",
+    "native_profile": "mochi-body-v1-draft",
+    "peer_modified": false
+  },
+  "safety_invariants": {
+    "simulated": true,
+    "hardware_verified": false,
+    "physical_actions": 0,
+    "allow_motion_requests": false,
+    "provider_mode": "mock",
+    "protocol_frozen": false,
+    "joint_confirmation": false,
+    "asr_tts_tested": false
+  },
+  "cases": [
+    {
+      "id": "JT-01",
+      "title": "Reject plaintext ws:// endpoint",
+      "passed": true,
+      "detail": "rejected with endpoint_requires_verified_wss_body"
+    },
+    {
+      "id": "JT-02",
+      "title": "Reject untrusted CA certificate",
+      "passed": true,
+      "detail": "rejected with certificate_validation_failed"
+    },
+    {
+      "id": "JT-03",
+      "title": "Reject wrong Bearer device key",
+      "passed": true,
+      "detail": "rejected with wss_connect_failed"
+    },
+    {
+      "id": "JT-04",
+      "title": "Verified TLS handshake & body-hello binding",
+      "passed": true,
+      "detail": "epoch=1, provider_mode=mock, session_bound=True"
+    },
+    {
+      "id": "JT-05",
+      "title": "body_status + text_input dialogue (strict additionalProperties:false)",
+      "passed": true,
+      "detail": "frames=19, types=['behavior_plan', 'companion_notice', 'device_snapshot', 'event_receipt', 'expression', 'text_delta', 'trace'], text_chars=27, provider_services_leaked=False"
+    },
+    {
+      "id": "JT-06",
+      "title": "Motion intent blocked (actions=[], physical_actions=0)",
+      "passed": true,
+      "detail": "action_frames=0, local_motion_requests=0"
+    },
+    {
+      "id": "JT-07",
+      "title": "Turn interrupt cancel -> local stop -> cancel_ack barrier -> recovery",
+      "passed": true,
+      "detail": "cancel_received=1, cancel_acks_cached=1, t3a_residual_items=0, post_cancel_turn_ok=True"
+    },
+    {
+      "id": "JT-08",
+      "title": "Disconnect & reconnect fresh session_id + epoch++ + zero replay",
+      "passed": true,
+      "detail": "queue_cleared_on_close=True, session_changed=True, epoch=1->2, post_reconnect_turn_ok=True"
+    }
+  ]
+}

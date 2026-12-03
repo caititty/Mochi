@@ -1,0 +1,566 @@
+<?xml version='1.0' encoding='utf-8'?>
+<export version="D">
+  <design>
+    <source>power_network_B22.json</source>
+    <tool>mochi-body B2.2 connectivity generator; NOT ERC</tool>
+  </design>
+  <components>
+    <comp ref="U1">
+      <value>BQ25895RTWR</value>
+      <footprint />
+    </comp>
+    <comp ref="U2">
+      <value>TPS259470LRPWR</value>
+      <footprint />
+    </comp>
+    <comp ref="U3">
+      <value>TPS2553DBVR</value>
+      <footprint />
+    </comp>
+    <comp ref="U4">
+      <value>TPS259470LRPWR</value>
+      <footprint />
+    </comp>
+    <comp ref="U5">
+      <value>TLV70433DBVR</value>
+      <footprint />
+    </comp>
+    <comp ref="U6">
+      <value>TUSB320LAIRWBR</value>
+      <footprint />
+    </comp>
+    <comp ref="U7">
+      <value>TPS3808G01DBVR</value>
+      <footprint />
+    </comp>
+    <comp ref="U8">
+      <value>TMP390A2DRLR</value>
+      <footprint />
+    </comp>
+    <comp ref="U9">
+      <value>TMP390A2DRLR</value>
+      <footprint />
+    </comp>
+    <comp ref="U10">
+      <value>SN74LVC1G74DCUR</value>
+      <footprint />
+    </comp>
+    <comp ref="J1">
+      <value>GCT USB4105-GF-A</value>
+      <footprint />
+    </comp>
+    <comp ref="J2">
+      <value>UNSELECTED</value>
+      <footprint />
+    </comp>
+    <comp ref="J3">
+      <value>Pololu U3V70F5 #2891</value>
+      <footprint />
+    </comp>
+    <comp ref="R1">
+      <value>5970</value>
+      <footprint />
+    </comp>
+    <comp ref="R2">
+      <value>44700</value>
+      <footprint />
+    </comp>
+    <comp ref="R3">
+      <value>1000</value>
+      <footprint />
+    </comp>
+    <comp ref="R4">
+      <value>6650</value>
+      <footprint />
+    </comp>
+    <comp ref="R5">
+      <value>37400</value>
+      <footprint />
+    </comp>
+    <comp ref="R6">
+      <value>1650</value>
+      <footprint />
+    </comp>
+    <comp ref="R7">
+      <value>357000</value>
+      <footprint />
+    </comp>
+    <comp ref="R8">
+      <value>100000</value>
+      <footprint />
+    </comp>
+    <comp ref="R9">
+      <value>357000</value>
+      <footprint />
+    </comp>
+    <comp ref="R10">
+      <value>100000</value>
+      <footprint />
+    </comp>
+    <comp ref="R11">
+      <value>66500</value>
+      <footprint />
+    </comp>
+    <comp ref="R12">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R13">
+      <value>2490</value>
+      <footprint />
+    </comp>
+    <comp ref="R14">
+      <value>18700</value>
+      <footprint />
+    </comp>
+    <comp ref="R15">
+      <value>3830</value>
+      <footprint />
+    </comp>
+    <comp ref="R16">
+      <value>24900</value>
+      <footprint />
+    </comp>
+    <comp ref="R17">
+      <value>887000</value>
+      <footprint />
+    </comp>
+    <comp ref="R18">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R19">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R20">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R21">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R22">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R23">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R24">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R25">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R26">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R27">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R28">
+      <value>10000</value>
+      <footprint />
+    </comp>
+    <comp ref="R29">
+      <value>100000</value>
+      <footprint />
+    </comp>
+    <comp ref="R30">
+      <value>100000</value>
+      <footprint />
+    </comp>
+    <comp ref="R31">
+      <value>100000</value>
+      <footprint />
+    </comp>
+    <comp ref="R32">
+      <value>1000</value>
+      <footprint />
+    </comp>
+    <comp ref="C1">
+      <value>1e-06</value>
+      <footprint />
+    </comp>
+    <comp ref="C2">
+      <value>1e-05</value>
+      <footprint />
+    </comp>
+    <comp ref="C3">
+      <value>4.7e-06</value>
+      <footprint />
+    </comp>
+    <comp ref="C4">
+      <value>4.7e-08</value>
+      <footprint />
+    </comp>
+    <comp ref="C5">
+      <value>1e-05</value>
+      <footprint />
+    </comp>
+    <comp ref="C6">
+      <value>1e-05</value>
+      <footprint />
+    </comp>
+    <comp ref="C7">
+      <value>1e-05</value>
+      <footprint />
+    </comp>
+    <comp ref="C8">
+      <value>1e-06</value>
+      <footprint />
+    </comp>
+    <comp ref="C9">
+      <value>1e-06</value>
+      <footprint />
+    </comp>
+    <comp ref="C10">
+      <value>1e-07</value>
+      <footprint />
+    </comp>
+    <comp ref="C11">
+      <value>1e-09</value>
+      <footprint />
+    </comp>
+    <comp ref="C12">
+      <value>1e-09</value>
+      <footprint />
+    </comp>
+    <comp ref="C13">
+      <value>1e-09</value>
+      <footprint />
+    </comp>
+    <comp ref="L1">
+      <value>IHLP2525CZER2R2M01</value>
+      <footprint />
+    </comp>
+    <comp ref="R33">
+      <value>4700</value>
+      <footprint />
+    </comp>
+    <comp ref="R34">
+      <value>4700</value>
+      <footprint />
+    </comp>
+    <comp ref="R35">
+      <value>100000</value>
+      <footprint />
+    </comp>
+    <comp ref="R36">
+      <value>100000</value>
+      <footprint />
+    </comp>
+  </components>
+  <nets>
+    <net code="1" name="BOOST_ALLOW_HW">
+      <node ref="J3" pin="EN" />
+      <node ref="R32" pin="1" />
+    </net>
+    <net code="2" name="CC1_PROTECTED">
+      <node ref="U6" pin="1" />
+    </net>
+    <net code="3" name="CC1_RAW">
+      <node ref="J1" pin="A5" />
+    </net>
+    <net code="4" name="CC2_PROTECTED">
+      <node ref="U6" pin="2" />
+    </net>
+    <net code="5" name="CC2_RAW">
+      <node ref="J1" pin="B5" />
+    </net>
+    <net code="6" name="CC_OUT1_N">
+      <node ref="U6" pin="7" />
+      <node ref="R18" pin="2" />
+    </net>
+    <net code="7" name="CC_OUT2_N">
+      <node ref="U6" pin="8" />
+      <node ref="R19" pin="2" />
+    </net>
+    <net code="8" name="CHARGE_ALLOW_HW">
+      <node ref="U3" pin="3" />
+      <node ref="R30" pin="1" />
+    </net>
+    <net code="9" name="CHASSIS_TBD">
+      <node ref="J1" pin="SHIELD" />
+    </net>
+    <net code="10" name="CHG_BOOT">
+      <node ref="U1" pin="21" />
+      <node ref="C4" pin="1" />
+    </net>
+    <net code="11" name="CHG_CE_N">
+      <node ref="U1" pin="9" />
+      <node ref="R22" pin="2" />
+    </net>
+    <net code="12" name="CHG_ILIM">
+      <node ref="U1" pin="10" />
+      <node ref="R3" pin="1" />
+    </net>
+    <net code="13" name="CHG_IN">
+      <node ref="U1" pin="1" />
+      <node ref="U3" pin="6" />
+      <node ref="C1" pin="1" />
+    </net>
+    <net code="14" name="CHG_INT_N">
+      <node ref="U1" pin="7" />
+      <node ref="R21" pin="2" />
+    </net>
+    <net code="15" name="CHG_PMID">
+      <node ref="U1" pin="23" />
+      <node ref="C2" pin="1" />
+    </net>
+    <net code="16" name="CHG_SCL_ISOLATED">
+      <node ref="U1" pin="5" />
+      <node ref="R33" pin="2" />
+    </net>
+    <net code="17" name="CHG_SDA_ISOLATED">
+      <node ref="U1" pin="6" />
+      <node ref="R34" pin="2" />
+    </net>
+    <net code="18" name="CHG_STAT_N">
+      <node ref="U1" pin="4" />
+      <node ref="R20" pin="2" />
+    </net>
+    <net code="19" name="CHG_SW">
+      <node ref="U1" pin="19" />
+      <node ref="U1" pin="20" />
+      <node ref="C4" pin="2" />
+      <node ref="L1" pin="1" />
+    </net>
+    <net code="20" name="CORE_COLD_SET">
+      <node ref="U9" pin="3" />
+      <node ref="R16" pin="1" />
+    </net>
+    <net code="21" name="CORE_HOT_SET">
+      <node ref="U9" pin="1" />
+      <node ref="R15" pin="1" />
+    </net>
+    <net code="22" name="CORE_TEMP_OK_N">
+      <node ref="U9" pin="4" />
+      <node ref="U9" pin="6" />
+      <node ref="R27" pin="2" />
+    </net>
+    <net code="23" name="GND">
+      <node ref="U1" pin="8" />
+      <node ref="U1" pin="17" />
+      <node ref="U1" pin="18" />
+      <node ref="U1" pin="25" />
+      <node ref="U2" pin="8" />
+      <node ref="U3" pin="2" />
+      <node ref="U4" pin="8" />
+      <node ref="U5" pin="1" />
+      <node ref="U6" pin="3" />
+      <node ref="U6" pin="10" />
+      <node ref="U6" pin="11" />
+      <node ref="U7" pin="2" />
+      <node ref="U8" pin="2" />
+      <node ref="U9" pin="2" />
+      <node ref="U10" pin="4" />
+      <node ref="J1" pin="A1" />
+      <node ref="J1" pin="A12" />
+      <node ref="J1" pin="B1" />
+      <node ref="J1" pin="B12" />
+      <node ref="J2" pin="P-" />
+      <node ref="J3" pin="GND" />
+      <node ref="R2" pin="2" />
+      <node ref="R3" pin="2" />
+      <node ref="R4" pin="2" />
+      <node ref="R5" pin="2" />
+      <node ref="R6" pin="2" />
+      <node ref="R8" pin="2" />
+      <node ref="R10" pin="2" />
+      <node ref="R12" pin="2" />
+      <node ref="R13" pin="2" />
+      <node ref="R14" pin="2" />
+      <node ref="R15" pin="2" />
+      <node ref="R16" pin="2" />
+      <node ref="R29" pin="2" />
+      <node ref="R30" pin="2" />
+      <node ref="R31" pin="2" />
+      <node ref="R32" pin="2" />
+      <node ref="C1" pin="2" />
+      <node ref="C2" pin="2" />
+      <node ref="C3" pin="2" />
+      <node ref="C5" pin="2" />
+      <node ref="C6" pin="2" />
+      <node ref="C7" pin="2" />
+      <node ref="C8" pin="2" />
+      <node ref="C9" pin="2" />
+      <node ref="C10" pin="2" />
+      <node ref="C11" pin="2" />
+      <node ref="C12" pin="2" />
+      <node ref="C13" pin="2" />
+      <node ref="R35" pin="2" />
+      <node ref="R36" pin="2" />
+    </net>
+    <net code="24" name="INPUT_ALLOW_HW">
+      <node ref="U2" pin="1" />
+      <node ref="R29" pin="1" />
+    </net>
+    <net code="25" name="INPUT_DVDT">
+      <node ref="U2" pin="7" />
+      <node ref="C12" pin="1" />
+    </net>
+    <net code="26" name="INPUT_ILIM_FLT_N">
+      <node ref="U3" pin="4" />
+      <node ref="R24" pin="2" />
+    </net>
+    <net code="27" name="INPUT_ILM">
+      <node ref="U2" pin="9" />
+      <node ref="R4" pin="1" />
+    </net>
+    <net code="28" name="INPUT_OVP_FLT_N">
+      <node ref="U2" pin="4" />
+      <node ref="R23" pin="2" />
+    </net>
+    <net code="29" name="LOCAL_ON_DEBOUNCED">
+      <node ref="U10" pin="1" />
+      <node ref="R36" pin="1" />
+    </net>
+    <net code="30" name="MAIN_5V">
+      <node ref="J3" pin="VOUT" />
+    </net>
+    <net code="31" name="MAIN_BAT_LEVEL">
+      <node ref="U4" pin="6" />
+      <node ref="J3" pin="VIN" />
+    </net>
+    <net code="32" name="MAIN_DVDT">
+      <node ref="U4" pin="7" />
+      <node ref="C13" pin="1" />
+    </net>
+    <net code="33" name="MAIN_FLT_N">
+      <node ref="U4" pin="4" />
+      <node ref="R28" pin="2" />
+    </net>
+    <net code="34" name="MAIN_ILM">
+      <node ref="U4" pin="9" />
+      <node ref="R6" pin="1" />
+    </net>
+    <net code="35" name="NTC_TS">
+      <node ref="U1" pin="11" />
+      <node ref="J2" pin="NTC" />
+      <node ref="R1" pin="2" />
+      <node ref="R2" pin="1" />
+    </net>
+    <net code="36" name="PACK_COLD_SET">
+      <node ref="U8" pin="3" />
+      <node ref="R14" pin="1" />
+    </net>
+    <net code="37" name="PACK_HOT_SET">
+      <node ref="U8" pin="1" />
+      <node ref="R13" pin="1" />
+    </net>
+    <net code="38" name="PACK_TEMP_OK_N">
+      <node ref="U8" pin="4" />
+      <node ref="U8" pin="6" />
+      <node ref="R26" pin="2" />
+    </net>
+    <net code="39" name="REGN">
+      <node ref="U1" pin="22" />
+      <node ref="R1" pin="1" />
+      <node ref="C3" pin="1" />
+    </net>
+    <net code="40" name="RUN_ALLOW_HW">
+      <node ref="U4" pin="1" />
+      <node ref="R31" pin="1" />
+    </net>
+    <net code="41" name="RUN_ARMED">
+      <node ref="U10" pin="3" />
+    </net>
+    <net code="42" name="RUN_CLEAR_N_HW">
+      <node ref="U10" pin="6" />
+      <node ref="R35" pin="1" />
+    </net>
+    <net code="43" name="SYS_BQ">
+      <node ref="U1" pin="15" />
+      <node ref="U1" pin="16" />
+      <node ref="U4" pin="5" />
+      <node ref="R9" pin="1" />
+      <node ref="C6" pin="1" />
+      <node ref="C7" pin="1" />
+      <node ref="L1" pin="2" />
+    </net>
+    <net code="44" name="SYS_OVLO">
+      <node ref="U4" pin="2" />
+      <node ref="R9" pin="2" />
+      <node ref="R10" pin="1" />
+    </net>
+    <net code="45" name="USB_ILIM">
+      <node ref="U3" pin="5" />
+      <node ref="R5" pin="1" />
+    </net>
+    <net code="46" name="UV_RUN_OK_N">
+      <node ref="U7" pin="1" />
+      <node ref="R25" pin="2" />
+    </net>
+    <net code="47" name="UV_RUN_SENSE">
+      <node ref="U7" pin="3" />
+      <node ref="R11" pin="2" />
+      <node ref="R12" pin="1" />
+      <node ref="C11" pin="1" />
+    </net>
+    <net code="48" name="VBAT_PROT">
+      <node ref="U1" pin="13" />
+      <node ref="U1" pin="14" />
+      <node ref="U7" pin="5" />
+      <node ref="U7" pin="6" />
+      <node ref="U8" pin="5" />
+      <node ref="U9" pin="5" />
+      <node ref="U10" pin="2" />
+      <node ref="U10" pin="7" />
+      <node ref="U10" pin="8" />
+      <node ref="J2" pin="P+" />
+      <node ref="R11" pin="1" />
+      <node ref="R25" pin="1" />
+      <node ref="R26" pin="1" />
+      <node ref="R27" pin="1" />
+      <node ref="R28" pin="1" />
+      <node ref="C5" pin="1" />
+    </net>
+    <net code="49" name="VBUS_DETECT">
+      <node ref="U6" pin="4" />
+      <node ref="R17" pin="2" />
+    </net>
+    <net code="50" name="VBUS_OVLO">
+      <node ref="U2" pin="2" />
+      <node ref="R7" pin="2" />
+      <node ref="R8" pin="1" />
+    </net>
+    <net code="51" name="VBUS_PROTECTED">
+      <node ref="U2" pin="6" />
+      <node ref="U3" pin="1" />
+    </net>
+    <net code="52" name="VBUS_RAW">
+      <node ref="U2" pin="5" />
+      <node ref="U5" pin="2" />
+      <node ref="J1" pin="A4" />
+      <node ref="J1" pin="A9" />
+      <node ref="J1" pin="B4" />
+      <node ref="J1" pin="B9" />
+      <node ref="R7" pin="1" />
+      <node ref="R17" pin="1" />
+      <node ref="C8" pin="1" />
+    </net>
+    <net code="53" name="VUSB_3V3">
+      <node ref="U5" pin="3" />
+      <node ref="U6" pin="12" />
+      <node ref="R18" pin="1" />
+      <node ref="R19" pin="1" />
+      <node ref="R20" pin="1" />
+      <node ref="R21" pin="1" />
+      <node ref="R22" pin="1" />
+      <node ref="R23" pin="1" />
+      <node ref="R24" pin="1" />
+      <node ref="C9" pin="1" />
+      <node ref="C10" pin="1" />
+      <node ref="R33" pin="1" />
+      <node ref="R34" pin="1" />
+    </net>
+  </nets>
+</export>

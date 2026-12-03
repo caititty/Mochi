@@ -1,0 +1,62 @@
+{
+  "revision": "B2.2-power-network",
+  "checked_date": "2026-11-28",
+  "items": {
+    "E08": {
+      "manufacturer_part": "BQ25895RTWR IC candidate; B2.2 custom power-front-end pin network, assembled board TBD",
+      "selection_status": "PIN_NETWORK_CANDIDATE_NOT_SCHEMATIC_RELEASE",
+      "verified_parameters": "BQ25895接口与TS/LC候选值已进入端子网络；输入增加TPS259470LRPWR与TPS2553DBVR候选；参数/角点见B2.2报告；已有原生KiCad草案及实际ERC记录",
+      "unresolved": "硬件许可/故障锁存尚未实现；DPDM浮空行为、关机充电、默认电流、实际电容与环路/浪涌仍待闭合；原生草案ERC有14条未关闭警告，封装/PCB未完成",
+      "source_ids": [
+        "S13",
+        "B209",
+        "B210",
+        "B212",
+        "B224"
+      ]
+    },
+    "E09": {
+      "verified_parameters": "原厂说明ENABLE内部100k上拉到VIN，拉至0.4V以下关断；输出5V准确度4%；40.6×15.2×4.6mm不含端子",
+      "unresolved": "B2.2外部下拉候选改1k，不能用100k等值下拉默认关断；使能高阈值/驱动、SG90电压容差、低压瞬态/持续散热/浪涌尚未闭合",
+      "source_ids": [
+        "S09",
+        "B234"
+      ]
+    },
+    "E12": {
+      "manufacturer_part": "GCT USB4105-GF-A / TUSB320LAIRWBR candidate; daughterboard TBD",
+      "selection_status": "PIN_NETWORK_CANDIDATE_ENTRY_NOT_FROZEN",
+      "verified_parameters": "GPIO模式OUT1低对应已连接1.5/3A；PORT接地为UFP，ADDR悬空；B2.2候选仅接受已确认1.5/3A源",
+      "unresolved": "Default/未知和USB-A/BC1.2路径未开放；CC/VBUS保护器件、许可硬件、电源启动与实际端口合规仍未设计/验证",
+      "source_ids": [
+        "B220",
+        "B211",
+        "B228"
+      ]
+    },
+    "E13": {
+      "manufacturer_part": "TPS259470LRPWR main cutoff + SN74LVC1G74DCUR local arm latch candidates",
+      "selection_status": "PIN_NETWORK_AND_BEHAVIOR_MODEL_ONLY",
+      "verified_parameters": "具体器件和端子网络已定义；运行支路物理关断与本地重置语义有独立宿主机模型",
+      "unresolved": "完整硬件许可/锁存/消抖、所有分支限流、保险线径/应力/回灌及故障瞬态未闭合；宿主机测试不是硬件测试",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TPS25947/part-details/TPS259470LRPWR",
+      "source_ids": [
+        "B212",
+        "B225",
+        "B226",
+        "B227"
+      ]
+    },
+    "E14": {
+      "manufacturer_part": "Pack B3380 NTC + TMP390A2DRLR hardware-switch candidates",
+      "selection_status": "PIN_NETWORK_EVALUATION_LIMITS_UNREVIEWED",
+      "verified_parameters": "包内NTC独立接TS；TMP390候选SET电阻记录在B2.2网络，电池42/5℃及机芯48/-5℃只作评估档",
+      "unresolved": "评估温度不是获批安全限值；线束断线/掉电/卡高检测、热耦合滞后、实际响应与独立锁存/默认态均待闭合",
+      "source_ids": [
+        "B201",
+        "B209",
+        "B213"
+      ]
+    }
+  }
+}

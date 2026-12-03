@@ -1,0 +1,418 @@
+{
+  "revision": "B6-DP1",
+  "date": "2026-11-30",
+  "status": "VIRTUAL_PROTOTYPE_PACKAGE_ASSEMBLED_OPEN_GATES_PRESERVED",
+  "safety_approval": false,
+  "manufacturing_release": false,
+  "file_count": 80,
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 19393,
+      "sha256": "73a80663a45ba8d915f17487e36b0235cda22ca5e24242cf1d532962012d54e2"
+    },
+    {
+      "file": "config/appearance_B6.json",
+      "bytes": 2503,
+      "sha256": "442facd161dc422c6aab01fa949ef8567eab5df65d37e0f4099a1ca58eefb832"
+    },
+    {
+      "file": "config/core_depth_B3.json",
+      "bytes": 14054,
+      "sha256": "160bc4e656506b01d557b5931b0012ec91e583320fbae6515ae286562c98b9c9"
+    },
+    {
+      "file": "config/core_rrc1130_B3.json",
+      "bytes": 20991,
+      "sha256": "ba6e17165690905cbdad3b7f24d1271a63fa6d011527cde88a9548cd929910ef"
+    },
+    {
+      "file": "config/power_system_v2_B2.json",
+      "bytes": 2562,
+      "sha256": "b09d0f0b69f3f9c6061f17cb33c5657634bee50cb45a348868b45e0f8486ecbb"
+    },
+    {
+      "file": "config/power_system_v3_B2.json",
+      "bytes": 2888,
+      "sha256": "7a563152c5d3dffebdc64879f543e4e84807ef06f4b77ea5b330f73ca791e366"
+    },
+    {
+      "file": "config/power_thermal_B4.json",
+      "bytes": 4287,
+      "sha256": "1406bc1e3a79f26f489822c945c2cdecbc488ed350d4eeb9cae58f2c002bdfc9"
+    },
+    {
+      "file": "config/stages.json",
+      "bytes": 33398,
+      "sha256": "01a83ee854d259e17cd8793ba1b0f4f1f98b8ec348c9ffe9f600a6d29cd4accd"
+    },
+    {
+      "file": "docs/PS3_DIY_BRINGUP_SOP.md",
+      "bytes": 7099,
+      "sha256": "a18b599e244ea4b8e4f3c91ec00168d1f10b048172f758ee289f6a109eabe86c"
+    },
+    {
+      "file": "electronics/kicad_power_system_v2_B2/mochi_power_system_v2_B2.kicad_pro",
+      "bytes": 233,
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_pcb",
+      "bytes": 4020302,
+      "sha256": "01ec583089984654c105d89cc25e5ad988c0d5a2e75c34c91297ab3171934407"
+    },
+    {
+      "file": "electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_pro",
+      "bytes": 1252,
+      "sha256": "309c9db4848d2153beebba7c1b1ca21a2362d0425b7810bb8a0811ffa5677518"
+    },
+    {
+      "file": "electronics/power_system_v2_B2.json",
+      "bytes": 152753,
+      "sha256": "6d5fde68fb8586f9a10183c500c4c4718a9a3dcad116d1f3120f55a685817c31"
+    },
+    {
+      "file": "electronics/power_system_v3_B2.json",
+      "bytes": 157079,
+      "sha256": "63bf5b359341e64a8f2e0309dca6f0e5b67fbf18dfca517ea9d79f62daea97ae"
+    },
+    {
+      "file": "firmware/body/include/body_state_machine.hpp",
+      "bytes": 11627,
+      "sha256": "d40a192cc8226a5398776cbac5b4153fbc5ac124da8491c5fec234febc192a0d"
+    },
+    {
+      "file": "firmware/body/include/peripheral_hal.hpp",
+      "bytes": 1239,
+      "sha256": "57dd0e6bb786b199260f0724b6b3a89ad68de5f028e54054a9ece8a63f0a33a5"
+    },
+    {
+      "file": "firmware/esp32s3_app/CMakeLists.txt",
+      "bytes": 267,
+      "sha256": "2fe97f1fc5a5199b3a8dc4d1a2417202853984f292e662577c086ccc4f6b57cb"
+    },
+    {
+      "file": "firmware/esp32s3_app/main/ble_framing_codec.hpp",
+      "bytes": 10148,
+      "sha256": "a57114d5f06e2dc07496cfdf876d5ecf6ae8a8ca6c124d59bfc8be90943231ce"
+    },
+    {
+      "file": "firmware/esp32s3_app/main/esp_brain_wss.hpp",
+      "bytes": 37580,
+      "sha256": "4a0ae2d5872a74c9877a9c2220916b9c39f45d6f64b67bfd36ba8afe53465b9f"
+    },
+    {
+      "file": "firmware/esp32s3_app/main/main.cpp",
+      "bytes": 22717,
+      "sha256": "e7b94509cfd12fa969c96d3b11e86f39ab2d5bc6dae9b238d85f13198c2e0979"
+    },
+    {
+      "file": "firmware/esp32s3_app/tests/brain_wss_checks.cpp",
+      "bytes": 11612,
+      "sha256": "7775b12644d752f38df2b78fdcaed5464dff2b4e8df06c67f381c3b6b4377c75"
+    },
+    {
+      "file": "firmware/wokwi/diagram.json",
+      "bytes": 1991,
+      "sha256": "c7a33e2d058c0721f41eef2981cc0aa3324f96d2fd0e309b48f8de2337eca43a"
+    },
+    {
+      "file": "firmware/wokwi/scenario.yaml",
+      "bytes": 388,
+      "sha256": "bd21c87a39e158a556ff207bfe0bb62f79d47c477bfd704247d537f5daeca945"
+    },
+    {
+      "file": "firmware/wokwi/wokwi.toml",
+      "bytes": 136,
+      "sha256": "9d40b4670c06e1fa5244ac718b08f7f981ae305c2f1b11d4cbbd7a58dd34c705"
+    },
+    {
+      "file": "output/Mochi_Body_国产平替低预算清单_2026-11-30.xlsx",
+      "bytes": 17265,
+      "sha256": "b9a32a61564a88510314e76d294a0381f15979d936d019ef7eb8306a4678c412"
+    },
+    {
+      "file": "output/Mochi_Body_采购与打样清单_2026-11-30.xlsx",
+      "bytes": 26061,
+      "sha256": "80f8dbc09c16c54bdc5abc4150318a580fc49ea5ad74de78701e9697243b64ba"
+    },
+    {
+      "file": "output/appearance_B6/01_front.png",
+      "bytes": 95978,
+      "sha256": "9cd9fd749187738641b334e360be8841566b6b9fd5e679f471c5a459ef926a92"
+    },
+    {
+      "file": "output/appearance_B6/02_side_left.png",
+      "bytes": 84939,
+      "sha256": "5ee17600d7546b88a4d216afc9bd23554be33720873488bbcc630ca3ec21a283"
+    },
+    {
+      "file": "output/appearance_B6/03_rear.png",
+      "bytes": 89045,
+      "sha256": "31c33b6d7f1847a3186c7b02b21de3586aee70ad7db69a081093e1060809d406"
+    },
+    {
+      "file": "output/appearance_B6/04_top.png",
+      "bytes": 92494,
+      "sha256": "6e521ec5d4a499e7f4c4d39bc1823ffd1181cae4a6d493cd328171a0790dbe06"
+    },
+    {
+      "file": "output/appearance_B6/05_bottom.png",
+      "bytes": 76072,
+      "sha256": "21d97ef4144b7a46c3babd34407dd8519a0d7838b4aed75ee495142f7afe90ba"
+    },
+    {
+      "file": "output/appearance_B6/06_cutaway_with_B3_MD1.png",
+      "bytes": 176378,
+      "sha256": "f93732da8baeb381572262f3f3eaef57e1525dc00d63154337dfe2c68f11254a"
+    },
+    {
+      "file": "output/appearance_B6/07_exploded_with_B3_MD1.png",
+      "bytes": 154501,
+      "sha256": "0fc5e5441b143f789648798f9661a2f10b31fc6fa0f6bbcae83283e7e50ee446"
+    },
+    {
+      "file": "output/appearance_B6/contact_sheet_7views.png",
+      "bytes": 381881,
+      "sha256": "924efe7fa7afe1c07861bb9c8f3ea618f4191dea13c23cabc1ce3b6036a44de0"
+    },
+    {
+      "file": "output/cad/appearance_B6/mochi_appearance_B6_AP1.step",
+      "bytes": 464699,
+      "sha256": "5a3c061acb3447e94f4a9eb978e4a433ce340d2dd79156ace68133bd7d4f0792"
+    },
+    {
+      "file": "output/cad/core_depth_B3/mochi_core_depth_B3_CD1.step",
+      "bytes": 2862877,
+      "sha256": "c6e77d03c6344352a2174814e0cfb4afeb8840084da3ee173b555570888226fa"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/mochi_core_B3_MD1.step",
+      "bytes": 3028134,
+      "sha256": "233b101dc21f81771ece256814975ac0bfe1465f319f2f9055b0b50b8717a132"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/battery_lid_B3_MD1_CONCEPT.stl",
+      "bytes": 16084,
+      "sha256": "2949c7f4ebe7f8d9e08f4864caf24b5d6214ad2720eb8b24eb9117473ce74fa6"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/battery_tray_B3_MD1_CONCEPT.stl",
+      "bytes": 96684,
+      "sha256": "2fabcfc7ae609f9b2ae5af0f1dd2bd8df1d79ba9aee84b8aeb6a304798c3b580"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/bottom_cover_B3_MD1_CONCEPT.stl",
+      "bytes": 72684,
+      "sha256": "c1e53add06617bf7b3ae4e514286178db4a7d0c1f56f6f23c09ea5a3e889f1dd"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/frame_B3_MD1_CONCEPT.stl",
+      "bytes": 227184,
+      "sha256": "521ee9d666ad4bde2fc4b827e26544759bc60c106f6da1cc05191705997b5fda"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/mask_bezel_B3_MD1_CONCEPT.stl",
+      "bytes": 30484,
+      "sha256": "5e58049f5a93a0dfc15002a909ef986548a48de9c860a0e746788fe7f0b39cb2"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/screen_bracket_B3_MD1_CONCEPT.stl",
+      "bytes": 30484,
+      "sha256": "41b6425ce4edfed083a4d580ac6543252fdef2eb427148657f205ae38909b92f"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/servo_cradle_B3_MD1_CONCEPT.stl",
+      "bytes": 3684,
+      "sha256": "9df50d6fa00365295f8b747f20cd85e05afe57c1f78ddd7d03bcdc14c72d96ea"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/speaker_retainer_B3_MD1_CONCEPT.stl",
+      "bytes": 28084,
+      "sha256": "788b5cc099136517458286cd488ebf8e90f133afa0a8209cea43fc489316950b"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/usb_bezel_B3_MD1_CONCEPT.stl",
+      "bytes": 16084,
+      "sha256": "c76911a032ccd04cc8daf42da1ef435bcd4d86ab7097163f5216d3b32f4d4a49"
+    },
+    {
+      "file": "output/cad/core_rrc1130_B3_MD2/mochi_core_rrc1130_B3_MD2.step",
+      "bytes": 2983583,
+      "sha256": "08317108d278a4e11b61d8b348b7a33f5c542cb3212d027b2362c60675176bd0"
+    },
+    {
+      "file": "output/cad/core_rrc1130_B3_MD2/ps3_power_pcb_46x36mm.step",
+      "bytes": 14929,
+      "sha256": "27cd9ed42437590e470c265b6b56ba91956d4618bd7fa6fc4abfa75bb18239ab"
+    },
+    {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_bom_PS3.csv",
+      "bytes": 3501,
+      "sha256": "dc68271e899ac67c883030be7d28dbfd2fd2a8908278515c6cb0633073e968d6"
+    },
+    {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_cpl_PS3.csv",
+      "bytes": 9591,
+      "sha256": "2cd1685413562fd4a50e9bb77033b094607db77fc29f52216d4a2ff51003bef6"
+    },
+    {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_gerber_PS3_6L_46x36mm.zip",
+      "bytes": 636663,
+      "sha256": "7c407d0265e552b3f0a52cf7dfceafdf24a3e19e9bfc88fa8fa67d6c420afcca"
+    },
+    {
+      "file": "reports/B2_compact_sequencer_review.md",
+      "bytes": 10197,
+      "sha256": "35f864b1af6d0f0e8808650af9f6f1584b76d235c5f250882459b9c96d5cecf1"
+    },
+    {
+      "file": "reports/B2_completion_review.md",
+      "bytes": 15342,
+      "sha256": "a1909d039095b7bca614778c2336de14ca38e928fb767a95cd807888d0cc711c"
+    },
+    {
+      "file": "reports/B2_official_sourcing_update.md",
+      "bytes": 4053,
+      "sha256": "f7a0ee8b9c2777c17909241d04468360021dff1e15680945b662bdcb7510c00f"
+    },
+    {
+      "file": "reports/B2_power_integration_review.md",
+      "bytes": 9404,
+      "sha256": "3dc3fa479bc4258314218b127b1ea637f565448c4aa1648ded5be8a2166d9408"
+    },
+    {
+      "file": "reports/B2_power_system_review.md",
+      "bytes": 7443,
+      "sha256": "8770ee949ac5df07b184e1c2ffaa26bf9512707af7faeaf80749345f2b81fb5a"
+    },
+    {
+      "file": "reports/B2_power_system_v2_review.md",
+      "bytes": 2235,
+      "sha256": "0553b25d42dc31f9ef9068126dfb543e45de4e1ae3d8f4a5e4874dd3531228e8"
+    },
+    {
+      "file": "reports/B2_power_system_v3_review.md",
+      "bytes": 2416,
+      "sha256": "03caea35b6db8df65ede2957eaa1d5aaa3f2efbdf859b411a3ddc2f5f158cd14"
+    },
+    {
+      "file": "reports/B2_ps3_pcb_layout_review.md",
+      "bytes": 3252,
+      "sha256": "c712ab4b5c4ba6c041a64d486053a773a186492452fdca613caf0b5420c0b4a5"
+    },
+    {
+      "file": "reports/B3_core_depth_review.md",
+      "bytes": 7349,
+      "sha256": "ec8b05e6da5d14b3136a92543f6cb1217176738123f227994aa38aa1a01efe45"
+    },
+    {
+      "file": "reports/B3_mechanical_detail_review.md",
+      "bytes": 3598,
+      "sha256": "3df65acd819e025b64ae6d496df1eed230a6572c6f2439286c473fdba852691b"
+    },
+    {
+      "file": "reports/B3_rrc1130_mechanical_review.md",
+      "bytes": 1416,
+      "sha256": "59ebadbf599d523f0543384dd72f241c768667b68f60806ffaaf32cdec0ac1b3"
+    },
+    {
+      "file": "reports/B4_power_thermal_review.md",
+      "bytes": 3253,
+      "sha256": "acba32e856b00cee4bb41567c049aecc0079d9d6f3ad657dedb8aa62d9eddfdd"
+    },
+    {
+      "file": "reports/B5_body_brain_joint_review.md",
+      "bytes": 3545,
+      "sha256": "baa31ec6df7f2a0b82bec952034b28d808c89b0a6531b0216f255014f8512732"
+    },
+    {
+      "file": "reports/B5_esp32s3_target_review.md",
+      "bytes": 4593,
+      "sha256": "70a00c96b64bb650eec5273c101ce8ce9ded2281a394239c143697f7ca8c8932"
+    },
+    {
+      "file": "reports/B5_firmware_core_review.md",
+      "bytes": 2015,
+      "sha256": "f9c703b01f8b5a9fc6ea403c560e2a684a2af1a2ad477234d41e60aaf34a7720"
+    },
+    {
+      "file": "reports/B5_native_host_review.md",
+      "bytes": 3260,
+      "sha256": "2b349b1a15d5f18f60149eabcbcde01a1c551644793b8091ab1e3df9770af736"
+    },
+    {
+      "file": "reports/body_firmware_B5/esp32s3_build_checks.json",
+      "bytes": 4698,
+      "sha256": "b2566ec8f9b3a530f7d38ebe07e6b5a3c1861a8304ad7e18b8622d7cd7be96b1"
+    },
+    {
+      "file": "reports/body_firmware_B5/wokwi_run.log",
+      "bytes": 8206,
+      "sha256": "41f54f55826a14faff876bfa1ff4bece7fd1d55182049384c9c16c599a5d9e00"
+    },
+    {
+      "file": "reports/native_host/joint_brain_080.json",
+      "bytes": 2677,
+      "sha256": "391eb206acea75cbaaa7d3017ddd29b79289b4c8a8f3644a09c2b20f2fd70f45"
+    },
+    {
+      "file": "reports/power_system_v3_B2/pcb_checks.json",
+      "bytes": 3749,
+      "sha256": "fef1afe1813a7af8ad3420e5c58e1f631d750c0f64a4ebe7fa9155493d59940e"
+    },
+    {
+      "file": "research/BOM.md",
+      "bytes": 35688,
+      "sha256": "3cd070c7e7be4f11ffecb3cc9457ec714165c2e128375e9e54217a73c07dbbe6"
+    },
+    {
+      "file": "research/b2_sourcing/download_manifest.json",
+      "bytes": 3586,
+      "sha256": "e837783d14503452a937afef34850d88a68dfe74d5b8e6cac83be2c9c64788d2"
+    },
+    {
+      "file": "research/b2_sourcing/pcb_geometry_audit.json",
+      "bytes": 1842,
+      "sha256": "35ec60553631bdccfb3cfe44ebcc2329b45702c83c06e77bbba3ccffea767af3"
+    },
+    {
+      "file": "research/bom.json",
+      "bytes": 30996,
+      "sha256": "195a41d1a4ae37d8e82e2b7a0f57cb35f6f3560f7dd4c7c51847e56bc94da0a4"
+    },
+    {
+      "file": "research/sources.json",
+      "bytes": 32264,
+      "sha256": "a4cb08114a51263bf362f674fca3b70cf6c4a957c353c2ae0423888af4371351"
+    },
+    {
+      "file": "scripts/build_budget_excel_B6.py",
+      "bytes": 26170,
+      "sha256": "0c8891b3fc0d7438d31f5c5edd3a748c1d8664500360b56e854fb9b1a8d0c9b3"
+    },
+    {
+      "file": "scripts/build_procurement_excel_B6.py",
+      "bytes": 54664,
+      "sha256": "cd66af59bba6f382cec8bbf913c45ac8d65f9bca102790e1469b4aa11393fd21"
+    },
+    {
+      "file": "scripts/ps3_pcb_router.cpp",
+      "bytes": 42584,
+      "sha256": "e9b0c8b9a1391452b11033067eaef8a16addd0dece82fd178f02f305157bc960"
+    },
+    {
+      "file": "scripts/test_body_brain_joint_B5.py",
+      "bytes": 21166,
+      "sha256": "486f43a93f260e6e56b8b921b20a290fcb9c1241b35cee36ba015ba3abb7c964"
+    }
+  ],
+  "remaining_external_or_authorized_gates": [
+    "B2-A2 (BODY-001): Supplier revision drawing, NTC R-T table/reference node & PCM erratum for LP954896.",
+    "B2-A4 (BODY-003): Final INMP441 breakout, exact vendor board revisions/connectors & routed PS1/PS2 PCB outline.",
+    "B2-A3 (BODY-002): Exact TVS MPN/20V abuse fuse, TLV704 4.48V/35C dropout, LTC2937 bench EEPROM workflow & final main-power promotion.",
+    "B5 (BODY-008/009/010): ESP-IDF v5.4.5 target ESP32-S3 firmware built (including esp_brain_wss.hpp) & Wokwi live simulation passed (13/13 on-target scenarios); real BLE phone pairing, I2S acoustics & hardware sensor calibration remain B7.",
+    "B5 (BODY-014): Host Body x Brain 0.8.0 live cross-process WSS passed 8/8 (reports/B5_body_brain_joint_review.md) and ESP32-S3 WSS adapter compiled & verified; real ESP32-S3 LAN WSS bench (SNTP + ECDSA P-256 CA) and formal protocol freeze remain B7/open.",
+    "B7 (BODY-015): Post-procurement professional battery/charge safety review, physical thermal/blockage/peak/RF/durability tests & real plush sewing pattern."
+  ]
+}

@@ -1,0 +1,293 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T11:14:25",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'MAIN_5V'",
+                            "pos": {
+                                "x": 102.87,
+                                "y": 99.06
+                            },
+                            "uuid": "21e6fe2b-e1cc-583d-8e5c-993eadbd4ebb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'CHASSIS_TBD'",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 63.5
+                            },
+                            "uuid": "7191ec36-e17d-53ee-a234-f7c62356bf30"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/Charger - implementation OPEN [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/e659aa25-aaf3-53d6-bc09-c41755dd0e78",
+            "violations": []
+        },
+        {
+            "path": "/Charger - implementation OPEN [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/4803527c-02bf-567c-a9d5-125630a841e2",
+            "violations": []
+        },
+        {
+            "path": "/USB input - qualification OPEN [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/667c0f71-dc50-54ec-931c-b58ed68f4563",
+            "violations": []
+        },
+        {
+            "path": "/USB input - qualification OPEN [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/739470dc-5f86-5179-9f1c-8a44e2253326",
+            "violations": []
+        },
+        {
+            "path": "/Main cutoff and local edge arm [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/44a97381-0bca-5e70-ac2a-e23d9611f2bc",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U7 引脚 6 [VDD, 电源输入, 图线]",
+                            "pos": {
+                                "x": 214.63,
+                                "y": 62.23
+                            },
+                            "uuid": "d5090a17-4259-47ab-9517-d2c31ce7117f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/Main cutoff and local edge arm [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/bd2ea186-0c4c-5bd8-ba7a-305ca77f0bb1",
+            "violations": []
+        },
+        {
+            "path": "/Power ports and CC candidate/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/dc601af3-6302-5a6f-b0f4-d203d45cf79b",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'MAIN_5V'",
+                            "pos": {
+                                "x": 102.87,
+                                "y": 99.06
+                            },
+                            "uuid": "21e6fe2b-e1cc-583d-8e5c-993eadbd4ebb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'CHASSIS_TBD'",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 63.5
+                            },
+                            "uuid": "7191ec36-e17d-53ee-a234-f7c62356bf30"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Switch receiver and filter/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/b3791a30-5271-5f4d-b924-609413319f18",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE switch - permanent EOL/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/773322d4-741b-5a8d-a590-0d550766be91",
+            "violations": []
+        },
+        {
+            "path": "/OFF-seen and run health/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/bd107fb0-95f6-5bb1-8bc7-5a85ba7b2ee8",
+            "violations": []
+        },
+        {
+            "path": "/Run enable and raw USB veto/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/959ce274-bb68-5b3e-b8e8-1fa78cfef9e6",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE PACK energized health [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/e0334360-d4ce-5a72-a393-6f4fba031abc",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE PACK energized health [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/56776708-6cdc-513b-ac11-2e45784a5324",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE CORE energized health [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/ead09620-9b6a-5054-ab27-5cb988d547d4",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE CORE energized health [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/e3a13631-c70e-585c-8602-87383fb73579",
+            "violations": []
+        },
+        {
+            "path": "/Charge CE candidate - controller OPEN/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/b5587fee-4b60-5931-a978-d0beaaf2c10b",
+            "violations": []
+        },
+        {
+            "path": "/Ratiometric window comparators [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/45870064-5b53-5afb-9311-521e00ce4b80",
+            "violations": []
+        },
+        {
+            "path": "/Ratiometric window comparators [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/b5c5e71c-d48e-527a-b1b8-119e08e25d16",
+            "violations": []
+        },
+        {
+            "path": "/Fault recovery requalification/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/23884154-3554-55fc-bf31-c522ca935079",
+            "violations": []
+        },
+        {
+            "path": "/CM1 raw/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/1a22459e-0005-5e40-9613-f476b0cd9a90",
+            "violations": []
+        },
+        {
+            "path": "/CM1 protected/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/88cbeff2-eadd-57ca-8f9d-517b44b57990",
+            "violations": []
+        },
+        {
+            "path": "/CM1 charger/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/79363a1b-316c-5f5e-a3ce-cfab8faf0c73",
+            "violations": []
+        },
+        {
+            "path": "/CM1 cc/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/895e866d-3b98-5fdc-bb82-36a69b851fd2",
+            "violations": []
+        },
+        {
+            "path": "/CM1 qualifier/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/62078418-87c8-5c8e-82dd-deb904109180",
+            "violations": []
+        },
+        {
+            "path": "/CS1 low_voltage/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/b8129bdc-8745-5caa-ad71-8eda69d888fa",
+            "violations": []
+        },
+        {
+            "path": "/CS1 requests/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/05c84462-f492-5ee1-97a1-697723647613",
+            "violations": []
+        },
+        {
+            "path": "/CS1 quiet_qualification/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/1d670a05-07ff-5f80-bb62-fb4432eb2d24",
+            "violations": []
+        },
+        {
+            "path": "/CS1 session_latch/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/d2a8a22a-b3bb-543d-83cf-15eba479fa32",
+            "violations": []
+        },
+        {
+            "path": "/CS1 authorization/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/cceb272c-7aad-5e23-b0db-0822f0112a60",
+            "violations": []
+        },
+        {
+            "path": "/IP1 latched requests/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/cb918010-b220-5b01-a889-111591c65f6e",
+            "violations": []
+        },
+        {
+            "path": "/IP1 qualification and timeout [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/12b6dc5b-1480-5108-acb1-a4ccd3f3d754",
+            "violations": []
+        },
+        {
+            "path": "/IP1 qualification and timeout [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/42b77057-d503-57ed-8a08-5043c252f79f",
+            "violations": []
+        },
+        {
+            "path": "/IP1 static physical health/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/99c4b5a0-88fb-5264-a185-21ede774ee16",
+            "violations": []
+        },
+        {
+            "path": "/IP1 stage-dependent health [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/5dae2600-4cfe-5682-a327-6b3f1cea29b4",
+            "violations": []
+        },
+        {
+            "path": "/IP1 stage-dependent health [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/c35ab3c5-6226-52c4-adb2-3d10a608ee79",
+            "violations": []
+        },
+        {
+            "path": "/IP1 latch capture and real enables [1]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/faa1903b-b31d-59f8-81da-79dc6b7a930a",
+            "violations": []
+        },
+        {
+            "path": "/IP1 latch capture and real enables [2]/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/6d03e45f-ce8e-53f5-9e6a-c3b9a7cb6b3b",
+            "violations": []
+        },
+        {
+            "path": "/CB1 isolated auxiliary source/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/fdd3cfb8-1fe7-5e43-a10c-7296a91aed6e",
+            "violations": []
+        },
+        {
+            "path": "/Normal-wiring boundary assumptions/",
+            "uuid_path": "/950df84e-b686-5938-b06f-f0ef49d42d29/55f86797-e1fb-5e55-9e44-30c28324f835",
+            "violations": []
+        }
+    ],
+    "source": "mochi_control_domain_B2.kicad_sch"
+}

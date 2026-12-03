@@ -1,0 +1,75 @@
+{
+  "revision": "B2-SRC1",
+  "date": "2026-11-30",
+  "boards": {
+    "E03_candidate_adafruit_3421": {
+      "file": "research/b2_sourcing/sources/adafruit_3421_i2s_mic.brd",
+      "width_mm": 16.51,
+      "height_mm": 12.7,
+      "mounting_holes": [
+        {
+          "x_mm": 14.986,
+          "y_mm": 10.16,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        },
+        {
+          "x_mm": 3.556,
+          "y_mm": 10.16,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        }
+      ]
+    },
+    "E04_adafruit_3006": {
+      "file": "research/b2_sourcing/sources/adafruit_3006_max98357.brd",
+      "width_mm": 17.78,
+      "height_mm": 19.05,
+      "mounting_holes": [
+        {
+          "x_mm": 15.24,
+          "y_mm": 16.51,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        },
+        {
+          "x_mm": 2.54,
+          "y_mm": 16.51,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        }
+      ]
+    },
+    "E10_adafruit_5580": {
+      "file": "research/b2_sourcing/sources/adafruit_5580_max17048.brd",
+      "width_mm": 25.4,
+      "height_mm": 20.32,
+      "mounting_holes": [
+        {
+          "x_mm": 2.54,
+          "y_mm": 17.78,
+          "drill_mm": 2.54,
+          "kind": "plain_hole"
+        },
+        {
+          "x_mm": 22.86,
+          "y_mm": 17.78,
+          "drill_mm": 2.54,
+          "kind": "plain_hole"
+        },
+        {
+          "x_mm": 2.54,
+          "y_mm": 2.54,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        },
+        {
+          "x_mm": 22.86,
+          "y_mm": 2.54,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        }
+      ]
+    }
+  }
+}

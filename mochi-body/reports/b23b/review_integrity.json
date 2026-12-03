@@ -1,0 +1,315 @@
+{
+  "status": "PASS",
+  "scope": "Artifact integrity and bounded delivery evidence only; no safety approval",
+  "checks": [
+    {
+      "check": "electronics/power_network_B23b.json",
+      "pass_": true
+    },
+    {
+      "check": "config/continuity_B23b.json",
+      "pass_": true
+    },
+    {
+      "check": "research/b23b/pin_audit.json",
+      "pass_": true
+    },
+    {
+      "check": "research/b23b/download_manifest.json",
+      "pass_": true
+    },
+    {
+      "check": "reports/b23b/continuity_checks.json",
+      "pass_": true
+    },
+    {
+      "check": "reports/b23b/loop_ranges.csv",
+      "pass_": true
+    },
+    {
+      "check": "reports/b23b/fault_recovery.csv",
+      "pass_": true
+    },
+    {
+      "check": "reports/b23b/event_trace.csv",
+      "pass_": true
+    },
+    {
+      "check": "reports/b23b/candidate_instances.csv",
+      "pass_": true
+    },
+    {
+      "check": "reports/b23b/kicad_verification.json",
+      "pass_": true
+    },
+    {
+      "check": "reports/b23b/kicad_erc.json",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/actual_netlist.xml",
+      "pass_": true
+    },
+    {
+      "check": "reports/B23b_continuity_review.md",
+      "pass_": true
+    },
+    {
+      "check": "output/B23b_POWER_REVIEW.html",
+      "pass_": true
+    },
+    {
+      "check": "scripts/build_power_network_B23b.py",
+      "pass_": true
+    },
+    {
+      "check": "scripts/check_continuity_B23b.py",
+      "pass_": true
+    },
+    {
+      "check": "scripts/build_kicad_power_B23b.py",
+      "pass_": true
+    },
+    {
+      "check": "scripts/run_kicad_power_checks_B23b.py",
+      "pass_": true
+    },
+    {
+      "check": "scripts/render_continuity_B23b.py",
+      "pass_": true
+    },
+    {
+      "check": "scripts/build_kicad_power_B22.py",
+      "pass_": true
+    },
+    {
+      "check": "scripts/build_kicad_power_B23.py",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/01_charger.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/02_input.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/03_safety.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/04_ports.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/05_switch_rx.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/06_switch_eol.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/07_health.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/08_run.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/09_pack.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/10_core.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/11_windows.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/12_qual.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/Mochi_B23b.kicad_sym",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/mochi_power_B23b.kicad_pro",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/mochi_power_B23b.kicad_sch",
+      "pass_": true
+    },
+    {
+      "check": "electronics/kicad_B23b/sym-lib-table",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Charger - implementation OPEN.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Fault recovery requalification.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Main cutoff and local edge arm.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-OFF-seen and run health.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Power ports and CC candidate.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE CORE energized health.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE PACK energized health.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE switch - permanent EOL.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Ratiometric window comparators.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Run enable and raw USB veto.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Switch receiver and filter.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-USB input - qualification OPEN.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Charger - implementation OPEN.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Fault recovery requalification.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Main cutoff and local edge arm.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-OFF-seen and run health.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Power ports and CC candidate.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE CORE energized health.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE PACK energized health.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-REMOTE switch - permanent EOL.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Ratiometric window comparators.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Run enable and raw USB veto.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-Switch receiver and filter.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b-USB input - qualification OPEN.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/kicad_B23b/mochi_power_B23b.svg",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/B23b/loop_ranges.png",
+      "pass_": true
+    },
+    {
+      "check": "output/electronics/B23b/loop_ranges.svg",
+      "pass_": true
+    },
+    {
+      "check": "source B239",
+      "pass_": true
+    },
+    {
+      "check": "source B240",
+      "pass_": true
+    },
+    {
+      "check": "source digest current in model and native report",
+      "pass_": true
+    },
+    {
+      "check": "analysis inputs digest current",
+      "pass_": true
+    },
+    {
+      "check": "conditional checks and recovery scenarios complete",
+      "pass_": true
+    },
+    {
+      "check": "negative and residual aliases retained",
+      "pass_": true
+    },
+    {
+      "check": "native connectivity and DNP match",
+      "pass_": true
+    },
+    {
+      "check": "native warnings not waived",
+      "pass_": true
+    },
+    {
+      "check": "candidate/contract count and unknown prices preserved",
+      "pass_": true
+    },
+    {
+      "check": "13 native pages and previews",
+      "pass_": true
+    },
+    {
+      "check": "no safety/production/SPICE claims",
+      "pass_": true
+    },
+    {
+      "check": "B2 remains active with bounded substage delivery",
+      "pass_": true
+    }
+  ],
+  "failures": []
+}

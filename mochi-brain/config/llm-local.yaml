@@ -1,0 +1,17 @@
+# Only the text LLM is live. Credentials are loaded explicitly using --env-file.
+log_level: INFO
+data_dir: data
+provider:
+  mode: llm
+  timeout_s: 30
+  max_retries: 0
+turn_timeout_s: 60
+library:
+  allow_external_documents: false
+  allow_external_memories: false
+body:
+  enabled: false
+owner:
+  enabled: false
+persona:
+  response_length: short

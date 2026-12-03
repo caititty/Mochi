@@ -1,0 +1,13 @@
+fault_id,tier,ventilation,total_heat_W,T_bat_15m_C,T_bat_60m_C,T_bat_steady_C,T_hot_15m_C,T_hot_steady_C
+F1_SERVO_STALL_CLAMP,nominal_12mm,sealed,7.122,44.56,78.41,101.85,105.53,146.12
+F1_SERVO_STALL_CLAMP,nominal_12mm,vent_blocked_degraded,7.122,44.32,75.8,95.83,102.97,137.61
+F1_SERVO_STALL_CLAMP,worst_insulated,sealed,10.015,50.39,114.03,206.37,150.23,274.28
+F1_SERVO_STALL_CLAMP,worst_insulated,vent_blocked_degraded,10.015,50.06,108.97,184.01,145.46,245.66
+F2_UAUX1_150MA_CLAMP,nominal_12mm,sealed,1.027,37.12,42.62,46.28,47.37,53.22
+F2_UAUX1_150MA_CLAMP,nominal_12mm,vent_blocked_degraded,1.027,37.07,42.23,45.38,46.9,51.91
+F2_UAUX1_150MA_CLAMP,worst_insulated,sealed,1.415,37.99,47.82,61.36,56.09,73.17
+F2_UAUX1_150MA_CLAMP,worst_insulated,vent_blocked_degraded,1.415,37.92,47.07,58.13,55.14,68.9
+F3_AGED_CELL_CHARGE_BLOCKED,nominal_12mm,sealed,1.062,38.23,44.91,49.19,45.69,52.2
+F3_AGED_CELL_CHARGE_BLOCKED,nominal_12mm,vent_blocked_degraded,1.062,38.19,44.53,48.28,45.29,50.92
+F3_AGED_CELL_CHARGE_BLOCKED,worst_insulated,sealed,1.45,39.2,50.5,65.37,53.9,71.98
+F3_AGED_CELL_CHARGE_BLOCKED,worst_insulated,vent_blocked_degraded,1.45,39.14,49.77,62.1,53.04,67.74

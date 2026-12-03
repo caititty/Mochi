@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "isolation": "All ESP-IDF, Xtensa toolchain, CMake, Ninja and Wokwi CLI binaries are isolated under mochi-body/tools/ and excluded by .gitignore.",
+  "esp_idf": {
+    "version": "ESP-IDF v5.4.5",
+    "path": "tools/esp-idf/esp-idf-v5.4.5",
+    "archive_sha256": "185095836b4df35dfd66d38f462aeab116cfcabd766b3149f256e6be689ce0da"
+  },
+  "compiler": "xtensa-esp-elf-g++ (crosstool-NG esp-14.2.0_20260121) 14.2.0",
+  "cmake": "cmake version 3.30.2",
+  "ninja": "1.12.1",
+  "wokwi_cli": {
+    "version": "0.29.1 (0aa185144b92)",
+    "path": "tools/wokwi/wokwi-cli",
+    "sha256": "94da96ee53af922506f0e4d3eb9bec0684a786c8fe27dc114cc84d27f653eb3d"
+  }
+}

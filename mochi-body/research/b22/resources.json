@@ -1,0 +1,79 @@
+[
+  {
+    "id": "B224",
+    "title": "TPS2553 input current limit switch",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "file": "research/b22/sources/tps2553.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B225",
+    "title": "TPS3808 supervisory reset",
+    "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+    "file": "research/b22/sources/tps3808.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B226",
+    "title": "SN74LVC1G74 hardware arm latch",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
+    "file": "research/b22/sources/sn74lvc1g74.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B227",
+    "title": "SN74LVC1G17 switch Schmitt buffer",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+    "file": "research/b22/sources/sn74lvc1g17.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B228",
+    "title": "TLV704 high input voltage CC-domain LDO",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv704.pdf",
+    "file": "research/b22/sources/tlv704.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B229",
+    "title": "SN74LVC2G08 hardware AND gate",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf",
+    "file": "research/b22/sources/sn74lvc2g08.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B230",
+    "title": "SN74LVC2G32 hardware OR gate",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g32.pdf",
+    "file": "research/b22/sources/sn74lvc2g32.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B231",
+    "title": "SN74LVC2G14 Schmitt inverter",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf",
+    "file": "research/b22/sources/sn74lvc2g14.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B232",
+    "title": "TI SN74LVC1G06",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf",
+    "file": "research/b22/sources/sn74lvc1g06.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B233",
+    "title": "TI SN74LVC1G11",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf",
+    "file": "research/b22/sources/sn74lvc1g11.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B234",
+    "title": "Pololu U3V70F5 enable bias and output accuracy",
+    "url": "https://www.pololu.com/product/2891",
+    "file": "research/b22/sources/Pololu_2891.html",
+    "kind": "html"
+  }
+]

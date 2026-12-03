@@ -1,0 +1,17 @@
+{
+  "revision": "B2.4-charge-contract",
+  "checked_date": "2026-11-29",
+  "items": {
+    "E08": {
+      "manufacturer_part": "BQ25895RTWR + SN74LVC1G06DBVR CE candidate; charge controller TBD",
+      "verified_parameters": "B2.4将输入、精密限流通路及CE分离；CE电池域47k上拉及开漏驱动候选；256组故障输入组合宿主机检查",
+      "unresolved": "无实际关机控制电源、源/轨电压检测器、许可驱动和独立会话锁存；充电默认使能下拉关闭；仍需DPDM/环路/瞬态和专业评审",
+      "source_ids": [
+        "B209",
+        "B211",
+        "B224",
+        "B232"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "command": [
+      "sch",
+      "export",
+      "svg",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/mochi_charge_session_B2.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/mochi_charge_session_B2-low_voltage.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/mochi_charge_session_B2-requests.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/mochi_charge_session_B2-quiet_qualification.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/mochi_charge_session_B2-session_latch.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/mochi_charge_session_B2-authorization.svg'\u3002\n\u5df2\u7ed8\u5236\u5230 '/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/mochi_charge_session_B2-boundary.svg'\u3002\n\u5b8c\u6210\u3002\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "sch",
+      "export",
+      "netlist",
+      "--format",
+      "kicadxml",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/output/electronics/charge_session_B2/netlist.xml",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "sch",
+      "erc",
+      "--format",
+      "json",
+      "--severity-all",
+      "--exit-code-violations",
+      "--output",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/reports/charge_session_B2/erc.json",
+      "/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "\u53d1\u73b0 0 \u6761\u8fdd\u89c4\u9879\n\u5df2\u5c06 ERC \u62a5\u544a\u4fdd\u5b58\u5230\u6587\u4ef6 /Users/kkie/toyPrograms/Mochi/mochi-body/reports/charge_session_B2/erc.json\n",
+    "stderr": ""
+  }
+]

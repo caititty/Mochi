@@ -1,0 +1,94 @@
+{
+  "version": "body-mgmt/0.2-draft",
+  "uuid_status": "project-assigned 128-bit UUIDs, not Bluetooth SIG assigned characteristics",
+  "service_uuid": "7835a100-6fe9-4b08-9af4-a864d40c0020",
+  "characteristics": [
+    {
+      "name": "status",
+      "uuid": "7835a101-6fe9-4b08-9af4-a864d40c0020",
+      "properties": "Read,Notify",
+      "description": "设备全量状态快照",
+      "access": "encrypted + authenticated + bound owner"
+    },
+    {
+      "name": "applied_settings",
+      "uuid": "7835a102-6fe9-4b08-9af4-a864d40c0020",
+      "properties": "Read,Notify",
+      "description": "请求值与本地限幅后的音量/亮度",
+      "access": "encrypted + authenticated + bound owner"
+    },
+    {
+      "name": "control_request",
+      "uuid": "7835a103-6fe9-4b08-9af4-a864d40c0020",
+      "properties": "Write with response",
+      "description": "经分片的严格命令对象；仅此入口接受控制",
+      "access": "encrypted + authenticated + bound owner"
+    },
+    {
+      "name": "command_result",
+      "uuid": "7835a104-6fe9-4b08-9af4-a864d40c0020",
+      "properties": "Read,Indicate",
+      "description": "已接收/拒绝/执行进度和结果，不能用ATT写成功替代执行成功",
+      "access": "encrypted + authenticated + bound owner"
+    },
+    {
+      "name": "safety_events",
+      "uuid": "7835a105-6fe9-4b08-9af4-a864d40c0020",
+      "properties": "Read,Indicate",
+      "description": "最近8条事件、丢失计数及锁存态",
+      "access": "encrypted + authenticated + bound owner"
+    },
+    {
+      "name": "owner_status",
+      "uuid": "7835a106-6fe9-4b08-9af4-a864d40c0020",
+      "properties": "Read",
+      "description": "所有权状态；绑定走protocomm安全端点，不写明文所有权标志",
+      "access": "encrypted + authenticated + bound owner"
+    },
+    {
+      "name": "capabilities_session",
+      "uuid": "7835a107-6fe9-4b08-9af4-a864d40c0020",
+      "properties": "Read",
+      "description": "功能、协议版本、boot/session随机量、设备单调时钟和本地已审阅状态",
+      "access": "encrypted + authenticated + bound owner"
+    }
+  ],
+  "sig_services": [
+    {
+      "service": "180A",
+      "characteristic": "2A26",
+      "name": "Firmware Revision String",
+      "access": "minimal public version only"
+    },
+    {
+      "service": "180F",
+      "characteristic": "2A19",
+      "name": "Battery Level",
+      "access": "authenticated owner; unknown uses ATT not-ready, never false 0%"
+    }
+  ],
+  "framing": {
+    "header": "<HHBBH",
+    "header_bytes": 8,
+    "fields": [
+      "message_id_u16",
+      "stream_u16",
+      "chunk_index_u8",
+      "chunk_count_u8",
+      "total_bytes_u16"
+    ],
+    "max_message_bytes": 2048,
+    "max_control_json_bytes": 512,
+    "min_att_mtu": 23,
+    "max_att_mtu": 247,
+    "assembly_timeout_ms": 2000,
+    "ordering": "one message per connection/stream at a time; duplicate/interleave/out-of-order rejected",
+    "streams": {
+      "status": 1,
+      "control_request": 2,
+      "command_result": 3,
+      "safety_events": 4,
+      "other_authenticated_reads": 5
+    }
+  }
+}

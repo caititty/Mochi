@@ -1,0 +1,22 @@
+# Brain-side development profile. Supply separate device credentials in the process environment.
+# Requires an explicit private LLM env file; not an enabled deployment by itself.
+log_level: INFO
+data_dir: data
+provider:
+  mode: llm
+  timeout_s: 30
+  max_retries: 0
+turn_timeout_s: 60
+persona:
+  response_length: short
+library:
+  allow_external_documents: false
+  allow_external_memories: false
+body:
+  enabled: true
+  allow_motion_requests: false
+  simulated: true
+  telemetry_timeout_s: 5
+  cancel_timeout_s: 2
+owner:
+  enabled: false

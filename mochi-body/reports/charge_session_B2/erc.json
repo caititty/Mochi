@@ -1,0 +1,50 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T11:13:49",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/8c178633-db68-5389-ab25-dcf80f087875",
+            "violations": []
+        },
+        {
+            "path": "/low_voltage/",
+            "uuid_path": "/8c178633-db68-5389-ab25-dcf80f087875/361d1625-91df-5422-b1c4-24f1df01a5ea",
+            "violations": []
+        },
+        {
+            "path": "/requests/",
+            "uuid_path": "/8c178633-db68-5389-ab25-dcf80f087875/a3e4039c-1e69-5e88-bf7f-08242eb457bb",
+            "violations": []
+        },
+        {
+            "path": "/quiet_qualification/",
+            "uuid_path": "/8c178633-db68-5389-ab25-dcf80f087875/6d933525-b7d8-5a38-a53c-cd0b9ac07798",
+            "violations": []
+        },
+        {
+            "path": "/session_latch/",
+            "uuid_path": "/8c178633-db68-5389-ab25-dcf80f087875/e0840ae2-faf0-5df9-af81-f5052d454465",
+            "violations": []
+        },
+        {
+            "path": "/authorization/",
+            "uuid_path": "/8c178633-db68-5389-ab25-dcf80f087875/53f6d1d9-2241-50a0-a9a2-2c990918ed5c",
+            "violations": []
+        },
+        {
+            "path": "/boundary/",
+            "uuid_path": "/8c178633-db68-5389-ab25-dcf80f087875/a6edfe94-ee59-50b3-be78-f80b11f738ec",
+            "violations": []
+        }
+    ],
+    "source": "mochi_charge_session_B2.kicad_sch"
+}

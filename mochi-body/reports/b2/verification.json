@@ -1,0 +1,393 @@
+{
+  "date": "2026-11-30T11:15:01.926063+08:00",
+  "status": "PASS",
+  "scope": "source/export integrity and declared boundaries; not electrical or safety validation",
+  "checks": [
+    {
+      "check": "archive B201",
+      "result": "PASS",
+      "detail": "research/b2/sources/LP954896.pdf"
+    },
+    {
+      "check": "archive B202",
+      "result": "PASS",
+      "detail": "research/b2/sources/LP954896_product.html"
+    },
+    {
+      "check": "archive B203",
+      "result": "PASS",
+      "detail": "research/b2/sources/waveshare_mechanical.zip"
+    },
+    {
+      "check": "archive B204",
+      "result": "PASS",
+      "detail": "research/b2/sources/waveshare_schematic.pdf"
+    },
+    {
+      "check": "archive B205",
+      "result": "PASS",
+      "detail": "research/b2/sources/MAX98357A_mono.brd"
+    },
+    {
+      "check": "archive B206",
+      "result": "PASS",
+      "detail": "research/b2/sources/MAX17048.brd"
+    },
+    {
+      "check": "archive B207",
+      "result": "PASS",
+      "detail": "research/b2/sources/MAX98357A_vendor.step"
+    },
+    {
+      "check": "archive B208",
+      "result": "PASS",
+      "detail": "research/b2/sources/MAX17048_vendor.step"
+    },
+    {
+      "check": "archive B209",
+      "result": "PASS",
+      "detail": "research/b2/sources/bq25895.pdf"
+    },
+    {
+      "check": "archive B210",
+      "result": "PASS",
+      "detail": "research/b2/sources/bq25895_evm.pdf"
+    },
+    {
+      "check": "archive B211",
+      "result": "PASS",
+      "detail": "research/b2/sources/tusb320lai.pdf"
+    },
+    {
+      "check": "archive B212",
+      "result": "PASS",
+      "detail": "research/b2/sources/tps25947.pdf"
+    },
+    {
+      "check": "archive B213",
+      "result": "PASS",
+      "detail": "research/b2/sources/tmp390.pdf"
+    },
+    {
+      "check": "archive B214",
+      "result": "PASS",
+      "detail": "research/b2/sources/MAX98357_license.txt"
+    },
+    {
+      "check": "archive B215",
+      "result": "PASS",
+      "detail": "research/b2/sources/MAX98357_README.md"
+    },
+    {
+      "check": "archive B216",
+      "result": "PASS",
+      "detail": "research/b2/sources/MAX17048_license.txt"
+    },
+    {
+      "check": "archive B217",
+      "result": "PASS",
+      "detail": "research/b2/sources/MAX17048_README.md"
+    },
+    {
+      "check": "archive B218",
+      "result": "PASS",
+      "detail": "research/b2/sources/globtek_5000.pdf"
+    },
+    {
+      "check": "archive B219",
+      "result": "PASS",
+      "detail": "research/b2/sources/bq25606.pdf"
+    },
+    {
+      "check": "archive B220",
+      "result": "PASS",
+      "detail": "research/b2/sources/usb4105.pdf"
+    },
+    {
+      "check": "archive B221",
+      "result": "PASS",
+      "detail": "research/b2/sources/DFR0030.html"
+    },
+    {
+      "check": "archive B222",
+      "result": "PASS",
+      "detail": "research/b2/sources/tmp117.pdf"
+    },
+    {
+      "check": "archive B223",
+      "result": "PASS",
+      "detail": "research/b2/sources/DFR0030_schematic.pdf"
+    },
+    {
+      "check": "component export mcu_family_vendor",
+      "result": "PASS",
+      "detail": "Round-trip validity checked by library builder; current file hash matches that result."
+    },
+    {
+      "check": "component export amp_vendor_revision_unmatched",
+      "result": "PASS",
+      "detail": "Round-trip validity checked by library builder; current file hash matches that result."
+    },
+    {
+      "check": "component export fuel_gauge_vendor",
+      "result": "PASS",
+      "detail": "Round-trip validity checked by library builder; current file hash matches that result."
+    },
+    {
+      "check": "component export LP954896_nominal_BODY_ONLY",
+      "result": "PASS",
+      "detail": "Round-trip validity checked by library builder; current file hash matches that result."
+    },
+    {
+      "check": "component export LP954896_drawing_max_BODY_ONLY",
+      "result": "PASS",
+      "detail": "Round-trip validity checked by library builder; current file hash matches that result."
+    },
+    {
+      "check": "component export mcu_PCB_source_dimensions",
+      "result": "PASS",
+      "detail": "Round-trip validity checked by library builder; current file hash matches that result."
+    },
+    {
+      "check": "vendor geometry source mcu_family_vendor",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "vendor geometry source amp_vendor_revision_unmatched",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "vendor geometry source fuel_gauge_vendor",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BOM identity and evidence",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BOM remains research only",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Pack is conditional, not silently released",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Electrical analysis current inputs",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Electrical limitations retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 geometry config preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.2 wireless config preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.2 assembly preserved mochi_wifi_ble_P02.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.2 assembly preserved mochi_wifi_ble_reservation_review_P02.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.2 assembly preserved mochi_4g_expansion_eval_P02.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.2 assembly preserved mochi_4g_clearance_review_P02.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved mochi_assembly_P01.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved mochi_review_volumes_P01.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved model_manifest.json",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved amp.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved battery.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved battery_lid.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved battery_tray.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved boost.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved bottom_cover.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved charger.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved display.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved frame.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved gauge.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved mask_bezel.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved mcu.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved mic.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved screen_bracket.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved servo.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved servo_cradle.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved speaker.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved speaker_retainer.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved touch.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved usb.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved usb_bezel.step",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved battery_lid.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved battery_tray.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved bottom_cover.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved frame.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved mask_bezel.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved screen_bracket.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved servo_cradle.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved speaker_retainer.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "P0.1 artifact preserved usb_bezel.stl",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "B2 completion claim matches current acceptance gates",
+      "result": "PASS",
+      "detail": null
+    }
+  ],
+  "failures": []
+}

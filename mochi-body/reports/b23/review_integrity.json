@@ -1,0 +1,227 @@
+{
+  "status": "PASS",
+  "scope": "B2.3 evidence integrity only; not electrical/safety/manufacture approval",
+  "checks": [
+    {
+      "check": "electronics/power_network_B23.json",
+      "pass": true
+    },
+    {
+      "check": "research/b23/pin_audit.json",
+      "pass": true
+    },
+    {
+      "check": "research/b23/download_manifest.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b23/logic_checks.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b23/logic_trace.csv",
+      "pass": true
+    },
+    {
+      "check": "reports/b23/candidate_instances.csv",
+      "pass": true
+    },
+    {
+      "check": "reports/b23/kicad_verification.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b23/kicad_erc.json",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/actual_netlist.xml",
+      "pass": true
+    },
+    {
+      "check": "scripts/build_power_network_B23.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/build_kicad_power_B23.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/check_power_logic_B23.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/run_kicad_power_checks_B23.py",
+      "pass": true
+    },
+    {
+      "check": "reports/B23_power_design_review.md",
+      "pass": true
+    },
+    {
+      "check": "output/B23_POWER_REVIEW.html",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/sym-lib-table",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Charger - charge logic OPEN.svg",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Local arm, raw USB veto, release link.svg",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Ports and CC shunt candidate.svg",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Run cutoff and corrected sensor pins.svg",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Run health and OFF-seen latch.svg",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-SPDT NAND switch debounce.svg",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-USB input - qualification OPEN.svg",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23.svg",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Charger - charge logic OPEN.png",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Local arm, raw USB veto, release link.png",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Ports and CC shunt candidate.png",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Run cutoff and corrected sensor pins.png",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-Run health and OFF-seen latch.png",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-SPDT NAND switch debounce.png",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23-USB input - qualification OPEN.png",
+      "pass": true
+    },
+    {
+      "check": "output/electronics/kicad_B23/mochi_power_B23.png",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/01_charger.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/02_input.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/03_safety.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/04_ports.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/05_switch.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/06_health.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/07_run.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/Mochi_B23.kicad_sym",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/mochi_power_B23.kicad_pro",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B23/mochi_power_B23.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "archive B235",
+      "pass": true
+    },
+    {
+      "check": "archive B236",
+      "pass": true
+    },
+    {
+      "check": "archive B237",
+      "pass": true
+    },
+    {
+      "check": "archive B238",
+      "pass": true
+    },
+    {
+      "check": "source digest current in both check reports",
+      "pass": true
+    },
+    {
+      "check": "native exact connectivity and DNP comparison passed",
+      "pass": true
+    },
+    {
+      "check": "ERC open warnings retained",
+      "pass": true
+    },
+    {
+      "check": "gate-level tests conditional, known hazard retained",
+      "pass": true
+    },
+    {
+      "check": "candidate list current, all prices unquoted",
+      "pass": true
+    },
+    {
+      "check": "eight native pages exported",
+      "pass": true
+    },
+    {
+      "check": "not released as safe or manufacturing-ready",
+      "pass": true
+    },
+    {
+      "check": "B2.2 retired with correction record",
+      "pass": true
+    },
+    {
+      "check": "B2 remains active with an existing current review",
+      "pass": true
+    }
+  ],
+  "failures": []
+}

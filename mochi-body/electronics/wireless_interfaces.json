@@ -1,0 +1,29 @@
+{
+  "revision": "P0.2-wireless",
+  "status": "ARCHITECTURE_NOT_REVIEWED_WIRING",
+  "standard_radio": "ESP32-S3 integrated 2.4GHz Wi-Fi and BLE; no extra RF modules",
+  "modem_power": {
+    "source": "protected battery downstream of pack protection, before existing 5V boost",
+    "path": ["reviewed fuse/current limiting TBD","reverse/inrush protection TBD","3.8V buck-boost TBD","default-off load disconnect TBD","EC200U VBAT_BB/VBAT_RF local decoupling TBD"],
+    "enable_logic": "LOCAL_REQUEST AND HW_TEMPERATURE_OK AND HW_OVERCURRENT_OK AND POWER_GOOD AND NOT_CHARGE_ONLY",
+    "off_state": "load disconnected; translators high impedance; no UART or USB back-power",
+    "limits": {"vbat_min_V":3.3,"vbat_nominal_V":3.8,"vbat_max_V":4.3,"capability_lte_only_A":2,"capability_gsm_A":3},
+    "reference": "W02 section5.2; capability is not measured average consumption"
+  },
+  "signals": [
+    {"host":"UART_TX","host_gpio":null,"modem":"MAIN_RXD","modem_pin":68,"modem_domain_V":1.8,"direction":"host_to_modem","interface":"fixed-direction 3.3-to-1.8 translator with Ioff/OE"},
+    {"host":"UART_RX","host_gpio":null,"modem":"MAIN_TXD","modem_pin":67,"modem_domain_V":1.8,"direction":"modem_to_host","interface":"fixed-direction 1.8-to-3.3 translator with Ioff/OE"},
+    {"host":"UART_RTS","host_gpio":null,"modem":"MAIN_RTS","modem_pin":65,"modem_domain_V":1.8,"direction":"host_to_modem","interface":"DTE RTS output to DCE RTS input; do not swap by naming guess"},
+    {"host":"UART_CTS","host_gpio":null,"modem":"MAIN_CTS","modem_pin":64,"modem_domain_V":1.8,"direction":"modem_to_host","interface":"DCE CTS output to DTE CTS input"},
+    {"host":"DTR","host_gpio":null,"modem":"MAIN_DTR","modem_pin":66,"modem_domain_V":1.8,"direction":"host_to_modem","interface":"translated sleep control"},
+    {"host":"RI","host_gpio":null,"modem":"MAIN_RI","modem_pin":62,"modem_domain_V":1.8,"direction":"modem_to_host","interface":"translated wake/status"},
+    {"host":"MODULE_STATUS","host_gpio":null,"modem":"STATUS","modem_pin":61,"modem_domain_V":1.8,"direction":"modem_to_host","interface":"translated state input"},
+    {"host":"PWRKEY_REQUEST","host_gpio":null,"modem":"PWRKEY","modem_pin":21,"modem_domain":"VBAT domain per W02","direction":"host_to_modem","interface":"open-drain control and timing, no direct 3.3V drive"},
+    {"host":"RESET_REQUEST","host_gpio":null,"modem":"RESET_N","modem_pin":20,"modem_domain":"review against exact W02/selected revision","direction":"host_to_modem","interface":"open-drain fallback reset; no direct high drive"},
+    {"host":"MODEM_POWER_REQUEST","host_gpio":null,"modem":"external power branch enable","direction":"host_to_hardware_inhibit","interface":"request cannot override hardware AND gates"},
+    {"host":"MODEM_POWER_GOOD","host_gpio":null,"modem":"external regulator PGOOD","direction":"hardware_to_host","interface":"final part/polarity TBD"}
+  ],
+  "sim": {"format":"Nano SIM; holder unselected","connection":"local EC200U USIM interface, not ESP GPIO","power":"module-controlled 1.8V/3.0V SIM domain per exact variant","service":"power off module and remove carrier before card access","ESD_and_footprint":"TBD"},
+  "rf": {"interface":"50-ohm ANT_MAIN network and selected RF connector","antenna":"FPC model not selected","coax":"right-forward corridor budget, actual bend/connector not frozen","matching_and_S11_TRP_TIS":"not performed"},
+  "host_pin_constraints": "GPIO19/20 reserved for USB. Check N16R8 PSRAM and strapping constraints. No final pin map published."
+}

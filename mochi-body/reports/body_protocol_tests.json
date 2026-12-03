@@ -1,0 +1,7 @@
+{
+  "checks": 15,
+  "result": "PASS",
+  "scope": "draft contract and encoded size, not BLE or endpoint compatibility",
+  "executable": "/Users/kkie/toyPrograms/Mochi/mochi-body/.venv/bin/python",
+  "environment_prefix": "/Users/kkie/toyPrograms/Mochi/mochi-body/.venv"
+}

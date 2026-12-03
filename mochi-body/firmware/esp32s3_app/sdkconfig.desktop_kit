@@ -1,0 +1,9 @@
+# Desktop Breadboard Kit Preset (telesky + DZQJ 12-item kit, ESP32-S3-N16R8 16MB Flash)
+# Usage:
+#   idf.py -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.desktop_kit" build flash monitor
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_MOCHI_WOKWI_SIM_HARNESS=n
+CONFIG_MOCHI_DESKTOP_KIT_MODE=y
+# Optional: replace with your home Wi-Fi SSID/password before flashing
+CONFIG_MOCHI_WIFI_SSID="Mochi-Desk-WiFi"
+CONFIG_MOCHI_WIFI_PASSWORD=""

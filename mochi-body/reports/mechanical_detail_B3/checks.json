@@ -1,0 +1,257 @@
+{
+  "revision": "B3-MD1",
+  "date": "2026-11-30",
+  "status": "CANDIDATE_PASS_B2_FINAL_DIMS_OPEN",
+  "core_bbox_mm": {
+    "width_X": 106.04,
+    "depth_Y": 89.639,
+    "height_Z": 84.969
+  },
+  "stuffing_failing_parts": {
+    "8mm": 0,
+    "12mm": 0,
+    "16mm": 8
+  },
+  "checks": [
+    {
+      "check": "outer plush datum unchanged (150x136x150 mm)",
+      "passed": true
+    },
+    {
+      "check": "all CAD shapes valid after adding bosses/gussets/standoffs",
+      "passed": true
+    },
+    {
+      "check": "core depth <= 90.0 mm target preserved",
+      "passed": true
+    },
+    {
+      "check": "core width <= 112.0 mm & height <= 110.0 mm preserved",
+      "passed": true
+    },
+    {
+      "check": "zero static 3D Boolean overlaps",
+      "passed": true
+    },
+    {
+      "check": "zero protrusions outside 8mm and 12mm soft-layer cavities",
+      "passed": true
+    },
+    {
+      "check": "zero conductive intrusions into 15mm ESP32-S3 antenna keepout",
+      "passed": true
+    },
+    {
+      "check": "zero blocked wire/vent/USB corridors",
+      "passed": true
+    },
+    {
+      "check": "zero tail linkage collisions across -25..+25 deg",
+      "passed": true
+    },
+    {
+      "check": "zero tray+battery downward extraction blockers",
+      "passed": true
+    },
+    {
+      "check": "all 4 M2 fastener bosses strictly outside LP954896 pouch footprint (M04 safety)",
+      "passed": true
+    },
+    {
+      "check": "zero M2 screwdriver tool-access obstructions (Ø6mm from -Z)",
+      "passed": true
+    },
+    {
+      "check": "STEP re-import valid & all 9 printable concept STLs exported",
+      "passed": true
+    }
+  ],
+  "safe_screw_xy": [
+    [
+      -28.0,
+      -29.0
+    ],
+    [
+      28.0,
+      -29.0
+    ],
+    [
+      -28.0,
+      23.0
+    ],
+    [
+      28.0,
+      23.0
+    ]
+  ],
+  "screw_pouch_clearances": [
+    {
+      "x": -28.0,
+      "y": -29.0,
+      "boss_outer_radius_mm": 2.6,
+      "clearance_from_pouch_edge_mm": -0.35,
+      "outside_pouch_footprint": true
+    },
+    {
+      "x": 28.0,
+      "y": -29.0,
+      "boss_outer_radius_mm": 2.6,
+      "clearance_from_pouch_edge_mm": -0.35,
+      "outside_pouch_footprint": true
+    },
+    {
+      "x": -28.0,
+      "y": 23.0,
+      "boss_outer_radius_mm": 2.6,
+      "clearance_from_pouch_edge_mm": -1.35,
+      "outside_pouch_footprint": true
+    },
+    {
+      "x": 28.0,
+      "y": 23.0,
+      "boss_outer_radius_mm": 2.6,
+      "clearance_from_pouch_edge_mm": -1.35,
+      "outside_pouch_footprint": true
+    }
+  ],
+  "tool_access_blockers": [],
+  "harness_bend_audit": [
+    {
+      "id": "battery_power_ntc_3wire",
+      "gauge_spec": "20 AWG power + 26 AWG NTC (candidate, OD_max=1.8mm)",
+      "min_bend_radius_mm": 10.8,
+      "available_corridor_mm": {
+        "X": 8.0,
+        "Y": 12.0,
+        "Z": 18.0
+      },
+      "clearance_status": "PASS_CANDIDATE_BEND_ALLOWANCE",
+      "note": "Exits tray right slot X=+47, Y=-2.5 upward to left/top power_pcb; strain-relief zip/clamp TBD."
+    },
+    {
+      "id": "screen_spi_harness",
+      "gauge_spec": "28 AWG 10-wire ribbon / FPC jumper (OD=0.9mm)",
+      "min_bend_radius_mm": 5.4,
+      "available_corridor_mm": {
+        "X": 8.0,
+        "Y": 6.0,
+        "Z": 50.0
+      },
+      "clearance_status": "PASS_CANDIDATE_BEND_ALLOWANCE",
+      "note": "16.7mm open Y gap between display rear (-43.1) and MCU front (-26.4) provides ample 180-deg loop."
+    },
+    {
+      "id": "servo_3wire_lead",
+      "gauge_spec": "26 AWG 3-wire flat ribbon (OD=1.1mm)",
+      "min_bend_radius_mm": 6.6,
+      "available_corridor_mm": {
+        "X": 8.0,
+        "Y": 12.0,
+        "Z": 10.0
+      },
+      "clearance_status": "PASS_CANDIDATE_BEND_ALLOWANCE",
+      "note": "Routes forward-left from servo_harness corridor (X=26, Y=12) to power_pcb UHOST3."
+    },
+    {
+      "id": "speaker_btl_pair",
+      "gauge_spec": "26 AWG twisted pair (L152 leads, OD=1.1mm)",
+      "min_bend_radius_mm": 6.6,
+      "available_corridor_mm": {
+        "X": 14.0,
+        "Y": 14.0,
+        "Z": 14.0
+      },
+      "clearance_status": "PASS_CANDIDATE_BEND_ALLOWANCE",
+      "note": "Direct ~18mm vertical run from relocated right-side MAX98357A (Z=81) to speaker (Z=105)."
+    },
+    {
+      "id": "usb_service_lead",
+      "gauge_spec": "20 AWG VBUS/GND + 28 AWG CC1/CC2 shielded service lead (OD_bundle=3.5mm)",
+      "min_bend_radius_mm": 21.0,
+      "available_corridor_mm": {
+        "X": 13.0,
+        "Y": 8.0,
+        "Z": 42.0
+      },
+      "clearance_status": "CAUTION_VERIFY_CABLE_FLEXIBILITY",
+      "note": "42mm Z distance from bottom USB inlet (Z=6) to tray pass-through (Z=50.5) requires flexible silicone jacket & detachable inline plug for tray lowering."
+    }
+  ],
+  "static_overlaps": [],
+  "step_export": {
+    "file": "output/cad/core_depth_B3_MD1/mochi_core_B3_MD1.step",
+    "bytes": 3028134,
+    "sha256": "233b101dc21f81771ece256814975ac0bfe1465f319f2f9055b0b50b8717a132",
+    "solids": 133
+  },
+  "stl_exports": [
+    {
+      "part": "battery_tray",
+      "file": "output/cad/core_depth_B3_MD1/stl/battery_tray_B3_MD1_CONCEPT.stl",
+      "bytes": 96684,
+      "sha256": "2fabcfc7ae609f9b2ae5af0f1dd2bd8df1d79ba9aee84b8aeb6a304798c3b580",
+      "valid": true
+    },
+    {
+      "part": "battery_lid",
+      "file": "output/cad/core_depth_B3_MD1/stl/battery_lid_B3_MD1_CONCEPT.stl",
+      "bytes": 16084,
+      "sha256": "2949c7f4ebe7f8d9e08f4864caf24b5d6214ad2720eb8b24eb9117473ce74fa6",
+      "valid": true
+    },
+    {
+      "part": "bottom_cover",
+      "file": "output/cad/core_depth_B3_MD1/stl/bottom_cover_B3_MD1_CONCEPT.stl",
+      "bytes": 72684,
+      "sha256": "c1e53add06617bf7b3ae4e514286178db4a7d0c1f56f6f23c09ea5a3e889f1dd",
+      "valid": true
+    },
+    {
+      "part": "frame",
+      "file": "output/cad/core_depth_B3_MD1/stl/frame_B3_MD1_CONCEPT.stl",
+      "bytes": 227184,
+      "sha256": "521ee9d666ad4bde2fc4b827e26544759bc60c106f6da1cc05191705997b5fda",
+      "valid": true
+    },
+    {
+      "part": "screen_bracket",
+      "file": "output/cad/core_depth_B3_MD1/stl/screen_bracket_B3_MD1_CONCEPT.stl",
+      "bytes": 30484,
+      "sha256": "41b6425ce4edfed083a4d580ac6543252fdef2eb427148657f205ae38909b92f",
+      "valid": true
+    },
+    {
+      "part": "servo_cradle",
+      "file": "output/cad/core_depth_B3_MD1/stl/servo_cradle_B3_MD1_CONCEPT.stl",
+      "bytes": 3684,
+      "sha256": "9df50d6fa00365295f8b747f20cd85e05afe57c1f78ddd7d03bcdc14c72d96ea",
+      "valid": true
+    },
+    {
+      "part": "speaker_retainer",
+      "file": "output/cad/core_depth_B3_MD1/stl/speaker_retainer_B3_MD1_CONCEPT.stl",
+      "bytes": 28084,
+      "sha256": "788b5cc099136517458286cd488ebf8e90f133afa0a8209cea43fc489316950b",
+      "valid": true
+    },
+    {
+      "part": "mask_bezel",
+      "file": "output/cad/core_depth_B3_MD1/stl/mask_bezel_B3_MD1_CONCEPT.stl",
+      "bytes": 30484,
+      "sha256": "5e58049f5a93a0dfc15002a909ef986548a48de9c860a0e746788fe7f0b39cb2",
+      "valid": true
+    },
+    {
+      "part": "usb_bezel",
+      "file": "output/cad/core_depth_B3_MD1/stl/usb_bezel_B3_MD1_CONCEPT.stl",
+      "bytes": 16084,
+      "sha256": "c76911a032ccd04cc8daf42da1ef435bcd4d86ab7097163f5216d3b32f4d4a49",
+      "valid": true
+    }
+  ],
+  "retained_gaps": [
+    "Board clamps for unverified modules (INMP441 breakout, PS1 final routed PCB, ER-TFTM024IPS-3 exact hole pattern) remain pending B2 closure.",
+    "USB service lead 21mm bundle bend radius requires flexible silicone wire + detachable service connector verification in physical build.",
+    "3D-printed material flame-retardancy (UL94 V-0/PETG/ABS), heat-set insert pullout torque, and drop durability remain B7 physical tests."
+  ]
+}

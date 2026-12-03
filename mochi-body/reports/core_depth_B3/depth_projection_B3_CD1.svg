@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="682" viewBox="0 0 1020 682">
+<rect width="100%" height="100%" fill="#faf6ed"/>
+<text x="30" y="32" font-size="20" font-family="system-ui">B3-CD1 Compressed Core Depth Projection (90.00 mm vs P0.1 107.50 mm)</text>
+<text x="30" y="54" font-size="13" fill="#445" font-family="system-ui">Fixed front Y=-64.00 mm | 90mm target rear Y=26.00 mm | Actual rear Y=26.00 mm | Outer plush 150x136x150 mm UNCHANGED</text>
+<text x="30" y="89" font-size="13" font-family="system-ui">frame</text>
+<rect x="380.0" y="75" width="310.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="89" font-size="12" font-family="monospace">Y=[-36.0, 26.0]</text>
+<text x="30" y="117" font-size="13" font-family="system-ui">servo</text>
+<rect x="525.0" y="103" width="162.5" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="117" font-size="12" font-family="monospace">Y=[-7.0, 25.5]</text>
+<text x="30" y="145" font-size="13" font-family="system-ui">battery_tray</text>
+<rect x="402.5" y="131" width="280.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="145" font-size="12" font-family="monospace">Y=[-31.5, 24.5]</text>
+<text x="30" y="173" font-size="13" font-family="system-ui">battery_lid</text>
+<rect x="402.5" y="159" width="280.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="173" font-size="12" font-family="monospace">Y=[-31.5, 24.5]</text>
+<text x="30" y="201" font-size="13" font-family="system-ui">bottom_cover</text>
+<rect x="402.5" y="187" width="280.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="201" font-size="12" font-family="monospace">Y=[-31.5, 24.5]</text>
+<text x="30" y="229" font-size="13" font-family="system-ui">servo_cradle</text>
+<rect x="522.5" y="215" width="150.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="229" font-size="12" font-family="monospace">Y=[-7.5, 22.5]</text>
+<text x="30" y="257" font-size="13" font-family="system-ui">battery</text>
+<rect x="426.2" y="243" width="242.5" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="257" font-size="12" font-family="monospace">Y=[-26.8, 21.8]</text>
+<text x="30" y="285" font-size="13" font-family="system-ui">boost</text>
+<rect x="581.9" y="271" width="76.2" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="285" font-size="12" font-family="monospace">Y=[4.4, 19.6]</text>
+<text x="30" y="313" font-size="13" font-family="system-ui">power_pcb</text>
+<rect x="505.0" y="299" width="150.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="313" font-size="12" font-family="monospace">Y=[-11.0, 19.0]</text>
+<text x="30" y="341" font-size="13" font-family="system-ui">touch</text>
+<rect x="480.0" y="327" width="150.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="341" font-size="12" font-family="monospace">Y=[-16.0, 14.0]</text>
+<text x="30" y="369" font-size="13" font-family="system-ui">gauge</text>
+<rect x="524.2" y="355" width="101.5" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="369" font-size="12" font-family="monospace">Y=[-7.2, 13.2]</text>
+<text x="30" y="397" font-size="13" font-family="system-ui">speaker_retainer</text>
+<rect x="455.0" y="383" width="160.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="397" font-size="12" font-family="monospace">Y=[-21.0, 11.0]</text>
+<text x="30" y="425" font-size="13" font-family="system-ui">speaker</text>
+<rect x="465.0" y="411" width="140.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="425" font-size="12" font-family="monospace">Y=[-19.0, 9.0]</text>
+<text x="30" y="453" font-size="13" font-family="system-ui">mcu</text>
+<rect x="455.5" y="439" width="73.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="453" font-size="12" font-family="monospace">Y=[-20.9, -6.3]</text>
+<text x="30" y="481" font-size="13" font-family="system-ui">mic</text>
+<rect x="456.0" y="467" width="41.5" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="481" font-size="12" font-family="monospace">Y=[-20.8, -12.5]</text>
+<text x="30" y="509" font-size="13" font-family="system-ui">amp</text>
+<rect x="400.5" y="495" width="89.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="509" font-size="12" font-family="monospace">Y=[-31.9, -14.1]</text>
+<text x="30" y="537" font-size="13" font-family="system-ui">display</text>
+<rect x="252.2" y="523" width="92.2" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="537" font-size="12" font-family="monospace">Y=[-61.5, -43.1]</text>
+<text x="30" y="565" font-size="13" font-family="system-ui">screen_bracket</text>
+<rect x="320.0" y="551" width="20.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="565" font-size="12" font-family="monospace">Y=[-48.0, -44.0]</text>
+<text x="30" y="593" font-size="13" font-family="system-ui">mask_bezel</text>
+<rect x="240.0" y="579" width="7.0" height="18" rx="3" fill="#2f7d68"/>
+<text x="815" y="593" font-size="12" font-family="monospace">Y=[-64.0, -62.6]</text>
+<path d="M690.0,62 V617" stroke="#aa302b" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M777.5,62 V617" stroke="#888" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="630.0" y="637" font-size="12" fill="#aa302b" font-family="system-ui">90mm limit (26.0)</text>
+<text x="737.5" y="637" font-size="12" fill="#666" font-family="system-ui">P0.1 rear (43.5)</text>
+</svg>

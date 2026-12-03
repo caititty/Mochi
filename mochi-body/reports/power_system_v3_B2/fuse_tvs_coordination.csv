@@ -1,0 +1,5 @@
+scenario,vin_V,v_clamp_V,i_fault_A,fuse_drop_mV,fuse_loss_W,est_clear_ms,protected_ok
+Normal_5V_2A_charge,5.0,5.0,2.0,46.5,0.093,NO_OPEN_CONT,True
+Misbehaving_12V_adapter,12.0,12.0,0.005,0.12,0.0,TVS_OFF_EFUSE_OVP_TRIPS,True
+Sustained_20V_PD_abuse_15A_source,20.0,18.5,15.0,348.75,5.23,2.23,True
+Fast_10_1000us_30A_surge,30.0,19.9,30.2,702.15,21.2,SURGE_CLAMPED_LT_23V_EFUSE_40V_LDO,True

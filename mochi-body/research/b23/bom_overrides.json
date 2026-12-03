@@ -1,0 +1,45 @@
+{
+  "revision": "B2.3-run-interlock-candidate",
+  "checked_date": "2026-11-28",
+  "items": {
+    "E08": {
+      "selection_status": "RUN_INTERLOCK_CANDIDATE_CHARGING_OPEN",
+      "verified_parameters": "BQ25895RTWR引脚表已核对；ILIM候选604Ω，取代不支持的约355mA旧设定；原生B2.3草案有独立引脚审查和ERC",
+      "unresolved": "充电源资格、CE驱动、会话故障锁存、DPDM/关机充电及环路仍未实现/验证；输入与充电使能保持下拉关闭；整阶段未冻结",
+      "manufacturer_part": "BQ25895RTWR IC candidate; B2.3 custom power-front-end candidate, assembled board TBD"
+    },
+    "E12": {
+      "verified_parameters": "USB4105-GF-A/TUSB320LAIRWBR候选；增加TPD2E2U06DCKR并联CC ESD候选，同一CC直流网络",
+      "unresolved": "CC只作并联保护候选，未验证端口ESD/持续故障；VBUS TVS与熔断/限流协调、屏蔽与源资格未闭合",
+      "source_ids": [
+        "B220",
+        "B211",
+        "B238"
+      ]
+    },
+    "E13": {
+      "manufacturer_part": "TPS259470LRPWR + SN74LVC1G74DCUR + SN74LVC2G08DCUR/SN74LVC2G00DCUR/SN74LVC1G17DBVR + MMBT3904LT1G candidates",
+      "selection_status": "RUN_GATE_CANDIDATE_OPEN_FAILURES",
+      "verified_parameters": "B2.3运行侧门电路已接入候选原理图；U10正确Q=5；32组已解析故障布尔组合测试；DNP物理发布连接默认禁止运行",
+      "unresolved": "开关公共线断开可能保留ON；先断后合准确开关型号、连续性诊断、时序/欠压/驱动、支路限流与实测未闭合；不是安全验收",
+      "source_ids": [
+        "B212",
+        "B225",
+        "B226",
+        "B227",
+        "B229",
+        "B235",
+        "B237"
+      ]
+    },
+    "E14": {
+      "verified_parameters": "B2.3修正TMP390的SETB=2/GND=3；42/5℃及48/-5℃仍是评估档，尚未批准为整机温控限值",
+      "unresolved": "温控输出断线/卡高/掉电可能被上拉误判为OK；NTC返回节点、热耦合、器件精度与保护响应仍待闭合",
+      "source_ids": [
+        "B201",
+        "B209",
+        "B213"
+      ]
+    }
+  }
+}

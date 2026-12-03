@@ -1,0 +1,48 @@
+ref,rail,nominal_F
+C9,direct USB regulator output,1e-06
+C10,direct USB regulator output,1e-07
+C14,mux output plus migration load,1e-07
+C15,mux output plus migration load,1e-07
+C16,mux output plus migration load,1e-07
+C17,mux output plus migration load,1e-07
+C18,mux output plus migration load,1e-07
+C19,mux output plus migration load,1e-07
+C20,mux output plus migration load,1e-07
+C21,mux output plus migration load,1e-07
+C22,mux output plus migration load,1e-07
+C23,mux output plus migration load,1e-07
+C24,mux output plus migration load,1e-07
+C25,mux output plus migration load,1e-07
+C26,mux output plus migration load,1e-07
+C30,mux output plus migration load,1e-07
+C31,mux output plus migration load,1e-07
+C32,mux output plus migration load,1e-07
+C33,mux output plus migration load,1e-07
+C34,mux output plus migration load,1e-07
+C35,mux output plus migration load,1e-07
+C36,mux output plus migration load,1e-07
+C37,mux output plus migration load,1e-07
+C38,mux output plus migration load,1e-07
+C39,mux output plus migration load,1e-07
+C40,mux output plus migration load,1e-07
+C41,mux output plus migration load,1e-07
+C42,direct USB regulator output,1e-07
+CRC1,direct USB regulator output,1e-06
+CRC3,mux output plus migration load,1e-05
+CCSQ1,mux output plus migration load,1e-07
+CCSQ2,mux output plus migration load,1e-07
+CCSQ3,mux output plus migration load,1e-07
+CCSQ4,mux output plus migration load,1e-07
+CCSQ5,mux output plus migration load,1e-07
+CCSQ6,mux output plus migration load,1e-07
+CCSQ7,mux output plus migration load,1e-07
+CCSQ8,mux output plus migration load,1e-07
+CCSQ9,mux output plus migration load,1e-07
+CCSQ10,mux output plus migration load,1e-07
+CCSQ11,mux output plus migration load,1e-07
+CCSQ12,mux output plus migration load,1e-07
+CCSQ13,mux output plus migration load,1e-07
+CCSQ14,mux output plus migration load,1e-07
+CCSQ15,mux output plus migration load,1e-07
+CCSQ16,mux output plus migration load,1e-07
+CCSQ17,mux output plus migration load,1e-07

@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "../esp32s3_app/build/mochi_body_esp32s3_merged.bin"
+elf = "../esp32s3_app/build/mochi_body_esp32s3.elf"

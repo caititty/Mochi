@@ -1,0 +1,1625 @@
+{
+  "status": "CONDITIONAL_CHECKS_PASS_DESIGN_OPEN",
+  "scope": "Reduced DC resistor corner and abstract RC/timed gate calculations only; no semiconductor or hardware validation",
+  "network_sha256": "d31d878e3942db1ceda30ae0b995eaa75285c04c2296e9e567e537cba364a41d",
+  "assumptions_sha256": "79651be41f51e57cf2d3dc7a0ce5e88ee82c814b4fcb17b9ab2ca6b55980f040",
+  "checks": [
+    {
+      "check": "U1 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U2 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U3 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U4 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U5 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U6 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U7 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U8 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U9 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U10 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U11 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U12 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U13 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U14 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U15 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U16 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U17 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U18 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U19 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "Q1 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "D1 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U20 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U21 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U23 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U24 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U25 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U22 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U31 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U30 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U26 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U28 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "Q2 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U27 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "U29 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "Q3 source pin identity",
+      "pass": true
+    },
+    {
+      "check": "BQ25895RTWR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TPS259470LRPWR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TPS2553DBVR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TLV70433DBVR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TUSB320LAIRWBR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TPS3808G01DBVR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TMP390A2DRLR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC1G74DCUR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC2G08DCUR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC2G00DCUR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC1G17DBVR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "MMBT3904LT1G archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TPD2E2U06DCKR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "SN74LVC2G14DBVR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TLV7044PWR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "TPS3808G30DBVR archive SHA",
+      "pass": true
+    },
+    {
+      "check": "new comparator is not TLV1704 pinout",
+      "pass": true
+    },
+    {
+      "check": "switch EOL is at far end of both modeled conductors",
+      "pass": true
+    },
+    {
+      "check": "qualification MR is separate from its delayed reset output",
+      "pass": true
+    },
+    {
+      "check": "physical release remains DNP",
+      "pass": true
+    },
+    {
+      "check": "RC level sensitivity can reach both thresholds",
+      "pass": true
+    },
+    {
+      "check": "CT resistor is within documented fixed-delay mode",
+      "pass": true
+    },
+    {
+      "check": "normal_off reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "normal_on reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "core_return_open reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "pack_normal reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "core_normal reduced-model margin",
+      "pass": true
+    },
+    {
+      "check": "boot ON cannot autoarm after RC/qualification",
+      "pass": true
+    },
+    {
+      "check": "local OFF then ON can arm in reviewed fixture",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_signal_open requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_return_open requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_short_ground requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "switch_short_supply requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_signal_open requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_supply_open requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_return_open requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_short_ground requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_short_supply requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "pack_temperature_trip requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_signal_open requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_supply_open requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_return_open cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_return_open no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_return_open requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_return_open cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_return_open no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_return_open requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_return_open cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_return_open no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_return_open requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_short_ground requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_short_supply requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip cuts run, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip no restored-ON autoarm, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip requires OFF/ON recovery, delay=180",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip cuts run, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip no restored-ON autoarm, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip requires OFF/ON recovery, delay=300",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip cuts run, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip no restored-ON autoarm, delay=420",
+      "pass": true
+    },
+    {
+      "check": "core_temperature_trip requires OFF/ON recovery, delay=420",
+      "pass": true
+    },
+    {
+      "check": "too-short qualification negative fixture is detected",
+      "pass": true
+    },
+    {
+      "check": "DNP release holds off",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, False, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, False, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (False, True, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (False, True, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, False, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, False, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, False, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, False, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, False, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, False, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, False, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, False, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, False, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, False, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, True, False, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, True, False, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, True, False, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, True, False, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, True, True, False, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, True, True, False, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, True, True, True, False)",
+      "pass": true
+    },
+    {
+      "check": "Boolean health veto (True, True, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "Boolean restored-ON remains disarmed (True, True, True, True, True, True)",
+      "pass": true
+    },
+    {
+      "check": "known stuck-normal alias is retained, not declared detected",
+      "pass": true
+    },
+    {
+      "check": "conditional RC rise fits before minimum qualification",
+      "pass": true
+    }
+  ],
+  "audited_instances": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10",
+    "U11",
+    "U12",
+    "U13",
+    "U14",
+    "U15",
+    "U16",
+    "U17",
+    "U18",
+    "U19",
+    "Q1",
+    "D1",
+    "U20",
+    "U21",
+    "U23",
+    "U24",
+    "U25",
+    "U22",
+    "U31",
+    "U30",
+    "U26",
+    "U28",
+    "Q2",
+    "U27",
+    "U29",
+    "Q3"
+  ],
+  "range_cases": 3339,
+  "fault_types": 16,
+  "recovery_runs": 48,
+  "boolean_health_combinations": 64,
+  "ranges": {
+    "normal_off": {
+      "ratio_min": 0.49333400329933,
+      "ratio_max": 0.5071626373626373,
+      "minimum_window_margin_V": 0.5207937638333398,
+      "minimum_decode_margin_V": 0.17539433043221367,
+      "cases": 324
+    },
+    "normal_on": {
+      "ratio_min": 0.32780834380749757,
+      "ratio_max": 0.33980606982440825,
+      "minimum_window_margin_V": 0.3361862643376396,
+      "minimum_decode_margin_V": 0.17602272230714133,
+      "cases": 648
+    },
+    "switch_signal_open": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "switch_return_open": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "switch_short_ground": {
+      "ratio_min": 9.867646995729047e-07,
+      "ratio_max": 0.0010124117053481332,
+      "minimum_window_margin_V": 0.5450582858534222,
+      "minimum_decode_margin_V": null,
+      "cases": 54
+    },
+    "switch_short_supply": {
+      "ratio_min": 0.9999966666666666,
+      "ratio_max": 1.0000033333333334,
+      "minimum_window_margin_V": 0.85242781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 27
+    },
+    "pack_signal_open": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "pack_supply_open": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "pack_return_open": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "pack_short_ground": {
+      "ratio_min": 9.867646995729047e-07,
+      "ratio_max": 0.0010124117053481332,
+      "minimum_window_margin_V": 0.5450582858534222,
+      "minimum_decode_margin_V": null,
+      "cases": 54
+    },
+    "pack_short_supply": {
+      "ratio_min": 0.9999966666666666,
+      "ratio_max": 1.0000033333333334,
+      "minimum_window_margin_V": 0.85242781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 27
+    },
+    "pack_temperature_trip": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "core_signal_open": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "core_supply_open": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "core_return_open": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "core_short_ground": {
+      "ratio_min": 9.867646995729047e-07,
+      "ratio_max": 0.0010124117053481332,
+      "minimum_window_margin_V": 0.5450582858534222,
+      "minimum_decode_margin_V": null,
+      "cases": 54
+    },
+    "core_short_supply": {
+      "ratio_min": 0.9999966666666666,
+      "ratio_max": 1.0000033333333334,
+      "minimum_window_margin_V": 0.85242781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 27
+    },
+    "core_temperature_trip": {
+      "ratio_min": 0.9966333333333334,
+      "ratio_max": 1.0033666666666667,
+      "minimum_window_margin_V": 0.84233781648211,
+      "minimum_decode_margin_V": null,
+      "cases": 18
+    },
+    "pack_normal": {
+      "ratio_min": 0.49333400329933,
+      "ratio_max": 0.5566131868131868,
+      "minimum_window_margin_V": 0.37244211548169126,
+      "minimum_decode_margin_V": null,
+      "cases": 972
+    },
+    "core_normal": {
+      "ratio_min": 0.49333400329933,
+      "ratio_max": 0.5566131868131868,
+      "minimum_window_margin_V": 0.37244211548169126,
+      "minimum_decode_margin_V": null,
+      "cases": 972
+    }
+  },
+  "conditional_RC_rise_upper_ms": 39.012774997402595,
+  "too_short_qualification_negative_reproduced": true,
+  "unresolved_fault_aliases": [
+    "thermal transistor C-E short",
+    "sensor output/PCB trace open or stuck healthy",
+    "sensor IC-only supply loss while its gate/supervisor remain powered",
+    "resistive shunt matching EOL code",
+    "EOL or switch-resistor fault mimicking a legitimate switch position",
+    "welded switch contact"
+  ],
+  "static_healthy_alias_reproduced": true,
+  "physical_safety_acceptance": false,
+  "spice_executed": false,
+  "failures": []
+}

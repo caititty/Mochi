@@ -1,0 +1,45 @@
+ref,part,rail,current_sample_A,scope,source_ids
+U6,TUSB320LAIRWBR,VUSB_3V3,7e-05,70uA typ at VDD=4.5V GPIO UFP; no 3.3V max.,B211
+U7,TPS3808G01DBVR,AON_CTRL_CANDIDATE,6e-06,"Max at VDD=6.5V, open/non-reset; MR pullup 70k min separately added.",B225
+U8,TMP390A2DRLR,AON_CTRL_CANDIDATE,1e-06,Max average for 1.62-3.3V only; 4.2V and peak maxima unverified.,B213
+U9,TMP390A2DRLR,AON_CTRL_CANDIDATE,1e-06,Max average for 1.62-3.3V only; 4.2V and peak maxima unverified.,B213
+U10,SN74LVC1G74DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B226
+U11,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+U12,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+U13,SN74LVC2G14DBVR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B231
+U14,SN74LVC2G00DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B235
+U15,SN74LVC2G00DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B235
+U16,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+U17,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+U18,SN74LVC1G17DBVR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B227
+U19,SN74LVC1G17DBVR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B227
+U20,TLV7044PWR,AON_CTRL_CANDIDATE,3e-06,"Max per channel at VS=1.8V, no load, output low.",B240
+U21,TLV7044PWR,AON_CTRL_CANDIDATE,3e-06,"Max per channel at VS=1.8V, no load, output low.",B240
+U23,SN74LVC1G17DBVR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B227
+U24,SN74LVC1G17DBVR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B227
+U25,SN74LVC1G17DBVR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B227
+U22,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+U31,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+U30,TPS3808G30DBVR,AON_CTRL_CANDIDATE,6e-06,"Max at VDD=6.5V, open/non-reset; MR pullup 70k min separately added.",B225
+U26,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+U28,TPS3808G30DBVR,AON_CTRL_CANDIDATE,6e-06,"Max at VDD=6.5V, open/non-reset; MR pullup 70k min separately added.",B225
+U27,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+U29,TPS3808G30DBVR,AON_CTRL_CANDIDATE,6e-06,"Max at VDD=6.5V, open/non-reset; MR pullup 70k min separately added.",B225
+U32,SN74LVC1G06DBVR,VUSB_3V3,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B232
+UL1,LTC2937IUHE#PBF,AON_CTRL_CANDIDATE,0.001,"1 mA max sequencing complete, no VDD load; 3 mA max during EEPROM write (excluded in WP-locked normal operation); High-Range Vn RIN 400k min separately added.",BR02
+UCSQ1,TLV6700DDCR,AON_CTRL_CANDIDATE,1.3e-05,13uA max at listed 5/12/18V points.,BM01
+UCSQ2,SN74LVC2G32DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B230
+UCSQ3,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+UCSQ4,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+UCSQ5,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+UCSQ7,SN74LVC2G14DBVR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B231
+UCSQ6,SN74LVC1G06DBVR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B232
+UCSQ8,TPS3808G30DBVR,AON_CTRL_CANDIDATE,6e-06,"Max at VDD=6.5V, open/non-reset; MR pullup 70k min separately added.",B225
+UCSQ12,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+UCSQ10,SN74LVC2G00DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B235
+UCSQ9,SN74LVC2G00DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B235
+UCSQ11,SN74LVC1G74DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B226
+UCSQ13,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+UCSQ14,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+UCSQ15,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229
+UCSQ16,SN74LVC2G08DCUR,AON_CTRL_CANDIDATE,1e-05,ICC table requires stated input levels and zero output load; DeltaICC/dynamic/output loads separate.,B229

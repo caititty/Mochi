@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "author": "Mochi Body Engineering",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 40,
+      "left": 20,
+      "attrs": { "flashSize": "4" }
+    },
+    {
+      "type": "wokwi-ili9341",
+      "id": "tft",
+      "top": -180,
+      "left": 290,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo_tail",
+      "top": 120,
+      "left": 300,
+      "attrs": { "horn": "single" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_touch",
+      "top": 270,
+      "left": 280,
+      "attrs": { "color": "purple", "label": "DFR0030 Touch (GPIO4)" }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_srv_flt",
+      "top": 270,
+      "left": 400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_chg",
+      "top": 270,
+      "left": 480,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "tft:VCC", "esp:3V3.1", "red", [] ],
+    [ "tft:GND", "esp:GND.1", "black", [] ],
+    [ "tft:CS", "esp:10", "orange", [] ],
+    [ "tft:RST", "esp:14", "yellow", [] ],
+    [ "tft:D/C", "esp:13", "green", [] ],
+    [ "tft:MOSI", "esp:11", "blue", [] ],
+    [ "tft:SCK", "esp:12", "purple", [] ],
+    [ "tft:LED", "esp:21", "white", [] ],
+
+    [ "servo_tail:V+", "esp:5V", "red", [] ],
+    [ "servo_tail:GND", "esp:GND.2", "black", [] ],
+    [ "servo_tail:PWM", "esp:5", "orange", [] ],
+
+    [ "btn_touch:1.l", "esp:3V3.2", "red", [] ],
+    [ "btn_touch:2.l", "esp:4", "violet", [] ],
+
+    [ "sw_srv_flt:1", "esp:GND.2", "black", [] ],
+    [ "sw_srv_flt:2", "esp:8", "cyan", [] ],
+    [ "sw_srv_flt:3", "esp:3V3.2", "red", [] ],
+
+    [ "sw_chg:1", "esp:GND.2", "black", [] ],
+    [ "sw_chg:2", "esp:9", "gold", [] ],
+    [ "sw_chg:3", "esp:3V3.2", "red", [] ]
+  ],
+  "serialMonitor": {
+    "display": "terminal",
+    "newline": "lf"
+  }
+}

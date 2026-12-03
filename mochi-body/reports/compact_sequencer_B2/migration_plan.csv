@@ -1,0 +1,67 @@
+ref,pin,pin_name,role,old_net,new_net,category,reason
+U1,13,BAT,charger,VBAT_PROT,VBAT_PROT,KEEP_REAL_BATTERY,Real protected battery power/sense path; must not be replaced by auxiliary voltage.
+U1,14,BAT,charger,VBAT_PROT,VBAT_PROT,KEEP_REAL_BATTERY,Real protected battery power/sense path; must not be replaced by auxiliary voltage.
+U7,3,MR_N,run_undervoltage,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Monitor supply/MR follows control domain; actual sense divider R11 remains on battery.
+U7,6,VDD,run_undervoltage,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Monitor supply/MR follows control domain; actual sense divider R11 remains on battery.
+U10,2,D,local_run_arm_latch,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,D/PRE logic high and latch VCC must follow the same control supply.
+U10,7,PRE_N,local_run_arm_latch,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,D/PRE logic high and latch VCC must follow the same control supply.
+U10,8,VCC,local_run_arm_latch,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,D/PRE logic high and latch VCC must follow the same control supply.
+J2,P+,P+,battery_interface,VBAT_PROT,VBAT_PROT,KEEP_REAL_BATTERY,Real protected battery power/sense path; must not be replaced by auxiliary voltage.
+R11,1,1,resistor,VBAT_PROT,VBAT_PROT,KEEP_REAL_BATTERY,Real protected battery power/sense path; must not be replaced by auxiliary voltage.
+R22,1,1,resistor,VBAT_PROT,VUSB_3V3,USB_CE_DEFAULT_DISABLE,BQ CE pullup must remain available with USB input and missing/dead protected battery; U32 is already USB-powered.
+R25,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+R28,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+C5,1,1,capacitor,VBAT_PROT,VBAT_PROT,KEEP_REAL_BATTERY,Real protected battery power/sense path; must not be replaced by auxiliary voltage.
+U11,8,VCC,logic_and,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U12,8,VCC,logic_and,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U13,5,VCC,logic_inverter_dual,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U14,8,VCC,logic_nand,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U15,8,VCC,logic_nand,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U16,8,VCC,logic_and,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U17,8,VCC,logic_and,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U18,5,VCC,logic_buffer,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U19,5,VCC,logic_buffer,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+R37,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+R39,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+R43,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+C14,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C15,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C16,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C17,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C18,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C19,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C20,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C21,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C22,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C23,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C26,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+R45,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+R47,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+R49,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+R51,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+U20,4,VCC,window_comparator_quad,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Ratiometric window comparator supply; reference excitation migrates with it.
+U21,4,VCC,window_comparator_quad,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Ratiometric window comparator supply; reference excitation migrates with it.
+R53,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+U23,5,VCC,logic_buffer,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+R54,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+U24,5,VCC,logic_buffer,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+R55,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+U25,5,VCC,logic_buffer,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U22,8,VCC,logic_and,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U31,8,VCC,logic_and,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic VCC.
+U30,5,SENSE,continuity_requalification,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Supply and SENSE monitor control rail, not battery capacity."
+U30,6,VDD,continuity_requalification,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Supply and SENSE monitor control rail, not battery capacity."
+R56,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+R57,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+R61,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+W4,1,board,harness_conductor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Feed remote sensor domain from control supply; cable/return failure analysis remains open.
+R66,1,1,resistor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,"Control pullup, CT mode selection or ratiometric excitation; battery/CE exceptions handled first."
+W7,1,board,harness_conductor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Feed remote sensor domain from control supply; cable/return failure analysis remains open.
+C34,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C35,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C36,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C37,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C38,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C39,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C40,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.
+C41,1,1,capacitor,VBAT_PROT,AON_CTRL_CANDIDATE,MOVE_CONTROL_SUPPLY,Logic supply decoupling; charger BAT capacitor C5 is retained separately.

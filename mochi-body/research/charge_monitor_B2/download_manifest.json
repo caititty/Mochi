@@ -1,0 +1,14 @@
+{
+  "checked_date": "2026-11-29",
+  "files": [
+    {
+      "id": "BM01",
+      "title": "TI TLV6700 precision window comparator, Rev B",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv6700.pdf",
+      "file": "research/charge_monitor_B2/sources/tlv6700.pdf",
+      "status": "ARCHIVED",
+      "bytes": 3293048,
+      "sha256": "b97ac5c46caafd69bb762ee3da123e7906fb68394f552455a51b41385890c2fc"
+    }
+  ]
+}

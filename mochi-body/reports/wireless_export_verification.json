@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "scope": "STEP/STL and provenance integrity; not design approval",
+  "antenna_max_corner_normalized_q": 0.9608900422914264,
+  "added_parts": [
+    {
+      "part": "lte_carrier",
+      "valid": true,
+      "bbox_error_mm": 7.105427357601002e-15,
+      "relative_volume_error": 2.0281514567606344e-15
+    },
+    {
+      "part": "ec200u",
+      "valid": true,
+      "bbox_error_mm": 0.0,
+      "relative_volume_error": 2.8378050890572374e-15
+    },
+    {
+      "part": "nano_sim_holder",
+      "valid": true,
+      "bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    },
+    {
+      "part": "lte_power_parts",
+      "valid": true,
+      "bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    },
+    {
+      "part": "lte_level_shifters",
+      "valid": true,
+      "bbox_error_mm": 0.0,
+      "relative_volume_error": 1.9737298215558342e-16
+    },
+    {
+      "part": "lte_service_connector",
+      "valid": true,
+      "bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    },
+    {
+      "part": "lte_bracket",
+      "valid": true,
+      "bbox_error_mm": 3.552713678800501e-15,
+      "relative_volume_error": 1.501714811163056e-14,
+      "stl": {
+        "triangles": 4592,
+        "non_two_manifold_edges": 0,
+        "degenerate_triangles": 0
+      },
+      "solid_count": 1
+    },
+    {
+      "part": "lte_antenna_allocation",
+      "valid": true,
+      "bbox_error_mm": 0.0,
+      "relative_volume_error": 0.0
+    }
+  ],
+  "assemblies": [
+    {
+      "file": "output/cad/wireless/mochi_wifi_ble_P02.step",
+      "valid_after_import": true,
+      "sha256": "b457ddef4ea3dd65e6d0058107d3ef869d7d07a03406941ef479e04054b8643f"
+    },
+    {
+      "file": "output/cad/wireless/mochi_wifi_ble_reservation_review_P02.step",
+      "valid_after_import": true,
+      "sha256": "b01cf0821b4b9dfe630a3ea80584dd01c00c231443129db774703699ec930bfc"
+    },
+    {
+      "file": "output/cad/wireless/mochi_4g_expansion_eval_P02.step",
+      "valid_after_import": true,
+      "sha256": "1cf6a5a15fccfe8df444f1d4a8b94276daaad93ef80a9609ed2e699fe9a9e5d1"
+    },
+    {
+      "file": "output/cad/wireless/mochi_4g_clearance_review_P02.step",
+      "valid_after_import": true,
+      "sha256": "ddcb7e33423ee5e9d70373446c9d05abb8e5a9e845b45f202ba213a531802df5"
+    }
+  ],
+  "failures": []
+}

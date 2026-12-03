@@ -1,0 +1,117 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T20:47:43",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/63e85ccd-28bd-52b3-9911-3fef0df1c023",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'CHASSIS_TBD'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 63.5
+                            },
+                            "uuid": "7e3e5950-2c1a-5199-abc7-75f2fe17fec5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'MAIN_5V'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 130.81
+                            },
+                            "uuid": "7d00126a-1818-56b4-8b69-4a3ef57e08cb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/Charger - charge logic OPEN/",
+            "uuid_path": "/63e85ccd-28bd-52b3-9911-3fef0df1c023/bb379a06-50d7-5d34-823e-f7e349cf4a3a",
+            "violations": []
+        },
+        {
+            "path": "/USB input - qualification OPEN/",
+            "uuid_path": "/63e85ccd-28bd-52b3-9911-3fef0df1c023/2d4d1e93-c64c-5760-b213-9f534b4f3859",
+            "violations": []
+        },
+        {
+            "path": "/Run cutoff and corrected sensor pins/",
+            "uuid_path": "/63e85ccd-28bd-52b3-9911-3fef0df1c023/a00f23b5-9615-5679-a6fc-79a207b311de",
+            "violations": []
+        },
+        {
+            "path": "/Ports and CC shunt candidate/",
+            "uuid_path": "/63e85ccd-28bd-52b3-9911-3fef0df1c023/67a32d52-8906-5170-8d04-0a6ba6ca8e6b",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'CHASSIS_TBD'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 63.5
+                            },
+                            "uuid": "7e3e5950-2c1a-5199-abc7-75f2fe17fec5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'MAIN_5V'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 130.81
+                            },
+                            "uuid": "7d00126a-1818-56b4-8b69-4a3ef57e08cb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/SPDT NAND switch debounce/",
+            "uuid_path": "/63e85ccd-28bd-52b3-9911-3fef0df1c023/4549ff21-6a56-52c1-a8db-1833f2ca6417",
+            "violations": []
+        },
+        {
+            "path": "/Run health and OFF-seen latch/",
+            "uuid_path": "/63e85ccd-28bd-52b3-9911-3fef0df1c023/8dc2a220-6c5d-5c2b-bef8-bca357204196",
+            "violations": []
+        },
+        {
+            "path": "/Local arm, raw USB veto, release link/",
+            "uuid_path": "/63e85ccd-28bd-52b3-9911-3fef0df1c023/8337d9fa-3a03-5b99-a1e5-2ad7015ebada",
+            "violations": []
+        }
+    ],
+    "source": "mochi_power_B23.kicad_sch"
+}

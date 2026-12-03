@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_sch</source>
+    <date>2026-11-30T11:14:18</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>RC1 standalone control supply - not integrated</title>
+        <company/>
+        <rev>RC1 CANDIDATE</rev>
+        <date>2026-11-29</date>
+        <source>mochi_recovery_supply_B2.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="CRC1">
+      <value>1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="CRC1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a6f8838-7676-5109-9b12-9bd767c72434</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CRC2">
+      <value>1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="CRC2_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f618b46a-7037-5f2f-b550-d064b566b7a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CRC3">
+      <value>10uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="CRC3_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ccb2c56-735b-52b2-a32d-a6f09c1fc1b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JRC1">
+      <value>UNSELECTED / logical interface</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="JRC1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bbcaa8ce-34b4-51f7-bf7a-253c1c5554ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="USB"/>
+            <pin num="BAT"/>
+            <pin num="GND"/>
+            <pin num="AON"/>
+            <pin num="STATUS"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRC1">
+      <value>180000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="RRC1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b03a092-00af-57b5-9e51-579f666f78d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRC2">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="RRC2_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>506885c1-6a03-547d-b470-2e96055d0100</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRC3">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="RRC3_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35c3a73a-71c4-5a08-9ac0-16cccf6df71e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RRC4">
+      <value>DNP / ISOLATION LINK</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="RRC4_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1cc7bcd6-3fad-55ed-bc42-840fcb59a9b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="URC1">
+      <value>TPS2116DRLR</value>
+      <fields>
+        <field name="Source_IDs">BR01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_RC1" part="URC1_device" description=""/>
+      <property name="Source_IDs" value="BR01"/>
+      <property name="Sheetname" value="根目录"/>
+      <property name="Sheetfile" value="mochi_recovery_supply_B2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc5654e5-3b83-5167-8f99-1cf019a54f82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Mochi_RC1" part="CRC1_device">
+      <fields>
+        <field name="Reference">CRC</field>
+        <field name="Value">1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_RC1" part="CRC2_device">
+      <fields>
+        <field name="Reference">CRC</field>
+        <field name="Value">1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_RC1" part="CRC3_device">
+      <fields>
+        <field name="Reference">CRC</field>
+        <field name="Value">10uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_RC1" part="JRC1_device">
+      <fields>
+        <field name="Reference">JRC</field>
+        <field name="Value">UNSELECTED / logical interface</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="AON" name="AON" type="passive"/>
+        <pin num="BAT" name="BAT" type="passive"/>
+        <pin num="GND" name="GND" type="passive"/>
+        <pin num="STATUS" name="STATUS" type="passive"/>
+        <pin num="USB" name="USB" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_RC1" part="RRC1_device">
+      <fields>
+        <field name="Reference">RRC</field>
+        <field name="Value">180000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_RC1" part="RRC2_device">
+      <fields>
+        <field name="Reference">RRC</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_RC1" part="RRC3_device">
+      <fields>
+        <field name="Reference">RRC</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_RC1" part="RRC4_device">
+      <fields>
+        <field name="Reference">RRC</field>
+        <field name="Value">DNP / ISOLATION LINK</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_RC1" part="URC1_device">
+      <fields>
+        <field name="Reference">URC</field>
+        <field name="Value">TPS2116DRLR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VOUT" type="power_out"/>
+        <pin num="3" name="VIN1" type="power_in"/>
+        <pin num="4" name="PR1" type="input"/>
+        <pin num="5" name="MODE" type="input"/>
+        <pin num="6" name="VIN2" type="power_in"/>
+        <pin num="7" name="VOUT" type="passive"/>
+        <pin num="8" name="ST" type="open_collector"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Mochi_RC1">
+      <uri>${KIPRJMOD}/Mochi_RC1.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="AON_CTRL_CANDIDATE" class="Default">
+      <node ref="JRC1" pin="AON" pinfunction="AON_AON" pintype="passive"/>
+      <node ref="RRC4" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="2" name="AUX_MUX_OUT" class="Default">
+      <node ref="CRC3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRC3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RRC4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="URC1" pin="2" pinfunction="VOUT_2" pintype="power_out"/>
+      <node ref="URC1" pin="7" pinfunction="VOUT_7" pintype="passive"/>
+    </net>
+    <net code="3" name="AUX_PR1" class="Default">
+      <node ref="RRC1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RRC2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="URC1" pin="4" pinfunction="PR1_4" pintype="input"/>
+    </net>
+    <net code="4" name="AUX_USB_STATUS" class="Default">
+      <node ref="JRC1" pin="STATUS" pinfunction="STATUS_STATUS" pintype="passive"/>
+      <node ref="RRC3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="URC1" pin="8" pinfunction="ST_8" pintype="open_collector"/>
+    </net>
+    <net code="5" name="GND" class="Default">
+      <node ref="CRC1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CRC2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CRC3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="JRC1" pin="GND" pinfunction="GND_GND" pintype="passive"/>
+      <node ref="RRC2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="URC1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+    </net>
+    <net code="6" name="VBAT_PROT" class="Default">
+      <node ref="CRC2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JRC1" pin="BAT" pinfunction="BAT_BAT" pintype="passive"/>
+      <node ref="URC1" pin="6" pinfunction="VIN2_6" pintype="power_in"/>
+    </net>
+    <net code="7" name="VUSB_3V3" class="Default">
+      <node ref="CRC1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="JRC1" pin="USB" pinfunction="USB_USB" pintype="passive"/>
+      <node ref="RRC1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="URC1" pin="3" pinfunction="VIN1_3" pintype="power_in"/>
+      <node ref="URC1" pin="5" pinfunction="MODE_5" pintype="input"/>
+    </net>
+  </nets>
+</export>

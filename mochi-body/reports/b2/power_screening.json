@@ -1,0 +1,445 @@
+{
+  "config_sha256": "5fff1c3375e41eae73df4168daa5c19b16fbc8a6aeb6419479cde02444fb12db",
+  "status": "CONDITIONAL_ANALYSIS_ONLY_NOT_RELEASED",
+  "source_ids": [
+    "B201",
+    "B202",
+    "B209",
+    "B219"
+  ],
+  "limitations": [
+    "B3380 has no published tolerance or R-T table in the archived pack sheet.",
+    "Single-beta equation, resistor and comparator corners do not include thermal lag, attachment, EMI or fault transients.",
+    "A positive divider solution is not circuit qualification. Negative resistance means this simple topology cannot meet that nominal target.",
+    "Below 3A arithmetic is not a full power pass; above 3A has no qualified pulse permission."
+  ],
+  "ntc_networks": [
+    {
+      "id": "BQ25895_reference_103AT",
+      "charger": "BQ25895",
+      "top_ohm": 5230,
+      "bottom_ohm": 30100,
+      "origin": "TI reference example for 103AT; comparison only, not matched to B3380",
+      "nominal_trip_C": {
+        "cold_stop": 0.720127151445979,
+        "hot_start": 39.95462866797061,
+        "hot_stop": 44.83894251579784
+      },
+      "beta_tolerance_scenarios": [
+        {
+          "assumed_B_tolerance_fraction": 0,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -1.2409941345558195,
+              2.615795979229574
+            ],
+            "hot_start": [
+              38.57020845845608,
+              41.3410724198871
+            ],
+            "hot_stop": [
+              43.440722238958074,
+              46.24176602638164
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.01,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -1.4825112672575074,
+              2.8209352528858744
+            ],
+            "hot_start": [
+              38.42979794645129,
+              41.51527691928874
+            ],
+            "hot_stop": [
+              43.2469667341108,
+              46.47178146159041
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.03,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -1.9791329112462677,
+              3.2201368771394527
+            ],
+            "hot_start": [
+              38.15751713033302,
+              41.87507134157494
+            ],
+            "hot_stop": [
+              42.87141899101567,
+              46.94708740890718
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.05,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -2.494736630573186,
+              3.605222099877892
+            ],
+            "hot_start": [
+              37.89605756902,
+              42.25089153422516
+            ],
+            "hot_stop": [
+              42.511018086175625,
+              47.44391275298182
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        }
+      ],
+      "nominal_NTC_open_ratio": 0.8519671667138409,
+      "nominal_open_is_cold_fault": true,
+      "nominal_short_is_hot_fault": true
+    },
+    {
+      "id": "BQ25895_B3380_2_to_42",
+      "charger": "BQ25895",
+      "top_ohm": 5970,
+      "bottom_ohm": 44700,
+      "origin": "project-selected E96 candidate values, not a released circuit",
+      "nominal_trip_C": {
+        "cold_stop": 2.0192664173022763,
+        "hot_start": 37.40625116618378,
+        "hot_stop": 42.01779436370339
+      },
+      "beta_tolerance_scenarios": [
+        {
+          "assumed_B_tolerance_fraction": 0,
+          "trip_bounds_C": {
+            "cold_stop": [
+              0.39389717621037335,
+              3.6104871899802333
+            ],
+            "hot_start": [
+              36.10364064154845,
+              38.71285125882298
+            ],
+            "hot_stop": [
+              40.695300503744534,
+              43.34638477653397
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.01,
+          "trip_bounds_C": {
+            "cold_stop": [
+              0.1660529820274519,
+              3.807211206462341
+            ],
+            "hot_start": [
+              35.989651384462206,
+              38.85780292517984
+            ],
+            "hot_stop": [
+              40.531806142976166,
+              43.543227454767134
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.03,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -0.30253281900058937,
+              4.189999438234281
+            ],
+            "hot_start": [
+              35.76855284951557,
+              39.15709807809367
+            ],
+            "hot_stop": [
+              40.21482737905313,
+              43.94986252060062
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.05,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -0.7891419648065039,
+              4.559205013077872
+            ],
+            "hot_start": [
+              35.55617533011326,
+              39.469606718813395
+            ],
+            "hot_stop": [
+              39.910527888319564,
+              44.37473167067867
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        }
+      ],
+      "nominal_NTC_open_ratio": 0.8821788040260509,
+      "nominal_open_is_cold_fault": true,
+      "nominal_short_is_hot_fault": true
+    },
+    {
+      "id": "BQ25606_reference_103AT",
+      "charger": "BQ25606",
+      "top_ohm": 5230,
+      "bottom_ohm": 30900,
+      "origin": "TI reference example, comparison only",
+      "nominal_trip_C": {
+        "cold_stop": 1.130448114291994,
+        "hot_stop": 60.64116393170178,
+        "warm_derate": 45.03575801576676
+      },
+      "beta_tolerance_scenarios": [
+        {
+          "assumed_B_tolerance_fraction": 0,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -1.6897384816884937,
+              3.806763531655349
+            ],
+            "hot_stop": [
+              58.48926547446854,
+              62.17390051250783
+            ],
+            "warm_derate": [
+              42.80492659615442,
+              46.99928713039668
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.01,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -1.934976643812206,
+              4.0018193144067595
+            ],
+            "hot_stop": [
+              58.120854411947505,
+              62.5967442803651
+            ],
+            "warm_derate": [
+              42.61822311166674,
+              47.2380764757213
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.03,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -2.439226277201044,
+              4.381354182079917
+            ],
+            "hot_stop": [
+              57.4078258409761,
+              63.47196206334985
+            ],
+            "warm_derate": [
+              42.25632155081735,
+              47.73155177186544
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.05,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -2.962716220754089,
+              4.747412706556304
+            ],
+            "hot_stop": [
+              56.72485055967758,
+              64.3888995808183
+            ],
+            "warm_derate": [
+              41.908988603048385,
+              48.247425075302885
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        }
+      ],
+      "nominal_NTC_open_ratio": 0.8552449487960144,
+      "nominal_open_is_cold_fault": true,
+      "nominal_short_is_hot_fault": true
+    },
+    {
+      "id": "BQ25606_B3380_0_to_45",
+      "charger": "BQ25606",
+      "top_ohm": 9310,
+      "bottom_ohm": 255000,
+      "origin": "project candidate near nominal 0/45 solution, not a released circuit",
+      "nominal_trip_C": {
+        "cold_stop": -0.1420940505698809,
+        "hot_stop": 44.82268345689823,
+        "warm_derate": 31.842605074935193
+      },
+      "beta_tolerance_scenarios": [
+        {
+          "assumed_B_tolerance_fraction": 0,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -1.7681520100900912,
+              1.4670612907532359
+            ],
+            "hot_stop": [
+              43.01016293196312,
+              46.11717139680286
+            ],
+            "warm_derate": [
+              30.02533764207095,
+              33.451462781802604
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.01,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -2.0140389736433235,
+              1.6818379181428327
+            ],
+            "hot_stop": [
+              42.82118593883678,
+              46.34574749690978
+            ],
+            "warm_derate": [
+              29.974751628166757,
+              33.53927611563296
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.03,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -2.5196185474765116,
+              2.0998408717908887
+            ],
+            "hot_stop": [
+              42.45488479471777,
+              46.81807307127485
+            ],
+            "warm_derate": [
+              29.8765745559528,
+              33.720493407485776
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        },
+        {
+          "assumed_B_tolerance_fraction": 0.05,
+          "trip_bounds_C": {
+            "cold_stop": [
+              -3.0444833390299664,
+              2.5031214413472753
+            ],
+            "hot_stop": [
+              42.10333846830076,
+              47.311774292529776
+            ],
+            "warm_derate": [
+              29.78219755193527,
+              33.90956891320354
+            ]
+          },
+          "assumption_not_supplier_guarantee": true
+        }
+      ],
+      "nominal_NTC_open_ratio": 0.9647762097536983,
+      "nominal_open_is_cold_fault": true,
+      "nominal_short_is_hot_fault": true
+    }
+  ],
+  "divider_solutions": [
+    {
+      "charger": "BQ25895",
+      "cold_C": 0,
+      "hot_C": 45,
+      "top_ohm": 5159.663409761241,
+      "bottom_ohm": 28291.548047655237,
+      "positive_passive_solution": true
+    },
+    {
+      "charger": "BQ25895",
+      "cold_C": 2,
+      "hot_C": 42,
+      "top_ohm": 5973.2111042140705,
+      "bottom_ohm": 44699.05606900729,
+      "positive_passive_solution": true
+    },
+    {
+      "charger": "BQ25606",
+      "cold_C": 0,
+      "hot_C": 45,
+      "top_ohm": 9256.010886743738,
+      "bottom_ohm": 254951.027225445,
+      "positive_passive_solution": true
+    },
+    {
+      "charger": "BQ25606",
+      "cold_C": 2,
+      "hot_C": 42,
+      "top_ohm": 10715.448396270955,
+      "bottom_ohm": -209548.396498988,
+      "positive_passive_solution": false
+    }
+  ],
+  "current_cases": 108,
+  "current_by_radio": {
+    "none": {
+      "cases": 36,
+      "over_continuous_ceiling": 3
+    },
+    "LTE_only": {
+      "cases": 36,
+      "over_continuous_ceiling": 33
+    },
+    "GSM_capable": {
+      "cases": 36,
+      "over_continuous_ceiling": 36
+    }
+  },
+  "input_power_upper_bounds": [
+    {
+      "input_cap_A_assumption": 0.1,
+      "ideal_power_current_upper_A_at_2p75V": 0.2,
+      "scope": "arithmetic power ceiling only; not a selected USB or protection setting"
+    },
+    {
+      "input_cap_A_assumption": 0.5,
+      "ideal_power_current_upper_A_at_2p75V": 1.0,
+      "scope": "arithmetic power ceiling only; not a selected USB or protection setting"
+    },
+    {
+      "input_cap_A_assumption": 0.9,
+      "ideal_power_current_upper_A_at_2p75V": 1.8,
+      "scope": "arithmetic power ceiling only; not a selected USB or protection setting"
+    }
+  ],
+  "bq25895_default_exceeds_conservative_2A_comparison": true,
+  "bq25606_1100ohm_charge_A_with_resistor_corner": [
+    0.5108910891089109,
+    0.7222222222222222
+  ]
+}

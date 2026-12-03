@@ -1,0 +1,269 @@
+{
+  "$defs": {
+    "BodyCapabilities": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "expressions": {
+                "minItems": 1
+              }
+            },
+            "required": [
+              "expressions"
+            ]
+          },
+          "then": {
+            "properties": {
+              "expressions": {
+                "contains": {
+                  "const": "neutral"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "anyOf": [
+              {
+                "properties": {
+                  "input_pcm": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "input_pcm"
+                ]
+              },
+              {
+                "properties": {
+                  "output_sample_rates": {
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "output_sample_rates"
+                ]
+              }
+            ]
+          },
+          "then": {
+            "properties": {
+              "audio_envelope": {
+                "const": "mochi-pcm-v1"
+              }
+            },
+            "required": [
+              "audio_envelope"
+            ]
+          }
+        }
+      ],
+      "description": "Native profile restrictions must be visible to independent JSON Schema clients.",
+      "properties": {
+        "actions": {
+          "default": [],
+          "items": {
+            "enum": [
+              "wag_tail",
+              "blink_request"
+            ],
+            "type": "string"
+          },
+          "title": "Actions",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "expressions": {
+          "default": [
+            "neutral"
+          ],
+          "items": {
+            "enum": [
+              "neutral",
+              "smile",
+              "curious",
+              "sleepy",
+              "thinking",
+              "surprised",
+              "gentle",
+              "playful"
+            ],
+            "type": "string"
+          },
+          "title": "Expressions",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "input_text": {
+          "default": false,
+          "title": "Input Text",
+          "type": "boolean"
+        },
+        "touch_areas": {
+          "default": [],
+          "items": {
+            "enum": [
+              "head",
+              "back"
+            ],
+            "type": "string"
+          },
+          "title": "Touch Areas",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "audio_envelope": {
+          "anyOf": [
+            {
+              "const": "mochi-pcm-v1",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Audio Envelope"
+        },
+        "input_pcm": {
+          "default": false,
+          "title": "Input Pcm",
+          "type": "boolean"
+        },
+        "output_sample_rates": {
+          "default": [],
+          "items": {
+            "enum": [
+              16000,
+              24000,
+              48000
+            ],
+            "type": "integer"
+          },
+          "title": "Output Sample Rates",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "max_action_ms": {
+          "default": 2000,
+          "maximum": 2000,
+          "minimum": 1,
+          "title": "Max Action Ms",
+          "type": "integer"
+        },
+        "max_intensity": {
+          "default": 1,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Max Intensity",
+          "type": "number"
+        },
+        "max_json_bytes": {
+          "default": 16384,
+          "maximum": 65536,
+          "minimum": 16384,
+          "title": "Max Json Bytes",
+          "type": "integer"
+        },
+        "max_pcm_bytes": {
+          "default": 1920,
+          "maximum": 6400,
+          "minimum": 320,
+          "multipleOf": 2,
+          "title": "Max Pcm Bytes",
+          "type": "integer"
+        },
+        "cancel_ack": {
+          "const": true,
+          "title": "Cancel Ack",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "cancel_ack"
+      ],
+      "title": "BodyCapabilities",
+      "type": "object"
+    },
+    "BodyContext": {
+      "additionalProperties": false,
+      "properties": {
+        "boot_nonce": {
+          "pattern": "^[0-9a-f]{32}$",
+          "title": "Boot Nonce",
+          "type": "string"
+        },
+        "session_nonce": {
+          "pattern": "^[0-9a-f]{32}$",
+          "title": "Session Nonce",
+          "type": "string"
+        },
+        "session_epoch": {
+          "maximum": 9007199254740991,
+          "minimum": 1,
+          "title": "Session Epoch",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "boot_nonce",
+        "session_nonce",
+        "session_epoch"
+      ],
+      "title": "BodyContext",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "const": "hello",
+      "title": "Type",
+      "type": "string"
+    },
+    "protocol_version": {
+      "const": "0.1-draft",
+      "title": "Protocol Version",
+      "type": "string"
+    },
+    "transport_profile": {
+      "const": "mochi-body-v1-draft",
+      "title": "Transport Profile",
+      "type": "string"
+    },
+    "device_id": {
+      "maxLength": 64,
+      "minLength": 6,
+      "pattern": "^body:[a-zA-Z0-9_.:-]+$",
+      "title": "Device Id",
+      "type": "string"
+    },
+    "firmware_version": {
+      "maxLength": 64,
+      "minLength": 1,
+      "title": "Firmware Version",
+      "type": "string"
+    },
+    "body_context": {
+      "$ref": "#/$defs/BodyContext"
+    },
+    "capabilities": {
+      "$ref": "#/$defs/BodyCapabilities"
+    }
+  },
+  "required": [
+    "type",
+    "protocol_version",
+    "transport_profile",
+    "device_id",
+    "firmware_version",
+    "body_context",
+    "capabilities"
+  ],
+  "title": "BodyHello",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

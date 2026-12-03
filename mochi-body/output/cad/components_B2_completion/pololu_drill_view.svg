@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -5 46.64 26.240000000000002" width="1100" height="550">
+<rect x="-3" y="-5" width="50" height="35" fill="#f6f8fa"/>
+<rect width="40.64" height="15.24" fill="#cbe9d2" stroke="#174d32" stroke-width=".12"/>
+<circle cx="2.159" cy="2.1590000000000007" r="1.0922" fill="white" stroke="#d64933" stroke-width=".14"/>
+<circle cx="38.481" cy="13.081" r="1.0922" fill="white" stroke="#d64933" stroke-width=".14"/>
+<circle cx="2.54" cy="12.7" r="1.0922" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="2.54" cy="7.7" r="1.0922" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="38.1" cy="7.54" r="1.0922" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="38.1" cy="2.540000000000001" r="1.0922" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="5.08" cy="13.97" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="5.08" cy="11.43" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="5.08" cy="8.89" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="5.08" cy="6.35" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="5.08" cy="3.8100000000000005" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="35.56" cy="8.89" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="35.56" cy="6.35" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="35.56" cy="3.8100000000000005" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<circle cx="35.56" cy="1.2699999999999996" r="0.508" fill="white" stroke="#174d32" stroke-width=".14"/>
+<g font-family="sans-serif" fill="#1d2939" font-size="1.05">
+<text x="0" y="-2">U3V70x source geometry / mm / top view</text>
+<text x="0" y="17.240000000000002">40.64 x 15.24 / 2 red mounting holes / 4 power + 9 header holes</text>
+<text x="0" y="19.240000000000002">Family geometry only. No assembly, electrical or safety approval.</text>
+</g></svg>

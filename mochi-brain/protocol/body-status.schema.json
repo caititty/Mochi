@@ -1,0 +1,474 @@
+{
+  "$defs": {
+    "BodyActionState": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "idle",
+            "accepted",
+            "running",
+            "completed",
+            "rejected",
+            "cancelled",
+            "fault"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "enum": [
+                "ble",
+                "brain"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source"
+        },
+        "seq": {
+          "anyOf": [
+            {
+              "maximum": 4294967295,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Seq"
+        },
+        "command_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Command Id"
+        }
+      },
+      "required": [
+        "state",
+        "source",
+        "seq",
+        "command_id"
+      ],
+      "title": "BodyActionState",
+      "type": "object"
+    },
+    "BodyBattery": {
+      "additionalProperties": false,
+      "properties": {
+        "soc_percent": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Soc Percent"
+        },
+        "charging_state": {
+          "enum": [
+            "unknown",
+            "not_charging",
+            "charging",
+            "done",
+            "fault"
+          ],
+          "title": "Charging State",
+          "type": "string"
+        },
+        "temperature_C": {
+          "anyOf": [
+            {
+              "maximum": 125,
+              "minimum": -40,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Temperature C"
+        },
+        "sample_age_ms": {
+          "anyOf": [
+            {
+              "maximum": 9007199254740991,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sample Age Ms"
+        }
+      },
+      "required": [
+        "soc_percent",
+        "charging_state",
+        "temperature_C",
+        "sample_age_ms"
+      ],
+      "title": "BodyBattery",
+      "type": "object"
+    },
+    "BodyLTE": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "not_present",
+            "powered_off",
+            "registering",
+            "connected",
+            "denied",
+            "fault"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "rat": {
+          "anyOf": [
+            {
+              "enum": [
+                "LTE",
+                "GSM"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rat"
+        },
+        "rssi_dbm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rssi Dbm"
+        },
+        "rsrp_dbm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rsrp Dbm"
+        },
+        "rsrq_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rsrq Db"
+        },
+        "sinr_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sinr Db"
+        }
+      },
+      "required": [
+        "state",
+        "rat",
+        "rssi_dbm",
+        "rsrp_dbm",
+        "rsrq_db",
+        "sinr_db"
+      ],
+      "title": "BodyLTE",
+      "type": "object"
+    },
+    "BodySafetyEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Event Id",
+          "type": "integer"
+        },
+        "code": {
+          "enum": [
+            "battery_hot",
+            "core_hot",
+            "sensor_invalid",
+            "overcurrent",
+            "actuator_jam",
+            "low_battery",
+            "hardware_trip"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "latched": {
+          "title": "Latched",
+          "type": "boolean"
+        },
+        "device_time_ms": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Device Time Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "event_id",
+        "code",
+        "latched",
+        "device_time_ms"
+      ],
+      "title": "BodySafetyEvent",
+      "type": "object"
+    },
+    "BodyWifi": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "disabled",
+            "unprovisioned",
+            "connecting",
+            "connected",
+            "no_internet",
+            "error"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "rssi_dbm": {
+          "anyOf": [
+            {
+              "maximum": 0,
+              "minimum": -200,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rssi Dbm"
+        },
+        "profile_type": {
+          "enum": [
+            "home",
+            "phone_hotspot",
+            "unknown"
+          ],
+          "title": "Profile Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "state",
+        "rssi_dbm",
+        "profile_type"
+      ],
+      "title": "BodyWifi",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "boot_nonce": {
+      "pattern": "^[0-9a-f]{32}$",
+      "title": "Boot Nonce",
+      "type": "string"
+    },
+    "session_nonce": {
+      "pattern": "^[0-9a-f]{32}$",
+      "title": "Session Nonce",
+      "type": "string"
+    },
+    "session_epoch": {
+      "maximum": 9007199254740991,
+      "minimum": 1,
+      "title": "Session Epoch",
+      "type": "integer"
+    },
+    "protocol_version": {
+      "const": "body-mgmt/0.2-draft",
+      "title": "Protocol Version",
+      "type": "string"
+    },
+    "uptime_ms": {
+      "maximum": 9007199254740991,
+      "minimum": 0,
+      "title": "Uptime Ms",
+      "type": "integer"
+    },
+    "battery": {
+      "$ref": "#/$defs/BodyBattery"
+    },
+    "core_temperature_C": {
+      "anyOf": [
+        {
+          "maximum": 125,
+          "minimum": -40,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Core Temperature C"
+    },
+    "core_sample_age_ms": {
+      "anyOf": [
+        {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Core Sample Age Ms"
+    },
+    "wifi": {
+      "$ref": "#/$defs/BodyWifi"
+    },
+    "lte": {
+      "$ref": "#/$defs/BodyLTE"
+    },
+    "active_transport": {
+      "enum": [
+        "offline",
+        "wifi",
+        "lte"
+      ],
+      "title": "Active Transport",
+      "type": "string"
+    },
+    "device_state": {
+      "enum": [
+        "booting",
+        "idle",
+        "listening",
+        "speaking",
+        "sleep_pending",
+        "fault"
+      ],
+      "title": "Device State",
+      "type": "string"
+    },
+    "requested_volume_percent": {
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Requested Volume Percent",
+      "type": "integer"
+    },
+    "applied_volume_percent": {
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Applied Volume Percent",
+      "type": "integer"
+    },
+    "requested_brightness_percent": {
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Requested Brightness Percent",
+      "type": "integer"
+    },
+    "applied_brightness_percent": {
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Applied Brightness Percent",
+      "type": "integer"
+    },
+    "firmware_version": {
+      "maxLength": 64,
+      "title": "Firmware Version",
+      "type": "string"
+    },
+    "safety_latched": {
+      "title": "Safety Latched",
+      "type": "boolean"
+    },
+    "safety_events": {
+      "items": {
+        "$ref": "#/$defs/BodySafetyEvent"
+      },
+      "maxItems": 8,
+      "title": "Safety Events",
+      "type": "array"
+    },
+    "safety_events_dropped": {
+      "maximum": 9007199254740991,
+      "minimum": 0,
+      "title": "Safety Events Dropped",
+      "type": "integer"
+    },
+    "action": {
+      "$ref": "#/$defs/BodyActionState"
+    },
+    "simulated": {
+      "title": "Simulated",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "boot_nonce",
+    "session_nonce",
+    "session_epoch",
+    "protocol_version",
+    "uptime_ms",
+    "battery",
+    "core_temperature_C",
+    "core_sample_age_ms",
+    "wifi",
+    "lte",
+    "active_transport",
+    "device_state",
+    "requested_volume_percent",
+    "applied_volume_percent",
+    "requested_brightness_percent",
+    "applied_brightness_percent",
+    "firmware_version",
+    "safety_latched",
+    "safety_events",
+    "safety_events_dropped",
+    "action",
+    "simulated"
+  ],
+  "title": "BodyStatus",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

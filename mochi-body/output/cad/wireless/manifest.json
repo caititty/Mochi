@@ -1,0 +1,186 @@
+{
+  "revision": "P0.2-wireless",
+  "body_size_unchanged": [
+    150,
+    136,
+    150
+  ],
+  "standard_lte_population": 0,
+  "evaluation_only_population": 1,
+  "files": [
+    {
+      "file": "output/cad/wireless/mochi_wifi_ble_P02.step",
+      "valid_after_import": true,
+      "sha256": "b457ddef4ea3dd65e6d0058107d3ef869d7d07a03406941ef479e04054b8643f"
+    },
+    {
+      "file": "output/cad/wireless/mochi_wifi_ble_reservation_review_P02.step",
+      "valid_after_import": true,
+      "sha256": "b01cf0821b4b9dfe630a3ea80584dd01c00c231443129db774703699ec930bfc"
+    },
+    {
+      "file": "output/cad/wireless/mochi_4g_expansion_eval_P02.step",
+      "valid_after_import": true,
+      "sha256": "1cf6a5a15fccfe8df444f1d4a8b94276daaad93ef80a9609ed2e699fe9a9e5d1"
+    },
+    {
+      "file": "output/cad/wireless/mochi_4g_clearance_review_P02.step",
+      "valid_after_import": true,
+      "sha256": "ddcb7e33423ee5e9d70373446c9d05abb8e5a9e845b45f202ba213a531802df5"
+    }
+  ],
+  "added_parts": [
+    {
+      "name": "lte_carrier",
+      "note": "custom carrier budget",
+      "min": [
+        -22.5,
+        -32.800000000000004,
+        82.0
+      ],
+      "max": [
+        22.5,
+        -31.199999999999996,
+        126.0
+      ],
+      "size": [
+        45.0,
+        1.6000000000000085,
+        44.0
+      ]
+    },
+    {
+      "name": "ec200u",
+      "note": "W02 bare module nominal; no solder-pad reconstruction",
+      "min": [
+        -15.5,
+        -35.2,
+        90.0
+      ],
+      "max": [
+        15.5,
+        -32.8,
+        118.0
+      ],
+      "size": [
+        31.0,
+        2.4000000000000057,
+        28.0
+      ]
+    },
+    {
+      "name": "nano_sim_holder",
+      "note": "Nano SIM HOLDER allocation; vendor/footprint/eject mechanism unselected",
+      "min": [
+        -13.5,
+        -31.200000000000003,
+        85.5
+      ],
+      "max": [
+        1.5,
+        -28.7,
+        102.5
+      ],
+      "size": [
+        15.0,
+        2.5000000000000036,
+        17.0
+      ]
+    },
+    {
+      "name": "lte_power_parts",
+      "note": "3.8V buck-boost/load switch budget; no circuit/part selected",
+      "min": [
+        5.0,
+        -31.2,
+        110.0
+      ],
+      "max": [
+        15.0,
+        -26.2,
+        122.0
+      ],
+      "size": [
+        10.0,
+        5.0,
+        12.0
+      ]
+    },
+    {
+      "name": "lte_level_shifters",
+      "note": "1.8V level shifting and control budget",
+      "min": [
+        4.0,
+        -31.200000000000003,
+        90.0
+      ],
+      "max": [
+        16.0,
+        -28.200000000000003,
+        98.0
+      ],
+      "size": [
+        12.0,
+        3.0,
+        8.0
+      ]
+    },
+    {
+      "name": "lte_service_connector",
+      "note": "logic/service connector allocation",
+      "min": [
+        -17.0,
+        -31.2,
+        119.0
+      ],
+      "max": [
+        -5.0,
+        -27.7,
+        123.0
+      ],
+      "size": [
+        12.0,
+        3.5,
+        4.0
+      ]
+    },
+    {
+      "name": "lte_bracket",
+      "note": "Project-designed holes, not Quectel module holes. Bracket-to-main-frame attachment and screw lengths remain unresolved. SIM serviced only after carrier removal.",
+      "min": [
+        -24.5009036439114,
+        -31.20093255399757,
+        79.9990963560886
+      ],
+      "max": [
+        24.5009036439114,
+        -22.999096356088597,
+        128.00090364391139
+      ],
+      "size": [
+        49.0018072878228,
+        8.201836197908975,
+        48.001807287822785
+      ]
+    },
+    {
+      "name": "lte_antenna_allocation",
+      "note": "FPC antenna allocation only, not a tuned antenna",
+      "min": [
+        56.75,
+        -11.0,
+        64.5
+      ],
+      "max": [
+        57.25,
+        7.0,
+        119.5
+      ],
+      "size": [
+        0.5,
+        18.0,
+        55.0
+      ]
+    }
+  ]
+}

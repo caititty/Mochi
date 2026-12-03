@@ -1,0 +1,372 @@
+{
+  "revision": "P0.2-wireless",
+  "release_status": "DESIGN_AND_HOST_MODEL_ONLY",
+  "body_size_changes_allowed": false,
+  "base_config": "config/design.json",
+  "standard": {
+    "wifi": "ESP32-S3 integrated 2.4GHz",
+    "ble": "ESP32-S3 integrated BLE",
+    "lte_installed": false
+  },
+  "ec200u": {
+    "family": "Quectel EC200U",
+    "regional_sku": null,
+    "sku_status": "frequency/operator/firmware not frozen",
+    "module_size_mm": [
+      31,
+      28,
+      2.4
+    ],
+    "size_tolerance_mm": [
+      0.15,
+      0.15,
+      0.2
+    ],
+    "source": "W02 sections 2.2 / 6.1, x/y orientation chosen for CAD",
+    "vbat_min_V": 3.3,
+    "vbat_nominal_V": 3.8,
+    "vbat_max_V": 4.3,
+    "supply_capability_lte_only_A": 2.0,
+    "supply_capability_gsm_supported_A": 3.0,
+    "logic_V": 1.8,
+    "mounting": "LCC/LGA soldered, NO module screw holes",
+    "neighbour_rework_clearance_mm": 3
+  },
+  "carrier": {
+    "status": "CUSTOM_BOARD_SPACE_BUDGET_NOT_EXISTING_PRODUCT",
+    "pcb_size_mm": [
+      45,
+      44,
+      1.6
+    ],
+    "pcb_hole_xy_mm": [
+      [
+        -20.5,
+        -19.5
+      ],
+      [
+        20.5,
+        -19.5
+      ],
+      [
+        -20.5,
+        19.5
+      ],
+      [
+        20.5,
+        19.5
+      ]
+    ],
+    "hole_diameter_mm": 2.4,
+    "module_center_local_mm": [
+      0,
+      0,
+      2.0
+    ],
+    "sim_holder_size_mm": [
+      15,
+      17,
+      2.5
+    ],
+    "sim_center_local_mm": [
+      -6,
+      -10,
+      -2.05
+    ],
+    "sim_status": "Nano SIM HOLDER allocation; vendor/footprint/eject mechanism unselected",
+    "power_parts_size_mm": [
+      10,
+      12,
+      5
+    ],
+    "power_parts_center_local_mm": [
+      10,
+      12,
+      -3.3
+    ],
+    "logic_parts_size_mm": [
+      12,
+      8,
+      3
+    ],
+    "logic_parts_center_local_mm": [
+      10,
+      -10,
+      -2.3
+    ],
+    "connector_size_mm": [
+      12,
+      4,
+      3.5
+    ],
+    "connector_center_local_mm": [
+      -11,
+      17,
+      -2.55
+    ],
+    "bracket_outer_mm": [
+      49,
+      48,
+      2
+    ],
+    "bracket_inner_mm": [
+      37,
+      34,
+      4
+    ],
+    "bracket_center_local_mm": [
+      0,
+      0,
+      -8
+    ],
+    "standoff_radius_mm": 3,
+    "standoff_z_mm": [
+      -7,
+      -0.8
+    ],
+    "driver_radius_mm": 3,
+    "driver_travel_mm": 50,
+    "extraction_travel_mm": 85,
+    "sim_access_local_size_mm": [
+      18,
+      30,
+      4
+    ],
+    "sim_access_local_center_mm": [
+      -6,
+      -33.5,
+      -3.5
+    ],
+    "connector_unplug_local_size_mm": [
+      15,
+      12,
+      10
+    ],
+    "connector_unplug_local_center_mm": [
+      -11,
+      25,
+      -4
+    ],
+    "mount_note": "Project-designed holes, not Quectel module holes. Bracket-to-main-frame attachment and screw lengths remain unresolved. SIM serviced only after carrier removal.",
+    "sim_access_note": "Card-only corridor after carrier removal; not a finger/latch/ESD/access certification. Holder exact mechanism unresolved."
+  },
+  "placements": [
+    {
+      "id": "front_bay",
+      "center_mm": [
+        0,
+        -32,
+        104
+      ],
+      "rotate_axis": [
+        1,
+        0,
+        0
+      ],
+      "angle_deg": 90,
+      "removal_direction": [
+        0,
+        -1,
+        0
+      ],
+      "remove_before_service": [
+        "display",
+        "mask_bezel",
+        "screen_bracket"
+      ]
+    },
+    {
+      "id": "rear_bay",
+      "center_mm": [
+        0,
+        33,
+        104
+      ],
+      "rotate_axis": [
+        1,
+        0,
+        0
+      ],
+      "angle_deg": -90,
+      "removal_direction": [
+        0,
+        1,
+        0
+      ],
+      "remove_before_service": []
+    },
+    {
+      "id": "left_bay",
+      "center_mm": [
+        -43,
+        0,
+        103
+      ],
+      "rotate_axis": [
+        0,
+        1,
+        0
+      ],
+      "angle_deg": -90,
+      "removal_direction": [
+        -1,
+        0,
+        0
+      ],
+      "remove_before_service": []
+    }
+  ],
+  "selected_evaluation_placement": "front_bay",
+  "lte_antenna": {
+    "model": null,
+    "status": "FPC antenna allocation only, not a tuned antenna",
+    "size_mm": [
+      0.5,
+      18,
+      55
+    ],
+    "center_mm": [
+      57,
+      -2,
+      92
+    ],
+    "screening_keepout_size_mm": [
+      18,
+      38,
+      75
+    ],
+    "keepout_status": "ASSUMED mechanical screening volume; NOT a universal LTE antenna clearance rule",
+    "coax_corridor_size_mm": [
+      12,
+      22,
+      36
+    ],
+    "coax_corridor_center_mm": [
+      -39,
+      -13,
+      107
+    ],
+    "qualification_required": [
+      "regional band coverage",
+      "vendor ground-plane and clearance",
+      "matching/S11",
+      "TRP/TIS",
+      "ESP32 coexistence",
+      "human loading",
+      "plush and battery proximity"
+    ],
+    "initial_left_option": {
+      "center_mm": [
+        -57,
+        0,
+        92
+      ],
+      "coax_corridor_size_mm": [
+        12,
+        22,
+        36
+      ],
+      "coax_corridor_center_mm": [
+        -39,
+        -13,
+        107
+      ]
+    },
+    "selected_option": "right_forward_routing_budget",
+    "coax_corridors": [
+      {
+        "id": "module_to_front_right",
+        "size_mm": [
+          18,
+          8,
+          8
+        ],
+        "center_mm": [
+          31,
+          -30,
+          104
+        ]
+      },
+      {
+        "id": "front_right_vertical",
+        "size_mm": [
+          10,
+          8,
+          30
+        ],
+        "center_mm": [
+          44,
+          -24,
+          107
+        ]
+      },
+      {
+        "id": "right_lower_link",
+        "size_mm": [
+          10,
+          8,
+          12
+        ],
+        "center_mm": [
+          51,
+          -24,
+          94
+        ]
+      },
+      {
+        "id": "outer_side_link",
+        "size_mm": [
+          4,
+          26,
+          12
+        ],
+        "center_mm": [
+          57,
+          -12,
+          94
+        ]
+      }
+    ],
+    "coax_note": "Connected rectangular routing budgets, not exact cable/swept bend geometry. Initial left route conflicts retained in report; right-forward option avoids the existing vent column. Connector endpoints and bend radii unverified."
+  },
+  "gpio_reservation": {
+    "uart_tx": null,
+    "uart_rx": null,
+    "uart_rts": null,
+    "uart_cts": null,
+    "dtr": null,
+    "ri": null,
+    "pwrkey_open_drain": null,
+    "reset_open_drain": null,
+    "module_status": null,
+    "modem_power_request": null,
+    "modem_power_good": null,
+    "constraints": "No final GPIO allocation. Preserve USB GPIO19/20, check N16R8 PSRAM pins 35/36/37 and strapping pins against final board."
+  },
+  "network_policy": {
+    "wifi_first": true,
+    "wifi_failure_before_lte_ms": 15000,
+    "wifi_stable_before_return_ms": 30000,
+    "transport_hold_ms": 60000,
+    "reconnect_initial_ms": 500,
+    "reconnect_cap_ms": 60000,
+    "provisioning_window_ms": 60000,
+    "binding_requires_local_confirmation": true,
+    "management_ble_voice_transport": false,
+    "lte_enabled_in_standard_build": false
+  },
+  "shared_sensor_allocation": {
+    "id": "core_temp_sensor",
+    "size_mm": [
+      6,
+      6,
+      2
+    ],
+    "center_mm": [
+      -22,
+      17,
+      102
+    ],
+    "status": "mechanism temperature sensor PCB budget only; model, calibration and hot-spot placement not selected"
+  }
+}

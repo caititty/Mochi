@@ -1,0 +1,18 @@
+{
+  "checks": 1051,
+  "result": "PASS",
+  "scope": "behavioral power model only; synthetic reviewed fixtures, no hardware or analog validation",
+  "compile_command": [
+    "/usr/bin/clang++",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-I/Users/kkie/toyPrograms/Mochi/mochi-body/firmware/body/include",
+    "/Users/kkie/toyPrograms/Mochi/mochi-body/firmware/body/tests/power_model_checks.cpp",
+    "-o",
+    "/Users/kkie/toyPrograms/Mochi/mochi-body/tmp/body/power_model_checks"
+  ],
+  "trace": "reports/b22/power_model_trace.csv"
+}

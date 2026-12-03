@@ -1,0 +1,213 @@
+[
+  {
+    "id": "E16",
+    "name": "机芯温度传感器",
+    "manufacturer_part": "TBD; independent local mechanism temperature sensor",
+    "quantity": 1,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "新增本地热点测温需求；6×6×2mm仅PCB预算",
+    "unresolved": "芯片/NTC型号、位置、校准、响应和故障检测未定；ESP内部温度不替代电池NTC",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 1,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X01",
+    "name": "LTE Cat.1 bis模块",
+    "manufacturer_part": "Quectel EC200U family; regional SKU TBD",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "裸件28×31×2.4mm；VBAT3.3–4.3V；UART1.8V",
+    "unresolved": "地区/运营商/频段、LTE-only或GSM版本、AT/PPP固件、实际功耗与认证未冻结",
+    "purchase_or_inquiry_url": "https://www.quectel.com/product/lte-ec200u-series/",
+    "source_ids": [
+      "W01",
+      "W02"
+    ],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X02",
+    "name": "4G自定义载板",
+    "manufacturer_part": "Mochi carrier space budget, not an existing board",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "45×44×1.6mm预算；项目自定4个2.4mm通孔",
+    "unresolved": "完整PCB/原理图、SI/PI/EMI、可制造性、板厚及完整最大装配未定",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [
+      "W02"
+    ],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X03",
+    "name": "Nano SIM卡座",
+    "manufacturer_part": "TBD",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "15×17×2.5mm空间预算；SIM接EC200U USIM接口",
+    "unresolved": "真实卡座型号、触点/卡检测、弹出机构、插拔公差、ESD与卡运动路线",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [
+      "W02"
+    ],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X04",
+    "name": "LTE FPC天线",
+    "manufacturer_part": "TBD",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "仅预留55×18×0.5mm辐射体预算",
+    "unresolved": "覆盖频段/地平面/贴附/人体/毛绒影响与真实厂商净空、匹配、TRP/TIS均未核实；预算不是已选天线",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X05",
+    "name": "独立3.8V电源与负载开关",
+    "manufacturer_part": "Buck-boost + switch/current/temperature inhibit TBD",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "独立可关闭；LTE-only供电能力至少2A，GSM版本至少3A",
+    "unresolved": "具体IC/磁件/去耦、低电压输入、瞬态、限流、硬件关断与热布局；不引用额定值作持续能力承诺",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [
+      "W02"
+    ],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X06",
+    "name": "UART电平转换及控制",
+    "manufacturer_part": "1.8↔3.3V translators, open-drain controls TBD",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "TX/RX/RTS/CTS/DTR/RI/STATUS、PWRKEY/RESET接口预留",
+    "unresolved": "Ioff/OE/反向供电、1.8V参考上电时序、真实GPIO与逻辑接头未选",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [
+      "W02"
+    ],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X07",
+    "name": "SIM/RF接口与保护",
+    "manufacturer_part": "SIM ESD, 50-ohm RF matching/connector TBD",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "按模块硬件手册预留保护和射频链路",
+    "unresolved": "器件、PCB堆叠/阻抗、RF连接器型号与损耗未定",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [
+      "W02"
+    ],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X08",
+    "name": "LTE同轴线及天线固定",
+    "manufacturer_part": "TBD",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "初始左侧路由与麦克风/功放/触摸部件冲突；另建右前路由预算复核",
+    "unresolved": "弯曲半径、线长、连接器高度、应力释放与隔离距离需真实天线资料",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X09",
+    "name": "可断开扩展服务线束",
+    "manufacturer_part": "Logic/power harness TBD",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "UART与控制分组；电源与逻辑线束分开预留",
+    "unresolved": "接头型号/电流/极性/工具路径/盲插防错未冻结",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  },
+  {
+    "id": "X10",
+    "name": "载板支架及固定件",
+    "manufacturer_part": "Mochi P0.2 LTE bracket concept",
+    "quantity": 0,
+    "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+    "verified_parameters": "支架CAD/STL及四孔方案已生成",
+    "unresolved": "与主骨架连接、螺钉长度/插入深度、强度与装配扭矩未发布",
+    "purchase_or_inquiry_url": null,
+    "source_ids": [],
+    "price": null,
+    "checked_date": "2026-11-27",
+    "variant_quantities": {
+      "wifi_ble_standard": 0,
+      "lte_counterfactual_evaluation": 1
+    },
+    "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+  }
+]

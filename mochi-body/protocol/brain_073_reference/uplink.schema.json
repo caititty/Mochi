@@ -1,0 +1,3017 @@
+{
+  "$defs": {
+    "Action": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "enum": [
+            "wag_tail",
+            "nod",
+            "blink_request",
+            "rest"
+          ],
+          "title": "Name",
+          "type": "string"
+        },
+        "intensity": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Intensity",
+          "type": "number"
+        },
+        "duration_ms": {
+          "default": 500,
+          "maximum": 3000,
+          "minimum": 1,
+          "title": "Duration Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Action",
+      "type": "object"
+    },
+    "ActionResult": {
+      "additionalProperties": false,
+      "properties": {
+        "command_id": {
+          "format": "uuid",
+          "title": "Command Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "completed",
+            "rejected",
+            "cancelled",
+            "timeout"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "command_id",
+        "status"
+      ],
+      "title": "ActionResult",
+      "type": "object"
+    },
+    "AudioAck": {
+      "additionalProperties": false,
+      "properties": {
+        "sequence": {
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Sequence",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "sequence"
+      ],
+      "title": "AudioAck",
+      "type": "object"
+    },
+    "Battery": {
+      "additionalProperties": false,
+      "properties": {
+        "percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Percent",
+          "type": "number"
+        },
+        "charging": {
+          "default": false,
+          "title": "Charging",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "percent"
+      ],
+      "title": "Battery",
+      "type": "object"
+    },
+    "BodyActionState": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "idle",
+            "accepted",
+            "running",
+            "completed",
+            "rejected",
+            "cancelled",
+            "fault"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "enum": [
+                "ble",
+                "brain"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source"
+        },
+        "seq": {
+          "anyOf": [
+            {
+              "maximum": 4294967295,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Seq"
+        },
+        "command_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Command Id"
+        }
+      },
+      "required": [
+        "state",
+        "source",
+        "seq",
+        "command_id"
+      ],
+      "title": "BodyActionState",
+      "type": "object"
+    },
+    "BodyBattery": {
+      "additionalProperties": false,
+      "properties": {
+        "soc_percent": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Soc Percent"
+        },
+        "charging_state": {
+          "enum": [
+            "unknown",
+            "not_charging",
+            "charging",
+            "done",
+            "fault"
+          ],
+          "title": "Charging State",
+          "type": "string"
+        },
+        "temperature_C": {
+          "anyOf": [
+            {
+              "maximum": 125,
+              "minimum": -40,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Temperature C"
+        },
+        "sample_age_ms": {
+          "anyOf": [
+            {
+              "maximum": 9007199254740991,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sample Age Ms"
+        }
+      },
+      "required": [
+        "soc_percent",
+        "charging_state",
+        "temperature_C",
+        "sample_age_ms"
+      ],
+      "title": "BodyBattery",
+      "type": "object"
+    },
+    "BodyLTE": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "not_present",
+            "powered_off",
+            "registering",
+            "connected",
+            "denied",
+            "fault"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "rat": {
+          "anyOf": [
+            {
+              "enum": [
+                "LTE",
+                "GSM"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rat"
+        },
+        "rssi_dbm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rssi Dbm"
+        },
+        "rsrp_dbm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rsrp Dbm"
+        },
+        "rsrq_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rsrq Db"
+        },
+        "sinr_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sinr Db"
+        }
+      },
+      "required": [
+        "state",
+        "rat",
+        "rssi_dbm",
+        "rsrp_dbm",
+        "rsrq_db",
+        "sinr_db"
+      ],
+      "title": "BodyLTE",
+      "type": "object"
+    },
+    "BodySafetyEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Event Id",
+          "type": "integer"
+        },
+        "code": {
+          "enum": [
+            "battery_hot",
+            "core_hot",
+            "sensor_invalid",
+            "overcurrent",
+            "actuator_jam",
+            "low_battery",
+            "hardware_trip"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "latched": {
+          "title": "Latched",
+          "type": "boolean"
+        },
+        "device_time_ms": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Device Time Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "event_id",
+        "code",
+        "latched",
+        "device_time_ms"
+      ],
+      "title": "BodySafetyEvent",
+      "type": "object"
+    },
+    "BodyStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "boot_nonce": {
+          "pattern": "^[0-9a-f]{32}$",
+          "title": "Boot Nonce",
+          "type": "string"
+        },
+        "session_nonce": {
+          "pattern": "^[0-9a-f]{32}$",
+          "title": "Session Nonce",
+          "type": "string"
+        },
+        "session_epoch": {
+          "maximum": 9007199254740991,
+          "minimum": 1,
+          "title": "Session Epoch",
+          "type": "integer"
+        },
+        "protocol_version": {
+          "const": "body-mgmt/0.2-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "uptime_ms": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Uptime Ms",
+          "type": "integer"
+        },
+        "battery": {
+          "$ref": "#/$defs/BodyBattery"
+        },
+        "core_temperature_C": {
+          "anyOf": [
+            {
+              "maximum": 125,
+              "minimum": -40,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Core Temperature C"
+        },
+        "core_sample_age_ms": {
+          "anyOf": [
+            {
+              "maximum": 9007199254740991,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Core Sample Age Ms"
+        },
+        "wifi": {
+          "$ref": "#/$defs/BodyWifi"
+        },
+        "lte": {
+          "$ref": "#/$defs/BodyLTE"
+        },
+        "active_transport": {
+          "enum": [
+            "offline",
+            "wifi",
+            "lte"
+          ],
+          "title": "Active Transport",
+          "type": "string"
+        },
+        "device_state": {
+          "enum": [
+            "booting",
+            "idle",
+            "listening",
+            "speaking",
+            "sleep_pending",
+            "fault"
+          ],
+          "title": "Device State",
+          "type": "string"
+        },
+        "requested_volume_percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Requested Volume Percent",
+          "type": "integer"
+        },
+        "applied_volume_percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Applied Volume Percent",
+          "type": "integer"
+        },
+        "requested_brightness_percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Requested Brightness Percent",
+          "type": "integer"
+        },
+        "applied_brightness_percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Applied Brightness Percent",
+          "type": "integer"
+        },
+        "firmware_version": {
+          "maxLength": 64,
+          "title": "Firmware Version",
+          "type": "string"
+        },
+        "safety_latched": {
+          "title": "Safety Latched",
+          "type": "boolean"
+        },
+        "safety_events": {
+          "items": {
+            "$ref": "#/$defs/BodySafetyEvent"
+          },
+          "maxItems": 8,
+          "title": "Safety Events",
+          "type": "array"
+        },
+        "safety_events_dropped": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Safety Events Dropped",
+          "type": "integer"
+        },
+        "action": {
+          "$ref": "#/$defs/BodyActionState"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "boot_nonce",
+        "session_nonce",
+        "session_epoch",
+        "protocol_version",
+        "uptime_ms",
+        "battery",
+        "core_temperature_C",
+        "core_sample_age_ms",
+        "wifi",
+        "lte",
+        "active_transport",
+        "device_state",
+        "requested_volume_percent",
+        "applied_volume_percent",
+        "requested_brightness_percent",
+        "applied_brightness_percent",
+        "firmware_version",
+        "safety_latched",
+        "safety_events",
+        "safety_events_dropped",
+        "action",
+        "simulated"
+      ],
+      "title": "BodyStatus",
+      "type": "object"
+    },
+    "BodyWifi": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "disabled",
+            "unprovisioned",
+            "connecting",
+            "connected",
+            "no_internet",
+            "error"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "rssi_dbm": {
+          "anyOf": [
+            {
+              "maximum": 0,
+              "minimum": -200,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rssi Dbm"
+        },
+        "profile_type": {
+          "enum": [
+            "home",
+            "phone_hotspot",
+            "unknown"
+          ],
+          "title": "Profile Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "state",
+        "rssi_dbm",
+        "profile_type"
+      ],
+      "title": "BodyWifi",
+      "type": "object"
+    },
+    "CancelAck": {
+      "additionalProperties": false,
+      "properties": {
+        "cancel_id": {
+          "format": "uuid",
+          "title": "Cancel Id",
+          "type": "string"
+        },
+        "scope": {
+          "enum": [
+            "turn",
+            "action"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "command_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Command Id"
+        }
+      },
+      "required": [
+        "cancel_id",
+        "scope"
+      ],
+      "title": "CancelAck",
+      "type": "object"
+    },
+    "DeviceStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "connected": {
+          "title": "Connected",
+          "type": "boolean"
+        },
+        "safety_stop": {
+          "default": false,
+          "title": "Safety Stop",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "connected"
+      ],
+      "title": "DeviceStatus",
+      "type": "object"
+    },
+    "DocumentDelete": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "document_delete",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "version"
+      ],
+      "title": "DocumentDelete",
+      "type": "object"
+    },
+    "DocumentImport": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "document_import",
+          "title": "Op",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "text": {
+          "maxLength": 12000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "allow_external": {
+          "default": false,
+          "title": "Allow External",
+          "type": "boolean"
+        },
+        "expected_version": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected Version"
+        }
+      },
+      "required": [
+        "op",
+        "name",
+        "text"
+      ],
+      "title": "DocumentImport",
+      "type": "object"
+    },
+    "DocumentList": {
+      "additionalProperties": false,
+      "properties": {
+        "offset": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "op": {
+          "const": "document_list",
+          "title": "Op",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op"
+      ],
+      "title": "DocumentList",
+      "type": "object"
+    },
+    "DocumentPermission": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "document_permission",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "allow_external": {
+          "title": "Allow External",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "version",
+        "allow_external"
+      ],
+      "title": "DocumentPermission",
+      "type": "object"
+    },
+    "DocumentRead": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "document_read",
+          "title": "Op",
+          "type": "string"
+        },
+        "citation": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Citation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "citation"
+      ],
+      "title": "DocumentRead",
+      "type": "object"
+    },
+    "Empty": {
+      "additionalProperties": false,
+      "properties": {},
+      "title": "Empty",
+      "type": "object"
+    },
+    "Feedback": {
+      "additionalProperties": false,
+      "properties": {
+        "signal": {
+          "enum": [
+            "feedback_positive",
+            "feedback_negative",
+            "voice_calm",
+            "voice_excited",
+            "voice_low"
+          ],
+          "title": "Signal",
+          "type": "string"
+        }
+      },
+      "required": [
+        "signal"
+      ],
+      "title": "Feedback",
+      "type": "object"
+    },
+    "HistoryDelete": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "history_delete",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "id"
+      ],
+      "title": "HistoryDelete",
+      "type": "object"
+    },
+    "HistoryList": {
+      "additionalProperties": false,
+      "properties": {
+        "offset": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "op": {
+          "const": "history_list",
+          "title": "Op",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op"
+      ],
+      "title": "HistoryList",
+      "type": "object"
+    },
+    "HistoryRead": {
+      "additionalProperties": false,
+      "properties": {
+        "offset": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "op": {
+          "const": "history_read",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "id"
+      ],
+      "title": "HistoryRead",
+      "type": "object"
+    },
+    "IdleAdvance": {
+      "additionalProperties": false,
+      "properties": {
+        "seconds": {
+          "maximum": 3600,
+          "minimum": 1,
+          "title": "Seconds",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "seconds"
+      ],
+      "title": "IdleAdvance",
+      "type": "object"
+    },
+    "Interrupt": {
+      "additionalProperties": false,
+      "properties": {
+        "reason": {
+          "default": "user",
+          "enum": [
+            "user",
+            "new_turn",
+            "safety"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "title": "Interrupt",
+      "type": "object"
+    },
+    "KnowledgeQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "knowledge_query",
+          "title": "Op",
+          "type": "string"
+        },
+        "query": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Query",
+          "type": "string"
+        },
+        "external": {
+          "default": false,
+          "title": "External",
+          "type": "boolean"
+        },
+        "rerank": {
+          "default": false,
+          "title": "Rerank",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "op",
+        "query"
+      ],
+      "title": "KnowledgeQuery",
+      "type": "object"
+    },
+    "MCPRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "mcp_request",
+          "title": "Op",
+          "type": "string"
+        },
+        "request": {
+          "additionalProperties": true,
+          "title": "Request",
+          "type": "object"
+        }
+      },
+      "required": [
+        "op",
+        "request"
+      ],
+      "title": "MCPRequest",
+      "type": "object"
+    },
+    "MemoryAdd": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_add",
+          "title": "Op",
+          "type": "string"
+        },
+        "kind": {
+          "default": "semantic",
+          "enum": [
+            "semantic",
+            "event"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "key": {
+          "maxLength": 80,
+          "minLength": 1,
+          "title": "Key",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Content",
+          "type": "string"
+        },
+        "importance": {
+          "default": 0.6,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Importance",
+          "type": "number"
+        }
+      },
+      "required": [
+        "op",
+        "key",
+        "content"
+      ],
+      "title": "MemoryAdd",
+      "type": "object"
+    },
+    "MemoryDecision": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_decide",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "confirm": {
+          "title": "Confirm",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "revision",
+        "confirm"
+      ],
+      "title": "MemoryDecision",
+      "type": "object"
+    },
+    "MemoryDelete": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_delete",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "revision"
+      ],
+      "title": "MemoryDelete",
+      "type": "object"
+    },
+    "MemoryEdit": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_edit",
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "content": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "id",
+        "revision",
+        "content"
+      ],
+      "title": "MemoryEdit",
+      "type": "object"
+    },
+    "MemoryList": {
+      "additionalProperties": false,
+      "properties": {
+        "offset": {
+          "default": 0,
+          "maximum": 10000,
+          "minimum": 0,
+          "title": "Offset",
+          "type": "integer"
+        },
+        "op": {
+          "const": "memory_list",
+          "title": "Op",
+          "type": "string"
+        },
+        "status": {
+          "default": "all",
+          "enum": [
+            "all",
+            "candidate",
+            "conflict",
+            "confirmed",
+            "rejected",
+            "superseded"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op"
+      ],
+      "title": "MemoryList",
+      "type": "object"
+    },
+    "MemorySearch": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "memory_search",
+          "title": "Op",
+          "type": "string"
+        },
+        "query": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Query",
+          "type": "string"
+        },
+        "since": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Since"
+        },
+        "until": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Until"
+        }
+      },
+      "required": [
+        "op",
+        "query"
+      ],
+      "title": "MemorySearch",
+      "type": "object"
+    },
+    "PersonaConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "warmth": {
+          "default": 0.8,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Warmth",
+          "type": "number"
+        },
+        "liveliness": {
+          "default": 0.6,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Liveliness",
+          "type": "number"
+        },
+        "curiosity": {
+          "default": 0.7,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Curiosity",
+          "type": "number"
+        },
+        "playfulness": {
+          "default": 0.35,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Playfulness",
+          "type": "number"
+        },
+        "initiative": {
+          "default": 0.2,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Initiative",
+          "type": "number"
+        },
+        "response_length": {
+          "default": "balanced",
+          "enum": [
+            "short",
+            "balanced",
+            "detailed"
+          ],
+          "title": "Response Length",
+          "type": "string"
+        }
+      },
+      "title": "PersonaConfig",
+      "type": "object"
+    },
+    "Playback": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "started",
+            "finished",
+            "cancelled"
+          ],
+          "title": "State",
+          "type": "string"
+        }
+      },
+      "required": [
+        "state"
+      ],
+      "title": "Playback",
+      "type": "object"
+    },
+    "PreferencesPatch": {
+      "additionalProperties": false,
+      "properties": {
+        "do_not_disturb": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Do Not Disturb"
+        },
+        "autonomous": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Autonomous"
+        },
+        "night_rest": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Night Rest"
+        },
+        "study_interval_minutes": {
+          "anyOf": [
+            {
+              "maximum": 180,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Study Interval Minutes"
+        }
+      },
+      "title": "PreferencesPatch",
+      "type": "object"
+    },
+    "ReminderAdd": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "reminder_add",
+          "title": "Op",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "due_at": {
+          "format": "date-time",
+          "title": "Due At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "title",
+        "due_at"
+      ],
+      "title": "ReminderAdd",
+      "type": "object"
+    },
+    "ReminderDecision": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "enum": [
+            "reminder_confirm",
+            "reminder_cancel",
+            "reminder_ack"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "id"
+      ],
+      "title": "ReminderDecision",
+      "type": "object"
+    },
+    "ReminderList": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "reminder_list",
+          "title": "Op",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op"
+      ],
+      "title": "ReminderList",
+      "type": "object"
+    },
+    "Scene": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "enum": [
+            "normal",
+            "study",
+            "quiet",
+            "rest"
+          ],
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Scene",
+      "type": "object"
+    },
+    "Temperature": {
+      "additionalProperties": false,
+      "properties": {
+        "celsius": {
+          "maximum": 125,
+          "minimum": -40,
+          "title": "Celsius",
+          "type": "number"
+        },
+        "safety_stop": {
+          "default": false,
+          "title": "Safety Stop",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "celsius"
+      ],
+      "title": "Temperature",
+      "type": "object"
+    },
+    "TextInput": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "speak": {
+          "default": false,
+          "title": "Speak",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "TextInput",
+      "type": "object"
+    },
+    "Touch": {
+      "additionalProperties": false,
+      "properties": {
+        "area": {
+          "enum": [
+            "head",
+            "back"
+          ],
+          "title": "Area",
+          "type": "string"
+        },
+        "strength": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Strength",
+          "type": "number"
+        }
+      },
+      "required": [
+        "area"
+      ],
+      "title": "Touch",
+      "type": "object"
+    },
+    "UpActionRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "action_request",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Action"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpActionRequest",
+      "type": "object"
+    },
+    "UpActionResult": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "action_result",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/ActionResult"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpActionResult",
+      "type": "object"
+    },
+    "UpAudioAck": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "audio_ack",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/AudioAck"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpAudioAck",
+      "type": "object"
+    },
+    "UpBattery": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "battery_status",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Battery"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpBattery",
+      "type": "object"
+    },
+    "UpBodyStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "body_status",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/BodyStatus"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpBodyStatus",
+      "type": "object"
+    },
+    "UpCancelAck": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "cancel_ack",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/CancelAck"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpCancelAck",
+      "type": "object"
+    },
+    "UpDevice": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "device_status",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/DeviceStatus"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpDevice",
+      "type": "object"
+    },
+    "UpFeedback": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "interaction_feedback",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Feedback"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpFeedback",
+      "type": "object"
+    },
+    "UpIdleAdvance": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "idle_advance",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/IdleAdvance"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpIdleAdvance",
+      "type": "object"
+    },
+    "UpInterrupt": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "interrupt",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Interrupt"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpInterrupt",
+      "type": "object"
+    },
+    "UpLibrary": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "library_request",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "discriminator": {
+            "mapping": {
+              "document_delete": "#/$defs/DocumentDelete",
+              "document_import": "#/$defs/DocumentImport",
+              "document_list": "#/$defs/DocumentList",
+              "document_permission": "#/$defs/DocumentPermission",
+              "document_read": "#/$defs/DocumentRead",
+              "history_delete": "#/$defs/HistoryDelete",
+              "history_list": "#/$defs/HistoryList",
+              "history_read": "#/$defs/HistoryRead",
+              "knowledge_query": "#/$defs/KnowledgeQuery",
+              "mcp_request": "#/$defs/MCPRequest",
+              "memory_add": "#/$defs/MemoryAdd",
+              "memory_decide": "#/$defs/MemoryDecision",
+              "memory_delete": "#/$defs/MemoryDelete",
+              "memory_edit": "#/$defs/MemoryEdit",
+              "memory_list": "#/$defs/MemoryList",
+              "memory_search": "#/$defs/MemorySearch",
+              "reminder_ack": "#/$defs/ReminderDecision",
+              "reminder_add": "#/$defs/ReminderAdd",
+              "reminder_cancel": "#/$defs/ReminderDecision",
+              "reminder_confirm": "#/$defs/ReminderDecision",
+              "reminder_list": "#/$defs/ReminderList"
+            },
+            "propertyName": "op"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/MemoryList"
+            },
+            {
+              "$ref": "#/$defs/MemoryAdd"
+            },
+            {
+              "$ref": "#/$defs/MemoryDecision"
+            },
+            {
+              "$ref": "#/$defs/MemoryEdit"
+            },
+            {
+              "$ref": "#/$defs/MemoryDelete"
+            },
+            {
+              "$ref": "#/$defs/MemorySearch"
+            },
+            {
+              "$ref": "#/$defs/HistoryList"
+            },
+            {
+              "$ref": "#/$defs/HistoryRead"
+            },
+            {
+              "$ref": "#/$defs/HistoryDelete"
+            },
+            {
+              "$ref": "#/$defs/DocumentList"
+            },
+            {
+              "$ref": "#/$defs/DocumentImport"
+            },
+            {
+              "$ref": "#/$defs/DocumentDelete"
+            },
+            {
+              "$ref": "#/$defs/DocumentPermission"
+            },
+            {
+              "$ref": "#/$defs/DocumentRead"
+            },
+            {
+              "$ref": "#/$defs/KnowledgeQuery"
+            },
+            {
+              "$ref": "#/$defs/ReminderList"
+            },
+            {
+              "$ref": "#/$defs/ReminderAdd"
+            },
+            {
+              "$ref": "#/$defs/ReminderDecision"
+            },
+            {
+              "$ref": "#/$defs/MCPRequest"
+            }
+          ],
+          "title": "Payload"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpLibrary",
+      "type": "object"
+    },
+    "UpPersona": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "persona_update",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/PersonaConfig"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpPersona",
+      "type": "object"
+    },
+    "UpPersonaReset": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "persona_reset",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Empty"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpPersonaReset",
+      "type": "object"
+    },
+    "UpPing": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "ping",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Empty"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpPing",
+      "type": "object"
+    },
+    "UpPlayback": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "playback_status",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Playback"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpPlayback",
+      "type": "object"
+    },
+    "UpPreferences": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "companion_settings",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/PreferencesPatch"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpPreferences",
+      "type": "object"
+    },
+    "UpScene": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "scene_update",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Scene"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpScene",
+      "type": "object"
+    },
+    "UpTemperature": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "temperature_status",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Temperature"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpTemperature",
+      "type": "object"
+    },
+    "UpText": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "text_input",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TextInput"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpText",
+      "type": "object"
+    },
+    "UpTouch": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "touch",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Touch"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpTouch",
+      "type": "object"
+    },
+    "UpVoice": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "voice_input",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/VoiceInput"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpVoice",
+      "type": "object"
+    },
+    "UpWakeup": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "wakeup",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Empty"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload"
+      ],
+      "title": "UpWakeup",
+      "type": "object"
+    },
+    "VoiceInput": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "start",
+            "stop"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "codec": {
+          "default": "opus",
+          "enum": [
+            "opus",
+            "pcm_s16le"
+          ],
+          "title": "Codec",
+          "type": "string"
+        },
+        "sample_rate": {
+          "default": 16000,
+          "enum": [
+            16000,
+            24000,
+            48000
+          ],
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "channels": {
+          "const": 1,
+          "default": 1,
+          "title": "Channels",
+          "type": "integer"
+        },
+        "frame_duration_ms": {
+          "default": 60,
+          "enum": [
+            20,
+            40,
+            60
+          ],
+          "title": "Frame Duration Ms",
+          "type": "integer"
+        },
+        "source": {
+          "default": "microphone",
+          "enum": [
+            "microphone",
+            "fixture"
+          ],
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "state"
+      ],
+      "title": "VoiceInput",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "action_request": "#/$defs/UpActionRequest",
+      "action_result": "#/$defs/UpActionResult",
+      "audio_ack": "#/$defs/UpAudioAck",
+      "battery_status": "#/$defs/UpBattery",
+      "body_status": "#/$defs/UpBodyStatus",
+      "cancel_ack": "#/$defs/UpCancelAck",
+      "companion_settings": "#/$defs/UpPreferences",
+      "device_status": "#/$defs/UpDevice",
+      "idle_advance": "#/$defs/UpIdleAdvance",
+      "interaction_feedback": "#/$defs/UpFeedback",
+      "interrupt": "#/$defs/UpInterrupt",
+      "library_request": "#/$defs/UpLibrary",
+      "persona_reset": "#/$defs/UpPersonaReset",
+      "persona_update": "#/$defs/UpPersona",
+      "ping": "#/$defs/UpPing",
+      "playback_status": "#/$defs/UpPlayback",
+      "scene_update": "#/$defs/UpScene",
+      "temperature_status": "#/$defs/UpTemperature",
+      "text_input": "#/$defs/UpText",
+      "touch": "#/$defs/UpTouch",
+      "voice_input": "#/$defs/UpVoice",
+      "wakeup": "#/$defs/UpWakeup"
+    },
+    "propertyName": "type"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/UpText"
+    },
+    {
+      "$ref": "#/$defs/UpVoice"
+    },
+    {
+      "$ref": "#/$defs/UpWakeup"
+    },
+    {
+      "$ref": "#/$defs/UpTouch"
+    },
+    {
+      "$ref": "#/$defs/UpBattery"
+    },
+    {
+      "$ref": "#/$defs/UpTemperature"
+    },
+    {
+      "$ref": "#/$defs/UpDevice"
+    },
+    {
+      "$ref": "#/$defs/UpPlayback"
+    },
+    {
+      "$ref": "#/$defs/UpActionResult"
+    },
+    {
+      "$ref": "#/$defs/UpInterrupt"
+    },
+    {
+      "$ref": "#/$defs/UpActionRequest"
+    },
+    {
+      "$ref": "#/$defs/UpPing"
+    },
+    {
+      "$ref": "#/$defs/UpAudioAck"
+    },
+    {
+      "$ref": "#/$defs/UpPersona"
+    },
+    {
+      "$ref": "#/$defs/UpPersonaReset"
+    },
+    {
+      "$ref": "#/$defs/UpPreferences"
+    },
+    {
+      "$ref": "#/$defs/UpScene"
+    },
+    {
+      "$ref": "#/$defs/UpFeedback"
+    },
+    {
+      "$ref": "#/$defs/UpIdleAdvance"
+    },
+    {
+      "$ref": "#/$defs/UpLibrary"
+    },
+    {
+      "$ref": "#/$defs/UpBodyStatus"
+    },
+    {
+      "$ref": "#/$defs/UpCancelAck"
+    }
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

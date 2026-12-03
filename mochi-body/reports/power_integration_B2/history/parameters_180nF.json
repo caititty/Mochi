@@ -1,0 +1,31 @@
+{
+  "revision":"IP1",
+  "date":"2026-11-29",
+  "status":"INTEGRATED_PIN_NETWORK_CANDIDATE_NOT_RELEASED",
+  "battery_domain_V":[3.0,4.2],
+  "charge_authorization_link_population":"DNP",
+  "minimum_usb_grant_A":1.5,
+  "tps2553_R_ohm":37400,
+  "tps2553_table_current_min_typ_max_A":[0.6302,0.6960,0.7708],
+  "usb_control_current_pressure_A":0.020,
+  "source_class_policy":"Both 1.5A and 3A Rp qualify the same fixed input budget. Changes between them do not trip. Default/unattached/unknown revoke source health. This intentionally differs from historical B2.4 exact-grant-change locking.",
+  "phase_qualification_delay_ms":[180,300,420],
+  "timeout_CT_F":0.000000180,
+  "timeout_effective_capacitance_sensitivity":[0.9,1.0,1.1],
+  "timeout_table_min_typ_max_ms":[620,1030,1440],
+  "logic_input_leakage_sensitivity_A":0.000005,
+  "open_drain_leakage_sensitivity_A":0.000000300,
+  "logic_low_screening_limit_V":0.8,
+  "strong_pulldown_ohm":10000,
+  "monitor_pullup_ohm":10000,
+  "static_health_inputs":["UV_RUN_OK_N","PACK_TEMP_OK_N","CORE_TEMP_OK_N","SW_LOOP_OK_N","INPUT_OVP_FLT_N","INPUT_ILIM_FLT_N","CM_SOURCE_STATIC_OK"],
+  "limits":[
+    "Pin-network integration and ideal gate/timer analysis are not physical hardware, SPICE, asynchronous timing or safety approval.",
+    "RIP1 charge authorization link and legacy R39 run link remain DNP; actual declared build cannot operate or charge.",
+    "A second aggregation path handles the specific CS_HEALTH_OK wire stuck-high counterexample under truthful upstream inputs; shared sensors/gates/common faults remain unqualified.",
+    "CM1 false-normal divider/CC cases, remote thermal IC stuck-normal, alternative returns, actual pack NTC/PCM and battery recovery remain open.",
+    "Fixed minimum-grant policy and local acknowledgment are explicit candidate changes from historical B2.4; old host tests do not validate this circuit's policy.",
+    "Timer table bounds and capacitance sweeps are conditional; actual bias/temperature/leakage, output loading, startup and propagation remain unqualified.",
+    "PCB area, IC count, passive MPNs, ESD/TVS, I2C isolation, host branches and mechanical/thermal fit are not closed."
+  ]
+}

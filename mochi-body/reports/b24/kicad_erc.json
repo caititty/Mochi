@@ -1,0 +1,147 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T11:13:54",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'CHASSIS_TBD'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 63.5
+                            },
+                            "uuid": "cc164665-5617-5620-83fa-d819dabb9594"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'MAIN_5V'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 130.81
+                            },
+                            "uuid": "60fe3198-ab3a-5c62-ab6a-06daedf59b71"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/Charger - implementation OPEN/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/8902be71-b9f0-5d63-8512-25f0815da97d",
+            "violations": []
+        },
+        {
+            "path": "/USB input - qualification OPEN/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/329cb89b-0159-5bca-b017-29ff4d47850d",
+            "violations": []
+        },
+        {
+            "path": "/Main cutoff and local edge arm/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/8a4c885c-a7c7-568f-8500-66901b320535",
+            "violations": []
+        },
+        {
+            "path": "/Power ports and CC candidate/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/81d1c3e0-ab96-558a-b12f-823222d6fafa",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'CHASSIS_TBD'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 63.5
+                            },
+                            "uuid": "cc164665-5617-5620-83fa-d819dabb9594"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'MAIN_5V'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 130.81
+                            },
+                            "uuid": "60fe3198-ab3a-5c62-ab6a-06daedf59b71"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Switch receiver and filter/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/b4642fd4-6727-5815-b0f1-d9aa94fa1aca",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE switch - permanent EOL/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/43c55877-d84a-5c2a-9b35-71d840658767",
+            "violations": []
+        },
+        {
+            "path": "/OFF-seen and run health/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/d0f1f91f-94bf-5ca2-addc-36b0acf2b643",
+            "violations": []
+        },
+        {
+            "path": "/Run enable and raw USB veto/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/a399b875-5d4c-53e1-89f0-5b727f2b416d",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE PACK energized health/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/be850edd-674a-58ad-94e5-e79f741794a5",
+            "violations": []
+        },
+        {
+            "path": "/REMOTE CORE energized health/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/8deffc33-9858-5a03-9b52-0e3eea6e44dd",
+            "violations": []
+        },
+        {
+            "path": "/Charge CE candidate - controller OPEN/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/2bf70ca0-0a25-563b-bd42-97e02c566855",
+            "violations": []
+        },
+        {
+            "path": "/Ratiometric window comparators/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/78af8779-e91d-5dc0-8726-8d99eb05c3d4",
+            "violations": []
+        },
+        {
+            "path": "/Fault recovery requalification/",
+            "uuid_path": "/a20d0a20-1010-59e8-9e29-d0327d9ff7ab/682555a9-14a7-555f-8066-3ea13cd5401b",
+            "violations": []
+        }
+    ],
+    "source": "mochi_power_B24.kicad_sch"
+}

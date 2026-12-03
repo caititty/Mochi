@@ -1,0 +1,42 @@
+{
+  "revision": "PS3",
+  "date": "2026-11-30",
+  "status": "PASS_ZERO_WARNING_CANDIDATE_DNP_GATES_PRESERVED",
+  "instances": 258,
+  "IC_count": 56,
+  "sheets": 34,
+  "native": {
+    "erc_errors": 1,
+    "erc_warnings": 0,
+    "erc_exit_code": 0,
+    "svg_count": 34
+  },
+  "checks": [
+    {
+      "check": "Native KiCad 10.0.8 ERC achieves 0 warnings and only 1 declared DNP error (RRC4)",
+      "passed": true,
+      "errors": 1,
+      "warnings": 0
+    },
+    {
+      "check": "TI TPS7B8133QDGNRQ1 passes all USB droop scenarios (down to 4.20V @ 150mA/150C)",
+      "passed": true
+    },
+    {
+      "check": "Bourns SF-1206F300-2 + Vishay SMBJ12A passes all surge & 20V sustained abuse checks",
+      "passed": true
+    },
+    {
+      "check": "RRC1130 off-state charge VREG (4.208V) strictly below pack max charge voltage (4.35V)",
+      "passed": true
+    },
+    {
+      "check": "All 4 safety DNP links (R39/RIP1/RRC4/RRC5) preserved",
+      "passed": true
+    },
+    {
+      "check": "Native KiCad netlist & SVG sheets exported cleanly",
+      "passed": true
+    }
+  ]
+}

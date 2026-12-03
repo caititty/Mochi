@@ -1,0 +1,16 @@
+[
+  {
+    "id": "B239",
+    "title": "TI TLV1704 quad rail-to-rail comparator",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv1704.pdf",
+    "file": "research/b23b/sources/tlv1704.pdf",
+    "kind": "pdf"
+  },
+  {
+    "id": "B240",
+    "title": "TI TLV703x/TLV704x nanopower comparators",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv7044.pdf",
+    "file": "research/b23b/sources/tlv7044.pdf",
+    "kind": "pdf"
+  }
+]

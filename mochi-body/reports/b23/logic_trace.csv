@@ -1,0 +1,9 @@
+event,RUN_READY,RUN_OFF_SEEN,RUN_CLEAR_N_HW,LOCAL_ON_DEBOUNCED,RUN_ARMED,RUN_ALLOW_HW,BOOST_ALLOW_HW
+boot_on,1,0,0,1,0,0,0
+local_off,1,1,1,0,0,0,0
+local_on,1,1,1,1,1,1,1
+usb_insert,0,0,0,1,0,0,0
+usb_remove,1,0,0,1,0,0,0
+wire_fault_fixture_off,1,1,1,0,0,0,0
+wire_fault_fixture_on,1,1,1,1,1,1,1
+common_wire_open_UNRESOLVED,1,1,1,1,1,1,1

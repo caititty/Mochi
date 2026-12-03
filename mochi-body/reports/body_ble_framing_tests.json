@@ -1,0 +1,7 @@
+{
+  "result": "PASS",
+  "tests": 9,
+  "failures": 0,
+  "errors": 0,
+  "scope": "host BLE message framing only; no radio or crypto"
+}

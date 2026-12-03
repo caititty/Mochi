@@ -1,0 +1,185 @@
+{
+  "scope": "Artifact integrity only; candidate is not safety approved",
+  "files": [
+    {
+      "file": "config/charge_session_B2.json",
+      "sha256": "b3fba715013ed878941d549881e7b7ca7c2d3c84bbb525425b1b22618bda4779"
+    },
+    {
+      "file": "electronics/charge_session_B2.json",
+      "sha256": "1fa43e63f0ef21f2d67c7e7d59eeb4b6b6f644850195d32ed3b734dbbb47b97a"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/01_low_voltage.kicad_sch",
+      "sha256": "445271c294afa7ba32b5f4e2b77aeb94fa5e4aa3689382326bfe4e7ccdebfdba"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/02_requests.kicad_sch",
+      "sha256": "f16f317a321293dd5ef04efd5ff5d83f5b3ecaf9e354dab7231794bd38c88e4b"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/03_quiet_qualification.kicad_sch",
+      "sha256": "633b6a9d8eb133c02db220760dfea71996591de411a401380583d7e27def631d"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/04_session_latch.kicad_sch",
+      "sha256": "d36420cfb270a74701764565726536e3e9cc0e6dd60f6b981f160e6e9159d5e7"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/05_authorization.kicad_sch",
+      "sha256": "098aacb913018eb684a91e23dc8e58261bd9feb3cc6ddee678d79f388fdcf0ae"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/06_boundary.kicad_sch",
+      "sha256": "3a84e7dbcbc9e1d0dd8df1dbeb74168dd357eaf9ded97c1f407e44cb9d549050"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/Mochi_CS1.kicad_sym",
+      "sha256": "da1235639433b37764a09b601778453aa4f086d3fa0a42e7dec0e88fd607fb18"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_prl",
+      "sha256": "a30ca5d822db28228f8c934ddb2d4d87840b60315a3f8e954d71d6ca54880ef0"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/mochi_charge_session_B2.kicad_sch",
+      "sha256": "507fea3002d4b611e91457540d899c1ba2c40e8be9686d42ee0ade412e4246e0"
+    },
+    {
+      "file": "electronics/kicad_charge_session_B2/sym-lib-table",
+      "sha256": "04f17cbd112f9dfd6609f663b4b460564b70761f45aff06097fcb3a10272e040"
+    },
+    {
+      "file": "electronics/power_network_B24.json",
+      "sha256": "d6ce2640579ab68c84a739c074ee254b229d17fed3feaa5bdab12fdcd4904238"
+    },
+    {
+      "file": "output/B2_CHARGE_SESSION_REVIEW.html",
+      "sha256": "13aa26554a0424b3c003480b07492b1bf7fa4889a90c44679581ef7efa9cffd3"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-authorization.png",
+      "sha256": "a9c0cc9350bf23373fc00444345b28be070cdddd7dcb0efa78db1c964f84b3bd"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-authorization.svg",
+      "sha256": "eb7d217f8a602395e7a55d3d211d9bb8f84aee593c3634f6f91366991ffdf53c"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-boundary.png",
+      "sha256": "5d8b1016c8b75e3f4d34f385083d1654acdb983b80389a3bc626477fdc442aa6"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-boundary.svg",
+      "sha256": "1306e904bddde1c91dd4cacc96ee7b175defae0e83a44e205d62977e2f897e68"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-low_voltage.png",
+      "sha256": "cef36ccbc2baf763f75ca55e90626d4d8687114ec9c3257f75224e7003123760"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-low_voltage.svg",
+      "sha256": "a46bba93e78caa5978e9e869fd8f9e7f0d73a0a508b050213e60a6da35842ed1"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-quiet_qualification.png",
+      "sha256": "7639ad6c80da91757ce45172a760d5d24593702f1474db8bb1125796a927e76e"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-quiet_qualification.svg",
+      "sha256": "671b14d3c55b5dd3e7547553641abfe6d49027e492a61576cd8324a6963ebb5d"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-requests.png",
+      "sha256": "6da70560524c33497f79e7c7819cb41deb7bcb4d2b5047ea365d44c2b135a5cc"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-requests.svg",
+      "sha256": "907cb404a1b9de3a236558b99f79290075d725b9228747ee6cbade243c8c8e15"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-session_latch.png",
+      "sha256": "12d1ac6965c28691406aa9f367a2194bcae42006fc78e423ccaa75ebe5236b4d"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2-session_latch.svg",
+      "sha256": "3c7e2d2babb8d45bd5a8646b9367d2eabf9439b97c74e78e1df575bc3385fae5"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2.png",
+      "sha256": "4ce56f0820a2750314e6c2ed76b7cd5e993cc28f77a76c0ce2f77aa79f6e9277"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/mochi_charge_session_B2.svg",
+      "sha256": "af0ee037958b4865ad9f2b460791caee3b26de98a1a01c8fc4ccad20d2cbcf17"
+    },
+    {
+      "file": "output/electronics/charge_session_B2/netlist.xml",
+      "sha256": "dbe40b3698bb0f7a7c1cce08cb487fee51f1feaf5ec4155ef50ed27c31b1fb22"
+    },
+    {
+      "file": "reports/B2_charge_session_review.md",
+      "sha256": "c2007b795e0bd380d919c4bb676966f7ad7d260f20019e787aba833672108e21"
+    },
+    {
+      "file": "reports/charge_session_B2/checks.json",
+      "sha256": "8ee58e0774c0ebf07c13a3cd647f8fcd7b44f3645192b51bb363d709cfda906a"
+    },
+    {
+      "file": "reports/charge_session_B2/dc_pulldown_load.csv",
+      "sha256": "e31719ac4ab4baeafc013a1f19fa09ae66906940bdc469c563e475f88e3bfd1a"
+    },
+    {
+      "file": "reports/charge_session_B2/erc.json",
+      "sha256": "579efb69115b95ec7d8171f5d44c213fad150c927ce66fdac6b6565bcafb8397"
+    },
+    {
+      "file": "reports/charge_session_B2/session_trace.csv",
+      "sha256": "213aa4a390ce1e593e1e1562978218750387be40982dc87cfe20700828791a68"
+    },
+    {
+      "file": "research/charge_session_B2/bom_overrides.json",
+      "sha256": "1c6ee026311e9b5982dd8b159ea4963d9abd8683eb909469aa49c61f4f2c4617"
+    },
+    {
+      "file": "research/charge_session_B2/pin_audit.json",
+      "sha256": "fc47aa9088029f721e2b44885aedd1ad06f4fac67a2060e97bec1698c183019c"
+    },
+    {
+      "file": "scripts/build_charge_session_B2.py",
+      "sha256": "8b6b6faef7cdd0a6b24c8d685398bd0074330cab79fa739ddd3ee326d98473a5"
+    },
+    {
+      "file": "scripts/build_kicad_charge_monitor_B2.py",
+      "sha256": "f9fe25150a1670d4638415d47bd407956a93ec48e0a31f521406ebf6b8c25f7e"
+    },
+    {
+      "file": "scripts/build_kicad_charge_session_B2.py",
+      "sha256": "c724e3e82958df818cad81429f59031cb0dc9f7e54b4b6f1ba657c335f804b87"
+    },
+    {
+      "file": "scripts/build_kicad_power_B22.py",
+      "sha256": "89a1423ee1b7cac688149e48756ea3e8ed36c95d4e2cff3d1b8618630cbaed5d"
+    },
+    {
+      "file": "scripts/charge_session_model_B2.py",
+      "sha256": "ac35822a43aa20312ab40b282c3e20a7b9fdea888c479a3af150800890967ad4"
+    },
+    {
+      "file": "scripts/check_charge_session_B2.py",
+      "sha256": "31b6b6dabf40406cf5c3193ee973543469eb448de28229257e800861a56140ce"
+    },
+    {
+      "file": "scripts/kicad_network_review.py",
+      "sha256": "0c5b0622c84a093432ae7fc7eafce65ddc2c799d966d0a6b738cca120547bbb7"
+    },
+    {
+      "file": "scripts/write_charge_session_report_B2.py",
+      "sha256": "ff9feb969ee4ac6a26bfd3806ff758ee676e81d5d27416e2646ee0a0fdb2fdf2"
+    }
+  ]
+}

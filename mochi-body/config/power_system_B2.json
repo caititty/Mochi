@@ -1,0 +1,118 @@
+{
+  "revision": "PS1",
+  "date": "2026-11-30",
+  "status": "POWER_SYSTEM_AUX_I2C_HOST_BENCH_NOT_RELEASED",
+  "input_compact_network": "electronics/compact_sequencer_B2.json",
+  "input_compact_config": "config/compact_sequencer_B2.json",
+  "current_main_power_revision": "IP1",
+  "new_control_rail": "AON_CTRL_CANDIDATE",
+  "preserve_battery_endpoints": ["U1:13", "U1:14", "J2:P+", "R11:1", "C5:1"],
+  "proposed_physical_population": {
+    "R39": "DNP",
+    "RIP1": "DNP",
+    "RRC4": "DNP",
+    "RRC5": "DNP"
+  },
+  "aux_supply_split": {
+    "cc_branch": {
+      "ldo_ref": "U5",
+      "ldo_part": "TLV70433DBVR",
+      "rail": "VUSB_3V3",
+      "rated_A": 0.15,
+      "purpose": "Dedicated CC controller (U6 TUSB320), default BQ CE disable (U32/R22), and monitor inputs (UL1:V2, UCSQ1:INA+)"
+    },
+    "control_branch": {
+      "ldo_ref": "UAUX1",
+      "ldo_part": "TLV70433DBVR",
+      "pre_rail": "VAUX_3V3_PRE",
+      "limiter_ref": "UAUX2",
+      "limiter_part": "TPS2553DBVR",
+      "out_rail": "VAUX_USB_3V3",
+      "rilim_ohm": 210000,
+      "rilim_tolerance_fraction": 0.01,
+      "datasheet_ilim_min_typ_max_A": [0.11, 0.13, 0.15],
+      "datasheet_tios_blanking_min_typ_max_ms": [5.0, 7.5, 10.0],
+      "datasheet_irev_max_A": 1e-6,
+      "ldo_rated_A": 0.15,
+      "ldo_dropout_max_V_at_100mA_25C": 1.1,
+      "pre_cap_F": 1e-6,
+      "note": "TPS2553 RILIM=210kOhm is an exact datasheet-tabulated point (110mA min, 130mA typ, 150mA max over -40C to 105C). Clamps peak current drawn from UAUX1 to <=150mA even on steep 0.5ms startup; 35C/150mA TLV704 dropout at 4.48V raw USB remains an explicit open verification boundary."
+    }
+  },
+  "i2c_isolation": {
+    "ref": "UISO1",
+    "part": "TCA9406DCUR",
+    "source_id": "B236",
+    "vcca_rail": "HOST_3V3",
+    "vccb_rail": "HOST_5V_MCU",
+    "vcca_range_V": [1.65, 3.6],
+    "vccb_range_V": [2.3, 5.5],
+    "ioff_max_A": 2e-6,
+    "internal_pullup_ohm": 10000,
+    "bq_sda_scl_abs_max_V": 7.0,
+    "oe_pulldown_ohm": 100000,
+    "telemetry_stays_on_3v3_a_side": ["MAX17048", "TMP117_CORE", "TMP117_PACK"],
+    "sequencer_i2c_isolated": true,
+    "note": "Running: VCCA=3.3V <= VCCB=5.0V (1.7V margin); Host-off V1 charging: VCCA=0V, VCCB=0V, OE=0V -> both sides High-Z (Ioff<=2uA), zero backfeed into BQ25895."
+  },
+  "host_branches": {
+    "source_rail": "MAIN_5V",
+    "boost_module_ref": "J3",
+    "main_efuse_ref": "U4",
+    "pack_continuous_discharge_A": 3.0,
+    "vbat_scenarios_V": [3.0, 3.3, 3.7, 4.2],
+    "boost_eff_scenarios": [0.80, 0.85, 0.95],
+    "branches": [
+      {
+        "id": "MCU_DISPLAY_MIC_TOUCH",
+        "switch_ref": "UHOST1",
+        "part": "TPS2553DBVR",
+        "out_rail": "HOST_5V_MCU",
+        "flt_net": "HOST_MCU_FLT_N",
+        "connector_ref": "J_HOST_MCU",
+        "rilim_ohm": 20000,
+        "ilim_min_typ_max_A": [1.20, 1.295, 1.375],
+        "expected_nominal_A": 0.45,
+        "expected_peak_A": 0.85,
+        "loads": "Waveshare ESP32-S3-N16R8 + 2.4in ST7789 + INMP441 + TTP223 + 3.3V telemetry (MAX17048/TMP117)"
+      },
+      {
+        "id": "AUDIO_AMP",
+        "switch_ref": "UHOST2",
+        "part": "TPS2553DBVR",
+        "out_rail": "HOST_5V_AUDIO",
+        "flt_net": "HOST_AUDIO_FLT_N",
+        "connector_ref": "J_HOST_AUDIO",
+        "rilim_ohm": 49900,
+        "ilim_min_typ_max_A": [0.475, 0.520, 0.565],
+        "expected_nominal_A": 0.25,
+        "expected_peak_A": 0.45,
+        "loads": "Adafruit MAX98357A #3006 + Same Sky CMS-28588N-L152 (8ohm 2W)"
+      },
+      {
+        "id": "TAIL_SERVO",
+        "switch_ref": "UHOST3",
+        "part": "TPS2553DBVR",
+        "out_rail": "HOST_5V_SERVO",
+        "flt_net": "HOST_SERVO_FLT_N",
+        "connector_ref": "J_HOST_SERVO",
+        "rilim_ohm": 49900,
+        "ilim_min_typ_max_A": [0.475, 0.520, 0.565],
+        "expected_nominal_A": 0.15,
+        "expected_peak_A": 0.50,
+        "loads": "TowerPro SG90 tail servo (stall capped <=0.565A to prevent MCU brownout; exact SG90 stall current unverified)"
+      }
+    ]
+  },
+  "known_gaps": [
+    "PS1 is an isolated power-system convergence bench; IP1 remains the current B2 main power pointer and all four links (R39, RIP1, RRC4, RRC5) remain DNP.",
+    "UAUX1 (TLV70433DBVR) dropout max 1.1V is only tabulated at 100mA and 25C; at 4.48V raw USB minimum (1.18V headroom), 35C/110-150mA soft-charge dropout and plush thermal dissipation remain open B4/B7 items.",
+    "VBUS_TVS (surge clamping above 24-30V), SHIELD_TERMINATION (CHASSIS_TBD retains 2 KiCad ERC warnings), and CC_COORDINATION port-level ESD remain open.",
+    "Remote TMP390 failed-normal sensor faults and common upstream power/sensor faults remain unmitigated in logic.",
+    "LP954896 pack revision/NTC/PCM recovery evidence remains open (pack_recovery_evidence_complete=false; RRC5 DNP).",
+    "Simultaneous worst-case 3-branch 5V limit sum (2.505A) would exceed LP954896 3.0A continuous battery current at 3.0V/85% boost efficiency if all three branches hit ILIM simultaneously; U4 MAIN_ILM battery-side eFuse and actual SG90/audio peak measurement remain required.",
+    "LTC2937 offline EEPROM bench programming workflow, exact passive/connector MPNs, PCB layout fit in 90mm core depth, and B7 physical safety/thermal testing remain open."
+  ],
+  "safety_approval": false,
+  "manufacturing_release": false
+}

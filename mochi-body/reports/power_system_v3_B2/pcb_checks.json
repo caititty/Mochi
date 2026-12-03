@@ -1,0 +1,110 @@
+{
+  "revision": "PS3-PCB2",
+  "date": "2026-11-30",
+  "status": "FULLY_ROUTED_DRC_ZERO_ERRORS_JLCPCB_PACKAGE_READY_PHYSICAL_BENCH_OPEN",
+  "safety_approval": false,
+  "manufacturing_release": false,
+  "board_mm": {
+    "width": 46.0,
+    "height": 36.0,
+    "thickness": 1.6,
+    "layers": 6,
+    "stackup": "JLCPCB JLC06161H-3313 6L FR-4 ENIG POFV",
+    "mounting_holes": "4x M2 (2.2mm drill) at 3mm corner inset"
+  },
+  "placement": {
+    "total_components": 258,
+    "front_count": 114,
+    "back_count": 144,
+    "front_alley_mm": 0.32,
+    "back_alley_mm": 0.32,
+    "front_courtyard_utilization_pct": 42.9,
+    "back_courtyard_utilization_pct": 40.7
+  },
+  "routing": {
+    "router": "scripts/ps3_pcb_router.cpp (C++17 6-Layer Dual-Plane POFV Router)",
+    "total_nets": 163,
+    "routed_segments": 5861,
+    "routed_vias": 1157,
+    "thermal_vias": 8,
+    "stats": {
+      "gnd_routed": 179,
+      "gnd_failed": 0,
+      "aon_routed": 119,
+      "aon_failed": 0,
+      "nets": 161,
+      "iters": 3,
+      "conflicts": 0,
+      "unrouted": 0
+    }
+  },
+  "drc": {
+    "violation_errors": 0,
+    "violation_warnings": 0,
+    "courtyard_violations": 0,
+    "clearance_violations": 0,
+    "unconnected_signal_items_remaining": 0,
+    "drc_exit_code": 0,
+    "note": "100% routed 6-layer POFV with native KiCad 10.0.8 DRC verification (0 errors / 0 warnings / 0 unconnected); physical bench bring-up per docs/PS3_DIY_BRINGUP_SOP.md with R39/RIP1/RRC4/RRC5 DNP remains mandatory before installing battery."
+  },
+  "exports": {
+    "kicad_pcb": {
+      "file": "electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_pcb",
+      "bytes": 4020302,
+      "sha256": "01ec583089984654c105d89cc25e5ad988c0d5a2e75c34c91297ab3171934407"
+    },
+    "gerber_zip": {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_gerber_PS3_6L_46x36mm.zip",
+      "bytes": 636663,
+      "sha256": "7c407d0265e552b3f0a52cf7dfceafdf24a3e19e9bfc88fa8fa67d6c420afcca",
+      "files": 16
+    },
+    "bom_csv": {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_bom_PS3.csv",
+      "bytes": 3501,
+      "sha256": "dc68271e899ac67c883030be7d28dbfd2fd2a8908278515c6cb0633073e968d6"
+    },
+    "cpl_csv": {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_cpl_PS3.csv",
+      "bytes": 9591,
+      "sha256": "2cd1685413562fd4a50e9bb77033b094607db77fc29f52216d4a2ff51003bef6",
+      "placed_rows": 254
+    },
+    "step_3d": {
+      "file": "output/cad/core_rrc1130_B3_MD2/ps3_power_pcb_46x36mm.step",
+      "bytes": 14929,
+      "sha256": "27cd9ed42437590e470c265b6b56ba91956d4618bd7fa6fc4abfa75bb18239ab"
+    },
+    "svg_top": "output/electronics/ps3_pcb_B2/ps3_pcb_top.svg",
+    "svg_in1_gnd": "output/electronics/ps3_pcb_B2/ps3_pcb_in1_gnd.svg",
+    "svg_in2_sig_h": "output/electronics/ps3_pcb_B2/ps3_pcb_in2_sig_h.svg",
+    "svg_in3_sig_v": "output/electronics/ps3_pcb_B2/ps3_pcb_in3_sig_v.svg",
+    "svg_in4_aon": "output/electronics/ps3_pcb_B2/ps3_pcb_in4_aon.svg",
+    "svg_bottom": "output/electronics/ps3_pcb_B2/ps3_pcb_bottom.svg"
+  },
+  "checks": [
+    {
+      "check": "All 258 PS3 components placed cleanly on 46.0 x 36.0 mm 6-layer board",
+      "passed": true,
+      "front": 114,
+      "back": 144,
+      "front_alley_mm": 0.32,
+      "back_alley_mm": 0.32
+    },
+    {
+      "check": "100% net connectivity achieved (0 unconnected items in native KiCad DRC)",
+      "passed": true,
+      "unconnected": 0
+    },
+    {
+      "check": "Zero DRC errors and zero DRC warnings in native KiCad 10.0.8",
+      "passed": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "check": "JLCPCB 6L Gerber zip, Excellon drill, BOM CSV, CPL CSV, 6-layer SVGs & 3D STEP exported",
+      "passed": true
+    }
+  ]
+}

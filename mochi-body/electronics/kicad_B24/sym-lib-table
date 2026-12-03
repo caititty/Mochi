@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "Mochi_B24") (type "KiCad") (uri "${KIPRJMOD}/Mochi_B24.kicad_sym") (options "") (descr "Supervised-loop candidate symbols")))

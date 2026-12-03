@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "scope": "Artifact integrity only; no safety/manufacturing approval",
+  "checks": [
+    {
+      "check": "electronics/power_network_B24.json",
+      "pass": true
+    },
+    {
+      "check": "reports/B24_charge_review.md",
+      "pass": true
+    },
+    {
+      "check": "output/B24_POWER_REVIEW.html",
+      "pass": true
+    },
+    {
+      "check": "reports/b24/charge_review_checks.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b24/charge_tests.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b24/charge_trace.csv",
+      "pass": true
+    },
+    {
+      "check": "reports/b24/kicad_verification.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b24/kicad_erc.json",
+      "pass": true
+    },
+    {
+      "check": "reports/b24/candidate_instances.csv",
+      "pass": true
+    },
+    {
+      "check": "research/b24/pin_audit.json",
+      "pass": true
+    },
+    {
+      "check": "firmware/body/include/charge_sequence_model.hpp",
+      "pass": true
+    },
+    {
+      "check": "firmware/body/tests/charge_sequence_checks.cpp",
+      "pass": true
+    },
+    {
+      "check": "scripts/build_charge_network_B24.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/test_charge_sequence.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/build_kicad_power_B24.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/run_kicad_power_checks_B24.py",
+      "pass": true
+    },
+    {
+      "check": "scripts/review_charge_B24.py",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/01_charger.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/02_input.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/03_safety.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/04_ports.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/05_switch_rx.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/06_switch_eol.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/07_health.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/08_run.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/09_pack.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/10_core.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/11_windows.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/12_qual.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/13_ce.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/Mochi_B24.kicad_sym",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/mochi_power_B24.kicad_pro",
+      "pass": true
+    },
+    {
+      "check": "electronics/kicad_B24/mochi_power_B24.kicad_sch",
+      "pass": true
+    },
+    {
+      "check": "native pass and DNP preserved",
+      "pass": true
+    },
+    {
+      "check": "14 PNG previews",
+      "pass": true
+    },
+    {
+      "check": "CE review conditions pass with open design",
+      "pass": true
+    }
+  ],
+  "failures": []
+}

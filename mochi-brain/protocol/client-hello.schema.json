@@ -1,0 +1,56 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "device_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "pattern": "^[a-zA-Z0-9_.:-]+$",
+      "title": "Device Id",
+      "type": "string"
+    },
+    "type": {
+      "pattern": "^hello$",
+      "title": "Type",
+      "type": "string"
+    },
+    "protocol_version": {
+      "pattern": "^0\\.1-draft$",
+      "title": "Protocol Version",
+      "type": "string"
+    },
+    "session_id": {
+      "format": "uuid",
+      "title": "Session Id",
+      "type": "string"
+    },
+    "token": {
+      "maxLength": 128,
+      "minLength": 20,
+      "title": "Token",
+      "type": "string"
+    },
+    "audio_envelope": {
+      "anyOf": [
+        {
+          "const": "mochi-pcm-v1",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Audio Envelope"
+    }
+  },
+  "required": [
+    "device_id",
+    "type",
+    "protocol_version",
+    "session_id",
+    "token"
+  ],
+  "title": "ClientHello",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

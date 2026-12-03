@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="672" viewBox="0 0 1000 672">
+<rect width="100%" height="100%" fill="#faf6ed"/>
+<text x="30" y="30" font-size="20">Body concept depth diagnosis / NOT a verified new layout</text>
+<text x="30" y="85" font-size="13">servo</text>
+<rect x="597.5" y="70" width="170.0" height="18" fill="#bf613d"/>
+<text x="820" y="85" font-size="12">shift bound 17.50 mm</text>
+<text x="30" y="113" font-size="13">frame</text>
+<rect x="335.0" y="98" width="430.0" height="18" fill="#bf613d"/>
+<text x="820" y="113" font-size="12">shift bound 17.00 mm</text>
+<text x="30" y="141" font-size="13">servo_cradle</text>
+<rect x="587.5" y="126" width="165.0" height="18" fill="#bf613d"/>
+<text x="820" y="141" font-size="12">shift bound 14.50 mm</text>
+<text x="30" y="169" font-size="13">bottom_cover</text>
+<rect x="355.0" y="154" width="390.0" height="18" fill="#bf613d"/>
+<text x="820" y="169" font-size="12">shift bound 13.00 mm</text>
+<text x="30" y="197" font-size="13">battery_tray</text>
+<rect x="365.0" y="182" width="370.0" height="18" fill="#bf613d"/>
+<text x="820" y="197" font-size="12">shift bound 11.00 mm</text>
+<text x="30" y="225" font-size="13">battery_lid</text>
+<rect x="365.0" y="210" width="370.0" height="18" fill="#bf613d"/>
+<text x="820" y="225" font-size="12">shift bound 11.00 mm</text>
+<text x="30" y="253" font-size="13">boost</text>
+<rect x="652.0" y="238" width="76.00000000000001" height="18" fill="#bf613d"/>
+<text x="820" y="253" font-size="12">shift bound 9.60 mm</text>
+<text x="30" y="281" font-size="13">battery</text>
+<rect x="400.0" y="266" width="300.0" height="18" fill="#bf613d"/>
+<text x="820" y="281" font-size="12">shift bound 4.00 mm</text>
+<text x="30" y="309" font-size="13">charger</text>
+<rect x="572.5" y="294" width="125.0" height="18" fill="#bf613d"/>
+<text x="820" y="309" font-size="12">shift bound 3.50 mm</text>
+<text x="30" y="337" font-size="13">gauge</text>
+<rect x="549.25" y="322" width="101.49999999999999" height="18" fill="#568c83"/>
+<text x="820" y="337" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="365" font-size="13">speaker_retainer</text>
+<rect x="442.5" y="350" width="165.0" height="18" fill="#568c83"/>
+<text x="820" y="365" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="393" font-size="13">mcu</text>
+<rect x="523.0" y="378" width="73.0" height="18" fill="#568c83"/>
+<text x="820" y="393" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="421" font-size="13">speaker</text>
+<rect x="455.0" y="406" width="140.0" height="18" fill="#568c83"/>
+<text x="820" y="421" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="449" font-size="13">touch</text>
+<rect x="505.0" y="434" width="60.0" height="18" fill="#568c83"/>
+<text x="820" y="449" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="477" font-size="13">amp</text>
+<rect x="445.5" y="462" width="89.0" height="18" fill="#568c83"/>
+<text x="820" y="477" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="505" font-size="13">mic</text>
+<rect x="451.0" y="490" width="41.5" height="18" fill="#568c83"/>
+<text x="820" y="505" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="533" font-size="13">display</text>
+<rect x="242.25" y="518" width="92.24999999999997" height="18" fill="#568c83"/>
+<text x="820" y="533" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="561" font-size="13">screen_bracket</text>
+<rect x="310.0" y="546" width="20.0" height="18" fill="#568c83"/>
+<text x="820" y="561" font-size="12">shift bound 0.00 mm</text>
+<text x="30" y="589" font-size="13">mask_bezel</text>
+<rect x="230.0" y="574" width="7.000000000000028" height="18" fill="#568c83"/>
+<text x="820" y="589" font-size="12">shift bound 0.00 mm</text>
+<path d="M680.0,45 V612" stroke="#aa302b" stroke-dasharray="5 4"/>
+<text x="30" y="632" font-size="14">Fixed front -64.00 mm; 90 mm target rear 26.00 mm; current depth 107.50 mm.</text>
+</svg>

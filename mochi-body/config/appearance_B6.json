@@ -1,0 +1,69 @@
+{
+  "revision": "B6-AP1",
+  "date": "2026-11-30",
+  "status": "EDITABLE_VIRTUAL_APPEARANCE_CONCEPT_NOT_SEWING_PATTERN",
+  "reference_authority": [
+    "references/01_Original_Multiangle.png",
+    "references/02_Original_Six_Views_and_Expressions.png",
+    "references/README_设计说明.txt"
+  ],
+  "internal_core_baseline": "config/core_depth_B3.json",
+  "palette": {
+    "body_cream": "#f3e3ca",
+    "body_shade": "#e7d2b3",
+    "ear_caramel": "#d7a574",
+    "tail_caramel": "#d5a270",
+    "bow_mint": "#95c2a3",
+    "bow_knot": "#7dae8d",
+    "visor_black": "#17141d",
+    "eye_purple_outer": "#8c57e0",
+    "eye_purple_inner": "#cfaeff",
+    "eye_sparkle": "#ffffff",
+    "mouth_coral": "#f27880",
+    "paw_pad_pink": "#e7b2b0",
+    "bottom_panel_cream": "#e5d4ba"
+  },
+  "geometry": {
+    "body_datum_mm": [150.0, 136.0, 150.0],
+    "body_center_mm": [0.0, 0.0, 75.0],
+    "bottom_flat_cut_z_mm": 4.0,
+    "ears": {
+      "size_mm": [24.0, 44.0, 74.0],
+      "centers_mm": [[-69.0, -4.0, 90.0], [69.0, -4.0, 90.0]],
+      "tilt_deg": 10.0
+    },
+    "bow": {
+      "lobe_size_mm": [28.0, 15.0, 18.0],
+      "lobe_centers_mm": [[-14.5, -6.0, 152.0], [14.5, -6.0, 152.0]],
+      "knot_size_mm": [12.0, 13.0, 14.0],
+      "knot_center_mm": [0.0, -6.0, 151.0]
+    },
+    "front_paws": {
+      "size_mm": [28.0, 26.0, 24.0],
+      "centers_mm": [[-28.0, -44.0, 14.0], [28.0, -44.0, 14.0]]
+    },
+    "rear_paws": {
+      "size_mm": [26.0, 24.0, 20.0],
+      "centers_mm": [[-28.0, 32.0, 12.0], [28.0, 32.0, 12.0]]
+    },
+    "tail_puff": {
+      "radius_mm": 15.0,
+      "center_mm": [0.0, 68.0, 44.0],
+      "alignment_note": "Matches low rear tail puff in references 01/02 (Z=44mm); B3-CD1 concept rigid linkage tip currently reaches Z=59mm, so final flexible tail coupling length/drop will bridge the 15mm vertical offset in B3/B7."
+    },
+    "bottom_panel": {
+      "size_mm": [42.0, 22.0, 4.0],
+      "center_mm": [0.0, -2.0, 5.0]
+    }
+  },
+  "target_exterior_bounds_mm": {
+    "body_width": [145, 150],
+    "width_with_ears": [160, 170],
+    "height_with_bow": [150, 165],
+    "depth_without_tail": [135, 150]
+  },
+  "limitations": [
+    "Parametric B-rep appearance model (CadQuery + Matplotlib) showing macro proportions, palette, visor expression, and alignment with B3-MD1 internal core; not a photorealistic fiber/fur simulation or textile sewing pattern.",
+    "Plush pile loft, zipper/Velcro removable cover seam, and optical visor transmissivity require physical sampling in B7."
+  ]
+}

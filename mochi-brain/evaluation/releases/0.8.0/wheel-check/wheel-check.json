@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "wheel": "mochi_brain-0.8.0-py3-none-any.whl",
+  "version": "0.8.0",
+  "offline_install": true,
+  "dependencies_from_existing_wheel_cache": true,
+  "isolated_environment": true,
+  "outside_checkout": true,
+  "packaged_frontend": true,
+  "doctor_smoke_schema": true,
+  "websocket_chat": true,
+  "isolated_document_worker": true,
+  "real_api_calls": 0,
+  "user_data_used": false
+}

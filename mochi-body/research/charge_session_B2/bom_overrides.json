@@ -1,0 +1,21 @@
+{
+  "revision":"B2-local-ack-latch-candidate",
+  "checked_date":"2026-11-29",
+  "items":{},
+  "new_items":[
+    {
+      "id":"E19",
+      "name":"本地确认恢复的充电会话锁存（候选电路分组，非现成模块）",
+      "manufacturer_part":"TLV6700DDCR x2; TPS3808G30DBVR x3; SN74LVC1G74DCUR; LVC2G08 x3 / 2G32 / 2G14 / 2G00; passive MPNs/PCB TBD",
+      "quantity":1,
+      "variant_quantities":{"wifi_ble_standard":1,"lte_counterfactual_evaluation":1},
+      "selection_status":"LOCAL_ACK_LATCH_CANDIDATE_NOT_INTEGRATED",
+      "verified_parameters":"43个候选/逻辑边界实例、12IC、独立7页原理图；低压/请求撤销资格后需现有本地开关OFF→ON；异常恢复或电源恢复本身不重新授权（理想器件图模型范围）",
+      "unresolved":"强化恢复策略为显式候选，非USB物理拔出证明；CS_HEALTH_OK及阶段时序、源等级变化、实际三路许可和主电源合图未实现；器件故障/异步毛刺、电平/负载、精确无源MPN、PCB面积及电热待评审",
+      "purchase_or_inquiry_url":"https://www.ti.com/product/SN74LVC1G74/part-details/SN74LVC1G74DCUR",
+      "source_ids":["BM01","B225","B226","B229","B230","B231","B235"],
+      "price":null,
+      "checked_date":"2026-11-29"
+    }
+  ]
+}

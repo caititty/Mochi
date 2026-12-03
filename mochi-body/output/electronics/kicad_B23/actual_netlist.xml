@@ -1,0 +1,4423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/kkie/toyPrograms/Mochi/mochi-body/electronics/kicad_B23/mochi_power_B23.kicad_sch</source>
+    <date>2026-11-28T20:47:43</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Mochi Body B2.3 candidate power</title>
+        <company/>
+        <rev>B2.3 DRAFT</rev>
+        <date>2026-11-28</date>
+        <source>mochi_power_B23.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/">
+      <title_block>
+        <title>Charger - charge logic OPEN</title>
+        <company/>
+        <rev>B2.3 DRAFT</rev>
+        <date>2026-11-28</date>
+        <source>01_charger.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/">
+      <title_block>
+        <title>USB input - qualification OPEN</title>
+        <company/>
+        <rev>B2.3 DRAFT</rev>
+        <date>2026-11-28</date>
+        <source>02_input.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/">
+      <title_block>
+        <title>Run cutoff and corrected sensor pins</title>
+        <company/>
+        <rev>B2.3 DRAFT</rev>
+        <date>2026-11-28</date>
+        <source>03_safety.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Ports and CC shunt candidate/" tstamps="/67a32d52-8906-5170-8d04-0a6ba6ca8e6b/">
+      <title_block>
+        <title>Ports and CC shunt candidate</title>
+        <company/>
+        <rev>B2.3 DRAFT</rev>
+        <date>2026-11-28</date>
+        <source>04_ports.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/SPDT NAND switch debounce/" tstamps="/4549ff21-6a56-52c1-a8db-1833f2ca6417/">
+      <title_block>
+        <title>SPDT NAND switch debounce</title>
+        <company/>
+        <rev>B2.3 DRAFT</rev>
+        <date>2026-11-28</date>
+        <source>05_switch.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/">
+      <title_block>
+        <title>Run health and OFF-seen latch</title>
+        <company/>
+        <rev>B2.3 DRAFT</rev>
+        <date>2026-11-28</date>
+        <source>06_health.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/">
+      <title_block>
+        <title>Local arm, raw USB veto, release link</title>
+        <company/>
+        <rev>B2.3 DRAFT</rev>
+        <date>2026-11-28</date>
+        <source>07_run.kicad_sch</source>
+        <comment number="1" value="Incomplete circuit: no manufacture/safety release"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>1uF 25V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>920374b7-056e-5517-bc67-ca32546c24e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10uF 25V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C2_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>f332d957-9faa-5dec-a09e-99fd27bd7ecf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>4.7uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C3_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>2db4b7f9-7ed1-5ee0-8ea7-9bf4edc878ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>0.047uF 25V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C4_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>6e5d2117-9542-507e-8474-fd6483446f51</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C5_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>0ef9e195-1587-5bf6-a22f-9df27fe19d45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C6_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>5f322342-0cb0-5a45-aa36-675baf7c4767</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>10uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C7_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>bbda3f8c-0295-5c51-9ecd-7e262d2e5805</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>IHLP2525CZER2R2M01</value>
+      <fields>
+        <field name="Source_IDs">B210</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="L1_device" description=""/>
+      <property name="Source_IDs" value="B210"/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>bcbb0abb-3547-5e2d-ba2f-362266cb30e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5970 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R1_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>840ee83c-2009-59b0-bb81-a10fc612d4a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>44700 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R2_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>cb4c8dff-113b-506c-a9b3-2e6de2385396</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>604 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R3_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>a9ad7eb8-81f3-5c7a-92bd-e2595803ccb6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R20_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>aacd1e9c-d4b8-5014-afe9-29f7b92436a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R21_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>d1b5278a-50ba-564e-bd1b-0b358274efd6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R22_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>a9bb9833-0240-5e89-9e2e-538862438496</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>4700 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R33_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>94c1a02a-ffc1-5f26-9b24-29ae2b52b38b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>4700 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R34_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>d22b7cd4-28e9-5b74-9046-6563c5e34822</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>BQ25895RTWR</value>
+      <fields>
+        <field name="Source_IDs">B209</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U1_device" description=""/>
+      <property name="Source_IDs" value="B209"/>
+      <property name="Sheetname" value="Charger - charge logic OPEN"/>
+      <property name="Sheetfile" value="01_charger.kicad_sch"/>
+      <sheetpath names="/Charger - charge logic OPEN/" tstamps="/bb379a06-50d7-5d34-823e-f7e349cf4a3a/"/>
+      <tstamps>5c1d9c92-7c51-5694-a75a-440e8b95c72f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>1uF 25V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C8_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>5e164dec-9e7d-5049-9e74-9aec6375ccb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C9_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>f8d27dc4-8865-560f-bfa4-b361e0a67668</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C10_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>236fd2d6-1336-59f9-a389-d8077eb5173a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>0.001uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C12_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>fc21035e-e355-540d-95b5-3af9869c6b66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>1uF 25V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C27_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>573a9bac-a9ea-5660-b718-2fa8eda90277</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>6650 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R4_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>ec6ca815-89fd-5973-bf33-5170564bc6d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>37400 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R5_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>2f43de46-29a7-568f-8bb9-087bb8a54c28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>357000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R7_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>f2cc087b-e9e0-58e8-970b-96ba0ddf7c95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R8_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>885ffa29-929a-5155-b36a-376659990d91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>887000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R17_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>a7aae99f-6981-5faa-92f3-edd75ae5a5aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R18_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>245c1a97-6fe6-5bbb-aa8c-5544088270f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R19_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>f5052321-4dd4-579f-8a21-f1c21a47a005</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R23_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>cbc14cc1-b051-5de9-89f9-f6e3723008a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R24_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>021aeeeb-cfb8-5f74-9988-665a3a6f51ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R29_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>e2374acf-5e38-5812-9023-e1bb70745d85</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R30_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>d83aede0-ad61-5470-b0c2-97ca3a617c0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS259470LRPWR</value>
+      <fields>
+        <field name="Source_IDs">B212</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U2_device" description=""/>
+      <property name="Source_IDs" value="B212"/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>6c93edfb-5496-5d7b-96f4-cbe4350791ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>TPS2553DBVR</value>
+      <fields>
+        <field name="Source_IDs">B224</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U3_device" description=""/>
+      <property name="Source_IDs" value="B224"/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>53553940-d652-5e6d-8831-4ef7a5bff329</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TLV70433DBVR</value>
+      <fields>
+        <field name="Source_IDs">B228</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U5_device" description=""/>
+      <property name="Source_IDs" value="B228"/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>86fb27d5-b8a2-5899-9027-c75ebc1c27c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>TUSB320LAIRWBR</value>
+      <fields>
+        <field name="Source_IDs">B211</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U6_device" description=""/>
+      <property name="Source_IDs" value="B211"/>
+      <property name="Sheetname" value="USB input - qualification OPEN"/>
+      <property name="Sheetfile" value="02_input.kicad_sch"/>
+      <sheetpath names="/USB input - qualification OPEN/" tstamps="/2d4d1e93-c64c-5760-b213-9f534b4f3859/"/>
+      <tstamps>d1f7a068-fd7f-5a5d-9ea9-70201fb44549</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>0.001uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C11_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>b3b304f3-20bf-5cff-8dec-1b8e9534c176</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>0.001uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C13_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>20b2062f-013c-549e-bea9-8737f1facdf8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1650 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R6_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>51ed064b-a29f-5d11-8dc4-b27c03f10f5d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>357000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R9_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>221d26fc-8b57-5b8c-89e3-6c1982d00386</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R10_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>feb371e5-b25b-5a64-adb8-993322bec2c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>66500 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R11_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>b39e867c-2381-574b-93fa-522514f35e8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R12_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>f336360f-8e16-564b-a22c-d1fbb6e4a4d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>2490 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R13_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>335b4832-858b-530f-bae4-27500747217d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>18700 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R14_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>36487891-d2e8-5416-834d-b3defbd0c0e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>3830 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R15_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>cbadfb85-2ead-532d-aeec-d2636930c5c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>24900 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R16_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>ac2f79b0-1c20-592f-b673-a379f0770407</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R25_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>09e7f70a-17cd-58e5-911a-9d01a8253e86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R26_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>5590b5a0-5161-51ef-b289-ea1d8d66d960</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R27_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>db73257f-9198-52f9-a126-7476d2d47d48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R28">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R28_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>4237098d-dbdd-558e-a8e4-173992c80c64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R31_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>0fd796f6-ef01-5b21-abd0-cc5c8740e8c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>1000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R32_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>d7ec80f6-e38e-5bed-a9c1-110d3a62a0f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R35_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>06e77acd-4124-57d6-9252-8828ef01a00f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS259470LRPWR</value>
+      <fields>
+        <field name="Source_IDs">B212</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U4_device" description=""/>
+      <property name="Source_IDs" value="B212"/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>3c969bb1-d046-5567-adfd-0ac8566f0ee1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>TPS3808G01DBVR</value>
+      <fields>
+        <field name="Source_IDs">B225</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U7_device" description=""/>
+      <property name="Source_IDs" value="B225"/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>c548a707-728f-5615-967d-9e9b0c0aa499</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>TMP390A2DRLR</value>
+      <fields>
+        <field name="Source_IDs">B213</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U8_device" description=""/>
+      <property name="Source_IDs" value="B213"/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>0ac6bf41-fed3-5b63-b5cc-aab4e7add1d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>TMP390A2DRLR</value>
+      <fields>
+        <field name="Source_IDs">B213</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U9_device" description=""/>
+      <property name="Source_IDs" value="B213"/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>1483bcae-809d-5dff-9217-283c449975f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U10">
+      <value>SN74LVC1G74DCUR</value>
+      <fields>
+        <field name="Source_IDs">B226</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U10_device" description=""/>
+      <property name="Source_IDs" value="B226"/>
+      <property name="Sheetname" value="Run cutoff and corrected sensor pins"/>
+      <property name="Sheetfile" value="03_safety.kicad_sch"/>
+      <sheetpath names="/Run cutoff and corrected sensor pins/" tstamps="/a00f23b5-9615-5679-a6fc-79a207b311de/"/>
+      <tstamps>3eea19e0-69a9-5747-a721-75d6561d3fca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>TPD2E2U06DCKR</value>
+      <fields>
+        <field name="Source_IDs">B238</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="D1_device" description=""/>
+      <property name="Source_IDs" value="B238"/>
+      <property name="Sheetname" value="Ports and CC shunt candidate"/>
+      <property name="Sheetfile" value="04_ports.kicad_sch"/>
+      <sheetpath names="/Ports and CC shunt candidate/" tstamps="/67a32d52-8906-5170-8d04-0a6ba6ca8e6b/"/>
+      <tstamps>053d134d-8620-5d4d-8f74-dbf432e85060</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>GCT USB4105-GF-A</value>
+      <fields>
+        <field name="Source_IDs">B220</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="J1_device" description=""/>
+      <property name="Source_IDs" value="B220"/>
+      <property name="Sheetname" value="Ports and CC shunt candidate"/>
+      <property name="Sheetfile" value="04_ports.kicad_sch"/>
+      <sheetpath names="/Ports and CC shunt candidate/" tstamps="/67a32d52-8906-5170-8d04-0a6ba6ca8e6b/"/>
+      <tstamps>3220f2c8-1bf0-5c75-adb0-2a58491d825f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="SHIELD"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>UNSELECTED / logical interface</value>
+      <fields>
+        <field name="Source_IDs">B201</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="J2_device" description=""/>
+      <property name="Source_IDs" value="B201"/>
+      <property name="Sheetname" value="Ports and CC shunt candidate"/>
+      <property name="Sheetfile" value="04_ports.kicad_sch"/>
+      <sheetpath names="/Ports and CC shunt candidate/" tstamps="/67a32d52-8906-5170-8d04-0a6ba6ca8e6b/"/>
+      <tstamps>68578c66-54fc-586a-9935-e5737b3f22ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="P+"/>
+            <pin num="P-"/>
+            <pin num="NTC"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Pololu U3V70F5 #2891</value>
+      <fields>
+        <field name="Source_IDs">S09,B234</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="J3_device" description=""/>
+      <property name="Source_IDs" value="S09,B234"/>
+      <property name="Sheetname" value="Ports and CC shunt candidate"/>
+      <property name="Sheetfile" value="04_ports.kicad_sch"/>
+      <sheetpath names="/Ports and CC shunt candidate/" tstamps="/67a32d52-8906-5170-8d04-0a6ba6ca8e6b/"/>
+      <tstamps>f5b57068-e2dd-51fe-8c2b-82e8e4abadfe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="VIN"/>
+            <pin num="GND"/>
+            <pin num="VOUT"/>
+            <pin num="EN"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C16_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="SPDT NAND switch debounce"/>
+      <property name="Sheetfile" value="05_switch.kicad_sch"/>
+      <sheetpath names="/SPDT NAND switch debounce/" tstamps="/4549ff21-6a56-52c1-a8db-1833f2ca6417/"/>
+      <tstamps>067a037b-3cbf-5606-9934-9dab656fc974</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>UNSELECTED / logical interface</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="J4_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="SPDT NAND switch debounce"/>
+      <property name="Sheetfile" value="05_switch.kicad_sch"/>
+      <sheetpath names="/SPDT NAND switch debounce/" tstamps="/4549ff21-6a56-52c1-a8db-1833f2ca6417/"/>
+      <tstamps>f8878e43-6f9d-59e5-b481-a68bb97652bd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="ON"/>
+            <pin num="OFF"/>
+            <pin num="COMMON"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R37_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="SPDT NAND switch debounce"/>
+      <property name="Sheetfile" value="05_switch.kicad_sch"/>
+      <sheetpath names="/SPDT NAND switch debounce/" tstamps="/4549ff21-6a56-52c1-a8db-1833f2ca6417/"/>
+      <tstamps>13aa1073-6ec6-531b-ac19-b3c5ce429919</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>10000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R38_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="SPDT NAND switch debounce"/>
+      <property name="Sheetfile" value="05_switch.kicad_sch"/>
+      <sheetpath names="/SPDT NAND switch debounce/" tstamps="/4549ff21-6a56-52c1-a8db-1833f2ca6417/"/>
+      <tstamps>609b555d-e87e-525f-8803-4bd8e6fbb656</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U13">
+      <value>SN74LVC2G00DCUR</value>
+      <fields>
+        <field name="Source_IDs">B235</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U13_device" description=""/>
+      <property name="Source_IDs" value="B235"/>
+      <property name="Sheetname" value="SPDT NAND switch debounce"/>
+      <property name="Sheetfile" value="05_switch.kicad_sch"/>
+      <sheetpath names="/SPDT NAND switch debounce/" tstamps="/4549ff21-6a56-52c1-a8db-1833f2ca6417/"/>
+      <tstamps>09c99e16-332e-5e22-b67b-a0f38a142856</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C14_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>2b17e2cd-90fa-5e17-9112-959da3e3ce58</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C15_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>eba67562-ded9-5362-86ea-34800d824f3c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C17_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>71c60495-2502-53d9-bfcc-78d3b5d2abdc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C18_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>dfde45b7-1334-555f-8577-1472fde33df8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C23_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>8868377f-801a-5618-8e43-109d05d30597</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C24_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>2c6723e2-24f8-521b-81ba-9840d52d6264</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C25_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>b455d5bb-2339-5087-8357-f401cc2820be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C26_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>639b3db3-d375-5ded-98dd-7c9f085d73a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>1uF 25V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C28_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>b8c5dac6-6a4f-5ffc-9e13-10d0fd7bd2a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>SN74LVC2G08DCUR</value>
+      <fields>
+        <field name="Source_IDs">B229</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U11_device" description=""/>
+      <property name="Source_IDs" value="B229"/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>8df61389-0503-521a-8245-499069f00bb7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U12">
+      <value>SN74LVC2G08DCUR</value>
+      <fields>
+        <field name="Source_IDs">B229</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U12_device" description=""/>
+      <property name="Source_IDs" value="B229"/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>1880c4bd-9dd1-5d50-809c-1b223a21df15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U14">
+      <value>SN74LVC2G00DCUR</value>
+      <fields>
+        <field name="Source_IDs">B235</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U14_device" description=""/>
+      <property name="Source_IDs" value="B235"/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>d145c3c3-2b8b-5a5b-b85d-1e7fdc58148b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U15">
+      <value>SN74LVC2G00DCUR</value>
+      <fields>
+        <field name="Source_IDs">B235</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U15_device" description=""/>
+      <property name="Source_IDs" value="B235"/>
+      <property name="Sheetname" value="Run health and OFF-seen latch"/>
+      <property name="Sheetfile" value="06_health.kicad_sch"/>
+      <sheetpath names="/Run health and OFF-seen latch/" tstamps="/8dc2a220-6c5d-5c2b-bef8-bca357204196/"/>
+      <tstamps>8e8b0354-c98d-53d0-abbf-b9b20e8e5964</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C19_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>bc2c481f-dbab-5286-bc35-d930e5ca7f17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C20_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>f5eb6745-e4c1-53ab-82c4-fef139b9a40e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C21_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>cd949ee8-889b-5701-b227-91ff72bdd740</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>0.1uF 10V</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="C22_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>6f80a105-d27b-5b03-998e-18f1d124a095</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>MMBT3904LT1G</value>
+      <fields>
+        <field name="Source_IDs">B237</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="Q1_device" description=""/>
+      <property name="Source_IDs" value="B237"/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>a7a4d3a5-9540-55de-8290-b1f71f234553</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>DNP release link - MPN TBD</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R39_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>143aed2c-ddfa-567a-a46c-0471f689b53b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R40_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>09ca4dee-7581-5e90-bc1e-4efe9fd0977a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>100000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R41_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>22c09a6c-91a9-5fe8-9eeb-040dd74993c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>1e+06 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R42_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>dcb5d9c7-ae99-5e8f-8d29-7159a6711ee7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>47000 ohm 1%</value>
+      <fields>
+        <field name="Source_IDs"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="R43_device" description=""/>
+      <property name="Source_IDs" value=""/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>78444cc3-8f52-55fd-aa4d-442bced5e2b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U16">
+      <value>SN74LVC2G08DCUR</value>
+      <fields>
+        <field name="Source_IDs">B229</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U16_device" description=""/>
+      <property name="Source_IDs" value="B229"/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>6e163402-bc11-5b64-967e-bfaafe5c0b26</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U17">
+      <value>SN74LVC2G08DCUR</value>
+      <fields>
+        <field name="Source_IDs">B229</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U17_device" description=""/>
+      <property name="Source_IDs" value="B229"/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>dbad120a-ed8b-5946-b179-8421bd69a10e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U18">
+      <value>SN74LVC1G17DBVR</value>
+      <fields>
+        <field name="Source_IDs">B227</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U18_device" description=""/>
+      <property name="Source_IDs" value="B227"/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>f0b91b12-20f8-5fff-84ae-7d6a89bcb6c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U19">
+      <value>SN74LVC1G17DBVR</value>
+      <fields>
+        <field name="Source_IDs">B227</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mochi_B23" part="U19_device" description=""/>
+      <property name="Source_IDs" value="B227"/>
+      <property name="Sheetname" value="Local arm, raw USB veto, release link"/>
+      <property name="Sheetfile" value="07_run.kicad_sch"/>
+      <sheetpath names="/Local arm, raw USB veto, release link/" tstamps="/8337d9fa-3a03-5b99-a1e5-2ad7015ebada/"/>
+      <tstamps>34fcd8e5-d666-5600-bae7-57440d9e8393</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Mochi_B23" part="C10_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C11_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.001uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C12_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.001uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C13_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.001uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C14_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C15_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C16_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C17_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C18_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C19_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C1_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1uF 25V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C20_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C21_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C22_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C23_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C24_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C25_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C26_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C27_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1uF 25V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C28_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1uF 25V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C2_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF 25V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C3_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">4.7uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C4_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.047uF 25V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C5_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C6_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C7_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C8_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1uF 25V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="C9_device">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1uF 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="D1_device">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TPD2E2U06DCKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IO1" type="passive"/>
+        <pin num="2" name="IO2" type="passive"/>
+        <pin num="3" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="J1_device">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">GCT USB4105-GF-A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="A1" type="passive"/>
+        <pin num="A4" name="A4" type="passive"/>
+        <pin num="A5" name="A5" type="passive"/>
+        <pin num="A6" name="A6" type="passive"/>
+        <pin num="A7" name="A7" type="passive"/>
+        <pin num="A8" name="A8" type="passive"/>
+        <pin num="A9" name="A9" type="passive"/>
+        <pin num="A12" name="A12" type="passive"/>
+        <pin num="B1" name="B1" type="passive"/>
+        <pin num="B4" name="B4" type="passive"/>
+        <pin num="B5" name="B5" type="passive"/>
+        <pin num="B6" name="B6" type="passive"/>
+        <pin num="B7" name="B7" type="passive"/>
+        <pin num="B8" name="B8" type="passive"/>
+        <pin num="B9" name="B9" type="passive"/>
+        <pin num="B12" name="B12" type="passive"/>
+        <pin num="SHIELD" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="J2_device">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">UNSELECTED / logical interface</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="NTC" name="NTC" type="passive"/>
+        <pin num="P+" name="P+" type="passive"/>
+        <pin num="P-" name="P-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="J3_device">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Pololu U3V70F5 #2891</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="EN" name="EN" type="input"/>
+        <pin num="GND" name="GND" type="power_in"/>
+        <pin num="VIN" name="VIN" type="power_in"/>
+        <pin num="VOUT" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="J4_device">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">UNSELECTED / logical interface</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="COMMON" name="common" type="passive"/>
+        <pin num="OFF" name="OFF_contact" type="passive"/>
+        <pin num="ON" name="ON_contact" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="L1_device">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">IHLP2525CZER2R2M01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="Q1_device">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">MMBT3904LT1G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="passive"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R10_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R11_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">66500 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R12_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R13_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">2490 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R14_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18700 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R15_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">3830 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R16_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">24900 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R17_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">887000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R18_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R19_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R1_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">5970 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R20_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R21_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R22_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R23_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R24_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R25_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R26_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R27_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R28_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R29_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R2_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">44700 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R30_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R31_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R32_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R33_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4700 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R34_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4700 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R35_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R37_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R38_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R39_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">DNP release link - MPN TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R3_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">604 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R40_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R41_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R42_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1e+06 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R43_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R4_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">6650 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R5_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">37400 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R6_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1650 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R7_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">357000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R8_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="R9_device">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">357000 ohm 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U10_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G74DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CLK" type="input"/>
+        <pin num="2" name="D" type="input"/>
+        <pin num="3" name="Q_N" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="Q" type="output"/>
+        <pin num="6" name="CLR_N" type="input"/>
+        <pin num="7" name="PRE_N" type="input"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U11_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC2G08DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U12_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC2G08DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U13_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC2G00DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U14_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC2G00DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U15_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC2G00DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U16_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC2G08DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U17_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC2G08DCUR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U18_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G17DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U19_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G17DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U1_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ25895RTWR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="power_in"/>
+        <pin num="2" name="D+" type="bidirectional"/>
+        <pin num="3" name="D-" type="bidirectional"/>
+        <pin num="4" name="STAT" type="open_collector"/>
+        <pin num="5" name="SCL" type="input"/>
+        <pin num="6" name="SDA" type="bidirectional"/>
+        <pin num="7" name="INT" type="open_collector"/>
+        <pin num="8" name="OTG" type="input"/>
+        <pin num="9" name="CE" type="input"/>
+        <pin num="10" name="ILIM" type="passive"/>
+        <pin num="11" name="TS" type="passive"/>
+        <pin num="12" name="QON" type="input"/>
+        <pin num="13" name="BAT" type="power_in"/>
+        <pin num="14" name="BAT" type="power_in"/>
+        <pin num="15" name="SYS" type="power_out"/>
+        <pin num="16" name="SYS" type="passive"/>
+        <pin num="17" name="PGND" type="power_in"/>
+        <pin num="18" name="PGND" type="power_in"/>
+        <pin num="19" name="SW" type="power_out"/>
+        <pin num="20" name="SW" type="passive"/>
+        <pin num="21" name="BTST" type="passive"/>
+        <pin num="22" name="REGN" type="power_out"/>
+        <pin num="23" name="PMID" type="power_out"/>
+        <pin num="24" name="DSEL" type="open_collector"/>
+        <pin num="25" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U2_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS259470LRPWR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="EN/UVLO" type="input"/>
+        <pin num="2" name="OVLO" type="input"/>
+        <pin num="3" name="AUXOFF" type="open_collector"/>
+        <pin num="4" name="FLT" type="open_collector"/>
+        <pin num="5" name="IN" type="power_in"/>
+        <pin num="6" name="OUT" type="power_out"/>
+        <pin num="7" name="dVdt" type="passive"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="ILM" type="passive"/>
+        <pin num="10" name="ITIMER" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U3_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS2553DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="FAULT" type="open_collector"/>
+        <pin num="5" name="ILIM" type="passive"/>
+        <pin num="6" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U4_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS259470LRPWR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="EN/UVLO" type="input"/>
+        <pin num="2" name="OVLO" type="input"/>
+        <pin num="3" name="AUXOFF" type="open_collector"/>
+        <pin num="4" name="FLT" type="open_collector"/>
+        <pin num="5" name="IN" type="power_in"/>
+        <pin num="6" name="OUT" type="power_out"/>
+        <pin num="7" name="dVdt" type="passive"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="ILM" type="passive"/>
+        <pin num="10" name="ITIMER" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U5_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV70433DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="IN" type="power_in"/>
+        <pin num="3" name="OUT" type="power_out"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="NC" type="no_connect"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U6_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TUSB320LAIRWBR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CC1" type="bidirectional"/>
+        <pin num="2" name="CC2" type="bidirectional"/>
+        <pin num="3" name="PORT" type="input"/>
+        <pin num="4" name="VBUS_DET" type="input"/>
+        <pin num="5" name="ADDR" type="input"/>
+        <pin num="6" name="OUT3" type="open_collector"/>
+        <pin num="7" name="OUT1" type="open_collector"/>
+        <pin num="8" name="OUT2" type="open_collector"/>
+        <pin num="9" name="ID" type="open_collector"/>
+        <pin num="10" name="GND" type="power_in"/>
+        <pin num="11" name="EN_N" type="input"/>
+        <pin num="12" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U7_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS3808G01DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET_N" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR_N" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U8_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TMP390A2DRLR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SETA" type="passive"/>
+        <pin num="2" name="SETB" type="passive"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="OUTB" type="open_collector"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTA" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mochi_B23" part="U9_device">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TMP390A2DRLR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SETA" type="passive"/>
+        <pin num="2" name="SETB" type="passive"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="OUTB" type="open_collector"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="OUTA" type="open_collector"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Mochi_B23">
+      <uri>${KIPRJMOD}/Mochi_B23.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="BOOST_ALLOW_HW" class="Default">
+      <node ref="J3" pin="EN" pinfunction="EN_EN" pintype="input"/>
+      <node ref="R32" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U19" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="2" name="BUILD_RUN_AUTH" class="Default">
+      <node ref="R39" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R40" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U17" pin="6" pinfunction="2B_6" pintype="input"/>
+    </net>
+    <net code="3" name="CC1_PORT" class="Default">
+      <node ref="D1" pin="1" pinfunction="IO1_1" pintype="passive"/>
+      <node ref="J1" pin="A5" pinfunction="A5_A5" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="CC1_1" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="CC2_PORT" class="Default">
+      <node ref="D1" pin="2" pinfunction="IO2_2" pintype="passive"/>
+      <node ref="J1" pin="B5" pinfunction="B5_B5" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="CC2_2" pintype="bidirectional"/>
+    </net>
+    <net code="5" name="CC_OUT1_N" class="Default">
+      <node ref="R18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U6" pin="7" pinfunction="OUT1_7" pintype="open_collector"/>
+    </net>
+    <net code="6" name="CC_OUT2_N" class="Default">
+      <node ref="R19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U6" pin="8" pinfunction="OUT2_8" pintype="open_collector"/>
+    </net>
+    <net code="7" name="CHARGE_ALLOW_HW" class="Default">
+      <node ref="R30" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="8" name="CHASSIS_TBD" class="Default">
+      <node ref="J1" pin="SHIELD" pinfunction="SHIELD_SHIELD" pintype="passive"/>
+    </net>
+    <net code="9" name="CHG_BOOT" class="Default">
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="BTST_21" pintype="passive"/>
+    </net>
+    <net code="10" name="CHG_CE_N" class="Default">
+      <node ref="R22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="CE_9" pintype="input"/>
+    </net>
+    <net code="11" name="CHG_ILIM" class="Default">
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="ILIM_10" pintype="passive"/>
+    </net>
+    <net code="12" name="CHG_IN" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VBUS_1" pintype="power_in"/>
+      <node ref="U3" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="13" name="CHG_INT_N" class="Default">
+      <node ref="R21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="INT_7" pintype="open_collector"/>
+    </net>
+    <net code="14" name="CHG_PMID" class="Default">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="PMID_23" pintype="power_out"/>
+    </net>
+    <net code="15" name="CHG_SCL_ISOLATED" class="Default">
+      <node ref="R33" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="SCL_5" pintype="input"/>
+    </net>
+    <net code="16" name="CHG_SDA_ISOLATED" class="Default">
+      <node ref="R34" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="SDA_6" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="CHG_STAT_N" class="Default">
+      <node ref="R20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="STAT_4" pintype="open_collector"/>
+    </net>
+    <net code="18" name="CHG_SW" class="Default">
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="SW_19" pintype="power_out"/>
+      <node ref="U1" pin="20" pinfunction="SW_20" pintype="passive"/>
+    </net>
+    <net code="19" name="CORE_COLD_SET" class="Default">
+      <node ref="R16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U9" pin="2" pinfunction="SETB_2" pintype="passive"/>
+    </net>
+    <net code="20" name="CORE_HOT_SET" class="Default">
+      <node ref="R15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U9" pin="1" pinfunction="SETA_1" pintype="passive"/>
+    </net>
+    <net code="21" name="CORE_TEMP_OK_N" class="Default">
+      <node ref="R27" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="U9" pin="4" pinfunction="OUTB_4" pintype="open_collector"/>
+      <node ref="U9" pin="6" pinfunction="OUTA_6" pintype="open_collector"/>
+    </net>
+    <net code="22" name="GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C23" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C24" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C25" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C26" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C27" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C28" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D1" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="J1" pin="A1" pinfunction="A1_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="A12_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="B1_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="B12_B12" pintype="passive"/>
+      <node ref="J2" pin="P-" pinfunction="P-_P-" pintype="passive"/>
+      <node ref="J3" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="J4" pin="COMMON" pinfunction="common_COMMON" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="E_2" pintype="passive"/>
+      <node ref="R10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R29" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R30" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R31" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R32" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R35" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R40" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R42" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="PGND_17" pintype="power_in"/>
+      <node ref="U1" pin="18" pinfunction="PGND_18" pintype="power_in"/>
+      <node ref="U1" pin="25" pinfunction="EP_25" pintype="power_in"/>
+      <node ref="U1" pin="8" pinfunction="OTG_8" pintype="input"/>
+      <node ref="U10" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U11" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U12" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U13" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U14" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U14" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="U14" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U15" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U16" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U17" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U18" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U19" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U2" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U4" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U6" pin="10" pinfunction="GND_10" pintype="power_in"/>
+      <node ref="U6" pin="11" pinfunction="EN_N_11" pintype="input"/>
+      <node ref="U6" pin="3" pinfunction="PORT_3" pintype="input"/>
+      <node ref="U7" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U8" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U9" pin="3" pinfunction="GND_3" pintype="power_in"/>
+    </net>
+    <net code="23" name="INPUT_ALLOW_HW" class="Default">
+      <node ref="R29" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="EN/UVLO_1" pintype="input"/>
+    </net>
+    <net code="24" name="INPUT_DVDT" class="Default">
+      <node ref="C12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="dVdt_7" pintype="passive"/>
+    </net>
+    <net code="25" name="INPUT_ILIM_FLT_N" class="Default">
+      <node ref="R24" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="FAULT_4" pintype="open_collector"/>
+    </net>
+    <net code="26" name="INPUT_ILM" class="Default">
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="ILM_9" pintype="passive"/>
+    </net>
+    <net code="27" name="INPUT_OVP_FLT_N" class="Default">
+      <node ref="R23" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="FLT_4" pintype="open_collector"/>
+    </net>
+    <net code="28" name="LOCAL_OFF_DEBOUNCED" class="Default">
+      <node ref="U13" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U13" pin="3" pinfunction="2Y_3" pintype="output"/>
+      <node ref="U14" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="29" name="LOCAL_ON_DEBOUNCED" class="Default">
+      <node ref="U10" pin="1" pinfunction="CLK_1" pintype="input"/>
+      <node ref="U13" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U13" pin="7" pinfunction="1Y_7" pintype="output"/>
+      <node ref="U17" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="30" name="MAIN_5V" class="Default">
+      <node ref="J3" pin="VOUT" pinfunction="VOUT_VOUT" pintype="power_out"/>
+    </net>
+    <net code="31" name="MAIN_BAT_LEVEL" class="Default">
+      <node ref="J3" pin="VIN" pinfunction="VIN_VIN" pintype="power_in"/>
+      <node ref="U4" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="32" name="MAIN_DVDT" class="Default">
+      <node ref="C13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="dVdt_7" pintype="passive"/>
+    </net>
+    <net code="33" name="MAIN_FLT_N" class="Default">
+      <node ref="R28" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U4" pin="4" pinfunction="FLT_4" pintype="open_collector"/>
+    </net>
+    <net code="34" name="MAIN_ILM" class="Default">
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="9" pinfunction="ILM_9" pintype="passive"/>
+    </net>
+    <net code="35" name="NTC_TS" class="Default">
+      <node ref="J2" pin="NTC" pinfunction="NTC_NTC" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="TS_11" pintype="passive"/>
+    </net>
+    <net code="36" name="OFF_SET_N" class="Default">
+      <node ref="U14" pin="7" pinfunction="1Y_7" pintype="output"/>
+      <node ref="U15" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="37" name="PACK_COLD_SET" class="Default">
+      <node ref="R14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U8" pin="2" pinfunction="SETB_2" pintype="passive"/>
+    </net>
+    <net code="38" name="PACK_HOT_SET" class="Default">
+      <node ref="R13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="SETA_1" pintype="passive"/>
+    </net>
+    <net code="39" name="PACK_TEMP_OK_N" class="Default">
+      <node ref="R26" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U8" pin="4" pinfunction="OUTB_4" pintype="open_collector"/>
+      <node ref="U8" pin="6" pinfunction="OUTA_6" pintype="open_collector"/>
+    </net>
+    <net code="40" name="REGN" class="Default">
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="REGN_22" pintype="power_out"/>
+    </net>
+    <net code="41" name="RUN_ALLOW_HW" class="Default">
+      <node ref="R31" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U17" pin="3" pinfunction="2Y_3" pintype="output"/>
+      <node ref="U19" pin="2" pinfunction="A_2" pintype="input"/>
+      <node ref="U4" pin="1" pinfunction="EN/UVLO_1" pintype="input"/>
+    </net>
+    <net code="42" name="RUN_ARMED" class="Default">
+      <node ref="U10" pin="5" pinfunction="Q_5" pintype="output"/>
+      <node ref="U16" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="43" name="RUN_CANDIDATE" class="Default">
+      <node ref="U17" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="U17" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="44" name="RUN_CLEAR_N_HW" class="Default">
+      <node ref="R35" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="CLR_N_6" pintype="input"/>
+      <node ref="U16" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="45" name="RUN_HEALTH" class="Default">
+      <node ref="U12" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="U12" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="46" name="RUN_HEALTH_A" class="Default">
+      <node ref="U11" pin="7" pinfunction="1Y_7" pintype="output"/>
+      <node ref="U12" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="47" name="RUN_HEALTH_B" class="Default">
+      <node ref="U11" pin="3" pinfunction="2Y_3" pintype="output"/>
+      <node ref="U12" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="48" name="RUN_OFF_SEEN" class="Default">
+      <node ref="U15" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U15" pin="7" pinfunction="1Y_7" pintype="output"/>
+      <node ref="U16" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="49" name="RUN_OFF_SEEN_N" class="Default">
+      <node ref="U15" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U15" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="50" name="RUN_PRE_ALLOW" class="Default">
+      <node ref="U16" pin="3" pinfunction="2Y_3" pintype="output"/>
+      <node ref="U17" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="51" name="RUN_READY" class="Default">
+      <node ref="U12" pin="3" pinfunction="2Y_3" pintype="output"/>
+      <node ref="U14" pin="1" pinfunction="1A_1" pintype="input"/>
+      <node ref="U15" pin="5" pinfunction="2A_5" pintype="input"/>
+      <node ref="U16" pin="1" pinfunction="1A_1" pintype="input"/>
+      <node ref="U16" pin="6" pinfunction="2B_6" pintype="input"/>
+    </net>
+    <net code="52" name="SW_OFF_N" class="Default">
+      <node ref="J4" pin="OFF" pinfunction="OFF_contact_OFF" pintype="passive"/>
+      <node ref="R38" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="53" name="SW_ON_N" class="Default">
+      <node ref="J4" pin="ON" pinfunction="ON_contact_ON" pintype="passive"/>
+      <node ref="R37" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="54" name="SYS_BQ" class="Default">
+      <node ref="C28" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="SYS_15" pintype="power_out"/>
+      <node ref="U1" pin="16" pinfunction="SYS_16" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="IN_5" pintype="power_in"/>
+    </net>
+    <net code="55" name="SYS_OVLO" class="Default">
+      <node ref="R10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="OVLO_2" pintype="input"/>
+    </net>
+    <net code="56" name="USB_ABSENT_HW" class="Default">
+      <node ref="U12" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U18" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="57" name="USB_ABSENT_RAW" class="Default">
+      <node ref="Q1" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="R43" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U18" pin="2" pinfunction="A_2" pintype="input"/>
+    </net>
+    <net code="58" name="USB_DETECT_BASE" class="Default">
+      <node ref="Q1" pin="1" pinfunction="B_1" pintype="passive"/>
+      <node ref="R41" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R42" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="59" name="USB_ILIM" class="Default">
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="ILIM_5" pintype="passive"/>
+    </net>
+    <net code="60" name="UV_RUN_OK_N" class="Default">
+      <node ref="R25" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="1A_1" pintype="input"/>
+      <node ref="U7" pin="1" pinfunction="RESET_N_1" pintype="open_collector"/>
+    </net>
+    <net code="61" name="UV_RUN_SENSE" class="Default">
+      <node ref="C11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U7" pin="5" pinfunction="SENSE_5" pintype="input"/>
+    </net>
+    <net code="62" name="VBAT_PROT" class="Default">
+      <node ref="C14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C24" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C25" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C26" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J2" pin="P+" pinfunction="P+_P+" pintype="passive"/>
+      <node ref="R11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R25" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R26" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R27" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R28" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R37" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R38" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R39" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R43" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="BAT_13" pintype="power_in"/>
+      <node ref="U1" pin="14" pinfunction="BAT_14" pintype="power_in"/>
+      <node ref="U10" pin="2" pinfunction="D_2" pintype="input"/>
+      <node ref="U10" pin="7" pinfunction="PRE_N_7" pintype="input"/>
+      <node ref="U10" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U11" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U12" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U13" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U14" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U15" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U16" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U17" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U18" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="U19" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="U7" pin="3" pinfunction="MR_N_3" pintype="input"/>
+      <node ref="U7" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+      <node ref="U8" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+      <node ref="U9" pin="5" pinfunction="VDD_5" pintype="power_in"/>
+    </net>
+    <net code="63" name="VBUS_DETECT" class="Default">
+      <node ref="R17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="VBUS_DET_4" pintype="input"/>
+    </net>
+    <net code="64" name="VBUS_OVLO" class="Default">
+      <node ref="R7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="OVLO_2" pintype="input"/>
+    </net>
+    <net code="65" name="VBUS_PROTECTED" class="Default">
+      <node ref="C27" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+      <node ref="U3" pin="1" pinfunction="IN_1" pintype="power_in"/>
+    </net>
+    <net code="66" name="VBUS_RAW" class="Default">
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="A4_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="A9_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="B4_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="B9_B9" pintype="passive"/>
+      <node ref="R17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R41" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="IN_5" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="IN_2" pintype="power_in"/>
+    </net>
+    <net code="67" name="VUSB_3V3" class="Default">
+      <node ref="C10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R24" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R33" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R34" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="OUT_3" pintype="power_out"/>
+      <node ref="U6" pin="12" pinfunction="VDD_12" pintype="power_in"/>
+    </net>
+    <net code="68" name="unconnected-(J1-PadA6)" class="Default">
+      <node ref="J1" pin="A6" pinfunction="A6_A6" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(J1-PadA7)" class="Default">
+      <node ref="J1" pin="A7" pinfunction="A7_A7" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(J1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="A8_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(J1-PadB6)" class="Default">
+      <node ref="J1" pin="B6" pinfunction="B6_B6" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(J1-PadB7)" class="Default">
+      <node ref="J1" pin="B7" pinfunction="B7_B7" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(J1-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="B8_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1-D+-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="D+_2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1-D--Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="D-_3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1-DSEL-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="DSEL_24" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1-QON-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="QON_12" pintype="input+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U2-AUXOFF-Pad3)" class="Default">
+      <node ref="U2" pin="3" pinfunction="AUXOFF_3" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U2-ITIMER-Pad10)" class="Default">
+      <node ref="U2" pin="10" pinfunction="ITIMER_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U4-AUXOFF-Pad3)" class="Default">
+      <node ref="U4" pin="3" pinfunction="AUXOFF_3" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U4-ITIMER-Pad10)" class="Default">
+      <node ref="U4" pin="10" pinfunction="ITIMER_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U5-NC-Pad4)" class="Default">
+      <node ref="U5" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U5-NC-Pad5)" class="Default">
+      <node ref="U5" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U6-ADDR-Pad5)" class="Default">
+      <node ref="U6" pin="5" pinfunction="ADDR_5" pintype="input+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U6-ID-Pad9)" class="Default">
+      <node ref="U6" pin="9" pinfunction="ID_9" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U6-OUT3-Pad6)" class="Default">
+      <node ref="U6" pin="6" pinfunction="OUT3_6" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U7-CT-Pad4)" class="Default">
+      <node ref="U7" pin="4" pinfunction="CT_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U10-Q_N-Pad3)" class="Default">
+      <node ref="U10" pin="3" pinfunction="Q_N_3" pintype="output+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U14-2Y-Pad3)" class="Default">
+      <node ref="U14" pin="3" pinfunction="2Y_3" pintype="output+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U18-NC-Pad1)" class="Default">
+      <node ref="U18" pin="1" pinfunction="NC_1" pintype="no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U19-NC-Pad1)" class="Default">
+      <node ref="U19" pin="1" pinfunction="NC_1" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

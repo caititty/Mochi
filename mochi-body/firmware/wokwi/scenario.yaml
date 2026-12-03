@@ -1,0 +1,17 @@
+name: Mochi Body ESP32-S3 B5 Verification Scenario
+version: 1
+author: Mochi Body Engineering
+
+steps:
+  - wait-serial: "MOCHI_TARGET_RESULT: status=PASS"
+  - wait-serial: "Heartbeat"
+  - set-control:
+      part-id: btn_touch
+      control: pressed
+      value: 1
+  - delay: 750ms
+  - set-control:
+      part-id: btn_touch
+      control: pressed
+      value: 0
+  - wait-serial: "Heartbeat"

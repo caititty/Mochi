@@ -1,0 +1,2011 @@
+{
+  "status": "CHECKS_PASS_DESIGN_OPEN",
+  "checks": [
+    {
+      "check": "parameters match network",
+      "passed": true
+    },
+    {
+      "check": "manufacturer archive TLV6700DDCR",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS1",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS1",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS2",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS2",
+      "passed": true
+    },
+    {
+      "check": "manufacturer archive TPS3808G30DBVR",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS6",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS6",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS7",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS7",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS8",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS8",
+      "passed": true
+    },
+    {
+      "check": "manufacturer archive SN74LVC1G74DCUR",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS11",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS11",
+      "passed": true
+    },
+    {
+      "check": "manufacturer archive SN74LVC2G08DCUR",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS5",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS5",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS10",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS10",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS12",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS12",
+      "passed": true
+    },
+    {
+      "check": "manufacturer archive SN74LVC2G32DCUR",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS3",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS3",
+      "passed": true
+    },
+    {
+      "check": "manufacturer archive SN74LVC2G00DCUR",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS9",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS9",
+      "passed": true
+    },
+    {
+      "check": "manufacturer archive SN74LVC2G14DBVR",
+      "passed": true
+    },
+    {
+      "check": "package pin audit UCS4",
+      "passed": true
+    },
+    {
+      "check": "logic function matches selected part UCS4",
+      "passed": true
+    },
+    {
+      "check": "native connectivity_match",
+      "passed": true
+    },
+    {
+      "check": "native instances_match",
+      "passed": true
+    },
+    {
+      "check": "native explicit_no_connects_match",
+      "passed": true
+    },
+    {
+      "check": "native exclusions_and_ignored_checks_empty",
+      "passed": true
+    },
+    {
+      "check": "native ERC has no errors",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS1",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS1",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS2",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS2",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS3",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS3",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS4",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS4",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS5",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS5",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS6",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS6",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS7",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS7",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS8",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS8",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS9",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS9",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS10",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS10",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS11",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS11",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCS12",
+      "passed": true
+    },
+    {
+      "check": "battery domain power pins UCS12",
+      "passed": true
+    },
+    {
+      "check": "physical parent source LOCAL_ON_RESOLVED",
+      "passed": true
+    },
+    {
+      "check": "physical parent source RUN_OFF_SEEN",
+      "passed": true
+    },
+    {
+      "check": "physical parent source SW_LOOP_OK_N",
+      "passed": true
+    },
+    {
+      "check": "only physical local clock can acknowledge",
+      "passed": true
+    },
+    {
+      "check": "PRE inactive, CLR asynchronous cutoff, non-inverted Q used",
+      "passed": true
+    },
+    {
+      "check": "no B2.4 power enable nets driven",
+      "passed": true
+    },
+    {
+      "check": "explicit candidate policy departure retained",
+      "passed": true
+    },
+    {
+      "check": "default pulldown CS_REQ_INPUT",
+      "passed": true
+    },
+    {
+      "check": "default pulldown CS_REQ_PATH",
+      "passed": true
+    },
+    {
+      "check": "default pulldown CS_REQ_CE",
+      "passed": true
+    },
+    {
+      "check": "default pulldown CS_HEALTH_OK",
+      "passed": true
+    },
+    {
+      "check": "default pulldown LOCAL_ON_RESOLVED",
+      "passed": true
+    },
+    {
+      "check": "default pulldown RUN_OFF_SEEN",
+      "passed": true
+    },
+    {
+      "check": "default pulldown SW_LOOP_OK_N",
+      "passed": true
+    },
+    {
+      "check": "conditional open-input default low CS_REQ_INPUT",
+      "passed": true
+    },
+    {
+      "check": "conditional open-input default low CS_REQ_PATH",
+      "passed": true
+    },
+    {
+      "check": "conditional open-input default low CS_REQ_CE",
+      "passed": true
+    },
+    {
+      "check": "conditional open-input default low CS_HEALTH_OK",
+      "passed": true
+    },
+    {
+      "check": "conditional open-input default low LOCAL_ON_RESOLVED",
+      "passed": true
+    },
+    {
+      "check": "conditional open-input default low RUN_OFF_SEEN",
+      "passed": true
+    },
+    {
+      "check": "conditional open-input default low SW_LOOP_OK_N",
+      "passed": true
+    },
+    {
+      "check": "conditional AON high has fanout margin",
+      "passed": true
+    },
+    {
+      "check": "100k AON alternative is explicitly rejected at these load assumptions",
+      "passed": true
+    },
+    {
+      "check": "fixed delay wiring UCS6",
+      "passed": true
+    },
+    {
+      "check": "fixed delay wiring UCS7",
+      "passed": true
+    },
+    {
+      "check": "two actual supervisors form the declared cascade",
+      "passed": true
+    },
+    {
+      "check": "AON independent VDD/SENSE and open CT",
+      "passed": true
+    },
+    {
+      "check": "conditional minimum quiet interval exceeds requested 200ms",
+      "passed": true
+    },
+    {
+      "check": "low-voltage divider matches parameters UCS1",
+      "passed": true
+    },
+    {
+      "check": "low-voltage divider matches parameters UCS2",
+      "passed": true
+    },
+    {
+      "check": "1024 combinational conditions match independent equations",
+      "passed": true
+    },
+    {
+      "check": "all event recovery scenarios pass",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/180/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/180/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/180/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/300/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/300/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/300/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/420/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/420/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "180/420/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/180/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/180/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/180/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/300/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/300/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/300/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/420/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/420/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "300/420/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/180/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/180/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/180/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/300/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/300/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/300/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/420/12 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/420/20 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 premature local edge cannot arm",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 held ON cannot arm when quiet later qualifies",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 fresh local OFF-to-ON after qualification arms",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 healthy active session may authorize",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 health fault asynchronously inhibits memory and output",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 health recovery cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 withdrawing requests cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 requesting again cannot reset fault memory",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 voltage loss and long quiet interval alone cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 restored USB after voltage-only loss remains blocked",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 intentional local recovery can rearm later",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 2.5V brownout clears memory in stated ideal model",
+      "passed": true
+    },
+    {
+      "check": "420/420/28 power recovery with switch held ON cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "missing RUN_OFF_SEEN prevents reset",
+      "passed": true
+    },
+    {
+      "check": "missing SW_LOOP_OK_N prevents reset",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (False, False, False, False) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (False, False, False, True) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (False, False, True, False) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (False, False, True, True) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (False, True, False, False) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (False, True, False, True) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (False, True, True, False) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (False, True, True, True) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (True, False, False, False) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (True, False, False, True) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (True, False, True, False) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (True, False, True, True) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (True, True, False, False) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (True, True, False, True) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (True, True, True, False) cannot rearm",
+      "passed": true
+    },
+    {
+      "check": "nonphysical request combination (True, True, True, True) cannot rearm",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "native": {
+    "version": "10.0.8",
+    "instances": 43,
+    "named_nets": 31,
+    "connectivity_match": true,
+    "instances_match": true,
+    "explicit_no_connects_match": true,
+    "explicit_no_connect_count": 3,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "exclusions_and_ignored_checks_empty": true
+  },
+  "combinational_conditions": 1024,
+  "delay_corners": 27,
+  "event_assertions": 369,
+  "ideal_quiet_delay_range_ms": [
+    360,
+    840
+  ],
+  "threshold_bounds": {
+    "UCS1": {
+      "falling_V": [
+        0.7729770232267733,
+        0.8010510508008007
+      ],
+      "rising_V": [
+        0.7909590412087913,
+        0.8090590588088088
+      ]
+    },
+    "UCS2": {
+      "falling_V": [
+        0.7729770232267733,
+        0.8010510508008007
+      ],
+      "rising_V": [
+        0.7909590412087913,
+        0.8090590588088088
+      ]
+    }
+  },
+  "conditional_output_off_voltage_V": 0.1001,
+  "open_input_screening": [
+    {
+      "net": "CS_REQ_INPUT",
+      "input_loads": 1,
+      "pulldown_ohm": 10000,
+      "conditional_highest_V": 0.05005
+    },
+    {
+      "net": "CS_REQ_PATH",
+      "input_loads": 1,
+      "pulldown_ohm": 10000,
+      "conditional_highest_V": 0.05005
+    },
+    {
+      "net": "CS_REQ_CE",
+      "input_loads": 1,
+      "pulldown_ohm": 10000,
+      "conditional_highest_V": 0.05005
+    },
+    {
+      "net": "CS_HEALTH_OK",
+      "input_loads": 2,
+      "pulldown_ohm": 10000,
+      "conditional_highest_V": 0.1001
+    },
+    {
+      "net": "LOCAL_ON_RESOLVED",
+      "input_loads": 1,
+      "pulldown_ohm": 10000,
+      "conditional_highest_V": 0.05005
+    },
+    {
+      "net": "RUN_OFF_SEEN",
+      "input_loads": 1,
+      "pulldown_ohm": 10000,
+      "conditional_highest_V": 0.05005
+    },
+    {
+      "net": "SW_LOOP_OK_N",
+      "input_loads": 1,
+      "pulldown_ohm": 10000,
+      "conditional_highest_V": 0.05005
+    }
+  ],
+  "conditional_aon_high_min_V": 2.896897,
+  "dc_pulldown_scenarios": [
+    {
+      "scenario": "local_off_quiet",
+      "battery_V": 3.0,
+      "pulldown_current_mA": 0.6,
+      "pulldown_power_mW": 1.8,
+      "scope": "Declared high-input scenario only; excludes IC Iq, pullups, parent circuitry, radio/audio and real switching losses"
+    },
+    {
+      "scenario": "local_off_quiet",
+      "battery_V": 4.2,
+      "pulldown_current_mA": 0.8400000000000001,
+      "pulldown_power_mW": 3.5280000000000005,
+      "scope": "Declared high-input scenario only; excludes IC Iq, pullups, parent circuitry, radio/audio and real switching losses"
+    },
+    {
+      "scenario": "local_on_quiet",
+      "battery_V": 3.0,
+      "pulldown_current_mA": 0.9,
+      "pulldown_power_mW": 2.7,
+      "scope": "Declared high-input scenario only; excludes IC Iq, pullups, parent circuitry, radio/audio and real switching losses"
+    },
+    {
+      "scenario": "local_on_quiet",
+      "battery_V": 4.2,
+      "pulldown_current_mA": 1.26,
+      "pulldown_power_mW": 5.292000000000001,
+      "scope": "Declared high-input scenario only; excludes IC Iq, pullups, parent circuitry, radio/audio and real switching losses"
+    },
+    {
+      "scenario": "charging_requests_example",
+      "battery_V": 3.0,
+      "pulldown_current_mA": 1.8,
+      "pulldown_power_mW": 5.4,
+      "scope": "Declared high-input scenario only; excludes IC Iq, pullups, parent circuitry, radio/audio and real switching losses"
+    },
+    {
+      "scenario": "charging_requests_example",
+      "battery_V": 4.2,
+      "pulldown_current_mA": 2.52,
+      "pulldown_power_mW": 10.584000000000001,
+      "scope": "Declared high-input scenario only; excludes IC Iq, pullups, parent circuitry, radio/audio and real switching losses"
+    }
+  ],
+  "upstream_health_counterexamples": [
+    {
+      "fault": "Unimplemented upstream health interface stuck healthy during a true source/thermal fault",
+      "real_fault_present": true,
+      "reported_health_ok": true,
+      "authorization": true,
+      "status": "UNRESOLVED_COUNTEREXAMPLE"
+    }
+  ],
+  "physical_usb_unplug_proven": false,
+  "legacy_B24_contract_changed": true,
+  "main_power_integrated": false,
+  "main_permissions_driven": false,
+  "health_input_implemented": false,
+  "safety_approval": false,
+  "model_scope": "Ideal component-graph logic and explicit timer scenarios; no propagation/metastability/analog fault or hardware proof",
+  "limits": [
+    "CS_HEALTH_OK is a required, unimplemented stage-aware hardware health input held low by default; this circuit cannot complete source-class, temperature or rail safety qualification.",
+    "No three-phase enable drivers, stage timeout, source-class memory/comparison or main power integration is provided here.",
+    "Physical local signals reuse B2.4 hardware nets; their comparator/cable/default-state limitations remain inherited.",
+    "Outputs use the 3.0-4.2V battery domain and are not direct ESP32 GPIO interfaces.",
+    "Ideal logic/timer analysis does not prove asynchronous timing, glitches, metastability, semiconductor faults or physical safety.",
+    "No physical cable-removal detector is implemented. Local acknowledgment is an explicit candidate policy, not a proof of unplug.",
+    "Below the declared battery range and with PCM disconnected, power recovery and charging remain unqualified.",
+    "Exact passive MPNs, PCB/space/thermal budget, professional review and hardware tests remain open."
+  ]
+}

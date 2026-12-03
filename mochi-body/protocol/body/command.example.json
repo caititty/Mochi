@@ -1,0 +1,13 @@
+{
+  "protocol_version": "body-mgmt/0.2-draft",
+  "boot_nonce": "00000000000000000000000000000000",
+  "session_nonce": "11111111111111111111111111111111",
+  "session_epoch": 1,
+  "seq": 1,
+  "expires_at_device_ms": 2000,
+  "op": "wag_tail",
+  "payload": {
+    "angle_deg": 15,
+    "duration_ms": 500
+  }
+}

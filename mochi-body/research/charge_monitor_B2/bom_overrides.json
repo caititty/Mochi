@@ -1,0 +1,21 @@
+{
+  "revision": "B2-charge-monitor-candidate",
+  "checked_date": "2026-11-29",
+  "items": {},
+  "new_items": [
+    {
+      "id": "E18",
+      "name": "关机充电资格与电压检测前端（候选电路分组，非现成模块）",
+      "manufacturer_part": "4x TI TLV6700DDCR + TPS3808G30DBVR; passive MPNs/PCB TBD",
+      "quantity": 1,
+      "variant_quantities": {"wifi_ble_standard":1,"lte_counterfactual_evaluation":1},
+      "selection_status": "PIN_NETWORK_CANDIDATE_NOT_CONNECTED_TO_PERMITS",
+      "verified_parameters": "独立7页KiCad子电路，5个IC、21个阻值候选和5个电容候选，另1个逻辑边界符号；检测VBUS_RAW/VBUS_PROTECTED/CHG_IN及CC/USB控制电源；固定资格延时180/300/420ms min/typ/max",
+      "unresolved": "存在分压/CC故障伪正常反例；未合并主电源原理图或驱动三路充电许可；实际锁存、源等级变化、瞬态、PCB/精确无源MPN、空间/热及电池恢复仍待设计",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/TLV6700/part-details/TLV6700DDCR",
+      "source_ids": ["BM01","B225","B211"],
+      "price": null,
+      "checked_date": "2026-11-29"
+    }
+  ]
+}

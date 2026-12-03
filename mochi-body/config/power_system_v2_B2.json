@@ -1,0 +1,49 @@
+{
+  "revision": "PS2",
+  "date": "2026-11-30",
+  "status": "POWER_SYSTEM_V2_PORT_SHIELD_TVS_BENCH_NOT_RELEASED",
+  "input_ps1_network": "electronics/power_system_B2.json",
+  "input_ps1_config": "config/power_system_B2.json",
+  "current_main_power_revision": "IP1",
+  "proposed_physical_population": {
+    "R39": "DNP",
+    "RIP1": "DNP",
+    "RRC4": "DNP",
+    "RRC5": "DNP"
+  },
+  "shield_termination": {
+    "resistor_ref": "RSHD1",
+    "resistor_ohm": 1000000,
+    "capacitor_ref": "CSHD1",
+    "capacitor_F": 4.7e-9,
+    "capacitor_rating_V": 1000,
+    "note": "ESD-dissipative 1MOhm || 4.7nF (1kV-class) RC bleed from USB-C shield (CHASSIS_TBD) to GND; resolves KiCad isolated-label warnings. Actual EMC/ESD contact discharge compliance remains B7."
+  },
+  "vbus_tvs": {
+    "ref": "DTVS1",
+    "candidate_class": "SMBJ12A-class unidirectional 12V-standoff TVS (exact MPN/vendor datasheet archive TBD)",
+    "V_RWM_V": 12.0,
+    "V_BR_min_V": 13.3,
+    "V_C_max_V": 19.9,
+    "downstream_limits": {
+      "TPS259470_op_max_V": 23.0,
+      "TPS259470_abs_max_V": 28.0,
+      "TLV704_legacy_abs_max_V": 24.0,
+      "TLV704_new_abs_max_V": 30.0,
+      "LTC2937_V1_pin_abs_max_V": 6.0,
+      "LTC2937_V1_divider_ratio": 0.199203
+    },
+    "note": "12V standoff prevents false conduction on normal 5V or sustained 9-12V misnegotiation while clamping fast surges <=19.9V (<23V eFuse, <24V TLV704 legacy, V1 divider <=3.96V <<6V). Sustained 20V faulty USB-PD still requires series input fuse/polyfuse coordination or B7 abuse test."
+  },
+  "remote_thermal_strategy": {
+    "run_mode_crosscheck": "B5-FW1 firmware compares independent I2C TMP117_PACK & TMP117_CORE + BQ25895 TS ADC against hardware PACK_TEMP_OK_N/CORE_TEMP_OK_N to detect stuck-normal TMP390 during run/startup.",
+    "off_charge_residual_gap": "During V1 host-off charging (ESP32 off), hardware-only detection of single TMP390 failed-normal output without dynamic self-test remains an open B7/professional safety review item."
+  },
+  "known_gaps": [
+    "PS2 is an isolated convergence candidate; IP1 remains the current B2 main power pointer and R39/RIP1/RRC4/RRC5 remain DNP.",
+    "Exact TVS diode MPN/archive PDF, sustained 20V USB-PD abuse fuse coordination, and IEC 61000-4-2 port ESD discharge tests remain open (B2/B7).",
+    "Off-state single-TMP390 failed-normal hardware self-test, TLV704 4.48V/35C/150mA dropout, LP954896 pack recovery evidence, LTC2937 bench EEPROM programming, and B7 physical tests remain open."
+  ],
+  "safety_approval": false,
+  "manufacturing_release": false
+}

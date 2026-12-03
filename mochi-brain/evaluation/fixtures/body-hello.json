@@ -1,0 +1,26 @@
+{
+  "type": "hello",
+  "protocol_version": "0.1-draft",
+  "transport_profile": "mochi-body-v1-draft",
+  "device_id": "body:fixture-001",
+  "firmware_version": "contract-fixture-only",
+  "body_context": {
+    "boot_nonce": "00000000000000000000000000000000",
+    "session_nonce": "11111111111111111111111111111111",
+    "session_epoch": 1
+  },
+  "capabilities": {
+    "actions": ["wag_tail", "blink_request"],
+    "expressions": ["neutral"],
+    "input_text": true,
+    "touch_areas": ["head"],
+    "audio_envelope": "mochi-pcm-v1",
+    "input_pcm": true,
+    "output_sample_rates": [16000, 24000],
+    "max_action_ms": 1200,
+    "max_intensity": 0.3,
+    "max_json_bytes": 16384,
+    "max_pcm_bytes": 640,
+    "cancel_ack": true
+  }
+}

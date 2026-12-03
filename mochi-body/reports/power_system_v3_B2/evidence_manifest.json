@@ -1,0 +1,66 @@
+{
+  "revision": "PS3",
+  "date": "2026-11-30",
+  "files": [
+    {
+      "file": "config/power_system_v3_B2.json",
+      "sha256": "7a563152c5d3dffebdc64879f543e4e84807ef06f4b77ea5b330f73ca791e366"
+    },
+    {
+      "file": "electronics/power_system_v3_B2.json",
+      "sha256": "63bf5b359341e64a8f2e0309dca6f0e5b67fbf18dfca517ea9d79f62daea97ae"
+    },
+    {
+      "file": "reports/B2_power_system_v3_review.md",
+      "sha256": "03caea35b6db8df65ede2957eaa1d5aaa3f2efbdf859b411a3ddc2f5f158cd14"
+    },
+    {
+      "file": "reports/power_system_v3_B2/checks.json",
+      "sha256": "465681b62c4108caf6d13f4566960ad2cfafdbefe075bbbf544e6a00518485dd"
+    },
+    {
+      "file": "reports/power_system_v3_B2/erc.json",
+      "sha256": "5b434ef9f6616ba4b01bca566df864374262a882bb7b24b93b03d5630de3127b"
+    },
+    {
+      "file": "reports/power_system_v3_B2/ldo_dropout_audit.csv",
+      "sha256": "9523c10154a744714bb720da08cf43d9cc7efb4de63ae4cb3d4ec273885adcf8"
+    },
+    {
+      "file": "reports/power_system_v3_B2/fuse_tvs_coordination.csv",
+      "sha256": "ee92560ca7460f793144aacd50191a19c5ae1fa1b87b1ba0350945e57e390be6"
+    },
+    {
+      "file": "electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_pro",
+      "sha256": "309c9db4848d2153beebba7c1b1ca21a2362d0425b7810bb8a0811ffa5677518"
+    },
+    {
+      "file": "electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_sch",
+      "sha256": "2cc664ba425b9a4561b013ec1933d24bdbedcba5314634148fbe07d6e9283e49"
+    },
+    {
+      "file": "electronics/kicad_power_system_v3_B2/mochi_power_system_v3_B2.kicad_pcb",
+      "sha256": "01ec583089984654c105d89cc25e5ad988c0d5a2e75c34c91297ab3171934407"
+    },
+    {
+      "file": "reports/B2_ps3_pcb_layout_review.md",
+      "sha256": "c712ab4b5c4ba6c041a64d486053a773a186492452fdca613caf0b5420c0b4a5"
+    },
+    {
+      "file": "reports/power_system_v3_B2/pcb_checks.json",
+      "sha256": "fef1afe1813a7af8ad3420e5c58e1f631d750c0f64a4ebe7fa9155493d59940e"
+    },
+    {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_bom_PS3.csv",
+      "sha256": "dc68271e899ac67c883030be7d28dbfd2fd2a8908278515c6cb0633073e968d6"
+    },
+    {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_cpl_PS3.csv",
+      "sha256": "2cd1685413562fd4a50e9bb77033b094607db77fc29f52216d4a2ff51003bef6"
+    },
+    {
+      "file": "output/electronics/ps3_pcb_B2/jlcpcb_fab/jlcpcb_gerber_PS3_6L_46x36mm.zip",
+      "sha256": "7c407d0265e552b3f0a52cf7dfceafdf24a3e19e9bfc88fa8fa67d6c420afcca"
+    }
+  ]
+}

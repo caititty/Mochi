@@ -1,0 +1,2839 @@
+{
+  "$defs": {
+    "ASRText": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 4000,
+          "title": "Text",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "mock",
+            "api"
+          ],
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "source"
+      ],
+      "title": "ASRText",
+      "type": "object"
+    },
+    "Action": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "enum": [
+            "wag_tail",
+            "nod",
+            "blink_request",
+            "rest"
+          ],
+          "title": "Name",
+          "type": "string"
+        },
+        "intensity": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Intensity",
+          "type": "number"
+        },
+        "duration_ms": {
+          "default": 500,
+          "maximum": 3000,
+          "minimum": 1,
+          "title": "Duration Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Action",
+      "type": "object"
+    },
+    "BehaviorPlan": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "default": "",
+          "maxLength": 4000,
+          "title": "Text",
+          "type": "string"
+        },
+        "emotion": {
+          "enum": [
+            "happy",
+            "curious",
+            "surprised",
+            "calm",
+            "gentle",
+            "playful",
+            "thinking",
+            "sleepy"
+          ],
+          "title": "Emotion",
+          "type": "string"
+        },
+        "intensity": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Intensity",
+          "type": "number"
+        },
+        "voice_style": {
+          "default": "neutral",
+          "enum": [
+            "neutral",
+            "cheerful",
+            "soft"
+          ],
+          "title": "Voice Style",
+          "type": "string"
+        },
+        "expression": {
+          "$ref": "#/$defs/Expression"
+        },
+        "action": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Action"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "source": {
+          "default": "mock",
+          "enum": [
+            "mock",
+            "local",
+            "api"
+          ],
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "emotion",
+        "expression"
+      ],
+      "title": "BehaviorPlan",
+      "type": "object"
+    },
+    "BodyActionState": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "idle",
+            "accepted",
+            "running",
+            "completed",
+            "rejected",
+            "cancelled",
+            "fault"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "enum": [
+                "ble",
+                "brain"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source"
+        },
+        "seq": {
+          "anyOf": [
+            {
+              "maximum": 4294967295,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Seq"
+        },
+        "command_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Command Id"
+        }
+      },
+      "required": [
+        "state",
+        "source",
+        "seq",
+        "command_id"
+      ],
+      "title": "BodyActionState",
+      "type": "object"
+    },
+    "BodyBattery": {
+      "additionalProperties": false,
+      "properties": {
+        "soc_percent": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Soc Percent"
+        },
+        "charging_state": {
+          "enum": [
+            "unknown",
+            "not_charging",
+            "charging",
+            "done",
+            "fault"
+          ],
+          "title": "Charging State",
+          "type": "string"
+        },
+        "temperature_C": {
+          "anyOf": [
+            {
+              "maximum": 125,
+              "minimum": -40,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Temperature C"
+        },
+        "sample_age_ms": {
+          "anyOf": [
+            {
+              "maximum": 9007199254740991,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sample Age Ms"
+        }
+      },
+      "required": [
+        "soc_percent",
+        "charging_state",
+        "temperature_C",
+        "sample_age_ms"
+      ],
+      "title": "BodyBattery",
+      "type": "object"
+    },
+    "BodyLTE": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "not_present",
+            "powered_off",
+            "registering",
+            "connected",
+            "denied",
+            "fault"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "rat": {
+          "anyOf": [
+            {
+              "enum": [
+                "LTE",
+                "GSM"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rat"
+        },
+        "rssi_dbm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rssi Dbm"
+        },
+        "rsrp_dbm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rsrp Dbm"
+        },
+        "rsrq_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rsrq Db"
+        },
+        "sinr_db": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sinr Db"
+        }
+      },
+      "required": [
+        "state",
+        "rat",
+        "rssi_dbm",
+        "rsrp_dbm",
+        "rsrq_db",
+        "sinr_db"
+      ],
+      "title": "BodyLTE",
+      "type": "object"
+    },
+    "BodySafetyEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Event Id",
+          "type": "integer"
+        },
+        "code": {
+          "enum": [
+            "battery_hot",
+            "core_hot",
+            "sensor_invalid",
+            "overcurrent",
+            "actuator_jam",
+            "low_battery",
+            "hardware_trip"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "latched": {
+          "title": "Latched",
+          "type": "boolean"
+        },
+        "device_time_ms": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Device Time Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "event_id",
+        "code",
+        "latched",
+        "device_time_ms"
+      ],
+      "title": "BodySafetyEvent",
+      "type": "object"
+    },
+    "BodyStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "boot_nonce": {
+          "pattern": "^[0-9a-f]{32}$",
+          "title": "Boot Nonce",
+          "type": "string"
+        },
+        "session_nonce": {
+          "pattern": "^[0-9a-f]{32}$",
+          "title": "Session Nonce",
+          "type": "string"
+        },
+        "session_epoch": {
+          "maximum": 9007199254740991,
+          "minimum": 1,
+          "title": "Session Epoch",
+          "type": "integer"
+        },
+        "protocol_version": {
+          "const": "body-mgmt/0.2-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "uptime_ms": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Uptime Ms",
+          "type": "integer"
+        },
+        "battery": {
+          "$ref": "#/$defs/BodyBattery"
+        },
+        "core_temperature_C": {
+          "anyOf": [
+            {
+              "maximum": 125,
+              "minimum": -40,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Core Temperature C"
+        },
+        "core_sample_age_ms": {
+          "anyOf": [
+            {
+              "maximum": 9007199254740991,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Core Sample Age Ms"
+        },
+        "wifi": {
+          "$ref": "#/$defs/BodyWifi"
+        },
+        "lte": {
+          "$ref": "#/$defs/BodyLTE"
+        },
+        "active_transport": {
+          "enum": [
+            "offline",
+            "wifi",
+            "lte"
+          ],
+          "title": "Active Transport",
+          "type": "string"
+        },
+        "device_state": {
+          "enum": [
+            "booting",
+            "idle",
+            "listening",
+            "speaking",
+            "sleep_pending",
+            "fault"
+          ],
+          "title": "Device State",
+          "type": "string"
+        },
+        "requested_volume_percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Requested Volume Percent",
+          "type": "integer"
+        },
+        "applied_volume_percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Applied Volume Percent",
+          "type": "integer"
+        },
+        "requested_brightness_percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Requested Brightness Percent",
+          "type": "integer"
+        },
+        "applied_brightness_percent": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Applied Brightness Percent",
+          "type": "integer"
+        },
+        "firmware_version": {
+          "maxLength": 64,
+          "title": "Firmware Version",
+          "type": "string"
+        },
+        "safety_latched": {
+          "title": "Safety Latched",
+          "type": "boolean"
+        },
+        "safety_events": {
+          "items": {
+            "$ref": "#/$defs/BodySafetyEvent"
+          },
+          "maxItems": 8,
+          "title": "Safety Events",
+          "type": "array"
+        },
+        "safety_events_dropped": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Safety Events Dropped",
+          "type": "integer"
+        },
+        "action": {
+          "$ref": "#/$defs/BodyActionState"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "boot_nonce",
+        "session_nonce",
+        "session_epoch",
+        "protocol_version",
+        "uptime_ms",
+        "battery",
+        "core_temperature_C",
+        "core_sample_age_ms",
+        "wifi",
+        "lte",
+        "active_transport",
+        "device_state",
+        "requested_volume_percent",
+        "applied_volume_percent",
+        "requested_brightness_percent",
+        "applied_brightness_percent",
+        "firmware_version",
+        "safety_latched",
+        "safety_events",
+        "safety_events_dropped",
+        "action",
+        "simulated"
+      ],
+      "title": "BodyStatus",
+      "type": "object"
+    },
+    "BodyWifi": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "disabled",
+            "unprovisioned",
+            "connecting",
+            "connected",
+            "no_internet",
+            "error"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "rssi_dbm": {
+          "anyOf": [
+            {
+              "maximum": 0,
+              "minimum": -200,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rssi Dbm"
+        },
+        "profile_type": {
+          "enum": [
+            "home",
+            "phone_hotspot",
+            "unknown"
+          ],
+          "title": "Profile Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "state",
+        "rssi_dbm",
+        "profile_type"
+      ],
+      "title": "BodyWifi",
+      "type": "object"
+    },
+    "CancelTarget": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "scope": {
+                "const": "action"
+              }
+            },
+            "required": [
+              "scope"
+            ]
+          },
+          "then": {
+            "properties": {
+              "command_id": {
+                "format": "uuid",
+                "type": "string"
+              }
+            },
+            "required": [
+              "command_id"
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "reason": {
+          "default": "user",
+          "enum": [
+            "user",
+            "new_turn",
+            "safety"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "scope": {
+          "default": "turn",
+          "enum": [
+            "turn",
+            "action"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "command_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Command Id"
+        }
+      },
+      "title": "CancelTarget",
+      "type": "object"
+    },
+    "CompanionNotice": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "boot",
+            "greeting",
+            "quiet",
+            "study",
+            "rest",
+            "low_battery",
+            "offline"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "text": {
+          "maxLength": 300,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "text"
+      ],
+      "title": "CompanionNotice",
+      "type": "object"
+    },
+    "CompanionPreferences": {
+      "additionalProperties": false,
+      "properties": {
+        "do_not_disturb": {
+          "default": false,
+          "title": "Do Not Disturb",
+          "type": "boolean"
+        },
+        "autonomous": {
+          "default": true,
+          "title": "Autonomous",
+          "type": "boolean"
+        },
+        "night_rest": {
+          "default": true,
+          "title": "Night Rest",
+          "type": "boolean"
+        },
+        "study_interval_minutes": {
+          "default": 0,
+          "maximum": 180,
+          "minimum": 0,
+          "title": "Study Interval Minutes",
+          "type": "integer"
+        }
+      },
+      "title": "CompanionPreferences",
+      "type": "object"
+    },
+    "CompanionView": {
+      "additionalProperties": false,
+      "properties": {
+        "emotion": {
+          "$ref": "#/$defs/EmotionState"
+        },
+        "mood": {
+          "enum": [
+            "happy",
+            "curious",
+            "surprised",
+            "calm",
+            "gentle",
+            "playful",
+            "thinking",
+            "sleepy"
+          ],
+          "title": "Mood",
+          "type": "string"
+        },
+        "persona": {
+          "$ref": "#/$defs/PersonaConfig"
+        },
+        "persona_defaults": {
+          "$ref": "#/$defs/PersonaConfig"
+        },
+        "preferences": {
+          "$ref": "#/$defs/CompanionPreferences"
+        },
+        "scene": {
+          "enum": [
+            "normal",
+            "study",
+            "quiet",
+            "rest"
+          ],
+          "title": "Scene",
+          "type": "string"
+        },
+        "queued_actions": {
+          "maximum": 8,
+          "minimum": 0,
+          "title": "Queued Actions",
+          "type": "integer"
+        },
+        "active_action": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Active Action"
+        },
+        "last_action_result": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Action Result"
+        },
+        "last_notice": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Notice"
+        },
+        "simulated": {
+          "const": true,
+          "default": true,
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "emotion",
+        "mood",
+        "persona",
+        "persona_defaults",
+        "preferences",
+        "scene",
+        "queued_actions",
+        "active_action",
+        "last_action_result",
+        "last_notice"
+      ],
+      "title": "CompanionView",
+      "type": "object"
+    },
+    "Configuration": {
+      "additionalProperties": false,
+      "properties": {
+        "do_not_disturb": {
+          "default": false,
+          "title": "Do Not Disturb",
+          "type": "boolean"
+        }
+      },
+      "title": "Configuration",
+      "type": "object"
+    },
+    "DeviceCapabilities": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "expressions": {
+                "minItems": 1
+              }
+            },
+            "required": [
+              "expressions"
+            ]
+          },
+          "then": {
+            "properties": {
+              "expressions": {
+                "contains": {
+                  "const": "neutral"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "anyOf": [
+              {
+                "properties": {
+                  "input_pcm": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "input_pcm"
+                ]
+              },
+              {
+                "properties": {
+                  "output_sample_rates": {
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "output_sample_rates"
+                ]
+              }
+            ]
+          },
+          "then": {
+            "properties": {
+              "audio_envelope": {
+                "const": "mochi-pcm-v1"
+              }
+            },
+            "required": [
+              "audio_envelope"
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "actions": {
+          "default": [],
+          "items": {
+            "enum": [
+              "wag_tail",
+              "nod",
+              "blink_request",
+              "rest"
+            ],
+            "type": "string"
+          },
+          "title": "Actions",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "expressions": {
+          "default": [
+            "neutral"
+          ],
+          "items": {
+            "enum": [
+              "neutral",
+              "smile",
+              "curious",
+              "sleepy",
+              "thinking",
+              "surprised",
+              "gentle",
+              "playful"
+            ],
+            "type": "string"
+          },
+          "title": "Expressions",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "input_text": {
+          "default": false,
+          "title": "Input Text",
+          "type": "boolean"
+        },
+        "touch_areas": {
+          "default": [],
+          "items": {
+            "enum": [
+              "head",
+              "back"
+            ],
+            "type": "string"
+          },
+          "title": "Touch Areas",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "audio_envelope": {
+          "anyOf": [
+            {
+              "const": "mochi-pcm-v1",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Audio Envelope"
+        },
+        "input_pcm": {
+          "default": false,
+          "title": "Input Pcm",
+          "type": "boolean"
+        },
+        "output_sample_rates": {
+          "default": [],
+          "items": {
+            "enum": [
+              16000,
+              24000,
+              48000
+            ],
+            "type": "integer"
+          },
+          "title": "Output Sample Rates",
+          "type": "array",
+          "uniqueItems": true
+        },
+        "max_action_ms": {
+          "default": 2000,
+          "maximum": 3000,
+          "minimum": 1,
+          "title": "Max Action Ms",
+          "type": "integer"
+        },
+        "max_intensity": {
+          "default": 1,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Max Intensity",
+          "type": "number"
+        },
+        "max_json_bytes": {
+          "default": 16384,
+          "maximum": 65536,
+          "minimum": 16384,
+          "title": "Max Json Bytes",
+          "type": "integer"
+        },
+        "max_pcm_bytes": {
+          "default": 1920,
+          "maximum": 6400,
+          "minimum": 320,
+          "multipleOf": 2,
+          "title": "Max Pcm Bytes",
+          "type": "integer"
+        },
+        "cancel_ack": {
+          "default": false,
+          "title": "Cancel Ack",
+          "type": "boolean"
+        }
+      },
+      "title": "DeviceCapabilities",
+      "type": "object"
+    },
+    "DeviceSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "IDLE",
+            "LISTENING",
+            "THINKING",
+            "SPEAKING",
+            "TOUCH_REACTION",
+            "OFFLINE",
+            "LOW_BATTERY",
+            "CHARGING",
+            "SAFETY_STOP",
+            "SLEEPING"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "connected": {
+          "title": "Connected",
+          "type": "boolean"
+        },
+        "expression": {
+          "enum": [
+            "neutral",
+            "smile",
+            "curious",
+            "sleepy",
+            "thinking",
+            "surprised",
+            "gentle",
+            "playful"
+          ],
+          "title": "Expression",
+          "type": "string"
+        },
+        "battery_percent": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Battery Percent"
+        },
+        "charging": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Charging"
+        },
+        "temperature_c": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Temperature C"
+        },
+        "safety_stop": {
+          "title": "Safety Stop",
+          "type": "boolean"
+        },
+        "active_turn": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Active Turn"
+        },
+        "provider_calls": {
+          "title": "Provider Calls",
+          "type": "integer"
+        },
+        "estimated_input_tokens": {
+          "title": "Estimated Input Tokens",
+          "type": "integer"
+        },
+        "estimated_output_tokens": {
+          "title": "Estimated Output Tokens",
+          "type": "integer"
+        },
+        "last_response_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Response Ms"
+        },
+        "last_intent": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Last Intent"
+        },
+        "first_token_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Token Ms"
+        },
+        "first_audio_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Audio Ms"
+        },
+        "asr_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Asr Ms"
+        },
+        "audio_enabled": {
+          "default": false,
+          "title": "Audio Enabled",
+          "type": "boolean"
+        },
+        "provider_mode": {
+          "default": "mock",
+          "title": "Provider Mode",
+          "type": "string"
+        },
+        "companion": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CompanionView"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "device": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/DeviceView"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "body": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BodyStatus"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "state",
+        "connected",
+        "expression",
+        "battery_percent",
+        "charging",
+        "temperature_c",
+        "safety_stop",
+        "active_turn",
+        "provider_calls",
+        "estimated_input_tokens",
+        "estimated_output_tokens",
+        "last_response_ms"
+      ],
+      "title": "DeviceSnapshot",
+      "type": "object"
+    },
+    "DeviceView": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "simulator",
+            "body"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "transport_profile": {
+          "title": "Transport Profile",
+          "type": "string"
+        },
+        "capabilities": {
+          "$ref": "#/$defs/DeviceCapabilities"
+        },
+        "telemetry_fresh": {
+          "title": "Telemetry Fresh",
+          "type": "boolean"
+        },
+        "motion_allowed": {
+          "title": "Motion Allowed",
+          "type": "boolean"
+        },
+        "motion_block_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Motion Block Reason"
+        },
+        "awaiting_cancel_ack": {
+          "title": "Awaiting Cancel Ack",
+          "type": "boolean"
+        },
+        "execution_simulated": {
+          "title": "Execution Simulated",
+          "type": "boolean"
+        },
+        "hardware_verified": {
+          "const": false,
+          "default": false,
+          "title": "Hardware Verified",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "transport_profile",
+        "capabilities",
+        "telemetry_fresh",
+        "motion_allowed",
+        "motion_block_reason",
+        "awaiting_cancel_ack",
+        "execution_simulated"
+      ],
+      "title": "DeviceView",
+      "type": "object"
+    },
+    "DownAction": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "action",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Action"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownAction",
+      "type": "object"
+    },
+    "DownCancel": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "cancel",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/CancelTarget"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownCancel",
+      "type": "object"
+    },
+    "DownCompanionNotice": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "companion_notice",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/CompanionNotice"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownCompanionNotice",
+      "type": "object"
+    },
+    "DownConfiguration": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "configuration",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Configuration"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownConfiguration",
+      "type": "object"
+    },
+    "DownError": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "error",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/GatewayError"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownError",
+      "type": "object"
+    },
+    "DownExpression": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "expression",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Expression"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownExpression",
+      "type": "object"
+    },
+    "DownInputStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "audio_input_status",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/InputStatus"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownInputStatus",
+      "type": "object"
+    },
+    "DownLibrary": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "library_result",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/LibraryResult"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownLibrary",
+      "type": "object"
+    },
+    "DownPlan": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "behavior_plan",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/BehaviorPlan"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownPlan",
+      "type": "object"
+    },
+    "DownPong": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "pong",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Empty"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownPong",
+      "type": "object"
+    },
+    "DownReceipt": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "event_receipt",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/Receipt"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownReceipt",
+      "type": "object"
+    },
+    "DownReminder": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "reminder_due",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/ReminderNotice"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownReminder",
+      "type": "object"
+    },
+    "DownSpeech": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "speech_audio",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/SpeechAudio"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownSpeech",
+      "type": "object"
+    },
+    "DownStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "device_snapshot",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/DeviceSnapshot"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownStatus",
+      "type": "object"
+    },
+    "DownTextDelta": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "text_delta",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TextDelta"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownTextDelta",
+      "type": "object"
+    },
+    "DownTrace": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turn Id"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "trace",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TraceEvent"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownTrace",
+      "type": "object"
+    },
+    "DownTranscript": {
+      "additionalProperties": false,
+      "properties": {
+        "protocol_version": {
+          "const": "0.1-draft",
+          "default": "0.1-draft",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "device_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.:-]+$",
+          "title": "Device Id",
+          "type": "string"
+        },
+        "session_id": {
+          "format": "uuid",
+          "title": "Session Id",
+          "type": "string"
+        },
+        "turn_id": {
+          "format": "uuid",
+          "title": "Turn Id",
+          "type": "string"
+        },
+        "message_id": {
+          "format": "uuid",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "type": {
+          "const": "transcript",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/ASRText"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "device_id",
+        "session_id",
+        "turn_id",
+        "type",
+        "payload",
+        "simulated"
+      ],
+      "title": "DownTranscript",
+      "type": "object"
+    },
+    "EmotionState": {
+      "additionalProperties": false,
+      "properties": {
+        "valence": {
+          "default": 0.2,
+          "maximum": 1,
+          "minimum": -1,
+          "title": "Valence",
+          "type": "number"
+        },
+        "arousal": {
+          "default": 0.35,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Arousal",
+          "type": "number"
+        },
+        "affinity": {
+          "default": 0.1,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Affinity",
+          "type": "number"
+        },
+        "energy": {
+          "default": 0.7,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Energy",
+          "type": "number"
+        },
+        "curiosity": {
+          "default": 0.55,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Curiosity",
+          "type": "number"
+        },
+        "interactions": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Interactions",
+          "type": "integer"
+        }
+      },
+      "title": "EmotionState",
+      "type": "object"
+    },
+    "Empty": {
+      "additionalProperties": false,
+      "properties": {},
+      "title": "Empty",
+      "type": "object"
+    },
+    "Expression": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "enum": [
+            "neutral",
+            "smile",
+            "curious",
+            "sleepy",
+            "thinking",
+            "surprised",
+            "gentle",
+            "playful"
+          ],
+          "title": "Name",
+          "type": "string"
+        },
+        "intensity": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Intensity",
+          "type": "number"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Expression",
+      "type": "object"
+    },
+    "GatewayError": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "event_id": {
+          "anyOf": [
+            {
+              "format": "uuid",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event Id"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "title": "GatewayError",
+      "type": "object"
+    },
+    "InputStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "listening",
+            "ended"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "reason": {
+          "enum": [
+            "start",
+            "stop",
+            "silence",
+            "limit",
+            "cancel"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "state",
+        "reason"
+      ],
+      "title": "InputStatus",
+      "type": "object"
+    },
+    "LibraryResult": {
+      "additionalProperties": false,
+      "properties": {
+        "request_id": {
+          "format": "uuid",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "op": {
+          "maxLength": 50,
+          "title": "Op",
+          "type": "string"
+        },
+        "data": {
+          "additionalProperties": true,
+          "title": "Data",
+          "type": "object"
+        }
+      },
+      "required": [
+        "request_id",
+        "op",
+        "data"
+      ],
+      "title": "LibraryResult",
+      "type": "object"
+    },
+    "PersonaConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "warmth": {
+          "default": 0.8,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Warmth",
+          "type": "number"
+        },
+        "liveliness": {
+          "default": 0.6,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Liveliness",
+          "type": "number"
+        },
+        "curiosity": {
+          "default": 0.7,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Curiosity",
+          "type": "number"
+        },
+        "playfulness": {
+          "default": 0.35,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Playfulness",
+          "type": "number"
+        },
+        "initiative": {
+          "default": 0.2,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Initiative",
+          "type": "number"
+        },
+        "response_length": {
+          "default": "balanced",
+          "enum": [
+            "short",
+            "balanced",
+            "detailed"
+          ],
+          "title": "Response Length",
+          "type": "string"
+        }
+      },
+      "title": "PersonaConfig",
+      "type": "object"
+    },
+    "Receipt": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "format": "uuid",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "queued",
+            "duplicate"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "event_id",
+        "status"
+      ],
+      "title": "Receipt",
+      "type": "object"
+    },
+    "ReminderNotice": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 200,
+          "title": "Title",
+          "type": "string"
+        },
+        "due_at": {
+          "format": "date-time",
+          "title": "Due At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "due_at"
+      ],
+      "title": "ReminderNotice",
+      "type": "object"
+    },
+    "SpeechAudio": {
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "start",
+            "stop",
+            "cancelled"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "codec": {
+          "enum": [
+            "opus",
+            "pcm_s16le"
+          ],
+          "title": "Codec",
+          "type": "string"
+        },
+        "sample_rate": {
+          "enum": [
+            16000,
+            24000,
+            48000
+          ],
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "channels": {
+          "const": 1,
+          "default": 1,
+          "title": "Channels",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "state",
+        "codec",
+        "sample_rate"
+      ],
+      "title": "SpeechAudio",
+      "type": "object"
+    },
+    "TextDelta": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 4000,
+          "title": "Text",
+          "type": "string"
+        },
+        "sequence": {
+          "minimum": 0,
+          "title": "Sequence",
+          "type": "integer"
+        },
+        "source": {
+          "enum": [
+            "mock",
+            "local",
+            "api"
+          ],
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "sequence",
+        "source"
+      ],
+      "title": "TextDelta",
+      "type": "object"
+    },
+    "TraceEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "stage": {
+          "title": "Stage",
+          "type": "string"
+        },
+        "event_id": {
+          "format": "uuid",
+          "title": "Event Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "stage",
+        "event_id"
+      ],
+      "title": "TraceEvent",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "action": "#/$defs/DownAction",
+      "audio_input_status": "#/$defs/DownInputStatus",
+      "behavior_plan": "#/$defs/DownPlan",
+      "cancel": "#/$defs/DownCancel",
+      "companion_notice": "#/$defs/DownCompanionNotice",
+      "configuration": "#/$defs/DownConfiguration",
+      "device_snapshot": "#/$defs/DownStatus",
+      "error": "#/$defs/DownError",
+      "event_receipt": "#/$defs/DownReceipt",
+      "expression": "#/$defs/DownExpression",
+      "library_result": "#/$defs/DownLibrary",
+      "pong": "#/$defs/DownPong",
+      "reminder_due": "#/$defs/DownReminder",
+      "speech_audio": "#/$defs/DownSpeech",
+      "text_delta": "#/$defs/DownTextDelta",
+      "trace": "#/$defs/DownTrace",
+      "transcript": "#/$defs/DownTranscript"
+    },
+    "propertyName": "type"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/DownSpeech"
+    },
+    {
+      "$ref": "#/$defs/DownExpression"
+    },
+    {
+      "$ref": "#/$defs/DownAction"
+    },
+    {
+      "$ref": "#/$defs/DownPlan"
+    },
+    {
+      "$ref": "#/$defs/DownCancel"
+    },
+    {
+      "$ref": "#/$defs/DownConfiguration"
+    },
+    {
+      "$ref": "#/$defs/DownStatus"
+    },
+    {
+      "$ref": "#/$defs/DownReceipt"
+    },
+    {
+      "$ref": "#/$defs/DownError"
+    },
+    {
+      "$ref": "#/$defs/DownTrace"
+    },
+    {
+      "$ref": "#/$defs/DownPong"
+    },
+    {
+      "$ref": "#/$defs/DownTextDelta"
+    },
+    {
+      "$ref": "#/$defs/DownTranscript"
+    },
+    {
+      "$ref": "#/$defs/DownInputStatus"
+    },
+    {
+      "$ref": "#/$defs/DownCompanionNotice"
+    },
+    {
+      "$ref": "#/$defs/DownLibrary"
+    },
+    {
+      "$ref": "#/$defs/DownReminder"
+    }
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

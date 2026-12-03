@@ -1,0 +1,26 @@
+{
+  "scope": "Public primary documents; no software installed",
+  "files": [
+    {
+      "id": "B239",
+      "title": "TI TLV1704 quad rail-to-rail comparator",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv1704.pdf",
+      "file": "research/b23b/sources/tlv1704.pdf",
+      "kind": "pdf",
+      "cache_reused": true,
+      "status": "ARCHIVED",
+      "bytes": 1946071,
+      "sha256": "b971c8ca9ae7da43d67fa3486f202e6e688d8f5cc4b220268473fc0b4904c42b"
+    },
+    {
+      "id": "B240",
+      "title": "TI TLV703x/TLV704x nanopower comparators",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv7044.pdf",
+      "file": "research/b23b/sources/tlv7044.pdf",
+      "kind": "pdf",
+      "status": "ARCHIVED",
+      "bytes": 4539318,
+      "sha256": "6dc3780f7b59b4ba9e26c9f8f088e409ddef650e43cb07c5ed0c1dc4d8c95e60"
+    }
+  ]
+}

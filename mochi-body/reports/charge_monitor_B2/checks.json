@@ -1,0 +1,353 @@
+{
+  "status": "CHECKS_PASS_DESIGN_OPEN",
+  "checks": [
+    {
+      "check": "network built from current parameters",
+      "passed": true
+    },
+    {
+      "check": "source TLV6700DDCR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM1",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM3",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM4",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM2",
+      "passed": true
+    },
+    {
+      "check": "source TPS3808G30DBVR",
+      "passed": true
+    },
+    {
+      "check": "package pins UCM5",
+      "passed": true
+    },
+    {
+      "check": "observations never drive permits",
+      "passed": true
+    },
+    {
+      "check": "parent R18 matches analysis",
+      "passed": true
+    },
+    {
+      "check": "no duplicate R18",
+      "passed": true
+    },
+    {
+      "check": "OUT1 has no unmodelled parent loads",
+      "passed": true
+    },
+    {
+      "check": "all native named pin nets match",
+      "passed": true
+    },
+    {
+      "check": "all 32 candidate/contract instances present",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCM1",
+      "passed": true
+    },
+    {
+      "check": "open drain outputs UCM1",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCM3",
+      "passed": true
+    },
+    {
+      "check": "open drain outputs UCM3",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCM4",
+      "passed": true
+    },
+    {
+      "check": "open drain outputs UCM4",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCM2",
+      "passed": true
+    },
+    {
+      "check": "open drain outputs UCM2",
+      "passed": true
+    },
+    {
+      "check": "native pin names UCM5",
+      "passed": true
+    },
+    {
+      "check": "open drain outputs UCM5",
+      "passed": true
+    },
+    {
+      "check": "no native ERC errors",
+      "passed": true
+    },
+    {
+      "check": "no ERC exclusions/ignored checks",
+      "passed": true
+    },
+    {
+      "check": "configured divider CM_RAW_UV",
+      "passed": true
+    },
+    {
+      "check": "configured divider CM_RAW_OV",
+      "passed": true
+    },
+    {
+      "check": "configured divider CM_PROTECTED_UV",
+      "passed": true
+    },
+    {
+      "check": "configured divider CM_PROTECTED_OV",
+      "passed": true
+    },
+    {
+      "check": "configured divider CM_CHARGER_UV",
+      "passed": true
+    },
+    {
+      "check": "configured divider CM_CHARGER_OV",
+      "passed": true
+    },
+    {
+      "check": "configured divider CM_CC_SUPPLY_UV",
+      "passed": true
+    },
+    {
+      "check": "configured divider CM_CC_LOW_SENSE",
+      "passed": true
+    },
+    {
+      "check": "valid OUT1 low has falling-threshold margin",
+      "passed": true
+    },
+    {
+      "check": "default/unattached OUT1 high rejected under stated leakage sweep",
+      "passed": true
+    },
+    {
+      "check": "OUT1 sink load below published test current",
+      "passed": true
+    },
+    {
+      "check": "conditional MR levels fit 0.3/0.7 VDD thresholds",
+      "passed": true
+    },
+    {
+      "check": "3.0V minimum exceeds supervisor threshold/hysteresis bound",
+      "passed": true
+    },
+    {
+      "check": "valid 3.3V supply can qualify at all stated corners",
+      "passed": true
+    },
+    {
+      "check": "nominal observation outputs high",
+      "passed": true
+    },
+    {
+      "check": "nominal invalid scenario rejected raw_under",
+      "passed": true
+    },
+    {
+      "check": "nominal invalid scenario rejected raw_over",
+      "passed": true
+    },
+    {
+      "check": "nominal invalid scenario rejected default_current",
+      "passed": true
+    },
+    {
+      "check": "nominal invalid scenario rejected cc_supply_under",
+      "passed": true
+    },
+    {
+      "check": "nominal invalid scenario rejected protected_under",
+      "passed": true
+    },
+    {
+      "check": "nominal invalid scenario rejected charger_under",
+      "passed": true
+    },
+    {
+      "check": "counterexample search remains explicit",
+      "passed": true
+    },
+    {
+      "check": "ideal reset on invalid source 180",
+      "passed": true
+    },
+    {
+      "check": "observation recovers after qualification, NOT fault latch 180",
+      "passed": true
+    },
+    {
+      "check": "ideal reset on invalid source 300",
+      "passed": true
+    },
+    {
+      "check": "observation recovers after qualification, NOT fault latch 300",
+      "passed": true
+    },
+    {
+      "check": "ideal reset on invalid source 420",
+      "passed": true
+    },
+    {
+      "check": "observation recovers after qualification, NOT fault latch 420",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "native": {
+    "version": "10.0.8",
+    "instances": 32,
+    "named_nets": 20,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "exclusions_empty": true,
+    "connectivity_match": true
+  },
+  "source_low_sense_range_V": [
+    -0.00012512499999999996,
+    0.200324999875
+  ],
+  "source_high_sense_range_V": [
+    1.0061348015780731,
+    1.1933316880434781
+  ],
+  "loaded_cc_out1_high_range_V": [
+    2.0138576304853726,
+    2.384818097426471
+  ],
+  "cc_sink_upper_bound_A": 0.00034,
+  "mr_high_conditional_min_V": 2.78,
+  "battery_release_upper_bound_V": 2.9026462499999997,
+  "resistor_fault_cases": 238,
+  "false_valid_counterexample_cases": 13,
+  "counterexamples": [
+    {
+      "scenario": "raw_under",
+      "ref": "RCM1",
+      "fault": "SHORT",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "raw_under",
+      "ref": "RCM2",
+      "fault": "OPEN",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "raw_over",
+      "ref": "RCM3",
+      "fault": "OPEN",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "raw_over",
+      "ref": "RCM4",
+      "fault": "SHORT",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "default_current",
+      "ref": "R18",
+      "fault": "OPEN",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "default_current",
+      "ref": "RCM18",
+      "fault": "OPEN",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "default_current",
+      "ref": "RCM19",
+      "fault": "SHORT",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "cc_supply_under",
+      "ref": "RCM16",
+      "fault": "SHORT",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "cc_supply_under",
+      "ref": "RCM17",
+      "fault": "OPEN",
+      "false_valid_observations": "CM_SOURCE_STATIC_OK",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "protected_under",
+      "ref": "RCM6",
+      "fault": "SHORT",
+      "false_valid_observations": "CM_PROTECTED_READY",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "protected_under",
+      "ref": "RCM7",
+      "fault": "OPEN",
+      "false_valid_observations": "CM_PROTECTED_READY",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "charger_under",
+      "ref": "RCM11",
+      "fault": "SHORT",
+      "false_valid_observations": "CM_CHARGER_READY",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    },
+    {
+      "scenario": "charger_under",
+      "ref": "RCM12",
+      "fault": "OPEN",
+      "false_valid_observations": "CM_CHARGER_READY",
+      "outputs": "{\"CM_SOURCE_STATIC_OK\": true, \"CM_PROTECTED_READY\": true, \"CM_CHARGER_READY\": true}"
+    }
+  ],
+  "scope": "Conditional DC/ideal delay analysis, native connectivity and package pins only; no SPICE or safety qualification",
+  "safety_approval": false,
+  "permission_outputs_driven": false,
+  "main_power_schematic_modified": false,
+  "limits": [
+    "All outputs are observations, not charging permits. Existing INPUT_ALLOW_HW/CHARGE_PATH_ALLOW_HW/CHARGE_CE_ALLOW_HW stay undriven and pulled down.",
+    "This subcircuit is not merged into the B2.4 full power schematic, PCB, mechanical assembly or calibrated thermal analysis.",
+    "VBAT domain below 3.0V, missing/disconnected PCM and recovery charging are not qualified.",
+    "Comparator/CC stuck signals and divider faults can mimic validity. No single-fault safety claim.",
+    "Delay and threshold bounds are conditional analyses; no SPICE, transient, EMC or physical validation.",
+    "Package pin maps are reviewed; exact passive MPNs, footprints, PCB routing, connectors, purchase availability and price remain open."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "backend": "synthetic-local-http-fixture",
+  "real_model_tested": false,
+  "independent_services": [
+    {
+      "services": [
+        "asr"
+      ],
+      "passed": true,
+      "pcm_output": false
+    },
+    {
+      "services": [
+        "tts"
+      ],
+      "passed": true,
+      "pcm_output": true
+    },
+    {
+      "services": [
+        "asr",
+        "tts"
+      ],
+      "passed": true,
+      "pcm_output": true
+    }
+  ],
+  "metrics": {
+    "calls": {
+      "llm": 3,
+      "asr": 2,
+      "tts": 4
+    },
+    "valid_wav": true,
+    "synthetic": true
+  },
+  "hardware_tested": false
+}

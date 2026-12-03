@@ -1,0 +1,157 @@
+{
+  "scope": "RC1 standalone supply and request-only assessment; does not approve recovery charging",
+  "files": [
+    {
+      "file": "config/recovery_B2.json",
+      "sha256": "935b6544b431b8e46e8fef0441a695bf1532f7cf3f82e8e96660a513dfe7c05a"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/Mochi_RC1.kicad_sym",
+      "sha256": "553c23c6ef77913225969165459ed80b2dc9229ae119dd1616560fffb9c9b416"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_prl",
+      "sha256": "4c07e338ea5a627b089b354e0a9bd3b7b60bb4c46fbee1f536b16192ae76e0f3"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/mochi_recovery_supply_B2.kicad_sch",
+      "sha256": "80b99ed9605e29068228fe839416e3110fdfb7d3f0d19ed00a1c1e7d6aa2a49e"
+    },
+    {
+      "file": "electronics/kicad_recovery_B2/sym-lib-table",
+      "sha256": "3b2d72f914130141bf231dd2f7c7398eff3a53ae2f2f83a379e9cdc5c9bcb14d"
+    },
+    {
+      "file": "electronics/power_integration_B2.json",
+      "sha256": "0590d5cd04b2ac1274109f6f078fddf8932cb85208d98ade93e78cd5b46a27c3"
+    },
+    {
+      "file": "electronics/recovery_B2.json",
+      "sha256": "c6181007848a8a5bf01a4b0a480b41dbd5c133d87aeb81d4d7462c9a0e1467de"
+    },
+    {
+      "file": "output/B2_RECOVERY_REVIEW.html",
+      "sha256": "42add5c5e0037ece0e121421d1c6a60b2ee5d7d39a224b05a803e4d9f09cf60f"
+    },
+    {
+      "file": "output/electronics/recovery_B2/mochi_recovery_supply_B2.png",
+      "sha256": "bb60eb7c69e935caaeb19fd36ab2cd7df9c8ada85760ab1a33f77da330ba27e3"
+    },
+    {
+      "file": "output/electronics/recovery_B2/mochi_recovery_supply_B2.svg",
+      "sha256": "ffc6f804a83df3d65f9ab80a6945cc2c185cac3ed04d33f4df5c84f5e54b5ad5"
+    },
+    {
+      "file": "output/electronics/recovery_B2/netlist.xml",
+      "sha256": "d5116872d6abfae05473b460be6e1f4b16cba9aeede154a80fb6c2743a71fc5f"
+    },
+    {
+      "file": "reports/B2_recovery_review.md",
+      "sha256": "ae00da7fa89cbd89c5e2ced69d70b1162ec0f7874407fe845151e058e6e1f617"
+    },
+    {
+      "file": "reports/recovery_B2/IP1_battery_domain_pin_inventory.csv",
+      "sha256": "18e47c709fe2d528104816128857b4803a9a1cf99f84de192b21e9d665a65743"
+    },
+    {
+      "file": "reports/recovery_B2/PR1_corners.csv",
+      "sha256": "575481735de10c824b43caba3c7a88bd17e97fffbe88c312a6c6dad543cd8df5"
+    },
+    {
+      "file": "reports/recovery_B2/checks.json",
+      "sha256": "3ef666db4f4e4486e20112307e30404b8af5c099f827097860f736aba28689eb"
+    },
+    {
+      "file": "reports/recovery_B2/erc.json",
+      "sha256": "327c0f355c5748a7a8d1a820717bc94ce669b54b58722fa390416ec0df25e378"
+    },
+    {
+      "file": "reports/recovery_B2/gap_sensitivity.csv",
+      "sha256": "4ea69127c00fd77b23bc4ba4829818c5a9dd556282c1cfcf66721629af2a5051"
+    },
+    {
+      "file": "reports/recovery_B2/inrush_sensitivity.csv",
+      "sha256": "f70d0c3f448cf45d16295676bb196c8dddbd61cfae806edc57bfe0d29fafca0d"
+    },
+    {
+      "file": "reports/recovery_B2/native_execution.json",
+      "sha256": "faa8277d1ccf3c26c049379a5ae8e9d3d8d5828bbe6788beb8012d45841d534e"
+    },
+    {
+      "file": "reports/recovery_B2/native_verification.json",
+      "sha256": "9fd956ecad4036ebdad79f6b16962c0cb9bf6fb25bd05e73315e030d4c1e4b7a"
+    },
+    {
+      "file": "reports/recovery_B2/request_cutset.csv",
+      "sha256": "be0721c7a05a0bf4e651dbd3029b372758fda23b0c8c189752eda3520ae0db26"
+    },
+    {
+      "file": "reports/recovery_B2/supply_corners.csv",
+      "sha256": "8f35d684385262c1c834fc4896fcd6612bd8d7dd18b038d010aa6994971ee228"
+    },
+    {
+      "file": "research/recovery_B2/bom_overrides.json",
+      "sha256": "36d0ddb4b49db5f43929a1ab1cbca4722ab26cc424f7ae75834782621ca6a7f8"
+    },
+    {
+      "file": "research/recovery_B2/download_manifest.json",
+      "sha256": "29cd88b81b342068618db3806bed1df281d159aa02d011bf65e78e11f01d79c9"
+    },
+    {
+      "file": "research/recovery_B2/sources/LTC2937.pdf",
+      "sha256": "1b17111e6cd0438f997646ac6e72f6f99c35bfd6eee599b544e57ec503c4b417"
+    },
+    {
+      "file": "research/recovery_B2/sources/LTC2937.txt",
+      "sha256": "ea465533a7784bcefafa5714a363dbd53b796ec3ca2b84f01d7f9953db2a9774"
+    },
+    {
+      "file": "research/recovery_B2/sources/tps2116.pdf",
+      "sha256": "5babd88afb84e2e65c9c0da23b75f85758c0c730e34102a0fb746ac9573ed1d5"
+    },
+    {
+      "file": "research/recovery_B2/sources/tps2116.txt",
+      "sha256": "bf6e6a7fe42496317b0703c7d96ff28c6500d45ca932d46dfcec994ac5ce50a9"
+    },
+    {
+      "file": "research/recovery_B2/sources/tps38700.pdf",
+      "sha256": "b7ed8c107663d54b8384256bfcdddde269d950d43815da4ed6780b6967c0496b"
+    },
+    {
+      "file": "research/recovery_B2/sources/tps38700.txt",
+      "sha256": "8172d644c0b68b083cd91a7d020d428a3c986841c7d1ad8b378edc31f47dabed"
+    },
+    {
+      "file": "scripts/build_kicad_power_B22.py",
+      "sha256": "89a1423ee1b7cac688149e48756ea3e8ed36c95d4e2cff3d1b8618630cbaed5d"
+    },
+    {
+      "file": "scripts/build_recovery_B2.py",
+      "sha256": "e324e4388d325bf8095d5aa6dddcbe9e30c13c7e41b4e092c60392c74ac0ee7b"
+    },
+    {
+      "file": "scripts/check_recovery_B2.py",
+      "sha256": "d36abba2219ba7ea0769012af582137a9e091f4bab0b70b1003429263753436a"
+    },
+    {
+      "file": "scripts/kicad_network_review.py",
+      "sha256": "0c5b0622c84a093432ae7fc7eafce65ddc2c799d966d0a6b738cca120547bbb7"
+    },
+    {
+      "file": "scripts/power_integration_model_B2.py",
+      "sha256": "2131dd0a017d4fde1e0464649eb4f92326c2347528e70028f12417d69130b3f0"
+    },
+    {
+      "file": "scripts/recovery_model_B2.py",
+      "sha256": "3643ba6f2df0f2e06b89304fe2a3e4f0ec4110912c893cc6c8e922b29e944ea3"
+    },
+    {
+      "file": "scripts/write_recovery_report_B2.py",
+      "sha256": "e5a15fbef098a46ad9ebf44122fd3966ee422871f96e06350f0d876cc4034da5"
+    }
+  ]
+}

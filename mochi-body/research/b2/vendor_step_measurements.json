@@ -1,0 +1,47 @@
+[
+  {
+    "file": "research/b2/sources/MAX98357A_vendor.step",
+    "bbox_size_mm": [
+      17.78,
+      19.05,
+      2.5701
+    ],
+    "bbox_min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valid": true,
+    "solids": 17
+  },
+  {
+    "file": "research/b2/sources/MAX17048_vendor.step",
+    "bbox_size_mm": [
+      25.400000000000002,
+      20.32,
+      6.37
+    ],
+    "bbox_min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "valid": true,
+    "solids": 39
+  },
+  {
+    "file": "research/b2/sources/waveshare_mechanical/ESP32-S3-DEV-KIT-N8R8_3d-20260110.stp",
+    "bbox_size_mm": [
+      25.42068576000247,
+      63.59955229040624,
+      13.349521244501222
+    ],
+    "bbox_min_mm": [
+      -0.01034288000011179,
+      -0.2888432504061142,
+      -10.099999340000009
+    ],
+    "valid": true,
+    "solids": 419
+  }
+]

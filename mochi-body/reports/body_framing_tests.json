@@ -1,0 +1,9 @@
+{
+  "tests": 9,
+  "result": "PASS",
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "executable": "/Users/kkie/toyPrograms/Mochi/mochi-body/.venv/bin/python",
+  "scope": "BLE framing only, no radio/phone/crypto"
+}

@@ -1,0 +1,61 @@
+{
+  "scope": "B3-MD1 structural mounting, tool-access, harness bends & concept STL export; B2 final module dims & B7 physical tests remain open",
+  "files": [
+    {
+      "file": "cad/build_mechanical_detail_B3.py",
+      "sha256": "40cc406d9aa44f269c7dadb9ceab000085e0b6701c68c0530f7b9bbaa622ff40"
+    },
+    {
+      "file": "config/core_depth_B3.json",
+      "sha256": "160bc4e656506b01d557b5931b0012ec91e583320fbae6515ae286562c98b9c9"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/mochi_core_B3_MD1.step",
+      "sha256": "233b101dc21f81771ece256814975ac0bfe1465f319f2f9055b0b50b8717a132"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/battery_lid_B3_MD1_CONCEPT.stl",
+      "sha256": "2949c7f4ebe7f8d9e08f4864caf24b5d6214ad2720eb8b24eb9117473ce74fa6"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/battery_tray_B3_MD1_CONCEPT.stl",
+      "sha256": "2fabcfc7ae609f9b2ae5af0f1dd2bd8df1d79ba9aee84b8aeb6a304798c3b580"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/bottom_cover_B3_MD1_CONCEPT.stl",
+      "sha256": "c1e53add06617bf7b3ae4e514286178db4a7d0c1f56f6f23c09ea5a3e889f1dd"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/frame_B3_MD1_CONCEPT.stl",
+      "sha256": "521ee9d666ad4bde2fc4b827e26544759bc60c106f6da1cc05191705997b5fda"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/mask_bezel_B3_MD1_CONCEPT.stl",
+      "sha256": "5e58049f5a93a0dfc15002a909ef986548a48de9c860a0e746788fe7f0b39cb2"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/screen_bracket_B3_MD1_CONCEPT.stl",
+      "sha256": "41b6425ce4edfed083a4d580ac6543252fdef2eb427148657f205ae38909b92f"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/servo_cradle_B3_MD1_CONCEPT.stl",
+      "sha256": "9df50d6fa00365295f8b747f20cd85e05afe57c1f78ddd7d03bcdc14c72d96ea"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/speaker_retainer_B3_MD1_CONCEPT.stl",
+      "sha256": "788b5cc099136517458286cd488ebf8e90f133afa0a8209cea43fc489316950b"
+    },
+    {
+      "file": "output/cad/core_depth_B3_MD1/stl/usb_bezel_B3_MD1_CONCEPT.stl",
+      "sha256": "c76911a032ccd04cc8daf42da1ef435bcd4d86ab7097163f5216d3b32f4d4a49"
+    },
+    {
+      "file": "reports/B3_mechanical_detail_review.md",
+      "sha256": "3df65acd819e025b64ae6d496df1eed230a6572c6f2439286c473fdba852691b"
+    },
+    {
+      "file": "reports/mechanical_detail_B3/checks.json",
+      "sha256": "22993bc719cfe35ba92c554145aec20cd72f656ac02b3817c8a0620193974671"
+    }
+  ]
+}

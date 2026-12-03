@@ -1,0 +1,254 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T16:40:54",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/54b79ddc-da52-5273-9015-dd66f7013efe",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'CC1_PROTECTED'",
+                            "pos": {
+                                "x": 177.8,
+                                "y": 125.73
+                            },
+                            "uuid": "0dbd0d54-0d5f-5353-84a8-32c265c42dbd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'CC2_PROTECTED'",
+                            "pos": {
+                                "x": 177.8,
+                                "y": 128.27
+                            },
+                            "uuid": "7db37b40-1d9b-5a93-861c-92a154c01451"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'RUN_ARMED'",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 210.82
+                            },
+                            "uuid": "ff0efcdb-232d-5d2a-9e9a-56083f5f0222"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'CC1_RAW'",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 85.09
+                            },
+                            "uuid": "aeef97e4-5b18-593d-8067-010d3d3ad3d0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'CC2_RAW'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 83.82
+                            },
+                            "uuid": "e3dd561c-170e-57e7-b4f3-51e2cb68a2f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'CHASSIS_TBD'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 99.06
+                            },
+                            "uuid": "a836a17f-80a0-52e8-b87d-b54738c5506c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "全局标签 'MAIN_5V'",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 168.91
+                            },
+                            "uuid": "ac0f22ad-f139-5fdb-8415-bc654c898889"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/Charger and NTC/",
+            "uuid_path": "/54b79ddc-da52-5273-9015-dd66f7013efe/ef24ba0b-76af-5504-b3c6-44e8a97e4a36",
+            "violations": []
+        },
+        {
+            "path": "/USB CC, OVP and input limit/",
+            "uuid_path": "/54b79ddc-da52-5273-9015-dd66f7013efe/e4368a81-da5a-5124-9750-e61093583f00",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'CC1_PROTECTED'",
+                            "pos": {
+                                "x": 177.8,
+                                "y": 125.73
+                            },
+                            "uuid": "0dbd0d54-0d5f-5353-84a8-32c265c42dbd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'CC2_PROTECTED'",
+                            "pos": {
+                                "x": 177.8,
+                                "y": 128.27
+                            },
+                            "uuid": "7db37b40-1d9b-5a93-861c-92a154c01451"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Main disconnect and safety candidates/",
+            "uuid_path": "/54b79ddc-da52-5273-9015-dd66f7013efe/f3e615e4-4e9c-53bb-967a-6df05ae2352c",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'RUN_ARMED'",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 210.82
+                            },
+                            "uuid": "ff0efcdb-232d-5d2a-9e9a-56083f5f0222"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/External interfaces and remaining blocks/",
+            "uuid_path": "/54b79ddc-da52-5273-9015-dd66f7013efe/a2a80c92-6b31-5170-87db-64baeefeb511",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'CC1_RAW'",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 85.09
+                            },
+                            "uuid": "aeef97e4-5b18-593d-8067-010d3d3ad3d0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'CC2_RAW'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 83.82
+                            },
+                            "uuid": "e3dd561c-170e-57e7-b4f3-51e2cb68a2f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'CHASSIS_TBD'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 99.06
+                            },
+                            "uuid": "a836a17f-80a0-52e8-b87d-b54738c5506c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "全局标签 'MAIN_5V'",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 168.91
+                            },
+                            "uuid": "ac0f22ad-f139-5fdb-8415-bc654c898889"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        }
+    ],
+    "source": "mochi_power_B22.kicad_sch"
+}

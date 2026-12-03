@@ -1,0 +1,71 @@
+{
+  "revision": "B4-TH1",
+  "date": "2026-11-30",
+  "status": "CONDITIONAL_LUMPED_THERMAL_AND_SAG_MODEL_NOT_PHYSICAL_APPROVAL",
+  "coupled_baselines": {
+    "power_branch": "PS1 (config/power_system_B2.json)",
+    "mechanical_branch": "B3-CD1 (config/core_depth_B3.json, 12mm stuffing zero-protrusion verified)"
+  },
+  "ambient_C": [25.0, 30.0, 35.0],
+  "states": ["idle", "voice", "off_charge"],
+  "ventilation_modes": ["sealed", "natural_vented", "vent_blocked_degraded"],
+  "uncertainty_tiers": ["optimistic", "nominal_12mm", "worst_insulated"],
+  "battery_model": {
+    "part": "LP954896 candidate (5000mAh / 18.5Wh)",
+    "continuous_discharge_A": 3.0,
+    "uv_run_cutoff_V": 3.0,
+    "charge_temp_warning_C": 40.0,
+    "charge_temp_limit_C": 45.0,
+    "core_warning_C": 60.0,
+    "R_cell_ohm": {"optimistic": 0.04, "nominal_12mm": 0.07, "worst_insulated": 0.12},
+    "R_pcm_wire_ohm": {"optimistic": 0.03, "nominal_12mm": 0.07, "worst_insulated": 0.12},
+    "v_ocv_sag_V": [3.2, 3.4, 3.7, 4.2]
+  },
+  "ps1_efficiency_and_losses": {
+    "bq25895_eff": {"optimistic": 0.93, "nominal_12mm": 0.90, "worst_insulated": 0.86},
+    "pololu_boost_eff": {"optimistic": 0.93, "nominal_12mm": 0.87, "worst_insulated": 0.80},
+    "efuse_ron_ohm": 0.028,
+    "tps2553_ron_ohm": 0.10,
+    "vbus_charge_V": 5.0,
+    "usb_input_current_A": 0.75,
+    "aux_usb_steady_A": {"optimistic": 0.012, "nominal_12mm": 0.025, "worst_insulated": 0.060},
+    "host_5V_load_A": {
+      "idle": {"optimistic": 0.14, "nominal_12mm": 0.22, "worst_insulated": 0.32},
+      "voice": {"optimistic": 0.42, "nominal_12mm": 0.68, "worst_insulated": 1.00},
+      "off_charge": {"optimistic": 0.0, "nominal_12mm": 0.0, "worst_insulated": 0.0}
+    },
+    "speaker_acoustic_fraction_out": 0.05
+  },
+  "thermal_network": {
+    "nodes": ["battery", "power_pcb", "logic_boost", "shell"],
+    "capacitance_J_per_K": {"battery": 95.0, "power_pcb": 12.0, "logic_boost": 25.0, "shell": 110.0},
+    "internal_edges_W_per_K": {
+      "optimistic": [["battery", "shell", 0.060], ["power_pcb", "shell", 0.085], ["logic_boost", "shell", 0.120], ["battery", "power_pcb", 0.012], ["battery", "logic_boost", 0.010], ["power_pcb", "logic_boost", 0.022]],
+      "nominal_12mm": [["battery", "shell", 0.045], ["power_pcb", "shell", 0.065], ["logic_boost", "shell", 0.095], ["battery", "power_pcb", 0.010], ["battery", "logic_boost", 0.008], ["power_pcb", "logic_boost", 0.018]],
+      "worst_insulated": [["battery", "shell", 0.032], ["power_pcb", "shell", 0.048], ["logic_boost", "shell", 0.070], ["battery", "power_pcb", 0.008], ["battery", "logic_boost", 0.007], ["power_pcb", "logic_boost", 0.014]]
+    },
+    "shell_to_ambient_W_per_K": {
+      "optimistic": 0.22,
+      "nominal_12mm": 0.135,
+      "worst_insulated": 0.075
+    },
+    "extra_vent_conductance_W_per_K": {
+      "sealed": {"battery": 0.0, "power_pcb": 0.0, "logic_boost": 0.0},
+      "natural_vented": {"battery": 0.003, "power_pcb": 0.018, "logic_boost": 0.028},
+      "vent_blocked_degraded": {"battery": 0.0005, "power_pcb": 0.003, "logic_boost": 0.004}
+    }
+  },
+  "fault_scenarios": [
+    {"id": "F1_SERVO_STALL_CLAMP", "desc": "SG90 tail servo jammed at UHOST3 565mA max clamp during 35C voice", "extra_W": {"battery": 0.12, "power_pcb": 0.08, "logic_boost": 2.95, "shell": 0.0}},
+    {"id": "F2_UAUX1_150MA_CLAMP", "desc": "UAUX1 TLV704 at 150mA continuous TPS2553 clamp at 5.6V raw USB during 35C off_charge", "extra_W": {"battery": 0.0, "power_pcb": 0.345, "logic_boost": 0.0, "shell": 0.0}},
+    {"id": "F3_AGED_CELL_CHARGE_BLOCKED", "desc": "Aged cell (240mOhm total) + blocked vents during 35C 0.75A off_charge", "extra_W": {"battery": 0.18, "power_pcb": 0.20, "logic_boost": 0.0, "shell": 0.0}}
+  ],
+  "transient": {"dt_s": 10.0, "duration_s": 7200.0},
+  "limitations": [
+    "Lumped 4-node RC conductance model; no CFD airflow, radiation or 3D FEA calibration.",
+    "Plush effective thermal conductivity, convection h and vent blockage degradation are unmeasured sensitivity scenarios.",
+    "Battery internal resistance and SG90 stall heat await final supplier datasheets and B7 physical calorimetry/thermocouple tests.",
+    "No temperature result in this model constitutes safety certification or production approval."
+  ],
+  "safety_approval": false
+}

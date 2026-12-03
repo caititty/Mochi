@@ -1,0 +1,111 @@
+{
+  "revision": "B2-SRC1",
+  "date": "2026-11-30",
+  "status": "PRIMARY_SOURCES_ARCHIVED_BATTERY_RFQ_REMAINS_OPEN",
+  "power_upgrades": {
+    "aux_ldo_candidate": "TI TPS7B8133QDGNRQ1 (40V/45V, 150mA, 2.7uA Iq, VDO_max=650mV @ 150mA/150C -> +530mV margin at 4.48V)",
+    "vbus_tvs_primary": "Vishay SMBJ12A (12V standoff, VBR 13.3-14.7V, VCLAMP_max 19.9V @ 30.2A)",
+    "vbus_tvs_flat_clamp_alt": "TI TVS1400DRV (14V standoff, VBR 16.2-17.8V, VCLAMP_max 18.8V)",
+    "vbus_20v_abuse_fuse": "Bourns SF-1206F300-2 (3.0A, 32VDC, 50A interrupting, 23.25mOhm, I2t=0.501 A2s)"
+  },
+  "pcb_geometry": {
+    "E03_candidate_adafruit_3421": {
+      "file": "research/b2_sourcing/sources/adafruit_3421_i2s_mic.brd",
+      "width_mm": 16.51,
+      "height_mm": 12.7,
+      "mounting_holes": [
+        {
+          "x_mm": 14.986,
+          "y_mm": 10.16,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        },
+        {
+          "x_mm": 3.556,
+          "y_mm": 10.16,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        }
+      ]
+    },
+    "E04_adafruit_3006": {
+      "file": "research/b2_sourcing/sources/adafruit_3006_max98357.brd",
+      "width_mm": 17.78,
+      "height_mm": 19.05,
+      "mounting_holes": [
+        {
+          "x_mm": 15.24,
+          "y_mm": 16.51,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        },
+        {
+          "x_mm": 2.54,
+          "y_mm": 16.51,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        }
+      ]
+    },
+    "E10_adafruit_5580": {
+      "file": "research/b2_sourcing/sources/adafruit_5580_max17048.brd",
+      "width_mm": 25.4,
+      "height_mm": 20.32,
+      "mounting_holes": [
+        {
+          "x_mm": 2.54,
+          "y_mm": 17.78,
+          "drill_mm": 2.54,
+          "kind": "plain_hole"
+        },
+        {
+          "x_mm": 22.86,
+          "y_mm": 17.78,
+          "drill_mm": 2.54,
+          "kind": "plain_hole"
+        },
+        {
+          "x_mm": 2.54,
+          "y_mm": 2.54,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        },
+        {
+          "x_mm": 22.86,
+          "y_mm": 2.54,
+          "package": "MOUNTINGHOLE_2.5_PLATED",
+          "kind": "mounting_element"
+        }
+      ]
+    }
+  },
+  "battery_market_audit": {
+    "lp954896_status": "Retained as primary 5000mAh pouch candidate; public web catalogs across LiPol, Jauch, EEMB, DigiKey and Mouser confirm that full NTC R-T tables, B tolerances and PCM errata for 5000mAh 1S pouch packs are issued per direct manufacturer RFQ/lot.",
+    "industrial_certified_alt": "RRC Power Solutions RRC1130 (83.95x61.23x6.73mm, 3.8V HV / 4.35V charge, 3810mAh, 3A discharge, IEC62133/UL2054, I2C gauge) — documented as certified industrial comparison only (not auto-substituted due to 3810mAh < 5000mAh and 4.35V chemistry)."
+  },
+  "checks": [
+    {
+      "check": "All 8 official manufacturer files archived and non-empty",
+      "passed": true
+    },
+    {
+      "check": "TI TPS7B8133QDGNRQ1 worst-case dropout (0.65V @ 150mA/150C) keeps >0.5V margin at 4.48V USB droop",
+      "passed": true,
+      "margin_V": 0.53
+    },
+    {
+      "check": "Vishay SMBJ12A (19.9V) & TI TVS1400 (18.8V) clamp strictly below TPS259470 (23V) & TPS7B81 (40V)",
+      "passed": true
+    },
+    {
+      "check": "Bourns SF-1206F300-2 (3A, 32VDC, 50A int) keeps <50mV drop and <0.1W loss at 2.0A charge",
+      "passed": true,
+      "drop_mV": 46.5,
+      "loss_W": 0.093
+    },
+    {
+      "check": "Adafruit #3421, #3006, #5580 exact PCB outlines & mounting holes parsed from official .brd XML",
+      "passed": true
+    }
+  ]
+}

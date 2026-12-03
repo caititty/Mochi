@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "Mochi_PS2") (type "KiCad") (uri "${KIPRJMOD}/Mochi_PS2.kicad_sym") (options "") (descr "PS2 power system candidate")))

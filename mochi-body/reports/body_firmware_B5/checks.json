@@ -1,0 +1,26 @@
+{
+  "revision": "B5-FW1",
+  "date": "2026-11-30",
+  "status": "HOST_CHECKS_PASS_TARGET_TOOLCHAIN_OPEN",
+  "compiler": "/usr/bin/clang++ -std=c++17 -Wall -Wextra -Werror",
+  "assertions_passed": 26,
+  "assertions_failed": 0,
+  "scope": "C++17 host state machine & HAL safety authority checks; ESP-IDF target build and Wokwi pending toolchain authorization",
+  "covered_mechanisms": [
+    "Unreviewed LocalLimits boot fail-safe refusal",
+    "ControlGate auth/session/replay/expiry/range enforcement",
+    "B4-TH1 thermal derating (52C core / 38C battery -> servo veto & volume/brightness cap)",
+    "B4-TH1 low-battery sag protection (3.45V servo veto / 3.20V SafeShutdown)",
+    "B4-TH1 F1 servo max_motion_ms automatic PWM cutoff",
+    "PS1 UHOST3 branch fault -> FaultLatched (no remote clear; local reset only)",
+    "V1 off-state charging lockout (ChargingLocked)",
+    "Local TTP223 hold cancel preemption & offline Idle fallback",
+    "Stale sensor timeout protection"
+  ],
+  "open_items": [
+    "Actual ESP-IDF target compilation (ESP32-S3-N16R8) awaits user authorization to install ESP-IDF.",
+    "Concrete ST7789/TTP223/SG90/MAX98357A/INMP441/MAX17048/TMP117 ESP-IDF drivers remain to be implemented against peripheral_hal.hpp.",
+    "Wokwi project & simulation log (BODY-010) await user authorization to install wokwi-cli.",
+    "Real BLE LESC/SRP pairing & WSS mutual TLS deployment against live Brain await Brain deployment parameters."
+  ]
+}

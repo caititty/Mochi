@@ -1,0 +1,34 @@
+{
+  "status": "ALL_LOADS_AND_THERMAL_PARAMETERS_ARE_EXPLICIT_UNMEASURED_SCENARIOS",
+  "battery_nominal_Wh": 18.5,
+  "usable_energy_fractions": [0.65,0.8,0.9],
+  "body_battery_power_W": {"idle":[0.6,1.0,1.5],"voice":[2.0,3.5,5.5]},
+  "lte_module_average_input_W": {"idle":[0.05,0.2,0.5],"voice":[0.7,1.5,3.0]},
+  "lte_regulator_efficiency_scenarios": [0.8,0.9,0.95],
+  "peak_budget": {
+    "vcell_scenarios_V": [3.0,3.3,3.7,4.2],
+    "body_5V_current_scenarios_A": [0.5,1.0,1.6],
+    "conversion_efficiency": 0.85,
+    "modem_voltage_V": 3.8,
+    "supply_capability_scenarios_A": {"LTE_only":2.0,"GSM_supported":3.0},
+    "note": "2/3A are W02 supply capability requirements, not measured voice-average current or summed BB/RF currents. Body 5V currents are stress assumptions, not SG90 data."
+  },
+  "thermal": {
+    "model": "steady linear lumped 5-node conductance network; no CFD/FEA/calibration",
+    "ambient_C": [25,30,35],
+    "linear_model_caution_above_C": 60,
+    "scenarios": [
+      {"id":"optimistic","plush_thickness_mm":8,"effective_k_W_mK":0.08,"area_m2":0.055,"h_W_m2K":8,"coupling_scale":1.4,"power_index":0},
+      {"id":"middle_assumption","plush_thickness_mm":12,"effective_k_W_mK":0.045,"area_m2":0.04,"h_W_m2K":5,"coupling_scale":1.0,"power_index":1},
+      {"id":"hot_assumption","plush_thickness_mm":16,"effective_k_W_mK":0.03,"area_m2":0.025,"h_W_m2K":3,"coupling_scale":0.7,"power_index":2}
+    ],
+    "edges_W_K": [["battery","shell",0.045],["charger","shell",0.07],["logic_boost","shell",0.10],["lte","shell",0.08],["battery","charger",0.01],["battery","logic_boost",0.008],["charger","lte",0.01],["logic_boost","lte",0.015]],
+    "extra_ambient_conductance_if_vented_W_K": {"battery":0.001,"charger":0.015,"logic_boost":0.025,"lte":0.02},
+    "node_heat_W": {
+      "idle": {"battery":[0.01,0.02,0.05],"charger":[0.01,0.03,0.05],"logic_boost":[0.45,0.8,1.2],"lte":[0.05,0.2,0.5]},
+      "voice": {"battery":[0.06,0.12,0.3],"charger":[0,0,0],"logic_boost":[1.5,2.5,4.0],"lte":[0.7,1.5,3.0]},
+      "off_charge": {"battery":[0.03,0.08,0.18],"charger":[0.2,0.5,1.2],"logic_boost":[0,0,0],"lte":[0,0,0]}
+    },
+    "notes": ["k, h, area, couplings and watts are not measured material or module properties.","All LTE electrical power treated as local heat is a conservative scenario assumption, not RF conversion measurement.","Vented conductance is a hypothetical benefit; actual plush, grilles and orientation may eliminate it.","12/16mm cases already violate some P0.1 mechanical clearances; these are redesign sensitivity cases.","No pass/fail temperature is approved; final pack charging window and local limits require review."]
+  }
+}

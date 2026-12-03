@@ -1,0 +1,15 @@
+# Opt-in template. Copy/edit only after obtaining independent service settings.
+# Required environment names and exact HTTP contracts: docs/providers.md.
+provider:
+  mode: llm
+  additional_http_services: [asr, tts]
+  timeout_s: 30
+  max_retries: 0
+turn_timeout_s: 60
+library:
+  allow_external_documents: false
+  allow_external_memories: false
+body:
+  enabled: false
+owner:
+  enabled: false

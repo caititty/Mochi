@@ -1,0 +1,164 @@
+{
+  "checked_at": "2026-12-01T11:58:43.307692+08:00",
+  "project_root": "/Users/kkie/toyPrograms/Mochi/mochi-body",
+  "status": "PASS",
+  "scope": "organization, isolation and links only",
+  "checks": [
+    {
+      "check": "Body content relocated",
+      "status": "PASS",
+      "detail": {
+        "missing_in_body": [],
+        "remaining_at_old_root": []
+      }
+    },
+    {
+      "check": "Shared original references",
+      "status": "PASS",
+      "detail": "/Users/kkie/toyPrograms/Mochi/references"
+    },
+    {
+      "check": "Body-owned interpreter",
+      "status": "PASS",
+      "detail": "/Users/kkie/toyPrograms/Mochi/mochi-body/.venv"
+    },
+    {
+      "check": "Body dependencies present",
+      "status": "PASS",
+      "detail": {
+        "cadquery": "2.6.1",
+        "jsonschema": "4.26.0"
+      }
+    },
+    {
+      "check": "No Brain interpreter borrowed by Body code",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "Stage acceptance records consistent",
+      "status": "PASS",
+      "detail": {
+        "stages": 9,
+        "current_stage": "B2",
+        "scope": "record consistency and evidence existence, not technical review"
+      }
+    },
+    {
+      "check": "Current Markdown and review links resolve",
+      "status": "PASS",
+      "detail": {
+        "checked_local_links": 1434,
+        "broken": [],
+        "excluded": "historical snapshots and upstream source archives keep original paths"
+      }
+    },
+    {
+      "check": "Current checks use relocated Body paths",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "export_verification.json",
+      "status": "PASS",
+      "detail": "export integrity only, not design/manufacture validation"
+    },
+    {
+      "check": "wireless_export_verification.json",
+      "status": "PASS",
+      "detail": "STEP/STL and provenance integrity; not design approval"
+    }
+  ],
+  "failures": [],
+  "notes": [
+    {
+      "note": "Brain differs from the migration snapshot; review the bridge before integration",
+      "detail": {
+        "checked_files": 64,
+        "changed_or_missing": [
+          "mochi-brain/uv.lock",
+          "mochi-brain/pyproject.toml",
+          "mochi-brain/README.md",
+          "mochi-brain/.gitignore",
+          "mochi-brain/.env.example",
+          "mochi-brain/app/config.py",
+          "mochi-brain/app/events.py",
+          "mochi-brain/app/cli.py",
+          "mochi-brain/app/main.py",
+          "mochi-brain/config/default.yaml",
+          "mochi-brain/tests/test_foundation.py",
+          "mochi-brain/protocol/uplink.schema.json",
+          "mochi-brain/protocol/downlink.schema.json",
+          "mochi-brain/protocol/README.md",
+          "mochi-brain/docs/environment.md",
+          "mochi-brain/docs/architecture.md",
+          "mochi-brain/docs/providers.md",
+          "mochi-brain/docs/references.md",
+          "mochi-brain/simulator/README.md",
+          "mochi-brain/evaluation/README.md",
+          "mochi-brain/evaluation/foundation-smoke.json",
+          "mochi-brain/app/behavior/README.md",
+          "mochi-brain/app/tools/README.md",
+          "mochi-brain/app/memory/README.md",
+          "mochi-brain/app/providers/registry.py",
+          "mochi-brain/app/scheduler/README.md",
+          "mochi-brain/app/agent/README.md",
+          "mochi-brain/app/rag/README.md",
+          "mochi-brain/app/speech/README.md",
+          "mochi-brain/app/storage/README.md",
+          "mochi-brain/app/persona/README.md",
+          "mochi-brain/app/orchestrator/README.md",
+          "mochi-brain/app/emotion/README.md",
+          "mochi-brain/app/gateway/session.py",
+          "mochi-brain/app/gateway/messages.py",
+          "mochi-brain/app/gateway/websocket.py"
+        ],
+        "scope": "observation only; this audit cannot identify who changed a file; Brain development is independent",
+        "action": "preserve both the before snapshot and current Brain files; do not overwrite or roll back Brain"
+      }
+    }
+  ],
+  "brain_snapshot_observation": {
+    "checked_files": 64,
+    "changed_or_missing": [
+      "mochi-brain/uv.lock",
+      "mochi-brain/pyproject.toml",
+      "mochi-brain/README.md",
+      "mochi-brain/.gitignore",
+      "mochi-brain/.env.example",
+      "mochi-brain/app/config.py",
+      "mochi-brain/app/events.py",
+      "mochi-brain/app/cli.py",
+      "mochi-brain/app/main.py",
+      "mochi-brain/config/default.yaml",
+      "mochi-brain/tests/test_foundation.py",
+      "mochi-brain/protocol/uplink.schema.json",
+      "mochi-brain/protocol/downlink.schema.json",
+      "mochi-brain/protocol/README.md",
+      "mochi-brain/docs/environment.md",
+      "mochi-brain/docs/architecture.md",
+      "mochi-brain/docs/providers.md",
+      "mochi-brain/docs/references.md",
+      "mochi-brain/simulator/README.md",
+      "mochi-brain/evaluation/README.md",
+      "mochi-brain/evaluation/foundation-smoke.json",
+      "mochi-brain/app/behavior/README.md",
+      "mochi-brain/app/tools/README.md",
+      "mochi-brain/app/memory/README.md",
+      "mochi-brain/app/providers/registry.py",
+      "mochi-brain/app/scheduler/README.md",
+      "mochi-brain/app/agent/README.md",
+      "mochi-brain/app/rag/README.md",
+      "mochi-brain/app/speech/README.md",
+      "mochi-brain/app/storage/README.md",
+      "mochi-brain/app/persona/README.md",
+      "mochi-brain/app/orchestrator/README.md",
+      "mochi-brain/app/emotion/README.md",
+      "mochi-brain/app/gateway/session.py",
+      "mochi-brain/app/gateway/messages.py",
+      "mochi-brain/app/gateway/websocket.py"
+    ],
+    "scope": "observation only; this audit cannot identify who changed a file; Brain development is independent",
+    "action": "preserve both the before snapshot and current Brain files; do not overwrite or roll back Brain"
+  }
+}

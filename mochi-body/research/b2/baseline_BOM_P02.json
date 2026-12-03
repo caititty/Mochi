@@ -1,0 +1,492 @@
+{
+  "revision": "P0.2-reconstructed-from-preserved-generators",
+  "items": [
+    {
+      "id": "E01",
+      "name": "主控开发板",
+      "manufacturer_part": "Waveshare ESP32-S3-DEV-KIT-N16R8 / SKU28409",
+      "quantity": 1,
+      "selection_status": "CANDIDATE",
+      "verified_parameters": "63.30×25.40 mm 板框；N16R8 存储配置已核对",
+      "unresolved": "板厚、排针方向、接口、孔径及供电/回灌设计；并非裸 WROOM 模组外形",
+      "purchase_or_inquiry_url": "https://www.waveshare.com/product/mcu-tools/esp32-s3-dev-kit-n8r8.htm",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E02",
+      "name": "2.4 英寸 IPS 彩屏",
+      "manufacturer_part": "EastRising ER-TFTM024IPS-3",
+      "quantity": 1,
+      "selection_status": "CANDIDATE_OPTIONS_OPEN",
+      "verified_parameters": "ST7789，240×320；PCB56×72.70；AA36.72×48.96 mm；IDD85/100mA typ/max（手册条件）",
+      "unresolved": "确认无触摸、3.3V、4-wire SPI 的准确订货选项与插接方案；孔细节和层叠厚度未冻结",
+      "purchase_or_inquiry_url": "https://www.buydisplay.com/chinese/2-4-inch-ips-tft-lcd-display-module-240x320-optl-touch-screen",
+      "source_ids": [
+        "S03"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E03",
+      "name": "I2S 麦克风模块",
+      "manufacturer_part": "INMP441 IC; breakout TBD",
+      "quantity": 1,
+      "selection_status": "MODULE_NOT_SELECTED",
+      "verified_parameters": "芯片4.72×3.76×1mm；3.3V正常2.2mA典型/2.5mA最大；底部声孔",
+      "unresolved": "实际模块厂商、PCB尺寸、接口/孔位、声学通道；TDK 产品页标注 NRND",
+      "purchase_or_inquiry_url": "https://product.tdk.com/en/search/sw_piezo/mic/mems-mic/info?part_no=INMP441",
+      "source_ids": [
+        "S04"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E04",
+      "name": "I2S 功放模块",
+      "manufacturer_part": "Adafruit MAX98357A #3006",
+      "quantity": 1,
+      "selection_status": "CANDIDATE",
+      "verified_parameters": "板框19.4×17.8mm；5V/8Ω输出1.8W@10%THD",
+      "unresolved": "新版本端子高度与孔位；增益、峰值电流、EMI；不能采用3mm旧高度当完整装配高度",
+      "purchase_or_inquiry_url": "https://www.adafruit.com/product/3006",
+      "source_ids": [
+        "S05",
+        "S14"
+      ],
+      "price": {
+        "value": 5.95,
+        "currency": "USD",
+        "basis": "page single unit; variant/shipping/tax not included",
+        "confirmed_order_quote": false
+      },
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E05",
+      "name": "28mm 扬声器",
+      "manufacturer_part": "Same Sky CMS-28588N-L152",
+      "quantity": 1,
+      "selection_status": "CANDIDATE",
+      "verified_parameters": "直径28±0.2mm，厚5.5±0.2mm，8Ω，额定2W",
+      "unresolved": "精确引线/接头后缀、声腔、声压/失真与毛绒衰减；选定 L152 不代表其他接头版本",
+      "purchase_or_inquiry_url": "https://www.sameskydevices.com/product/audio/speakers/miniature-(10-mm~40-mm)/cms-28588n-l152",
+      "source_ids": [
+        "S06"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E06",
+      "name": "尾巴舵机",
+      "manufacturer_part": "TowerPro SG90 Analog",
+      "quantity": 1,
+      "selection_status": "CANDIDATE",
+      "verified_parameters": "本体23×12.2×29mm，4.8V，9g，1.8kgf·cm@4.8V",
+      "unresolved": "堵转/峰值电流、5V容差、真实行程、轴/舵盘/耳片/孔位；本轮±25°是机构假设",
+      "purchase_or_inquiry_url": "https://towerpro.com.tw/product/sg90-analog/",
+      "source_ids": [
+        "S07"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E07",
+      "name": "5000mAh 保护锂电池组（必须 PCM+NTC）",
+      "manufacturer_part": "FINAL TBD; DNK806090 is PCM-only evidence candidate",
+      "quantity": 1,
+      "selection_status": "BLOCKED_NTC_UNCONFIRMED",
+      "verified_parameters": "候选1S/3.7V/5000mAh/PCM；标称92×60×8mm；充电0–45℃",
+      "unresolved": "必须取得3线PCM+匹配NTC的具体组包规格、最大含保护板/接头尺寸、膨胀余量、放电能力及批次文件；不可采购替代为无NTC两线包",
+      "purchase_or_inquiry_url": "https://www.dnkpower.com/products/3-7v-5000mah-li-po-battery/amp/",
+      "source_ids": [
+        "S08"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E08",
+      "name": "USB-C 开关型充电管理模块",
+      "manufacturer_part": "MODULE TBD; TI BQ25895 IC candidate",
+      "quantity": 1,
+      "selection_status": "MODULE_NOT_SELECTED",
+      "verified_parameters": "候选IC支持单节开关型充电、TS温度检测及I2C；4×4mm是IC封装而非板尺寸",
+      "unresolved": "实际模块原理图、NTC路径、CC1/CC2、默认/关机充电行为、电流设定、热限制与隔离；40×25×8mm仅空间预算",
+      "purchase_or_inquiry_url": "https://www.ti.com/product/BQ25895",
+      "source_ids": [
+        "S13"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E09",
+      "name": "5V 升压模块",
+      "manufacturer_part": "Pololu U3V70F5 #2891",
+      "quantity": 1,
+      "selection_status": "CANDIDATE",
+      "verified_parameters": "40.6×15.2×4.6mm无端子；2.9–5V输入；5V输出；真关断",
+      "unresolved": "孔坐标、低电压瞬态、封闭毛绒内持续能力；10A是开关输入限值",
+      "purchase_or_inquiry_url": "https://www.pololu.com/product/2891",
+      "source_ids": [
+        "S09"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E10",
+      "name": "电量监测（不是保护板）",
+      "manufacturer_part": "Adafruit MAX17048 #5580",
+      "quantity": 1,
+      "selection_status": "CANDIDATE_OPTIONAL",
+      "verified_parameters": "25.7×20.3×7.2mm；I2C电量/电压监测",
+      "unresolved": "电池模型/SOC误差、接头极性、驱动及静态功耗；不能承担过流、短路或温控切断",
+      "purchase_or_inquiry_url": "https://www.adafruit.com/product/5580",
+      "source_ids": [
+        "S10"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E11",
+      "name": "头部触摸传感器",
+      "manufacturer_part": "TTP223-BA6 IC; module TBD",
+      "quantity": 1,
+      "selection_status": "MODULE_NOT_SELECTED",
+      "verified_parameters": "芯片2.0–5.5V；3V空载低功耗1.5µA典型/3µA最大",
+      "unresolved": "具体板型、LED功耗、电极位置、隔毛绒感度、湿度及误触；16×12mm是预算",
+      "purchase_or_inquiry_url": "https://www.tontek.com.tw/product/product2?idx=243&lang=en",
+      "source_ids": [
+        "S12"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E12",
+      "name": "底面 USB-C 充电入口",
+      "manufacturer_part": "Connector/daughterboard TBD",
+      "quantity": 1,
+      "selection_status": "NOT_SELECTED",
+      "verified_parameters": "用户要求USB-C，5V充电；不支持任何已核实的接口额定值",
+      "unresolved": "插座型号、CC识别、ESD、固定、应力释放、开孔公差与防毛绒结构；机械尺寸全是占位",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E13",
+      "name": "电源开关、负载隔离及保险/限流",
+      "manufacturer_part": "TBD",
+      "quantity": 1,
+      "selection_status": "NOT_SELECTED",
+      "verified_parameters": "第一版关机充电是系统要求",
+      "unresolved": "真实硬件关断而非仅ESP休眠；舵机/功放分支限流，保险丝电流不能依据概念图指定",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E14",
+      "name": "电池 NTC 与独立硬件温控链",
+      "manufacturer_part": "Matched pack NTC + charger TS + independent cutoff TBD",
+      "quantity": 1,
+      "selection_status": "NOT_SELECTED",
+      "verified_parameters": "系统必须具备与电芯规格匹配的温度保护",
+      "unresolved": "NTC R25/B值/容差/贴附、断短路检测、温度阈值、充电器自身发热与冗余切断；尚未设计电路",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E15",
+      "name": "线束、接头、应力释放与退耦器件",
+      "manufacturer_part": "TBD",
+      "quantity": 1,
+      "selection_status": "NOT_SELECTED",
+      "verified_parameters": "单独预留逻辑、功率、音频与电池线束通道",
+      "unresolved": "线径/绝缘、接头额定值、极性、弯曲半径、舵机瞬态电容/滤波；未按虚构安培数选线",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "M01",
+      "name": "骨架、电池仓/盖、屏幕框、舵机座、扬声器压环、黑面罩框",
+      "manufacturer_part": "Mochi P0.1 custom CAD",
+      "quantity": 9,
+      "selection_status": "CONCEPT_PRINT_FILES_ONLY",
+      "verified_parameters": "CAD 参数可编辑并生成STL；几何有效性检查另见报告",
+      "unresolved": "材料阻燃/蠕变、打印方向、强度、公差、螺纹/锁固、锐边及电池防压未验证；部分固定结构未完成",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "M02",
+      "name": "毛绒套、填充、蝴蝶结、可拆闭合结构",
+      "manufacturer_part": "custom, match references 01/02",
+      "quantity": 1,
+      "selection_status": "MATERIAL_NOT_SELECTED",
+      "verified_parameters": "奶油白身体、焦糖垂耳、薄荷绿蝴蝶结、黑面罩紫眼睛；不改风格",
+      "unresolved": "纸样、绒长/密度、填充厚度、导热/透气、可洗脱机芯结构；8/12/16mm仅敏感性情景",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "M03",
+      "name": "防毛绒进出气网、导流件、声学密封、缓冲件",
+      "manufacturer_part": "TBD",
+      "quantity": 1,
+      "selection_status": "NOT_SELECTED",
+      "verified_parameters": "低进高排是设计要求，不等于通风有效",
+      "unresolved": "透气率、堵塞后热阻、填充是否贯通、声学损耗、导热与老化",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "M04",
+      "name": "M2级固定件/嵌件/电池软垫",
+      "manufacturer_part": "TBD",
+      "quantity": null,
+      "selection_status": "QUANTITY_AND_LENGTH_NOT_RELEASED",
+      "verified_parameters": "底盖暂用2.4mm设计通孔",
+      "unresolved": "长度、材料、安装扭矩、柱厚、工具路径；禁止螺钉进入电池软包；本轮未发布可采购数量",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27"
+    },
+    {
+      "id": "E16",
+      "name": "机芯温度传感器",
+      "manufacturer_part": "TBD; independent local mechanism temperature sensor",
+      "quantity": 1,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "新增本地热点测温需求；6×6×2mm仅PCB预算",
+      "unresolved": "芯片/NTC型号、位置、校准、响应和故障检测未定；ESP内部温度不替代电池NTC",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 1,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X01",
+      "name": "LTE Cat.1 bis模块",
+      "manufacturer_part": "Quectel EC200U family; regional SKU TBD",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "裸件28×31×2.4mm；VBAT3.3–4.3V；UART1.8V",
+      "unresolved": "地区/运营商/频段、LTE-only或GSM版本、AT/PPP固件、实际功耗与认证未冻结",
+      "purchase_or_inquiry_url": "https://www.quectel.com/product/lte-ec200u-series/",
+      "source_ids": [
+        "W01",
+        "W02"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X02",
+      "name": "4G自定义载板",
+      "manufacturer_part": "Mochi carrier space budget, not an existing board",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "45×44×1.6mm预算；项目自定4个2.4mm通孔",
+      "unresolved": "完整PCB/原理图、SI/PI/EMI、可制造性、板厚及完整最大装配未定",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [
+        "W02"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X03",
+      "name": "Nano SIM卡座",
+      "manufacturer_part": "TBD",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "15×17×2.5mm空间预算；SIM接EC200U USIM接口",
+      "unresolved": "真实卡座型号、触点/卡检测、弹出机构、插拔公差、ESD与卡运动路线",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [
+        "W02"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X04",
+      "name": "LTE FPC天线",
+      "manufacturer_part": "TBD",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "仅预留55×18×0.5mm辐射体预算",
+      "unresolved": "覆盖频段/地平面/贴附/人体/毛绒影响与真实厂商净空、匹配、TRP/TIS均未核实；预算不是已选天线",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X05",
+      "name": "独立3.8V电源与负载开关",
+      "manufacturer_part": "Buck-boost + switch/current/temperature inhibit TBD",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "独立可关闭；LTE-only供电能力至少2A，GSM版本至少3A",
+      "unresolved": "具体IC/磁件/去耦、低电压输入、瞬态、限流、硬件关断与热布局；不引用额定值作持续能力承诺",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [
+        "W02"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X06",
+      "name": "UART电平转换及控制",
+      "manufacturer_part": "1.8↔3.3V translators, open-drain controls TBD",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "TX/RX/RTS/CTS/DTR/RI/STATUS、PWRKEY/RESET接口预留",
+      "unresolved": "Ioff/OE/反向供电、1.8V参考上电时序、真实GPIO与逻辑接头未选",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [
+        "W02"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X07",
+      "name": "SIM/RF接口与保护",
+      "manufacturer_part": "SIM ESD, 50-ohm RF matching/connector TBD",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "按模块硬件手册预留保护和射频链路",
+      "unresolved": "器件、PCB堆叠/阻抗、RF连接器型号与损耗未定",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [
+        "W02"
+      ],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X08",
+      "name": "LTE同轴线及天线固定",
+      "manufacturer_part": "TBD",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "初始左侧路由与麦克风/功放/触摸部件冲突；另建右前路由预算复核",
+      "unresolved": "弯曲半径、线长、连接器高度、应力释放与隔离距离需真实天线资料",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X09",
+      "name": "可断开扩展服务线束",
+      "manufacturer_part": "Logic/power harness TBD",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "UART与控制分组；电源与逻辑线束分开预留",
+      "unresolved": "接头型号/电流/极性/工具路径/盲插防错未冻结",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    },
+    {
+      "id": "X10",
+      "name": "载板支架及固定件",
+      "manufacturer_part": "Mochi P0.2 LTE bracket concept",
+      "quantity": 0,
+      "selection_status": "RESERVATION_ONLY_NOT_PURCHASE_RELEASE",
+      "verified_parameters": "支架CAD/STL及四孔方案已生成",
+      "unresolved": "与主骨架连接、螺钉长度/插入深度、强度与装配扭矩未发布",
+      "purchase_or_inquiry_url": null,
+      "source_ids": [],
+      "price": null,
+      "checked_date": "2026-11-27",
+      "variant_quantities": {
+        "wifi_ble_standard": 0,
+        "lte_counterfactual_evaluation": 1
+      },
+      "population_note": "Evaluation quantity is virtual only; V1 does not install LTE parts."
+    }
+  ]
+}

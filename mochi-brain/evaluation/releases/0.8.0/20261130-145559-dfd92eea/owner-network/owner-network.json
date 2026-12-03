@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "transport": "real-loopback-tcp",
+  "mode": "mock",
+  "offline_owner_management": true,
+  "owner_device_key_separation": true,
+  "cross_device_isolation": true,
+  "real_cli_subprocess": true,
+  "native_memory_and_knowledge": true,
+  "active_reply_revocation": true,
+  "restart_persistence": true,
+  "hardware_tested": false,
+  "protocol_frozen": false
+}

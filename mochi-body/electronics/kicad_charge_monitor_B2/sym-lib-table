@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "Mochi_CM1") (type "KiCad") (uri "${KIPRJMOD}/Mochi_CM1.kicad_sym") (options "") (descr "CM1 candidate pin maps")))

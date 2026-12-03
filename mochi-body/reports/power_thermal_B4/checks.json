@@ -1,0 +1,110 @@
+{
+  "revision": "B4-TH1",
+  "date": "2026-11-30",
+  "status": "CONDITIONAL_CHECKS_PASS_SAFETY_OPEN",
+  "config_sha256": "1406bc1e3a79f26f489822c945c2cdecbc488ed350d4eeb9cae58f2c002bdfc9",
+  "checks": [
+    {
+      "check": "81 steady-state scenarios (3 amb x 3 states x 3 vents x 3 tiers) computed",
+      "passed": true
+    },
+    {
+      "check": "12 fault steady/transient scenarios computed",
+      "passed": true
+    },
+    {
+      "check": "48 peak voltage-sag corners computed",
+      "passed": true
+    },
+    {
+      "check": "35C nominal_12mm sealed off_charge stays below 45C charge limit",
+      "passed": true
+    },
+    {
+      "check": "worst_insulated high-risk thermal rows explicitly retained (not hidden)",
+      "passed": true
+    },
+    {
+      "check": "all 3 engineering plots rendered",
+      "passed": true
+    }
+  ],
+  "steady_scenario_count": 81,
+  "fault_scenario_count": 12,
+  "sag_scenario_count": 48,
+  "off_charge_battery_over_45C_scenarios": 6,
+  "core_over_60C_scenarios": 27,
+  "normal_load_uv_trips_at_low_ocv": 4,
+  "highlights": {
+    "nom_35C_sealed_off_charge": {
+      "ambient_C": 35.0,
+      "state": "off_charge",
+      "ventilation": "sealed",
+      "tier": "nominal_12mm",
+      "total_heat_W": 0.682,
+      "T_battery_C": 43.02,
+      "T_power_pcb_C": 46.76,
+      "T_logic_boost_C": 41.25,
+      "T_shell_C": 40.06,
+      "off_charge_bat_over_45C": false,
+      "core_over_60C": false
+    },
+    "worst_35C_sealed_off_charge": {
+      "ambient_C": 35.0,
+      "state": "off_charge",
+      "ventilation": "sealed",
+      "tier": "worst_insulated",
+      "total_heat_W": 1.07,
+      "T_battery_C": 55.74,
+      "T_power_pcb_C": 63.35,
+      "T_logic_boost_C": 51.93,
+      "T_shell_C": 49.26,
+      "off_charge_bat_over_45C": true,
+      "core_over_60C": true
+    },
+    "nom_35C_sealed_voice": {
+      "ambient_C": 35.0,
+      "state": "voice",
+      "ventilation": "sealed",
+      "tier": "nominal_12mm",
+      "total_heat_W": 3.972,
+      "T_battery_C": 72.31,
+      "T_power_pcb_C": 72.41,
+      "T_logic_boost_C": 97.02,
+      "T_shell_C": 64.42,
+      "off_charge_bat_over_45C": false,
+      "core_over_60C": true
+    },
+    "worst_35C_sealed_voice": {
+      "ambient_C": 35.0,
+      "state": "voice",
+      "ventilation": "sealed",
+      "tier": "worst_insulated",
+      "total_heat_W": 6.865,
+      "T_battery_C": 155.13,
+      "T_power_pcb_C": 146.61,
+      "T_logic_boost_C": 197.75,
+      "T_shell_C": 126.53,
+      "off_charge_bat_over_45C": false,
+      "core_over_60C": true
+    },
+    "fault_servo_stall_35C_nom": {
+      "fault_id": "F1_SERVO_STALL_CLAMP",
+      "tier": "nominal_12mm",
+      "ventilation": "sealed",
+      "total_heat_W": 7.122,
+      "T_bat_15m_C": 44.56,
+      "T_bat_60m_C": 78.41,
+      "T_bat_steady_C": 101.85,
+      "T_hot_15m_C": 105.53,
+      "T_hot_steady_C": 146.12
+    }
+  },
+  "limitations": [
+    "Lumped 4-node RC conductance model; no CFD airflow, radiation or 3D FEA calibration.",
+    "Plush effective thermal conductivity, convection h and vent blockage degradation are unmeasured sensitivity scenarios.",
+    "Battery internal resistance and SG90 stall heat await final supplier datasheets and B7 physical calorimetry/thermocouple tests.",
+    "No temperature result in this model constitutes safety certification or production approval."
+  ],
+  "safety_approval": false
+}

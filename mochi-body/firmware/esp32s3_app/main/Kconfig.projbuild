@@ -1,0 +1,35 @@
+menu "Mochi Body Configuration"
+
+config MOCHI_ENABLE_LTE_4G
+    bool "Enable optional 4G/LTE modem branch (MUST remain disabled for V1 Standard Edition)"
+    default n
+    help
+        Standard V1 Mochi Body is Wi-Fi/BLE only. Keep disabled; NetworkManager enforces
+        lte_populated=false at compile time when disabled.
+
+config MOCHI_WOKWI_SIM_HARNESS
+    bool "Run deterministic on-target simulation harness on boot (Wokwi / bench verification)"
+    default y
+    help
+        Runs the on-target FreeRTOS + LEDC + GPIO + ControlGate + NetworkManager + BLE framing
+        self-verification scenarios and logs structured output over UART0 before entering the
+        interactive supervision loop. Never provides any remote safety-bypass API.
+
+config MOCHI_WIFI_SSID
+    string "Default Wi-Fi SSID for Wokwi simulation (Wokwi-GUEST)"
+    default "Wokwi-GUEST"
+
+config MOCHI_WIFI_PASSWORD
+    string "Default Wi-Fi password for Wokwi simulation (empty for Wokwi-GUEST)"
+    default ""
+
+config MOCHI_DESKTOP_KIT_MODE
+    bool "Enable USB Desktop Breadboard Kit interactive mode (ILI9341 + Dual TTP223 + MPU6050 + Clamped MG90S)"
+    default n
+    help
+        Enables standalone USB-powered desktop bench prototype interactivity without requiring a
+        MAX17048 battery fuel gauge. Enforces local physical servo clamps (+/-25 deg, <=1500 ms,
+        mandatory cooldown) and never fabricates LiPo battery telemetry. Keep disabled for strict
+        battery-powered B4/B5 verification builds.
+
+endmenu

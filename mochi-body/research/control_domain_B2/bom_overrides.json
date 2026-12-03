@@ -1,0 +1,12 @@
+{
+  "revision":"B2-IP1-with-CB1-control-domain-bench",
+  "checked_date":"2026-11-30",
+  "items":{
+    "E21":{
+      "selection_status":"RC1_SUPPLY_IN_CB1_UNPOWERED_BENCH_NOT_PRODUCT_RELEASED",
+      "verified_parameters":"RC1独立MUX与IP1合为CB1迁移分支；196端点按5处真实电池、1处CE上拉、190处控制供电分类；CB1为310实例/80IC/40页；RRC4/RIP1/R39保持DNP；标准版装配数量仍为0",
+      "unresolved":"CB1 ERC保留1条控制域未驱动错误及4警告；保证最大电流未知；45组电流及135组启动压力中36组超过150mA；辅助源未定、恢复充电未实现、时序/回灌/热及紧凑架构仍开放"
+    }
+  },
+  "new_items":[]
+}

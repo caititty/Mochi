@@ -1,0 +1,2 @@
+# Installed with user permission into this project's .venv only.
+cadquery==2.6.1

@@ -1,0 +1,671 @@
+{
+  "revision": "P0.1",
+  "units": "mm",
+  "not_for_production": true,
+  "components": [
+    {
+      "name": "mcu",
+      "role": "electronic",
+      "bom": "E01",
+      "color": "#287d60",
+      "note": "outline verified; board thickness, sockets, USB positions and module offset assumed",
+      "min": [
+        -12.7,
+        -5.4,
+        76.0
+      ],
+      "max": [
+        12.7,
+        9.2,
+        139.3
+      ],
+      "size": [
+        25.4,
+        14.6,
+        63.30000000000001
+      ]
+    },
+    {
+      "name": "display",
+      "role": "electronic",
+      "bom": "E02",
+      "color": "#266d91",
+      "note": "PCB/AA/pitch confirmed; no-touch stack height and exact options unconfirmed; conservative touch drawing stack retained",
+      "min": [
+        -36.35,
+        -61.55,
+        60.0
+      ],
+      "max": [
+        36.35,
+        -43.1,
+        116.0
+      ],
+      "size": [
+        72.7,
+        18.449999999999996,
+        56.0
+      ]
+    },
+    {
+      "name": "mic",
+      "role": "electronic",
+      "bom": "E03",
+      "color": "#d88738",
+      "note": "IC only verified; module dimensions and pin positions assumed",
+      "min": [
+        -49.0,
+        -19.8,
+        99.0
+      ],
+      "max": [
+        -31.0,
+        -11.5,
+        115.0
+      ],
+      "size": [
+        18.0,
+        8.3,
+        16.0
+      ]
+    },
+    {
+      "name": "amp",
+      "role": "electronic",
+      "bom": "E04",
+      "color": "#286f9d",
+      "note": "outline verified; 2024 terminal block height/locations assumed",
+      "min": [
+        -43.7,
+        -20.9,
+        88.2
+      ],
+      "max": [
+        -24.3,
+        -3.099999999999998,
+        97.8
+      ],
+      "size": [
+        19.400000000000002,
+        17.8,
+        9.599999999999994
+      ]
+    },
+    {
+      "name": "speaker",
+      "role": "electronic",
+      "bom": "E05",
+      "color": "#40444e",
+      "note": "diameter/depth/magnet from S06; diaphragm simplified",
+      "min": [
+        31.25,
+        -19.0,
+        97.0
+      ],
+      "max": [
+        36.75,
+        9.0,
+        125.0
+      ],
+      "size": [
+        5.5,
+        28.0,
+        28.0
+      ]
+    },
+    {
+      "name": "servo",
+      "role": "electronic",
+      "bom": "E06",
+      "color": "#5e81bb",
+      "note": "23x12.2x29 body confirmed; tabs, shaft and travel assumed",
+      "min": [
+        -10.45,
+        9.5,
+        84.9
+      ],
+      "max": [
+        21.849999999999998,
+        43.5,
+        97.10000000000001
+      ],
+      "size": [
+        32.3,
+        34.0,
+        12.200000000000003
+      ]
+    },
+    {
+      "name": "battery",
+      "role": "electronic",
+      "bom": "E07",
+      "color": "#b593cb",
+      "note": "DNK candidate nominal 92x60x8, PCM yes; NTC, swelling, tolerance and connector unresolved",
+      "min": [
+        -46.0,
+        -30.0,
+        54.0
+      ],
+      "max": [
+        46.0,
+        30.0,
+        62.0
+      ],
+      "size": [
+        92.0,
+        60.0,
+        8.0
+      ]
+    },
+    {
+      "name": "charger",
+      "role": "electronic",
+      "bom": "E08",
+      "color": "#d88738",
+      "note": "BQ25895 IC candidate only; NO selected module; dimensions are design budget",
+      "min": [
+        -54.0,
+        4.5,
+        89.0
+      ],
+      "max": [
+        -14.0,
+        29.5,
+        97.0
+      ],
+      "size": [
+        40.0,
+        25.0,
+        8.0
+      ]
+    },
+    {
+      "name": "boost",
+      "role": "electronic",
+      "bom": "E09",
+      "color": "#327c56",
+      "note": "40.6x15.2x4.6 confirmed without headers; holes unresolved",
+      "min": [
+        -50.3,
+        20.4,
+        81.7
+      ],
+      "max": [
+        -9.699999999999996,
+        35.6,
+        86.3
+      ],
+      "size": [
+        40.6,
+        15.200000000000003,
+        4.599999999999994
+      ]
+    },
+    {
+      "name": "gauge",
+      "role": "electronic",
+      "bom": "E10",
+      "color": "#287d60",
+      "note": "25.7x20.3x7.2 outline confirmed; connectors and hole mapping assumed",
+      "min": [
+        -39.85,
+        -0.15000000000000036,
+        107.4
+      ],
+      "max": [
+        -14.15,
+        20.15,
+        114.6
+      ],
+      "size": [
+        25.700000000000003,
+        20.299999999999997,
+        7.199999999999989
+      ]
+    },
+    {
+      "name": "touch",
+      "role": "electronic",
+      "bom": "E11",
+      "color": "#d88738",
+      "note": "TTP223-BA6 IC data confirmed; module/electrode geometry assumed",
+      "min": [
+        -45.0,
+        -9.0,
+        114.0
+      ],
+      "max": [
+        -29.0,
+        3.0,
+        121.9
+      ],
+      "size": [
+        16.0,
+        12.0,
+        7.900000000000006
+      ]
+    },
+    {
+      "name": "usb",
+      "role": "electronic",
+      "bom": "E12",
+      "color": "#d88738",
+      "note": "external bottom-facing inlet concept, 2.5mm face recess; module mounting, CC/ESD and flexible service lead not validated",
+      "min": [
+        -4.75,
+        -1.85,
+        2.5
+      ],
+      "max": [
+        4.75,
+        1.85,
+        9.5
+      ],
+      "size": [
+        9.5,
+        3.7,
+        7.0
+      ]
+    },
+    {
+      "name": "battery_tray",
+      "role": "printable",
+      "bom": null,
+      "color": "#c9b1db",
+      "note": "2 mm assumed wall; no abuse/fire/thermal qualification",
+      "min": [
+        -54.513324997854,
+        -37.013324997854,
+        50.986675002146
+      ],
+      "max": [
+        54.513324997854,
+        37.013324997854,
+        73.013324997854
+      ],
+      "size": [
+        109.026649995708,
+        74.026649995708,
+        22.026649995708
+      ]
+    },
+    {
+      "name": "battery_lid",
+      "role": "printable",
+      "bom": null,
+      "color": "#dfcce8",
+      "note": "separates battery and electronics; retention not released",
+      "min": [
+        -54.513324997854,
+        -37.013324997854,
+        72.986675002146
+      ],
+      "max": [
+        54.513324997854,
+        37.013324997854,
+        75.013324997854
+      ],
+      "size": [
+        109.026649995708,
+        74.026649995708,
+        2.0266499957079986
+      ]
+    },
+    {
+      "name": "bottom_cover",
+      "role": "printable",
+      "bom": null,
+      "color": "#e2d7b7",
+      "note": "M2-class provisional clearances; screw lengths, inserts, bosses and driver access NOT released. Bottom screws intentionally do not pass through the pouch.",
+      "min": [
+        -55.020939225199136,
+        -39.020939225199136,
+        47.979060774800864
+      ],
+      "max": [
+        55.020939225199136,
+        39.020939225199136,
+        50.020939225199136
+      ],
+      "size": [
+        110.04187845039827,
+        78.04187845039827,
+        2.041878450398272
+      ]
+    },
+    {
+      "name": "frame",
+      "role": "printable",
+      "bom": null,
+      "color": "#d8d3bb",
+      "note": "concept deck and uprights; adjustable board retention still pending",
+      "min": [
+        -56.019035668362854,
+        -43.019035668362854,
+        74.98096433163715
+      ],
+      "max": [
+        56.019035668362854,
+        43.019035668362854,
+        109.00302090037606
+      ],
+      "size": [
+        112.03807133672571,
+        86.03807133672571,
+        34.022056568738904
+      ]
+    },
+    {
+      "name": "screen_bracket",
+      "role": "printable",
+      "bom": null,
+      "color": "#d8d3bb",
+      "note": "edge clamp concept; no final drilling based on unconfirmed hole details",
+      "min": [
+        -40.00951788418143,
+        -48.00951788418143,
+        56.49048211581857
+      ],
+      "max": [
+        40.00951788418143,
+        -43.99048211581857,
+        119.50951788418143
+      ],
+      "size": [
+        80.01903576836285,
+        4.019035768362855,
+        63.01903576836286
+      ]
+    },
+    {
+      "name": "servo_cradle",
+      "role": "printable",
+      "bom": null,
+      "color": "#c6c9ad",
+      "note": "clamp concept; tab fasteners, bottom attachment and reaction loads unresolved",
+      "min": [
+        -8.800000100000016,
+        7.4999998999999855,
+        82.49999989999999
+      ],
+      "max": [
+        20.200000100000015,
+        40.500000100000015,
+        99.50000010000001
+      ],
+      "size": [
+        29.00000020000003,
+        33.00000020000003,
+        17.000000200000017
+      ]
+    },
+    {
+      "name": "speaker_retainer",
+      "role": "printable",
+      "bom": null,
+      "color": "#d8d3bb",
+      "note": "speaker rim retention concept, no acoustic enclosure qualification",
+      "min": [
+        36.23338549793168,
+        -21.500000100000012,
+        94.48338549793168
+      ],
+      "max": [
+        38.76661450206832,
+        11.500000100000014,
+        127.51661450206832
+      ],
+      "size": [
+        2.5332290041366434,
+        33.000000200000024,
+        33.03322900413664
+      ]
+    },
+    {
+      "name": "mask_bezel",
+      "role": "printable",
+      "bom": null,
+      "color": "#17161d",
+      "note": "black surround only; optical cover, fixation and fur seam unresolved",
+      "min": [
+        -41.01618033310843,
+        -64.01618033310842,
+        58.98381966689158
+      ],
+      "max": [
+        41.01618033310843,
+        -62.583819666891564,
+        117.01618033310842
+      ],
+      "size": [
+        82.03236066621686,
+        1.4323606662168586,
+        58.032360666216846
+      ]
+    },
+    {
+      "name": "usb_bezel",
+      "role": "printable",
+      "bom": null,
+      "color": "#e2d7b7",
+      "note": "external bottom inlet collar; retention to soft cover and service lead unresolved",
+      "min": [
+        -12.00380721367257,
+        -7.003807213672571,
+        -0.0038072136725704007
+      ],
+      "max": [
+        12.00380721367257,
+        7.003807213672571,
+        4.00380721367257
+      ],
+      "size": [
+        24.00761442734514,
+        14.007614427345143,
+        4.007614427345141
+      ]
+    }
+  ],
+  "virtual_volumes": [
+    {
+      "name": "battery__ntc_and_connector_allowance",
+      "role": "allocation",
+      "note": "ALLOCATION for final 3-wire pack; not physical pack geometry",
+      "min": [
+        45.0,
+        -5.0,
+        54.0
+      ],
+      "max": [
+        53.0,
+        5.0,
+        62.0
+      ],
+      "size": [
+        8.0,
+        10.0,
+        8.0
+      ]
+    },
+    {
+      "name": "inner_cavity_with_face_bay",
+      "role": "datum",
+      "note": "Engineering datums only. Original images 01/02 remain the exterior authority; no fur, sewing pattern or appearance approval is implied. Face bay locally replaces soft filling.",
+      "min": [
+        -67.00000010000001,
+        -63.5000001,
+        7.999999899999995
+      ],
+      "max": [
+        67.00000010000002,
+        60.00000010000001,
+        142.00000010000005
+      ],
+      "size": [
+        134.00000020000004,
+        123.50000020000002,
+        134.00000020000004
+      ]
+    },
+    {
+      "name": "body_datum",
+      "role": "datum",
+      "note": "Engineering datums only. Original images 01/02 remain the exterior authority; no fur, sewing pattern or appearance approval is implied. Face bay locally replaces soft filling.",
+      "min": [
+        -75.00000010000001,
+        -68.00000010000001,
+        -1.0000000203374658e-07
+      ],
+      "max": [
+        75.00000010000004,
+        68.0000001,
+        150.00000010000005
+      ],
+      "size": [
+        150.00000020000004,
+        136.0000002,
+        150.00000020000004
+      ]
+    },
+    {
+      "name": "face_bay",
+      "role": "allocation",
+      "note": "local filling cutout, appearance not approved",
+      "min": [
+        -44.0,
+        -63.5,
+        54.0
+      ],
+      "max": [
+        44.0,
+        -34.5,
+        122.0
+      ],
+      "size": [
+        88.0,
+        29.0,
+        68.0
+      ]
+    },
+    {
+      "name": "vent_channel",
+      "role": "keepout",
+      "note": "continuous real inlet/outlet and mesh pressure drop still pending",
+      "min": [
+        39.0,
+        -15.0,
+        79.0
+      ],
+      "max": [
+        51.0,
+        -5.0,
+        121.0
+      ],
+      "size": [
+        12.0,
+        10.0,
+        42.0
+      ]
+    },
+    {
+      "name": "usb_plug",
+      "role": "keepout",
+      "note": "plug shell and bend budget, actual cable unselected",
+      "min": [
+        -11.0,
+        -7.0,
+        -35.5
+      ],
+      "max": [
+        11.0,
+        7.0,
+        -0.5
+      ],
+      "size": [
+        22.0,
+        14.0,
+        35.0
+      ]
+    },
+    {
+      "name": "screen_harness",
+      "role": "keepout",
+      "note": "header mating and bend volume; not a routed cable",
+      "min": [
+        -36.0,
+        -43.1,
+        63.0
+      ],
+      "max": [
+        -28.0,
+        -37.1,
+        113.0
+      ],
+      "size": [
+        8.0,
+        6.0,
+        50.0
+      ]
+    },
+    {
+      "name": "battery_harness",
+      "role": "keepout",
+      "note": "dedicated tray exit slot; cannot substitute for final connector and bend radius",
+      "min": [
+        45.0,
+        -6.0,
+        58.0
+      ],
+      "max": [
+        53.0,
+        6.0,
+        78.0
+      ],
+      "size": [
+        8.0,
+        12.0,
+        20.0
+      ]
+    },
+    {
+      "name": "servo_harness",
+      "role": "keepout",
+      "note": "allocation; no assumed current rating",
+      "min": [
+        24.0,
+        22.0,
+        79.0
+      ],
+      "max": [
+        32.0,
+        34.0,
+        89.0
+      ],
+      "size": [
+        8.0,
+        12.0,
+        10.0
+      ]
+    },
+    {
+      "name": "antenna_clearance",
+      "role": "keepout",
+      "note": "S11 15 mm recommended all directions; own board excluded; RF testing remains mandatory",
+      "min": [
+        -24.0,
+        -11.200000000000001,
+        115.5
+      ],
+      "max": [
+        24.0,
+        21.9,
+        151.5
+      ],
+      "size": [
+        48.0,
+        33.1,
+        36.0
+      ]
+    }
+  ]
+}

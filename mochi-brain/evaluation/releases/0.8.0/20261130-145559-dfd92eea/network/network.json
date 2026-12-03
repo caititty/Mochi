@@ -1,0 +1,120 @@
+{
+  "mode": "mock",
+  "transport": "real-loopback-tcp",
+  "previous_contracts": {
+    "speech": {
+      "health": {
+        "status": "ok",
+        "phase": 7,
+        "provider_mode": "mock",
+        "simulated": true,
+        "protocol_version": "0.1-draft"
+      },
+      "websocket_pcm": "passed",
+      "pcm_frames": 6,
+      "streamed_text_chunks": 6,
+      "mock_provider_calls": 4,
+      "checks": [
+        "pcm_vad_asr",
+        "agent_routing",
+        "streaming_text",
+        "sentence_tts",
+        "turn_tagged_audio",
+        "playback_credits",
+        "local_tool_without_llm"
+      ],
+      "timings_ms": {
+        "first_token_ms": 64.82,
+        "first_audio_ms": 187.8,
+        "asr_ms": 0.07
+      },
+      "note": "Synthetic PCM, fixed Mock ASR, silent Mock TTS; no acoustic/model benchmark"
+    },
+    "companion": {
+      "health": {
+        "status": "ok",
+        "phase": 7,
+        "provider_mode": "mock",
+        "simulated": true,
+        "protocol_version": "0.1-draft"
+      },
+      "websocket": "passed",
+      "received_frames": 45,
+      "checks": [
+        "persona_update",
+        "feedback_update",
+        "time_decay",
+        "autonomous_greeting",
+        "blink_request",
+        "dnd_scoped_cancel",
+        "zero_model_calls_for_idle",
+        "explicit_question_during_dnd",
+        "reconnect_profile_restore"
+      ],
+      "note": "Simulated emotion and virtual Body; no real API or hardware benchmark"
+    },
+    "library": {
+      "health": {
+        "status": "ok",
+        "phase": 7,
+        "provider_mode": "mock",
+        "simulated": true,
+        "protocol_version": "0.1-draft"
+      },
+      "websocket": "passed",
+      "received_frames": 121,
+      "checks": [
+        "completed_chat_candidate",
+        "explicit_memory_confirmation",
+        "local_vector_memory_search",
+        "authenticated_pdf_upload",
+        "bm25_faiss_rrf",
+        "versioned_citations",
+        "knowledge_chat_route",
+        "extractive_session_history",
+        "confirmed_durable_reminder",
+        "readonly_mcp_tool",
+        "reconnect_restore",
+        "delete_removes_retrieval"
+      ],
+      "note": "Synthetic data, hash vectors and extracts; no paid API or semantic benchmark"
+    }
+  },
+  "voice_interrupts": {
+    "passed": true,
+    "interrupted_turns": 3,
+    "stale_output_after_cancel": 0,
+    "completed_saved_turns": 3
+  },
+  "concurrent_devices": {
+    "passed": true,
+    "devices": 4,
+    "completed_turns": 32,
+    "cross_device_replies": 0
+  },
+  "reconnect_safety": {
+    "passed": true,
+    "checks": [
+      "disconnect_cancels",
+      "new_session",
+      "malformed_recovery",
+      "safety_cancels",
+      "motion_rejected",
+      "explicit_safety_reset"
+    ]
+  },
+  "restart": {
+    "passed": true,
+    "checks": [
+      "process_restart",
+      "confirmed_memory_restored",
+      "document_index_restored",
+      "old_capability_revoked"
+    ]
+  },
+  "passed": true,
+  "limits": [
+    "Synthetic silent PCM, no acoustic benchmark",
+    "Mock inference only; no paid API"
+  ]
+}

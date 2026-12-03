@@ -1,0 +1,2386 @@
+
+---PAGE 1---
+                                  
+           TF
+T LCD Display  Module  Datasheet   ER -TFTM024IPS -3 
+ 
+URL:
+  www.buydisplay.com            D
+ocument Name: ER-TFTM024IPS-3_Datasheet             P age: 1 of 26 
+buydisplay.c
+om
+East
+Rising
+ 
+ER-TF
+TM024IPS-3 
+T
+FT LCD Module Datasheet 
+  
+3B3B 
+Eas
+trising Technology Co., Limited 
+ 
+ 
+ 
+ 
+A
+ttention:  
+A
+. Some specifications of IC are not listed in this datasheet. Please refer to the IC datasheet for more details. 
+B. The related documents for interfacing, demo code, IC datasheet are all available, please download from our web. 
+C. Please pay more attention to “INSPECTION CRITERIA” in this datasheet. We assume you already agree with these criterions 
+when you place an order with us. No more recommendations. 
+ 
+ 
+ 
+ 
+R
+EV De
+scription Re
+lease Date 
+1
+.0 Preliminary Release Jul-15-2022 
+   
+   
+ 
+ 
+011
+ISO9001
+Registered Company
+sira
+CERTIFICATION
+
+---PAGE 2---
+                                  
+           TF
+T LCD Display  Module  Datasheet   ER -TFTM024IPS -3 
+ 
+URL:
+  www.buydisplay.com            D
+ocument Name: ER-TFTM024IPS-3_Datasheet             P age: 2 of 26 
+buydisplay.c
+om
+East
+Rising
+C
+ONTENTS 
+1.
+ ORDER INFORMATION  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  0
+4 
+     1 .1
+ Order Number  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -   04 
+     1.2 Image - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -   04 
+1.3 Controller Board Image - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -   05 
+2.
+ SPECIFICATION  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  0
+6 
+2.
+1 Display Specification - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  06 
+2
+.2 Mechanical Specification - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  06    
+                      
+2.
+3 Electrical Specification - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  06 
+2.
+4 Optical Specification - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  06 
+3.
+ OUTLINE DRAWING  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  0
+7 
+3.1 ER-TFTM024IPS-3 with 4-wire Resistive Touch Panel and Pin Header Connection Outline Drawing - - - - - - - -   07 
+3
+.2 ER-TFTM024IPS-3 with 4-wire Resistive Touch Panel and FFC Connection Outline Drawing - - - - - - - - - - - - -   08 
+3
+.3 ER-TFTM024IPS-3 with Capacitive Touch Panel and Pin Header Connection Outline Drawing - - - - - - - - - - - -   09 
+3
+.4 ER-TFTM024IPS-3 with Capacitive Touch Panel and FFC Connection Outline Drawing- - - - - - - - - - - - - - - - -   1
+0 
+4.
+ ELECTRICAL SPEC  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  1
+1 
+4
+.1 Pin Configuration-JP1/CON1- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  11 
+4.2 Pin
+ Configuration –JP2 (RGB Interface) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  12 
+4.3 Jump Point Description - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  12 
+4.4 Absolute Maximum Ratings - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  13 
+4.5 Electrical Characteristics - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  13 
+5.
+ INSPECTION CRITERIA  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  14 
+5.
+1 Acceptable Quality Level - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -- - - - - - - - - - - - - - - - - - - - -  14 
+5.2 Definition of Lot - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  14 
+5.3 Condition of Cosmetic Inspection - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  14 
+5.4 Module Cosmetic Criteria - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  15 
+5.5 Screen Cosmetic Criteria (Non-Operating) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  17 
+5.6 Screen Cosmetic Criteria (Operating) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  18 
+ 
+ 
+ 
+ 
+
+---PAGE 3---
+                                  
+           TF
+T LCD Display  Module  Datasheet   ER -TFTM024IPS -3 
+ 
+URL:
+  www.buydisplay.com            D
+ocument Name: ER-TFTM024IPS-3_Datasheet             P age: 3 of 26 
+buydisplay.c
+om
+East
+Rising
+6.
+ PRECAUTIONS FOR USING  - - - - - - - - - - - - - - - - - - - - -- - - - - - - - - - - - - - - - - - - - - - - - - - - -  20 
+6
+.1 Handling Precautions - - - - - - - - -- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  20 
+6.2 Power Supply Precautions- - - - - - - - - - -  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  20 
+6.3 Operating Precautions- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  21 
+6.4 Mechanical/Environmental Precautions - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  21 
+6.5 Storage Precautions - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  21 
+6.6 Others- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  21 
+7.U
+SING LCD MODULES - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  22 
+7.
+1 Liquid Crystal Display Modules - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  22 
+7.
+2 Installing LCD Modules - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  22 
+7
+.3 Precaution for Handling LCD Modules - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  22 
+7
+.4 Electro-Static Discharge Control- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  23 
+7.
+5 Precaution for Soldering to Eastrising LCM- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  23 
+7.
+6 Precaution for Operation - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  23 
+7
+.7 Limited Warranty  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  24 
+7
+.8 Return Policy - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  2
+4 
+8.
+ IMAGE STICKING - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  25 
+8
+.1 What is Image Sticking? - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  2
+5 
+8.2 What causes Image Sticking? - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  2
+5 
+8.3 How to Avoid Image Sticking? - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  2
+6 
+8.4 How to Fix the Image Sticking? - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  2
+6 
+8.5 Is Image Sticking Covered by Eastrising RMA Warranty？- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  26 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---PAGE 4---
+                                  
+           TF
+T LCD Display  Module  Datasheet   ER -TFTM024IPS -3 
+ 
+URL:
+  www.buydisplay.com            D
+ocument Name: ER-TFTM024IPS-3_Datasheet             P age: 4 of 26 
+buydisplay.c
+om
+East
+Rising
+1.
+ ORDERING INFORMATION 
+1
+.1 Order Number 
+Or
+der Number  Description 
+ER-TF
+TM024IPS-3 2.4”TFT Display with Breakout Board 
+ER-TF
+TM024IPS-3-4123 2.4”TFT Display with Breakout Board and Arduino Shield 
+1
+.2 Display Image 
+ 
+ 
+ 
+ 
+ 
+               ← ER-TF
+TM024IPS-3 with No Touch Panel 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ER-TFTM024IPS-3 with Resistive Touch Panel → 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+← ER-TFTM024IPS-3 with Capacitive Touch Panel 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+---PAGE 5---
+                                  
+           TF
+T LCD Display  Module  Datasheet   ER -TFTM024IPS -3 
+ 
+URL:
+  www.buydisplay.com            D
+ocument Name: ER-TFTM024IPS-3_Datasheet             P age: 5 of 26 
+buydisplay.c
+om
+East
+Rising
+1
+.3 C
+ontroller Board Image 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+---PAGE 6---
+                                  
+           TF
+T LCD Display  Module  Datasheet   ER -TFTM024IPS -3 
+ 
+URL:
+  www.buydisplay.com            D
+ocument Name: ER-TFTM024IPS-3_Datasheet             P age: 6 of 26 
+buydisplay.c
+om
+East
+Rising
+2
+. SPECIFICATION  
+2
+.1 Display Specification 
+It
+em Standard Value Unit 
+D
+isplay Format 240x320 Pixels 
+D
+isplay Connector FFC or Pin Header -- 
+O
+perating Temperature -20 ~ +70 ℃ 
+S
+torage Temperature -30 ~ +80 ℃ 
+T
+ouch Panel Optional Yes -- 
+S
+unlight Readable No -- 
+2
+.2 Mechanical Specification 
+Ite
+m Standard Value Unit 
+D
+iagonal Size 2.4 Inch 
+O
+utline Dimension (PCB) 56.00(W)x72.70(H) mm 
+Vi
+sual Area 38.72(W)x50.96(H) mm 
+A
+ctive Area 36.72(W)x48.96(H) mm 
+Do
+t Pitch 0.153x0.153 mm 
+2
+.3 Electrical Specification 
+Ite
+m Standard Value Unit 
+IC
+ Package SMT+COG -- 
+Co
+ntroller ST7789 -- 
+In
+terface 
+8080 8-bit Parallel , 8080 9-bit Parallel , 8080 16-bit Parallel , 
+8080 18-bit Parallel , 3/4-Wire Serial SPI, RGB 
+-- 
+R
+esponse Time (Typ) 25 MS 
+2
+.4 Optical Specification            
+Ite
+m Standard Value Unit 
+L
+CD Type IPS -- 
+Vi
+ewing Angle Range Left:80 , Right:80 , Up:80 , Down:80 Deg 
+Co
+lors 65K/262K -- 
+C
+ontrast Ratio (Typ) 500:1 -- 
+B
+rightness (Typ) 300 cd/m2 
+ 
+ 
+ 
+
+---PAGE 7---
+                                  
+           T
+F T   L C D   D i s p l a y   M o d u l e   D a t a s h e e t    E R - T F T M 0 2 4 I P S - 3  
+ 
+URL: 
+ www.buydisplay.com            D
+o c u m e n t  N a m e :  E R - T F T M024IPS-3_Datasheet             P a g e :  7  o f  2 6  
+buydisplay.
+com
+EastRising
+3. OUTLI
+NE DRAWING 
+3.1 ER-TFTM
+024IPS-3 with Resistive Touch Panel and Pin Header Connection Outline Drawing 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BL
+_DRIVE
+Ver 2.0
+www
+.buydisplay.com
+E
+257834
+MA
+DE IN CHINA
+E
+R-TFTM024-3
+CO
+N3
+L
+H
+IM
+3
+IM0
+41
+JP
+2
+FL
+ASH
+www
+.buydisplay.com
+Mi
+croSD Card Slot
+R14
+U5
+J6
+C1
+6
+R29
+R35
+R34
+R33
+R32
+R28
+R9
+R8
+R7
+R6
+R5
+R4
+R3
+R2
+R1
+R1
+0
+R27
+R26
+R2
+5
+R24
+R23
+R22
+R21
+R20
+R19
+R18
+R17
+JP
+J1 J2 J3 J4
+J5 J7 J8
+C15
+C7
+C4
+R30
+C5
+C6
+U3
+C2 C3
+U1 FO
+NT
+R1
+5
+U2
+C1
+0
+C11
+C12
+C13
+C14
+C8
+C9
+R16
+R31
+R13
+R1
+2
+CO
+N2
+R36
+R11
+C1
+U4
+C1
+7
+ER-
+TFTM24-3
+41
+JP
+2
+YU
+YD
+XL XR
+1.
+60
+3.
+6±0.3
+FR
+ONT
+P
+CB 72.70±0.3
+L
+CD A,A 48.96±0
+R
+TP V,A 50.30±0.2
+R
+TP A,A 53.16±0.2
+L
+CD 56.26±0.2
+B
+L(TP) 59.26±0.2
+L
+CD A,A 36.72±0
+R
+TP A,A 37.72±0.2
+RT
+P V,A 38.72±0.2
+L
+CD 40.32±0.2
+B
+L(TP) 42.72±0.2
+9.
+56±0.307.
+62
+1.
+50
+R0.50
+P
+CB 56.00±0.3
+0.
+051
+0.
+153
+R1.40 R1.75
+52
+.00±0.1
+58.
+50±0.112.
+20±0.2
+3.
+46±0.5
+3.
+87±0.59.
+10±0.3
+2.
+54
+3.
+30
+0.
+64
+MA
+X 7.60
+MA
+X 1.40
+10
+.09±0.3
+12
+.59±0.3
+40
+1
+2
+39
+DA
+TEREV DESCRIPTION DESIGN
+1'
+ST DEGIN J
+ul-15-2022JA
+VENA
+B
+1.
+Unit: mm
+2.OD=Outline Dimension
+3.VA=Visual Area
+4.AA=Active Area
+5.RTP= Resistive Touch Panel
+1D
+O NOT SCALE THIS DRAWING.
+MODE
+L NUMBER :
+DW
+N JIM
+APPROVALS
+CHK
+APP
+DA
+TE
+PR
+OJECTION SHE
+ET:
+G
+ENERAL TOL.
+SC
+ALE:
+N.T.S.
+UNIT
+S
+MM
+bu
+ydisplay.com
+Ea
+stRising EA
+STRISING TECHNOLOGY CO.,LTD
+W
+eb: www.buydisplay.com                                                                      Email: sales@buydisplay.com
+旭日东方
+科技有限公司
+2.4
+'' IPS TFT
+2
+40(RGB)X320
+Ju
+l-15-22
+E
+R-TFTM024IPS-3
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+---PAGE 8---
+                                  
+           T
+F T   L C D   D i s p l a y   M o d u l e   D a t a s h e e t    E R - T F T M 0 2 4 I P S - 3  
+ 
+URL: 
+ www.buydisplay.com            D
+o c u m e n t  N a m e :  E R - T F T M024IPS-3_Datasheet             P a g e :  8  o f  2 6  
+buydisplay.
+com
+EastRising
+3.2 ER-TFTM
+024IPS-3 with Resistive Touch Panel and FFC Connection Outline Drawing 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BL_
+DRIVE
+Ver 2.0
+w
+ww.buydisplay.com
+E
+257834
+MA
+DE IN CHINA
+ER
+-TFTM024-3
+CON3
+L
+H
+IM
+3
+IM0
+41
+JP
+2
+FL
+ASH
+ww
+w.buydisplay.com
+Mi
+croSD Card Slot
+R1
+4
+U5
+J6
+C1
+6
+R29
+R35
+R34
+R33
+R32
+R28
+R9
+R8
+R7
+R6
+R5
+R4
+R3
+R2
+R1
+R1
+0
+R2
+7
+R26
+R25
+R24
+R23
+R22
+R21
+R20
+R19
+R18
+R17
+JP
+J1 J2 J3 J4
+J5 J7 J8
+C15
+C7
+C4
+R30
+C5
+C6
+U3
+C2 C3
+U1 FO
+NT
+R1
+5
+U2
+C1
+0
+C11
+C12
+C13
+C14
+C8
+C9
+R16
+R31
+R13
+R12
+CON2
+R36
+R1
+1
+C1
+U4
+C1
+7
+41
+.00
+39
+.00
+P
+ 1.00±0.05
+W
+ 0.70±0.1
+4.
+00±0.3
+401
+CO
+N
+1
+ER
+-TFTM24-3
+41
+JP2
+40 1
+6.
+00±1.0
+40PIN
+   P1.0 FFC 
+YU
+YD
+XL XR
+1.
+60
+3.
+6±0.3
+MA
+X 7.60
+FR
+ONT
+PC
+B 72.70±0.3
+LCD 
+A,A 48.96±0
+R
+TP V,A 50.30±0.2
+RT
+P A,A 53.16±0.2
+L
+CD 56.26±0.2
+B
+L(TP) 59.26±0.2
+L
+CD A,A 36.72±0
+R
+TP A,A 37.72±0.2
+R
+TP V,A 38.72±0.2
+L
+CD 40.32±0.2
+B
+L(TP) 42.72±0.2
+9.
+56±0.307.
+62
+1.
+50
+R0.50
+P
+CB 56.00±0.3
+0.0
+51
+0.15
+3
+DA
+TEREV DESCRIPTION DESIGN
+1'
+ST DEGIN Ju
+l-15-2022JAV
+ENA
+B
+R1.40 R1.75
+94
+.50±2.0
+7.
+50±0.2
+52
+.00±0.1
+58
+.50±0.112
+.20±0.2
+S
+TIFFENER
+CONDUCTOR
+0.3
+3±0.05
+MA
+X 1.40
+10.
+09±0.3
+12.
+59±0.3
+1.U
+nit: mm
+2.OD=Outline Dimension
+3.VA=Visual Area
+4.AA=Active Area
+5.RTP= Resistive Touch Panel
+1D
+O NOT SCALE THIS DRAWING.
+MO
+DEL NUMBER :
+DW
+N JIM
+APPROVALS
+CHK
+APP
+Jul-15-22
+DAT
+E
+PR
+OJECTION SH
+EET:
+GE
+NERAL TOL.
+SC
+ALE:
+N.T.S.
+UN
+ITS
+MM
+buy
+display.com
+Eas
+tRising EA
+STRISING TECHNOLOGY CO.,LTD
+E
+R-TFTM024IPS-3
+W
+eb: www.buydisplay.com                                                                      Email: sales@buydisplay.com
+旭日
+东方科技有限公司
+2.4
+'' IPS TFT
+240
+(RGB)X320
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+---PAGE 9---
+                                  
+           T
+F T   L C D   D i s p l a y   M o d u l e   D a t a s h e e t    E R - T F T M 0 2 4 I P S - 3  
+ 
+URL: 
+ www.buydisplay.com            D
+o c u m e n t  N a m e :  E R - T F T M024IPS-3_Datasheet             P a g e :  9  o f  2 6  
+buydisplay.
+com
+EastRising
+3.3 ER-TFTM
+024IPS-3 with Capacitive Touch Panel and Pin Header Connection Outline Drawing 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BL
+_DRIVE
+Ver 2.0
+ww
+w.buydisplay.com
+E
+257834
+MA
+DE IN CHINA
+ER-
+TFTM024-3
+CO
+N3
+L
+H
+IM
+3
+IM0
+41
+JP
+2
+FL
+ASH
+www.
+buydisplay.com
+Mi
+croSD Card Slot
+R1
+4
+U5
+J6
+C1
+6
+R29
+R35
+R34
+R33
+R32
+R28
+R9
+R8
+R7
+R6
+R5
+R4
+R3
+R2
+R1
+R10
+R27
+R26
+R25
+R24
+R2
+3
+R22
+R21
+R20
+R19
+R18
+R17
+JP
+J1 J2 J3 J4
+J5 J7 J8
+C15
+C7
+C4
+R30
+C5
+C6
+U3
+C2 C3
+U1 FO
+NT
+R1
+5
+U2
+C1
+0
+C11
+C12
+C13
+C14
+C8
+C9
+R16
+R31
+R13
+R12
+CO
+N2
+R36
+R11
+C1
+U4
+C1
+7
+41
+JP
+2
+FR
+ONT
+52
+.00±0.1
+58.
+50±0.112
+.20±0.2
+9
+.56±0.307.
+62
+1.
+50
+R0.50
+0.
+051
+0.
+153
+R1.40 R1.75
+9.
+10±0.3
+2.
+54
+3.
+30
+0.6
+4
+5.
+80
+3.46±
+0.5
+3.87±
+0.5
+MAX 
+1.40
+40
+1
+2
+39
+ER
+-TPC024-1
+1 6
+1.
+60
+4.40±
+0.3
+MAX
+ 8.5
+ER
+-TFTM24-3
+P
+CB 72.70±0.3
+LC
+D A,A 48.96±0
+LC
+D A,A 36.72±0
+C
+TP A,A/V,A37.32±0.2
+B
+L(CTP) 42.72±0.2
+PC
+B 56.00±0.3
+C
+TP A,A/V,A49.76±0.2
+10
+.09±0.3
+12
+.59±0.3
+B
+L(CTP) 59.26±0.2
+12
+.19±0.3
+J9
+J12
+J1
+1
+J13
+1.
+Unit: mm
+2.OD=Outline Dimension
+3.VA=Visual Area
+4.AA=Active Area
+5.CTP= Capacitive Touch Panel
+2.4'' IPS TFT
+24
+0(RGB)X320
+DA
+TEREV DESCRIPTION DESIGN
+1'
+ST DEGIN Ju
+l-15-2022JA
+VENA
+B
+1D
+O NOT SCALE THIS DRAWING.
+MO
+DEL NUMBER :
+DWN JI
+M
+APPROVALS
+CHK
+APP
+DAT
+E
+PR
+OJECTION SH
+EET:
+GEN
+ERAL TOL.
+SC
+ALE:
+N.T.S.
+UN
+ITS
+MM
+bu
+ydisplay.com
+EastR
+ising EA
+STRISING TECHNOLOGY CO.,LTD
+W
+eb: www.buydisplay.com                                                                      Email: sales@buydisplay.com
+旭日东方科技有限公司
+Ju
+l-15-22
+ER-
+TFTM024IPS-3
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+---PAGE 10---
+                                  
+           T
+F T   L C D   D i s p l a y   M o d u l e   D a t a s h e e t    E R - T F T M 0 2 4 I P S - 3  
+ 
+URL: 
+ www.buydisplay.com            D
+o c u m e n t  N a m e :  E R - T F T M024IPS-3_Datasheet             P a g e :  1 0  o f  2 6  
+buydisplay.
+com
+EastRising
+3.4 ER-TFTM
+024IPS-3 with Capacitive Touch Panel and FFC Connection Outline Drawing 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BL_
+DRIVE
+Ver 2.0
+w
+ww.buydisplay.com
+E
+257834
+MA
+DE IN CHINA
+ER
+-TFTM024-3
+CO
+N3
+L
+H
+IM
+3
+IM0
+41
+JP
+2
+FL
+ASH
+w
+ww.buydisplay.com
+Mi
+croSD Card Slot
+R1
+4
+U5
+J6
+C1
+6
+R29
+R35
+R34
+R33
+R32
+R28
+R9
+R8
+R7
+R6
+R5
+R4
+R3
+R2
+R1
+R1
+0
+R2
+7
+R26
+R25
+R24
+R23
+R22
+R21
+R20
+R19
+R18
+R17
+JP
+J1 J2 J3 J4
+J5 J7 J8
+C15
+C7
+C4
+R30
+C5
+C6
+U3
+C2 C3
+U1 FO
+NT
+R1
+5
+U2
+C1
+0
+C11
+C12
+C13
+C14
+C8
+C9
+R16
+R31
+R13
+R1
+2
+CON
+2
+R36
+R11
+C1
+U4
+C1
+7
+41.
+00
+39.
+00
+P
+ 1.00±0.05
+W
+ 0.70±0.1
+4.
+00±0.3
+401
+CO
+N1
+ER
+-TFTM24-3
+41
+JP
+2
+94.
+50±2.0
+40 1
+6.
+00±1.0
+4
+0PIN   P1.0 FFC 
+ST
+IFFENER
+CONDUCTOR
+0
+.33±0.05
+1.
+60
+4.
+40±0.3
+MAX 
+8.5
+FR
+ONT
+P
+CB 72.70±0.3
+L
+CD A,A 48.96±0
+LCD
+ A,A 36.72±0
+C
+TP A,A/V,A37.32±0.2
+B
+L(CTP) 42.72±0.2
+7.
+50±0.2
+5
+2.00±0.1
+58.
+50±0.112.
+20±0.2
+9.
+56±0.307.
+62
+1.
+50
+R0.50
+P
+CB 56.00±0.3
+0.
+051
+0.
+153
+C
+TP A,A/V,A49.76±0.2
+R1
+.40
+R1.75
+M
+AX 1.40
+10.
+09±0.3
+12.
+59±0.3
+B
+L(CTP) 59.26±0.2
+E
+R-TPC024-1
+1 6
+12.
+19±0.3
+J9
+J12
+J11 J13
+DA
+TEREV DESCRIPTION DESIGN
+1'
+ST DEGIN J
+ul-15-2022JAV
+ENA
+B
+1.Uni
+t: mm
+2.OD=Outline Dimension
+3.VA=Visual Area
+4.AA=Active Area
+5.CTP= Capacitive Touch Panel
+1D
+O NOT SCALE THIS DRAWING.
+MO
+DEL NUMBER :
+DW
+N JIM
+APPROVALS
+CHK
+APP
+Jul-15-22
+DA
+TE
+PR
+OJECTION SHE
+ET:
+GE
+NERAL TOL.
+SCAL
+E:
+N.T.S.
+UN
+ITS
+MM
+buy
+display.com
+Ea
+stRising E
+ASTRISING TECHNOLOGY CO.,LTD
+ER-T
+FTM024IPS-3
+W
+eb: www.buydisplay.com                                                                      Email: sales@buydisplay.com
+旭日东方科技有
+限公司
+2.4
+'' IPS TFT
+24
+0(RGB)X320
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+---PAGE 11---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 11 of 26 
+buydisplay.com
+EastRising
+4. ELECTRICAL SPEC 
+4.1 Pin Configuration-JP1/CON1 
+Pin No Symbol Descriptions 
+1 VSS Ground 
+2 VDD Power Supply 
+3~20 DB0-DB17 18-Bit Parallel Bi-Directional Data Bus. No connection when not in use 
+21 /RESET_NC 
+Master synchronizes reset, Active Low. RC reset on board. 
+No connection when not in use 
+22 TE 
+Tearing effect output pin to synchronize MPU to frame writing. 
+ No connection when not in use 
+23 LCD_/CS LCD chip select input pin (“Low” enable). 
+24 D/C(SCL) 
+This pin is used to select “Data or Command” in the parallel interface   
+When DCX = ’1’, data is selected.  
+When DCX = ’0’, command is selected. 
+This pin is used serial interface clock in 3-wire 9-bit / 4-wire 8-bit 
+serial data interface. No connection when not in use 
+25 /WR(D/C) 
+Parallel interface: Serves as a write signal and writes data at the rising edge. 
+4-line interface: Serves as command or parameter select. 
+ No connection when not in use 
+26 /RD 
+Parallel interface: Serves as a read signal and MCU read data at the rising edge. 
+No connection when not in use 
+27 LCD_SDI 
+serial interface I: Serial in/out signal. 
+serial interface II: High, Serial input signal. 
+The data is applied on the rising edge of the SCL signal. 
+No connection when not in use 
+28 LCD_SDO 
+Serial output signal. The data is outputted on the falling edge of the SCL signal. 
+No connection when not in use 
+29 BL_ON/OFF Backlight control input.  Low: OFF   High: ON  
+30 
+RTP_/CS Resistive Touch Screen: Chip Select Input Pin (“Low” Enable). 
+CTP_SCL Capacitive Touch Screen: Serial Clock Input (I2C) 
+31 
+/RTP PEN Resistive Touch Screen: Pen Interrupt when Low. 
+CTP_SDA Capacitive Touch Screen: Serial Data Input/Output (I2C) 
+32 SDO Serial signal output. (RTP,SD,FLASH,FONT) 
+33 SCL Serial clock signal input (RTP,SD CARD,FLASH,FONT) 
+34 SDI Serial signal input. (RTP,SD CARD,LASH,FONT) 
+
+---PAGE 12---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 12 of 26 
+buydisplay.com
+EastRising
+35 SD_/CS SD card chip select input pin (“Low” enable). 
+36 FONT_/CS Font chip select input pin (“Low” enable). 
+37 FLASH_/CS Flash memory chip select input pin (“Low” enable). 
+38 FLASH_/WP Write Protect Input. Low active. 
+39 
+FLASH_/HOLD Flash Hold Input. Low Active. J10 Short and J9 Open. 
+CTP_INT Capacitive Touch Screen the Interrupt Signal. Low Active. J9 Short and J10 Open. 
+40 VSS Ground 
+Note: CTP means Capacitive Touch Panel. RTP means 4-wire Resistive Touch Panel 
+4.2 Pin Configuration–JP2 (RGB Interface) 
+Pin No Symbol Descriptions 
+1 VSYNC 
+Frame synchronizing signal for RGB interface operation. 
+ No connection when not in use 
+2 HSYNC 
+Line synchronizing signal for RGB interface operation. 
+No connection when not in use 
+3 DOTCLK 
+Dot clock signal for RGB interface operation. 
+No connection when not in use 
+4 DE 
+Data enable signal for RGB interface operation. 
+No connection when not in use 
+4.3 Jump Point Description 
+Function Description Jump Method 
+Power Supply Switch JP Open: 5V  VDD Supply / JP Short: 3.3V  VDD Supply . 
+8080-8bit Interface 
+J5-J8 Short and J1-J4 Open. 
+R1-R10=0R,R20=0R. R17-R19 and R21-R28 not soldering. 
+8080-9bit Interface 
+J2,J5,J7,J8 Short and J1,J3,J4,J6 Open 
+R1-R9=0R,R20=0R. R10,R17-R19 and R21-R28 not soldering. 
+8080-16bit Interface 
+J1,J6,J7,J8 Short and J2,J3,J4,J5 Open.  
+R1,R2=0R,R20=0R. R3-R10,R17-R19,R21-R28 not soldering. 
+8080-18bit Interface 
+J1,J2,J7,J8 Short and J3,J4,J5,J6 Open.  
+R20=0R. R1-R10,R17-R19,R21-R28 not soldering. 
+3-wire SPI Interface 
+J1,J3J4,J6 Short and J2,J5,J7,J8 Open.  
+R1-R10=0R, R18=0R,R19=0R,R21-R28=0R. R17,R20 not soldering. 
+4-wire SPI Interface 
+J2,J3,J4,J5 Short and J1,J6,J7,J8 Open.  
+R1-R10=0R,R19=0R,R21-R28=0R. R17,R18,R20 not soldering. 
+RGB Interface 
+J2,J3,J4,J5 Short and J1,J6,J7,J8 Open.  
+R19=0R, R1-R10,R17,R18,R20-R28,R32,R33,R34,R35 not soldering. 
+Capacitive Touch Panel J9,J11,J12,J13 Short  
+
+---PAGE 13---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 13 of 26 
+buydisplay.com
+EastRising
+Resistive Touch Panel J9,J11,J12,J13 Open 
+Flash Hold Input J10 Short and J9 Open  
+4.4 Absolute Maximum Ratings 
+Item Symbol Min Typ Max Unit 
+Power Supply Voltage VDD -0.5 - +5.5 V 
+Logic Signal Voltage VDDIO -0.5 - +4.6 V 
+Operating Temperature Top -20 - +70 °C 
+Storage Temperature TST -30 - +80 °C 
+Humidity RH -   90%(Max60°C) RH 
+4.5 Electrical Characteristics 
+ITEM SYMBOL MIN TYP MAX UNIT 
+Power Supply Voltage VDD 
+-- 3.3 3.6 V 
+4.8 5.0 5.2 V 
+Logic Signal I/O Voltage VDDIO 3.0 3.3 3.6 V 
+Input Voltage 'H' Level VIH 0.8VDDIO - VDDIO V 
+Input Voltage 'L' Level VIL VSS - 0.3VDDIO V 
+Output Voltage 'H' Level VOH 0.8VDDIO - VDDIO V 
+Output Voltage 'L' Level VCL VSS - 0.2VDDIO V 
+Module Current 
+IDD(3.3V) -- 85 100 mA 
+IDD(5.0V) -- 85 100 mA 
+Note1: Short J5 if VDD=3.3V 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---PAGE 14---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 14 of 26 
+buydisplay.com
+EastRising
+5. INSPECTION CRITERIA 
+5.1 Acceptable Quality Level   
+Each lot should satisfy the quality level defined as follows 
+Partition AQL Definition 
+A. Major 0.4% Functional defective as product 
+B. Minor 1.5% Satisfy all functions as product but not satisfy cosmetic standard 
+5.2 Definition of Lot 
+One lot means the delivery quantity to customer at one time. 
+5.3 Condition of Cosmetic Inspection                                            
+◆ INSPECTION AND TEST   
+-FUNCTION TEST  
+-APPEARANCE INSPECTION  
+-PACKING SPECIFICTION  
+   
+◆ INSPECTION CONDITION  
+- Put under the lamp (20W) at a distance 100mm from  
+- Tilt upright 45 degree by the front (back) to inspect LCD appearance.  
+ 
+◆ AQL INSPECTION LEVEL  
+- SAMPLING METHOD: MIL-STD-105D  
+- SAMPLING PLAN: SINGLE  
+- MAJOR DEFECT: 0.4% (MAJOR)  
+- MINOR DEFECT: 1.5% (MINOR)  
+- GENERAL LEVEL: II/NORMAL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---PAGE 15---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 15 of 26 
+buydisplay.com
+EastRising
+5.4 Module Cosmetic Criteria  
+No. Item Judgment Criterion Partition 
+1 Difference in Spec. None allowed Major 
+2 Pattern Peeling No substrate pattern peeling and floating Major 
+3 Soldering Defects No soldering missing Major 
+No soldering bridge Major 
+No cold soldering Minor 
+4 Resist Flaw on Substrate  Invisible copper foil(￠0.5mm or more)on substrate pattern Minor 
+5 Accretion of Metallic 
+Foreign Matter 
+No soldering dust Minor 
+  No accretion of metallic foreign matters(Not exceed￠0.2mm)  
+6 Stain No stain to spoil cosmetic badly Minor 
+7 Plate Discoloring No plate fading, rusting and discoloring Minor 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+Solder Amount 
+  1.Lead P arts  
+a. Soldering side of PCB 
+Solder to form a’Filet’all around the lead. 
+Solder should not hide the lead form perfectly.(too much) 
+ 
+b.Components side 
+ (In case of ‘Through Hole PCB’) 
+Solder to reach the Components 
+ side of PCB 
+  
+Minor 
+2.Flat Packages 
+Either‘toe’(A) or ‘heal’ (B) of 
+the lead to be covered by Filet’. 
+  
+Lead form to be assume over 
+solder. 
+  
+Minor 
+3.Chips (3/2) H≧h≧(1/2)H Minor 
+h H
+A B
+
+---PAGE 16---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 16 of 26 
+buydisplay.com
+EastRising
+9 Backlight Defects 1.Light fails or flickers.(Major) 
+2. Color and luminance do not correspond to specifications. 
+  (Major)  
+3.Exceeds standards for display’s blemishes, foreign matter, 
+  dark lines or scratches.(Minor) 
+  
+See 
+list 
+← 
+10 PCB Defects   Oxidation or contamination on connectors.*  
+2. Wrong parts, missing parts, or parts not in specification.* 
+3.Jumpers set incorrectly.(Minor) 
+4.Solder(if any)on bezel, LED pad, zebra pad, or screw hole 
+  pad is not smooth.(Minor)  
+ *Minor if display functions correctly. Major if the display fails. 
+  
+  
+See 
+list 
+←  
+ 
+11 Soldering Defects 1. Unmelted solder paste. 
+2. Cold solder joints, missing solder connections, or oxidation.* 
+3. Solder bridges causing short circuits.* 
+4. Residue or solder balls. 
+5. Solder flux is black or brown. 
+ *Minor if display functions correctly. Major if the display fails. 
+Minor 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---PAGE 17---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 17 of 26 
+buydisplay.com
+EastRising
+5.5 Screen Cosmetic Criteria (Non-Operating)  
+No. Defect Judgment Criterion Partition 
+1 Spots In accordance with Screen Cosmetic Criteria (Operating) No.1. Minor 
+2 Lines In accordance with Screen Cosmetic Criteria (Operation) No.2. Minor 
+3 Bubbles in Polarizer    Minor 
+Size: d mm Acceptable Qty in active area 
+               d≦0.3 
+           0.3<d≦1.0  
+           1.0<d≦1.5  
+           1.5<d 
+             Disregard  
+3 
+1 
+0 
+    
+4 Scratch 
+  
+In accordance with spots and lines operating cosmetic criteria, When the light 
+reflects on the panel surface, the scratches are not to be remarkable. 
+Minor 
+  
+5 Allowable density Above defects should be separated more than 30mm each other. Minor 
+6 Coloration  Not to be noticeable coloration in the viewing area of the LCD panels. 
+Back-lit type should be judged with back-lit on state only. 
+Minor 
+7 Contamination Not to be noticeable. Minor 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---PAGE 18---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 18 of 26 
+buydisplay.com
+EastRising
+5.6 Screen Cosmetic Criteria (Operating) 
+No. Defect Judgment Criterion Partition 
+1 Spots A)  Clear Minor 
+Size:d mm Acceptable Qty in active area 
+        d≦0.1 
+0.1<d≦0.2 
+0.2<d≦0.3 
+                 0.3<d 
+Disregard 
+6 
+2 
+0 
+Note: Including pin holes and defective dots which must be within one pixel 
+Size. 
+ Unclear 
+Size:d mm Acceptable Qty in active area 
+        d≦0.2 
+0.2<d≦0.5 
+0.5<d≦0.7 
+                 0.7<d 
+Disregard 
+6 
+2 
+0 
+2 Lines A)     Clear 
+ 
+ 
+ 
+ 
+ 
+ 
+Note: () – Acceptable Qty in active area 
+   L - Length (mm) 
+   W -Width(mm) 
+   ∞ -Disregard 
+B)  Unclear 
+ 
+ 
+Minor 
+Clear’ = The shade and size are not changed by Vo. 
+Unclear’= The shade and size are changed by Vo. 
+ 
+ 
+ 
+ 
+L  5.0
+2.0
+8
+0.02 0.05 0.1
+W
+See No.1
+(0)
+(6)
+L  10.0
+2.0
+8 (6)
+(0)
+0.05 0.3 0.5
+See No.1
+W
+
+---PAGE 19---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 19 of 26 
+buydisplay.com
+EastRising
+ 
+No. Defect Judgment Criterion Partition 
+3 Rubbing line Not to be noticeable. Minor 
+4 Allowable density Above defects should be separated more than 10mm each other. Minor 
+5 Rainbow Not to be noticeable. Minor 
+6 Dot size To be 95%~105%of the dot size (Typ.) in drawing. 
+Partial defects of each dot (ex.pin-hole) should be treated as spot. 
+(see Screen Cosmetic Criteria (Operating) No.1) 
+Minor 
+7 Brightness  
+(only back-lit 
+Module) 
+  
+  
+  
+Brightness Uniformity must be BMAX/BMIN≦2 
+- BMAX : Max.value by measure in 5 points 
+- BMIN : Min.value by measure in 5 points 
+Divide active area into 4 vertically and horizontally. 
+Measure 5 points shown in the following figure. 
+  
+Minor 
+8 Contrast 
+Uniformity 
+Contrast Uniformity must be BmAX/BMIN≦2 
+Measure 5 points shown in the following figure. 
+Dashed lines divide active area into 4 vertically and horizontally. 
+Measuring points are located at the inter-sections of dashed line. 
+ 
+ 
+ 
+ 
+ 
+ 
+Note: BMAX – Max.value by measure in 5 points. 
+     BMIN – Min.value by measure in 5 points. 
+     O – Measuring points in ￠10mm. 
+Minor 
+Note: 
+(1) Size: d=(long length + short length)/2 
+(2) The limit samples for each item have priority. 
+(3) Complexed defects are defined item by item, but if the number of defects is defined in above table, the total number should 
+not exceed 10. 
+
+---PAGE 20---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 20 of 26 
+buydisplay.com
+EastRising
+(4) In case of ‘concentration’, even the spots or the lines of ‘disregarded’ size should not be allowed. Following three 
+situations should be treated as ‘concentration’. 
+          -7 or over defects in circle of ￠5mm. 
+          -10 or over defects in circle of ￠10mm 
+          -20 or over defects in circle of ￠20mm 
+6. PRECAUTIONS FOR USING 
+6.1 Handling Precautions 
+◆ This device is susceptible to Electro-Static Discharge (ESD) damage. Observe Anti-Static precautions.  
+◆ Eastrising display panel is made of glass. Do not subject it to a mechanical shock by dropping it or impact.  
+◆ If Eastrising display panel is damaged and the liquid crystal substance leaks out, be sure not to get any in your mouth. If the 
+substance contacts your skin or clothes, wash it off using soap and water.  
+◆ Do not apply excessive force to the Eastrising display surface or the adjoining areas since this may cause the color tone to 
+vary.  
+◆ The polarizer covering the Eastrising display surface of the LCD module is soft and easily scratched. Handle this polarizer 
+carefully.  
+◆ If Eastrising display surface becomes contaminated, breathe on the surface and gently wipe it with a soft dry cloth. If it is 
+heavily contaminated, moisten cloth with one of the following Isopropyl or alcohol. 
+◆ Solvents other than those above-mentioned may damage the polarizer. Especially, do not use the Water. 
+◆ Exercise care to minimize corrosion of the electrode. Corrosion of the electrodes is accelerated by water droplets, moisture 
+condensation or a current flow in a high-humidity environment.  
+◆ Install the Eastrising LCD Module by using the mounting holes. When mounting the LCD module make sure it is free of 
+twisting, warping and distortion. In particular, do not forcibly pull or bend the cable or the backlight cable.  
+◆ Do not attempt to disassemble or process Eastrising LCD module.  
+◆ NC terminal should be open. Do not connect anything.  
+◆ If the logic circuit power is off, do not apply the input signals.  
+◆ To prevent destruction of the elements by static electricity, be careful to maintain an optimum work environment.  
+-Be sure to ground the body when handling Eastrising LCD modules.  
+-Tools required for assembling, such as soldering irons, must be properly grounded. 
+-To reduce the amount of static electricity generated, do not conduct assembling and other work under dry conditions.  
+-The LCD module is coated with a film to protect the display surface. Exercise care when peeling off this protective film since 
+static electricity may be generated. 
+6.2 Power Supply Precautions 
+338B335B332B42B461B458B455B339B336B333B◆ Identify and, at all times, observe absolute maximum ratings for both logic and LC drivers. Note that there is some variance 
+between models.  
+◆ Prevent the application of reverse polarity to VDD and VSS, however briefly.  
+◆ Use a clean power source free from transients. Power-up conditions are occasionally jolting and may exceed the maximum 
+ratings of Eastrising modules.  
+◆ The VDD power of Eastrising module should also supply the power to all devices that may access the display. Don’t allow 
+the data bus to be driven when the logic supply to the module is turned off.  
+ 
+
+---PAGE 21---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 21 of 26 
+buydisplay.com
+EastRising
+6.3 Operating Precautions 
+345B342B339B◆ DO NOT plug or unplug Eastrising module when the system is powered up.  
+◆ Minimize the cable length between Eastrising module and host MPU.  
+◆ For models with backlights, do not disable the backlight by interrupting the HV line. Unload inverters produce voltage 
+extremes that may arc within a cable or at the display.  
+◆ Operate Eastrising module within the limits of the modules temperature specifications.  
+6.4 Mechanical/Environmental Precautions 
+350B347B344B◆ Improper soldering is the major cause of module difficulty. Use of flux cleaner is not recommended as they may seep under 
+the electrometric connection and cause display failure.   
+◆ Mount Eastrising module so that it is free from torque and mechanical stress.  
+◆ Surface of the LCD panel should not be touched or scratched.  The display front surface is an easily scratched, plastic 
+polarizer. Avoid contact and clean only when necessary with soft, absorbent cotton dampened with petroleum benzene.  
+◆ Always employ anti-static procedure while handling Eastrising module.  
+◆ Prevent moisture build-up upon the module and observe the environmental constraints for storage tem 
+◆ Do not store in direct sunlight  
+◆ If leakage of the liquid crystal material should occur, avoid contact with this material, particularly ingestion.  If the bod y or 
+clothing becomes contaminated by the liquid crystal material, wash thoroughly with water and soap. 
+6.5 Storage Precautions 
+When storing the LCD modules, avoid exposure to direct sunlight or to the light of fluorescent lamps. 
+Keep Eastrising modules in bags (avoid high temperature / high humidity and low temperatures below 0 ºC. 
+Whenever possible, Eastrising LCD modules should be stored in the same conditions in which they were shipped from our 
+company. 
+6.6 Others 
+363B360B357BLiquid crystals solidify under low temperature (below the storage temperature range) leading to defective orientation or the 
+generation of air bubbles (black or white). Air bubbles may also be generated if the module is subject to a low temperature.  
+If Eastrising LCD modules have been operating for a long time showing the same display patterns, the display patterns may 
+remain on the screen as ghost images and a slight contrast irregularity may also appear. A normal operating status can be 
+regained by suspending use for some time. It should be noted that this phenomenon does not adversely affect performance 
+reliability.  
+To minimize the performance degradation of the LCD modules resulting from destruction caused by static electricity etc., 
+exercise care to avoid holding the following sections when handling the modules.  
+-Exposed area of the printed circuit board.  
+-Terminal electrode sections.  
+ 
+ 
+ 
+ 
+69B368B466B365B463B     362B 
+
+---PAGE 22---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 22 of 26 
+buydisplay.com
+EastRising
+7. USING LCD MODULES 
+7.1 Liquid Crystal Display Modules 
+Eastrising LCD is composed of glass and polarizer. Pay attention to the following items when handling.  
+◆ Please keep the temperature within specified range for use and storage. Polarization degradation, bubble generation or 
+polarizer peel-off may occur with high temperature and high humidity.  
+◆ Do not touch, push or rub the exposed polarizers with anything harder than an HB pencil lead (glass, tweezers, etc.).  
+◆ N-hexane is recommended for cleaning the adhesives used to attach front/rear polarizers and reflectors made of organic 
+substances which will be damaged by chemicals such as acetone, toluene, ethanol and isopropyl alcohol.  
+◆ When Eastrising display surface becomes dusty, wipe gently with absorbent cotton or other soft material like chamois 
+soaked in petroleum benzin. Do not scrub hard to avoid damaging the display surface.  
+◆ Wipe off saliva or water drops immediately, contact with water over a long period of time may cause deformation or color 
+fading.  
+◆ Avoid contacting oil and fats.  
+◆ Condensation on the surface and contact with terminals due to cold will damage, stain or dirty the polarizers. After products 
+are tested at low temperature they must be warmed up in a container before coming is contacting with room temperature 
+air.  
+◆ Do not put or attach anything on Eastrising display area to avoid leaving marks on.  
+◆ Do not touch the display with bare hands. This will stain the display area and degradate insulation between terminals (some 
+cosmetics are determinated to the polarizers).  
+◆ As glass is fragile. It tends to become or chipped during handling especially on the edges. Please avoid dropping.  
+7.2 Installing LCD Modules  
+384B381B378B42B447B444B441B385B382B379B◆ Cover the surface with a transparent protective plate to protect the polarizer and LC cell.  
+◆ When assembling the LCM into other equipment, the spacer to the bit between the LCM and the fitting 
+plate should have enough height to avoid causing stress to the module surface, refer to the individual specifications for 
+measurements. The measurement tolerance should be±0.1mm.  
+7.3 Precaution for Handling LCD Modules 
+Since Eastrising LCM has been assembled and adjusted with a high degree of precision; avoid applying excessive shocks to the 
+module or making any alterations or modifications to it.  
+◆ Do not alter, modify or change the shape of the tab on the metal frame.  
+◆ Do not make extra holes on the printed circuit board, modify its shape or change the positions of components to be 
+attached.  
+◆ Do not damage or modify the pattern writing on the printed circuit board.  
+◆ Absolutely do not modify the zebra rubber strip (conductive rubber) or heat seal connector.  
+◆ Except for soldering the interface, do not make any alterations or modifications with a soldering iron.  
+◆ Do not drop, bend or twist Eastrising LCM. 
+ 
+ 
+ 
+
+---PAGE 23---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 23 of 26 
+buydisplay.com
+EastRising
+7.4 Electro-Static Discharge Control 
+Since this module uses a CMOS LSI, the same careful attention should be paid to electrostatic discharge as for an ordinary 
+CMOS IC.  
+◆ Make certain that you are grounded when handing LCM.  
+◆ Before remove LCM from its packing case or incorporating it into a set, be sure the module and your body have the same 
+electric potential.  
+◆ When soldering the terminal of LCM, make certain the AC power source for the soldering iron does not leak.  
+◆ When using an electric screwdriver to attach LCM, the screwdriver should be of ground potentiality to minimize as much as 
+possible any transmission of electromagnetic waves produced sparks coming from the commutator of the motor.  
+◆ As far as possible make the electric potential of your work clothes and that of the work bench the ground potential.  
+◆ To reduce the generation of static electricity be careful that the air in the work is not too dried. A relative humidity of 50%-60% 
+is recommended.  
+7.5 Precaution for Soldering to Eastrising LCM 
+◆ Observe the following when soldering lead wire, connector cable and etc. to the LCM.  
+-Soldering iron temperature : 280℃±10℃ 
+-Soldering time: 3-4 sec.  
+-Solder: eutectic solder.  
+If soldering flux is used, be sure to remove any remaining flux after finishing to soldering operation. (This does not apply in the 
+case of a non-halogen type of flux.) It is recommended that you protect the LCD surface with a cover during soldering to 
+prevent any damage due to flux spatters.  
+◆ When soldering the electroluminescent panel and PC board, the panel and board should not be detached more than three 
+times. This maximum number is determined by the temperature and time conditions mentioned above, though there may be 
+some variance depending on the temperature of the soldering iron.  
+◆ When remove the electroluminescent panel from the PC board, be sure the solder has completely melted, the soldered pad 
+on the PCs board could be damaged. 
+7.6 Precaution for Operation 
+413B410B407B◆ Driving the Eastrising LCD in the voltage above the limit shortens its life.  
+◆ Response time is greatly delayed at temperature below the operating temperature range. However, this does not mean the 
+LCD will be out of the order. It will recover when it returns to the specified temperature range.  
+◆ If Eastrising display area is pushed hard during operation, the display will become abnormal. However, it will return to 
+normal if it is turned off and then back on.  
+◆ Condensation on terminals can cause an electrochemical reaction disrupting the terminal circuit. Therefore, it must be used 
+under the relative condition of 40℃, 50% RH.  
+◆ When turning the power on, input each signal after the positive/negative voltage becomes stable. 
+ 
+ 
+ 
+ 
+ 
+
+---PAGE 24---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 24 of 26 
+buydisplay.com
+EastRising
+7.7 Limited Warranty 
+449B419B446B416B443B413BUnless agreed between Eastrising and customer, Eastrising will replace or repair any of its LCD modules which are found to be 
+functionally defective when inspected in accordance with Eastrising LCD acceptance standards (copies available upon request) 
+for a period of one year from date of shipments. Cosmetic/visual defects must be returned to Eastrising within 90 days of 
+shipment. Confirmation of such date shall be based on freight documents. The warranty liability of Eastrising limited to repair 
+and/or replacement on the terms set forth above. Eastrising will not be responsible for any subsequent or consequential 
+events. 
+7.8 Return Policy  
+22B419B416BNo warranty can be granted if the precautions stated above have been disregarded. The typical examples of violations are:   
+-Broken LCD glass.  
+-PCB eyelet damaged or modified.  
+-PCB conductors damaged.  
+-Circuit modified in any way, including addition of components.  
+-PCB tampered with by grinding, engraving or painting varnish.  
+-Soldering to or modifying the bezel in any manner.  
+Module repairs will be invoiced to the customer upon mutual agreement. Modules must be returned with sufficient 
+description of the failures or defects. Any connectors or cable installed by the customer must be removed completely 
+without damaging the PCB eyelet’s, conductors and terminals. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---PAGE 25---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 25 of 26 
+buydisplay.com
+EastRising
+8. IMAGE STICKING 
+8.1 What is Image Sticking? 
+If you remain a fixed image on LCD Display for a long period of time, you may experience a phenomenon called Image 
+Sticking. Image Sticking - sometimes also called “image retention” or “ghosting”- is a phenomenon where a faint outline 
+of a previously displayed image remains visible on the screen when the image is changed. It can occur at variable levels of 
+intensity depending on the specific image makeup, as well as the amount of time the core image elements are allowed to 
+remain unchanged on the screen. In POS applications, for example, a button menu which remains fixed, or in which the 
+“frame” elements (core image) remain fixed and the buttons may change, may be susceptible to image sticking. It is 
+important to note that if the screen is used exclusively for this application, the user may never notice this phenomenon since 
+the screen never displays other content. `It is only when an image other than the “retained” image is shown on the screen 
+that this issue becomes evident. Image sticking is different that the “burn-in” effect commonly associated with phosphor 
+based devices. 
+8.2 What causes Image Sticking? 
+Image sticking is an intrinsic behavior of LCD displays due to the susceptibility to polarization of the interior materials (liquid 
+crystals) when used under static, charged conditions (continuously displaying the same image). The individual liquid crystals 
+in an LCD panel have unique electrical properties. Displaying a fixed pattern - such as the POS menu described above – over 
+prolonged periods can cause a parasitic charge build-up (polarization) within the liquid crystals which affects the crystals’ 
+optical properties and ultimately prevents the liquid crystal from returning to its normal, relaxed state when the pattern is 
+finally changed. This effect takes place at a cellular level within the LCD, and the effect can cause charged crystal alignment at 
+the bottom or top of a crystal cell in the “z” axis, or even crystal migration to the edges of a cell, again based on their 
+polarity. These conditions can cause image sticking over an entire area, or at boundaries of distinct color change respectively. 
+In either case, when the liquid crystals in the pixels and sub-pixels utilized to display the static image are polarized such that 
+they can not return fully to their “relaxed” state upon deactivation, the result is a faint, visible, retained image on the panel 
+upon presentation of a new, different image. The actual rate of image retention depends on variation factors such as the 
+specific image, how long it is displayed unchanged, the temperature within the panel and even the specific panel brand due 
+to manufacturing differences amongst panel manufacturers.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---PAGE 26---
+                                  
+           TFT LCD  Display  Module  Datasheet   ER-TFTM024IPS -3 
+ 
+URL:  www.buydisplay.com            Document Name: ER-TFTM024IPS-3_Datasheet             P age: 26 of 26 
+buydisplay.com
+EastRising
+8.3 How to Avoid Image Sticking? 
+- Try not to operate the LCD with a “fixed” image on the screen for more than 2 hours. 
+- If you are operating the monitor in an elevated temperature environment and with a displayed image which is       
+contrary to the recommendations in “For Software Developers” below, image stick can occur in as little as 30 minutes. 
+Adjust your screen saver settings accordingly. 
+- Power down the unit during prolonged periods of inactivity such as the hours a store is closed or a shift during which the 
+piece of equipment isn’t used. 
+- Use a screensaver with a black or medium gray background that is automatically set to come on if the device is inactive for 
+more than 5-10 minutes. 
+- Avoid placing the monitor in poorly ventilated areas or in areas that will create excess heat around the monitor for software 
+developers. 
+- In defining the icons, buttons, or windows in the screen, try to utilize block patterns instead of distinct lines as borders for 
+dividing the display into distinct areas. 
+- If it is necessary to display a static image, try to use colors that are symmetric to the middle grey level at the boundary of 
+two different colors, and slightly shift the borders line once in a while. 
+- Try to utilize medium gray hues for those areas that will have prolonged display times or remain static as other menu 
+elements change. 
+8.4 How to Fix the Image Sticking? 
+Unlike the usually irreversible “burn-in” effects commonly associated with direct view phosphor display devices such as 
+CRTs, an image retained on an LCD display can be reversed – often to a point of total invisibility. However, the severity of the 
+underlying causes (as described above) of the image retained on a specific display, as well as the variation factors (see “For 
+Software Developers” above) under which the retained image was created, will dictate the final level of retention reversal. 
+One way to erase a retained image on a panel is to run the screen (monitor “on”) in an “all black” pattern for 4-6 hours. 
+It is also helpful to do this in an elevated temperature environment of approximately 35º to 50ºC. Again, utilizing a dynamic 
+screen saver with an all black background during prolonged idle display periods is a good way to avoid image retention 
+issues.  
+8.5 Is Image Sticking Covered by Eastrising RMA Warranty? 
+Image sticking is a phenomenon inherent to LCD Display technology itself, and as such, the occurrence of this “ghosting” 
+effect is considered normal operation by the manufacturers of the LCD display modules which are integrated into today’s 
+monitor solutions. Eastrising does not warrant any display against the occurrence of image sticking. We strongly advise that 
+you follow the operating recommendations listed above to avoid the occurrence of this phenomenon. 
+ 
+ 
+    That's the end of the datasheet. 
+ 
+ 
+ 

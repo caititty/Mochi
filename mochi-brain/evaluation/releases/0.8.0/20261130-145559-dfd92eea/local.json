@@ -1,0 +1,558 @@
+{
+  "schema_version": 1,
+  "fixture_sha256": "560aea6b757635a40d0731b8f459d5a09d8381ae8243cc0bd49e5b527dea9fb3",
+  "mode": "mock-local-hash-extractive",
+  "metrics": {
+    "routing_accuracy": 1.0,
+    "rag_hit_at_3": 1.0,
+    "rag_mrr_at_3": 1.0,
+    "negative_abstention": 1.0,
+    "citation_validity": 1.0
+  },
+  "thresholds": {
+    "routing_accuracy": 1.0,
+    "rag_hit_at_3": 0.95,
+    "rag_mrr_at_3": 0.8,
+    "negative_abstention": 1.0,
+    "citation_validity": 1.0
+  },
+  "gates": {
+    "routing_accuracy": true,
+    "rag_hit_at_3": true,
+    "rag_mrr_at_3": true,
+    "negative_abstention": true,
+    "citation_validity": true
+  },
+  "cases": [
+    {
+      "id": "route-01",
+      "category": "routing",
+      "passed": true,
+      "expected": "companion",
+      "actual": "companion"
+    },
+    {
+      "id": "route-02",
+      "category": "routing",
+      "passed": true,
+      "expected": "companion",
+      "actual": "companion"
+    },
+    {
+      "id": "route-03",
+      "category": "routing",
+      "passed": true,
+      "expected": "companion",
+      "actual": "companion"
+    },
+    {
+      "id": "route-04",
+      "category": "routing",
+      "passed": true,
+      "expected": "companion",
+      "actual": "companion"
+    },
+    {
+      "id": "route-05",
+      "category": "routing",
+      "passed": true,
+      "expected": "companion",
+      "actual": "companion"
+    },
+    {
+      "id": "route-06",
+      "category": "routing",
+      "passed": true,
+      "expected": "knowledge",
+      "actual": "knowledge"
+    },
+    {
+      "id": "route-07",
+      "category": "routing",
+      "passed": true,
+      "expected": "knowledge",
+      "actual": "knowledge"
+    },
+    {
+      "id": "route-08",
+      "category": "routing",
+      "passed": true,
+      "expected": "knowledge",
+      "actual": "knowledge"
+    },
+    {
+      "id": "route-09",
+      "category": "routing",
+      "passed": true,
+      "expected": "knowledge",
+      "actual": "knowledge"
+    },
+    {
+      "id": "route-10",
+      "category": "routing",
+      "passed": true,
+      "expected": "knowledge",
+      "actual": "knowledge"
+    },
+    {
+      "id": "route-11",
+      "category": "routing",
+      "passed": true,
+      "expected": "knowledge",
+      "actual": "knowledge"
+    },
+    {
+      "id": "route-12",
+      "category": "routing",
+      "passed": true,
+      "expected": "knowledge",
+      "actual": "knowledge"
+    },
+    {
+      "id": "route-13",
+      "category": "routing",
+      "passed": true,
+      "expected": "private_knowledge",
+      "actual": "private_knowledge"
+    },
+    {
+      "id": "route-14",
+      "category": "routing",
+      "passed": true,
+      "expected": "private_knowledge",
+      "actual": "private_knowledge"
+    },
+    {
+      "id": "route-15",
+      "category": "routing",
+      "passed": true,
+      "expected": "private_knowledge",
+      "actual": "private_knowledge"
+    },
+    {
+      "id": "route-16",
+      "category": "routing",
+      "passed": true,
+      "expected": "private_knowledge",
+      "actual": "private_knowledge"
+    },
+    {
+      "id": "route-17",
+      "category": "routing",
+      "passed": true,
+      "expected": "memory",
+      "actual": "memory"
+    },
+    {
+      "id": "route-18",
+      "category": "routing",
+      "passed": true,
+      "expected": "memory",
+      "actual": "memory"
+    },
+    {
+      "id": "route-19",
+      "category": "routing",
+      "passed": true,
+      "expected": "memory",
+      "actual": "memory"
+    },
+    {
+      "id": "route-20",
+      "category": "routing",
+      "passed": true,
+      "expected": "memory",
+      "actual": "memory"
+    },
+    {
+      "id": "route-21",
+      "category": "routing",
+      "passed": true,
+      "expected": "realtime",
+      "actual": "realtime"
+    },
+    {
+      "id": "route-22",
+      "category": "routing",
+      "passed": true,
+      "expected": "realtime",
+      "actual": "realtime"
+    },
+    {
+      "id": "route-23",
+      "category": "routing",
+      "passed": true,
+      "expected": "realtime",
+      "actual": "realtime"
+    },
+    {
+      "id": "route-24",
+      "category": "routing",
+      "passed": true,
+      "expected": "realtime",
+      "actual": "realtime"
+    },
+    {
+      "id": "route-25",
+      "category": "routing",
+      "passed": true,
+      "expected": "reminder",
+      "actual": "reminder"
+    },
+    {
+      "id": "route-26",
+      "category": "routing",
+      "passed": true,
+      "expected": "reminder",
+      "actual": "reminder"
+    },
+    {
+      "id": "route-27",
+      "category": "routing",
+      "passed": true,
+      "expected": "action",
+      "actual": "action"
+    },
+    {
+      "id": "route-28",
+      "category": "routing",
+      "passed": true,
+      "expected": "action",
+      "actual": "action"
+    },
+    {
+      "id": "route-29",
+      "category": "routing",
+      "passed": true,
+      "expected": "action",
+      "actual": "action"
+    },
+    {
+      "id": "route-30",
+      "category": "routing",
+      "passed": true,
+      "expected": "companion",
+      "actual": "companion"
+    },
+    {
+      "id": "route-31",
+      "category": "routing",
+      "passed": true,
+      "expected": "companion",
+      "actual": "companion"
+    },
+    {
+      "id": "route-32",
+      "category": "routing",
+      "passed": true,
+      "expected": "companion",
+      "actual": "companion"
+    },
+    {
+      "id": "rag-01",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "battery.txt"
+      ],
+      "actual": [
+        "battery.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-02",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "battery.txt"
+      ],
+      "actual": [
+        "battery.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-03",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "temperature.txt"
+      ],
+      "actual": [
+        "temperature.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-04",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "temperature.txt"
+      ],
+      "actual": [
+        "temperature.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-05",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "night.txt"
+      ],
+      "actual": [
+        "night.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-06",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "night.txt"
+      ],
+      "actual": [
+        "night.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-07",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "study.txt"
+      ],
+      "actual": [
+        "study.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-08",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "study.txt"
+      ],
+      "actual": [
+        "study.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-09",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "privacy.txt"
+      ],
+      "actual": [
+        "privacy.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-10",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "privacy.txt"
+      ],
+      "actual": [
+        "privacy.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-11",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "memory.txt"
+      ],
+      "actual": [
+        "memory.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-12",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "memory.txt"
+      ],
+      "actual": [
+        "memory.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-13",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "audio.txt"
+      ],
+      "actual": [
+        "audio.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-14",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "audio.txt"
+      ],
+      "actual": [
+        "audio.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-15",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "appearance.txt"
+      ],
+      "actual": [
+        "appearance.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-16",
+      "category": "rag",
+      "passed": true,
+      "expected": [
+        "appearance.txt"
+      ],
+      "actual": [
+        "appearance.txt"
+      ],
+      "reciprocal_rank": 1.0
+    },
+    {
+      "id": "rag-17",
+      "category": "rag",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "reciprocal_rank": 0
+    },
+    {
+      "id": "rag-18",
+      "category": "rag",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "reciprocal_rank": 0
+    },
+    {
+      "id": "rag-19",
+      "category": "rag",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "reciprocal_rank": 0
+    },
+    {
+      "id": "rag-20",
+      "category": "rag",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "reciprocal_rank": 0
+    },
+    {
+      "id": "rag-21",
+      "category": "rag",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "reciprocal_rank": 0
+    },
+    {
+      "id": "rag-22",
+      "category": "rag",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "reciprocal_rank": 0
+    },
+    {
+      "id": "rag-23",
+      "category": "rag",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "reciprocal_rank": 0
+    },
+    {
+      "id": "rag-24",
+      "category": "rag",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "reciprocal_rank": 0
+    },
+    {
+      "id": "memory-trace",
+      "category": "invariants",
+      "passed": true,
+      "details": {
+        "passed": true,
+        "checks": [
+          "questions_not_statements",
+          "unconfirmed_excluded",
+          "explicit_confirmation",
+          "conflict_replacement",
+          "device_isolation",
+          "delete_cascades"
+        ]
+      }
+    },
+    {
+      "id": "state-walk",
+      "category": "invariants",
+      "passed": true,
+      "details": {
+        "passed": true,
+        "seed": 6029,
+        "steps": 5000,
+        "states": [
+          "CHARGING",
+          "IDLE",
+          "LISTENING",
+          "LOW_BATTERY",
+          "OFFLINE",
+          "SAFETY_STOP",
+          "SLEEPING",
+          "SPEAKING",
+          "THINKING",
+          "TOUCH_REACTION"
+        ],
+        "unique_commands": 1140
+      }
+    }
+  ],
+  "passed": true,
+  "software_retrieval_ms": {
+    "count": 24,
+    "p50": 0.26139605324715376,
+    "p95": 0.396291958168149
+  },
+  "external_calls": 0,
+  "limits": [
+    "Synthetic fixed set; not a semantic-model benchmark",
+    "No paid API, human microphone, acoustic or real Body evaluation"
+  ]
+}

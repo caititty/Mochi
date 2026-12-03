@@ -1,0 +1,472 @@
+{
+  "revision": "B3-CD1",
+  "date": "2026-11-30",
+  "status": "CANDIDATE_PASS_MECHANICAL_DETAILS_OPEN",
+  "config_sha256": "160bc4e656506b01d557b5931b0012ec91e583320fbae6515ae286562c98b9c9",
+  "exterior_modified": false,
+  "p01_depth_mm": 107.5,
+  "b3_depth_mm": 90.0,
+  "depth_reduction_mm": 17.5,
+  "core_bbox_mm": {
+    "width_X": 106.0,
+    "depth_Y": 90.0,
+    "height_Z": 84.95,
+    "front_Y": -64.0,
+    "rear_Y": 26.0,
+    "target": [
+      112,
+      90,
+      110
+    ]
+  },
+  "checks": [
+    {
+      "check": "outer plush datum unchanged (150x136x150 mm)",
+      "passed": true
+    },
+    {
+      "check": "all CAD shapes valid",
+      "passed": true
+    },
+    {
+      "check": "core depth <= 90.0 mm target",
+      "passed": true
+    },
+    {
+      "check": "core width <= 112.0 mm target",
+      "passed": true
+    },
+    {
+      "check": "core height <= 110.0 mm target",
+      "passed": true
+    },
+    {
+      "check": "zero static part-to-part overlaps",
+      "passed": true
+    },
+    {
+      "check": "zero protrusions outside 8mm soft-layer cavity",
+      "passed": true
+    },
+    {
+      "check": "zero protrusions outside 12mm soft-layer cavity",
+      "passed": true
+    },
+    {
+      "check": "zero conductive intrusions into 15mm ESP32-S3 antenna keepout",
+      "passed": true
+    },
+    {
+      "check": "zero blocked wire/vent/USB-plug corridors",
+      "passed": true
+    },
+    {
+      "check": "zero tail linkage collisions across -25..+25 deg",
+      "passed": true
+    },
+    {
+      "check": "zero downward tray+battery module extraction blockers (service concept)",
+      "passed": true
+    },
+    {
+      "check": "STEP re-import valid with solids",
+      "passed": true
+    }
+  ],
+  "stuffing_sensitivity": {
+    "8mm": {
+      "failing_parts": 0,
+      "total_outside_mm3": 0,
+      "details": []
+    },
+    "12mm": {
+      "failing_parts": 0,
+      "total_outside_mm3": 0,
+      "details": []
+    },
+    "16mm": {
+      "failing_parts": 8,
+      "total_outside_mm3": 519.4,
+      "details": [
+        {
+          "part": "mcu",
+          "outside_mm3": 132.88
+        },
+        {
+          "part": "mic",
+          "outside_mm3": 1.68
+        },
+        {
+          "part": "battery",
+          "outside_mm3": 4.49
+        },
+        {
+          "part": "touch",
+          "outside_mm3": 82.93
+        },
+        {
+          "part": "battery_tray",
+          "outside_mm3": 263.54
+        },
+        {
+          "part": "bottom_cover",
+          "outside_mm3": 25.32
+        },
+        {
+          "part": "frame",
+          "outside_mm3": 7.81
+        },
+        {
+          "part": "speaker_retainer",
+          "outside_mm3": 0.75
+        }
+      ]
+    }
+  },
+  "static_overlaps": [],
+  "near_pairs_under_1mm": [
+    {
+      "a": "mcu",
+      "b": "power_pcb",
+      "distance_mm": 0.7
+    },
+    {
+      "a": "mcu",
+      "b": "battery_lid",
+      "distance_mm": 0.15
+    },
+    {
+      "a": "speaker",
+      "b": "speaker_retainer",
+      "distance_mm": 0.3
+    },
+    {
+      "a": "servo",
+      "b": "servo_cradle",
+      "distance_mm": 0.35
+    },
+    {
+      "a": "battery",
+      "b": "battery_tray",
+      "distance_mm": 0.03
+    },
+    {
+      "a": "battery_tray",
+      "b": "battery_lid",
+      "distance_mm": 0.0
+    },
+    {
+      "a": "battery_tray",
+      "b": "bottom_cover",
+      "distance_mm": 0.5
+    },
+    {
+      "a": "battery_lid",
+      "b": "frame",
+      "distance_mm": 0.0
+    }
+  ],
+  "antenna_conductive_intrusions": [],
+  "blocked_corridors": [],
+  "tail_sampled_collisions": [],
+  "battery_downward_extraction_blockers": [
+    {
+      "part": "usb",
+      "intersection_mm3": 246.05
+    },
+    {
+      "part": "battery_tray",
+      "intersection_mm3": 14112.025
+    },
+    {
+      "part": "usb_bezel",
+      "intersection_mm3": 873.062
+    }
+  ],
+  "tray_module_downward_extraction_blockers": [],
+  "step_export": {
+    "file": "output/cad/core_depth_B3/mochi_core_depth_B3_CD1.step",
+    "sha256": "c6e77d03c6344352a2174814e0cfb4afeb8840084da3ee173b555570888226fa",
+    "bytes": 2862877,
+    "reimported_solids": 133,
+    "reimported_bbox": [
+      106.0,
+      90.0,
+      134.95
+    ]
+  },
+  "parts": [
+    {
+      "part": "mcu",
+      "bom": "E01",
+      "role": "electronic",
+      "xmin": -12.7,
+      "xmax": 12.7,
+      "ymin": -20.9,
+      "ymax": -6.3,
+      "zmin": 71.65,
+      "zmax": 134.95,
+      "xlen": 25.4,
+      "ylen": 14.6,
+      "zlen": 63.3
+    },
+    {
+      "part": "display",
+      "bom": "E02",
+      "role": "electronic",
+      "xmin": -36.35,
+      "xmax": 36.35,
+      "ymin": -61.55,
+      "ymax": -43.1,
+      "zmin": 60.0,
+      "zmax": 116.0,
+      "xlen": 72.7,
+      "ylen": 18.45,
+      "zlen": 56.0
+    },
+    {
+      "part": "mic",
+      "bom": "E03",
+      "role": "electronic",
+      "xmin": -43.0,
+      "xmax": -25.0,
+      "ymin": -20.8,
+      "ymax": -12.5,
+      "zmin": 94.0,
+      "zmax": 110.0,
+      "xlen": 18.0,
+      "ylen": 8.3,
+      "zlen": 16.0
+    },
+    {
+      "part": "amp",
+      "bom": "E04",
+      "role": "electronic",
+      "xmin": 17.3,
+      "xmax": 36.7,
+      "ymin": -31.9,
+      "ymax": -14.1,
+      "zmin": 80.2,
+      "zmax": 89.8,
+      "xlen": 19.4,
+      "ylen": 17.8,
+      "zlen": 9.6
+    },
+    {
+      "part": "speaker",
+      "bom": "E05",
+      "role": "electronic",
+      "xmin": 29.25,
+      "xmax": 34.75,
+      "ymin": -19.0,
+      "ymax": 9.0,
+      "zmin": 91.0,
+      "zmax": 119.0,
+      "xlen": 5.5,
+      "ylen": 28.0,
+      "zlen": 28.0
+    },
+    {
+      "part": "servo",
+      "bom": "E06",
+      "role": "electronic",
+      "xmin": -10.45,
+      "xmax": 21.85,
+      "ymin": -7.0,
+      "ymax": 25.5,
+      "zmin": 82.9,
+      "zmax": 95.1,
+      "xlen": 32.3,
+      "ylen": 32.5,
+      "zlen": 12.2
+    },
+    {
+      "part": "battery",
+      "bom": "E07",
+      "role": "electronic",
+      "xmin": -48.5,
+      "xmax": 48.5,
+      "ymin": -26.75,
+      "ymax": 21.75,
+      "zmin": 56.2,
+      "zmax": 68.2,
+      "xlen": 97.0,
+      "ylen": 48.5,
+      "zlen": 12.0
+    },
+    {
+      "part": "power_pcb",
+      "bom": "E08/E21",
+      "role": "electronic",
+      "xmin": -50.0,
+      "xmax": -12.0,
+      "ymin": -11.0,
+      "ymax": 19.0,
+      "zmin": 87.0,
+      "zmax": 96.0,
+      "xlen": 38.0,
+      "ylen": 30.0,
+      "zlen": 9.0
+    },
+    {
+      "part": "boost",
+      "bom": "E09",
+      "role": "electronic",
+      "xmin": -52.82,
+      "xmax": -12.18,
+      "ymin": 4.38,
+      "ymax": 19.62,
+      "zmin": 76.76,
+      "zmax": 82.245,
+      "xlen": 40.64,
+      "ylen": 15.24,
+      "zlen": 5.485
+    },
+    {
+      "part": "gauge",
+      "bom": "E10",
+      "role": "electronic",
+      "xmin": -44.85,
+      "xmax": -19.15,
+      "ymin": -7.15,
+      "ymax": 13.15,
+      "zmin": 98.4,
+      "zmax": 105.6,
+      "xlen": 25.7,
+      "ylen": 20.3,
+      "zlen": 7.2
+    },
+    {
+      "part": "touch",
+      "bom": "E11",
+      "role": "electronic",
+      "xmin": -47.0,
+      "xmax": -25.0,
+      "ymin": -16.0,
+      "ymax": 14.0,
+      "zmin": 105.5,
+      "zmax": 112.5,
+      "xlen": 22.0,
+      "ylen": 30.0,
+      "zlen": 7.0
+    },
+    {
+      "part": "battery_tray",
+      "bom": null,
+      "role": "printable",
+      "xmin": -51.5,
+      "xmax": 51.5,
+      "ymin": -31.5,
+      "ymax": 24.5,
+      "zmin": 52.5,
+      "zmax": 69.5,
+      "xlen": 103.0,
+      "ylen": 56.0,
+      "zlen": 17.0
+    },
+    {
+      "part": "battery_lid",
+      "bom": null,
+      "role": "printable",
+      "xmin": -51.5,
+      "xmax": 51.5,
+      "ymin": -31.5,
+      "ymax": 24.5,
+      "zmin": 69.5,
+      "zmax": 71.5,
+      "xlen": 103.0,
+      "ylen": 56.0,
+      "zlen": 2.0
+    },
+    {
+      "part": "bottom_cover",
+      "bom": null,
+      "role": "printable",
+      "xmin": -51.5,
+      "xmax": 51.5,
+      "ymin": -31.5,
+      "ymax": 24.5,
+      "zmin": 50.0,
+      "zmax": 52.0,
+      "xlen": 103.0,
+      "ylen": 56.0,
+      "zlen": 2.0
+    },
+    {
+      "part": "frame",
+      "bom": null,
+      "role": "printable",
+      "xmin": -53.0,
+      "xmax": 53.0,
+      "ymin": -36.0,
+      "ymax": 26.0,
+      "zmin": 71.5,
+      "zmax": 93.0,
+      "xlen": 106.0,
+      "ylen": 62.0,
+      "zlen": 21.5
+    },
+    {
+      "part": "screen_bracket",
+      "bom": null,
+      "role": "printable",
+      "xmin": -40.0,
+      "xmax": 40.0,
+      "ymin": -48.0,
+      "ymax": -44.0,
+      "zmin": 56.5,
+      "zmax": 119.5,
+      "xlen": 80.0,
+      "ylen": 4.0,
+      "zlen": 63.0
+    },
+    {
+      "part": "servo_cradle",
+      "bom": null,
+      "role": "printable",
+      "xmin": -8.3,
+      "xmax": 19.7,
+      "ymin": -7.5,
+      "ymax": 22.5,
+      "zmin": 80.5,
+      "zmax": 97.5,
+      "xlen": 28.0,
+      "ylen": 30.0,
+      "zlen": 17.0
+    },
+    {
+      "part": "speaker_retainer",
+      "bom": null,
+      "role": "printable",
+      "xmin": 34.25,
+      "xmax": 36.75,
+      "ymin": -21.0,
+      "ymax": 11.0,
+      "zmin": 89.0,
+      "zmax": 121.0,
+      "xlen": 2.5,
+      "ylen": 32.0,
+      "zlen": 32.0
+    },
+    {
+      "part": "mask_bezel",
+      "bom": null,
+      "role": "printable",
+      "xmin": -41.0,
+      "xmax": 41.0,
+      "ymin": -64.0,
+      "ymax": -62.6,
+      "zmin": 59.0,
+      "zmax": 117.0,
+      "xlen": 82.0,
+      "ylen": 1.4,
+      "zlen": 58.0
+    }
+  ],
+  "retained_gaps": [
+    "Candidate layout only; B2 battery revision/NTC/PCM, INMP441 breakout, and PS1 actual routed PCB outline remain open.",
+    "Mounting bosses, fasteners, board retention clamps, servo reaction bracket, cable bend radii and disassembly tool clearance belong to BODY-005.",
+    "12mm and 16mm soft-layer stuffing margins are explicitly computed without moving the 150x136x150mm exterior; any 16mm physical chord constraint with a 97mm-wide battery is reported honestly.",
+    "Thermal/CFD/plush insulation re-simulation belongs to B4; physical testing belongs to B7."
+  ]
+}

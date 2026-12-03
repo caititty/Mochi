@@ -1,0 +1,256 @@
+{
+  "status": "CHECKS_PASS_DESIGN_OPEN",
+  "scope": "CE connectivity/source identity and host-contract evidence only",
+  "checks": [
+    {
+      "check": "source current in native report",
+      "passed": true
+    },
+    {
+      "check": "U1 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U2 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U3 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U4 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U5 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U6 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U7 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U8 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U9 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U10 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U11 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U12 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U13 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U14 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U15 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U16 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U17 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U18 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U19 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "Q1 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "D1 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U20 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U21 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U23 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U24 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U25 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U22 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U31 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U30 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U26 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U28 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "Q2 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U27 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U29 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "Q3 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "U32 manufacturer pins",
+      "passed": true
+    },
+    {
+      "check": "BQ25895RTWR source SHA",
+      "passed": true
+    },
+    {
+      "check": "TPS259470LRPWR source SHA",
+      "passed": true
+    },
+    {
+      "check": "TPS2553DBVR source SHA",
+      "passed": true
+    },
+    {
+      "check": "TLV70433DBVR source SHA",
+      "passed": true
+    },
+    {
+      "check": "TUSB320LAIRWBR source SHA",
+      "passed": true
+    },
+    {
+      "check": "TPS3808G01DBVR source SHA",
+      "passed": true
+    },
+    {
+      "check": "TMP390A2DRLR source SHA",
+      "passed": true
+    },
+    {
+      "check": "SN74LVC1G74DCUR source SHA",
+      "passed": true
+    },
+    {
+      "check": "SN74LVC2G08DCUR source SHA",
+      "passed": true
+    },
+    {
+      "check": "SN74LVC2G00DCUR source SHA",
+      "passed": true
+    },
+    {
+      "check": "SN74LVC1G17DBVR source SHA",
+      "passed": true
+    },
+    {
+      "check": "MMBT3904LT1G source SHA",
+      "passed": true
+    },
+    {
+      "check": "TPD2E2U06DCKR source SHA",
+      "passed": true
+    },
+    {
+      "check": "SN74LVC2G14DBVR source SHA",
+      "passed": true
+    },
+    {
+      "check": "TLV7044PWR source SHA",
+      "passed": true
+    },
+    {
+      "check": "TPS3808G30DBVR source SHA",
+      "passed": true
+    },
+    {
+      "check": "SN74LVC1G06DBVR source SHA",
+      "passed": true
+    },
+    {
+      "check": "CE pullup in battery domain",
+      "passed": true
+    },
+    {
+      "check": "CE and path controls separated",
+      "passed": true
+    },
+    {
+      "check": "CE default pulldown",
+      "passed": true
+    },
+    {
+      "check": "host tests pass",
+      "passed": true
+    },
+    {
+      "check": "ERC violations retained",
+      "passed": true
+    },
+    {
+      "check": "not released",
+      "passed": true
+    },
+    {
+      "check": "14 native pages",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "ce_screening": {
+    "sink_budget_A": 9.126434558349452e-05,
+    "off_voltage_lower_V": 2.47783,
+    "note": "Conditional arithmetic with table leakage/test conditions; PCB/charger leakage and all power transitions require validation."
+  }
+}

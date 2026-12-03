@@ -1,0 +1,416 @@
+{
+  "revision": "P0.2-wireless",
+  "base_config_sha256": "c9d6aaadb669253c318d20411482ca2080bae909b0e50cb8124c98ef64d12112",
+  "wireless_config_sha256": "a78f0d1ef774236ded46c09c5fdd0118ee44874d293df371567f8004ea641e10",
+  "exterior_modified": false,
+  "shared_sensor_collision_pairs": [],
+  "selected_for_evaluation": "front_bay",
+  "candidates": [
+    {
+      "placement": "front_bay",
+      "collision_pairs": [],
+      "internal_overlap_pairs": [],
+      "outside_inner_cavity": [],
+      "esp32_antenna_intrusions": [],
+      "lte_assumed_keepout_conductors": [
+        {
+          "part": "mic",
+          "mm3": 12.8
+        },
+        {
+          "part": "charger",
+          "mm3": 696.0
+        }
+      ],
+      "coax_corridor_blockers": [
+        {
+          "part": "mic",
+          "mm3": 338.669
+        },
+        {
+          "part": "amp",
+          "mm3": 501.475
+        },
+        {
+          "part": "touch",
+          "mm3": 147.773
+        }
+      ],
+      "extraction_blockers_after_listed_removals": [],
+      "remove_before_service": [
+        "display",
+        "mask_bezel",
+        "screen_bracket"
+      ],
+      "driver_path_blockers_after_removals": [],
+      "sim_access_blockers_on_removed_carrier": [
+        {
+          "part": "lte_bracket",
+          "mm3": 16.829
+        }
+      ],
+      "electromagnetic_validation": "NOT_PERFORMED; LTE keepout is an assumed screening volume",
+      "mount_to_main_frame": "UNRESOLVED; mounting holes are project-defined, not Quectel holes",
+      "score": 0
+    },
+    {
+      "placement": "rear_bay",
+      "collision_pairs": [
+        {
+          "new": "lte_carrier",
+          "existing": "servo",
+          "mm3": 448.96
+        },
+        {
+          "new": "lte_carrier",
+          "existing": "boost",
+          "mm3": 58.938
+        },
+        {
+          "new": "lte_carrier",
+          "existing": "servo_cradle",
+          "mm3": 207.093
+        },
+        {
+          "new": "ec200u",
+          "existing": "servo",
+          "mm3": 362.952
+        },
+        {
+          "new": "ec200u",
+          "existing": "servo_cradle",
+          "mm3": 87.48
+        },
+        {
+          "new": "lte_power_parts",
+          "existing": "servo",
+          "mm3": 555.0
+        },
+        {
+          "new": "lte_power_parts",
+          "existing": "servo_cradle",
+          "mm3": 27.5
+        },
+        {
+          "new": "lte_service_connector",
+          "existing": "servo",
+          "mm3": 11.2
+        },
+        {
+          "new": "lte_service_connector",
+          "existing": "boost",
+          "mm3": 15.925
+        },
+        {
+          "new": "lte_service_connector",
+          "existing": "servo_cradle",
+          "mm3": 36.4
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "servo",
+          "mm3": 96.6
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "charger",
+          "mm3": 96.0
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "boost",
+          "mm3": 220.001
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "servo_cradle",
+          "mm3": 242.644
+        }
+      ],
+      "internal_overlap_pairs": [],
+      "outside_inner_cavity": [
+        {
+          "part": "lte_carrier",
+          "mm3": 0.069
+        }
+      ],
+      "esp32_antenna_intrusions": [],
+      "lte_assumed_keepout_conductors": [
+        {
+          "part": "mic",
+          "mm3": 12.8
+        },
+        {
+          "part": "charger",
+          "mm3": 696.0
+        }
+      ],
+      "coax_corridor_blockers": [
+        {
+          "part": "mic",
+          "mm3": 338.669
+        },
+        {
+          "part": "amp",
+          "mm3": 501.475
+        },
+        {
+          "part": "touch",
+          "mm3": 147.773
+        }
+      ],
+      "extraction_blockers_after_listed_removals": [
+        {
+          "part": "servo",
+          "mm3": 5349.055
+        },
+        {
+          "part": "charger",
+          "mm3": 462.0
+        },
+        {
+          "part": "boost",
+          "mm3": 587.48
+        },
+        {
+          "part": "servo_cradle",
+          "mm3": 2652.954
+        }
+      ],
+      "remove_before_service": [],
+      "driver_path_blockers_after_removals": [
+        {
+          "hole_local": [
+            -20.5,
+            19.5
+          ],
+          "part": "boost",
+          "mm3": 40.049
+        },
+        {
+          "hole_local": [
+            20.5,
+            19.5
+          ],
+          "part": "servo",
+          "mm3": 27.723
+        },
+        {
+          "hole_local": [
+            20.5,
+            19.5
+          ],
+          "part": "servo_cradle",
+          "mm3": 52.213
+        }
+      ],
+      "sim_access_blockers_on_removed_carrier": [
+        {
+          "part": "lte_bracket",
+          "mm3": 16.829
+        }
+      ],
+      "electromagnetic_validation": "NOT_PERFORMED; LTE keepout is an assumed screening volume",
+      "mount_to_main_frame": "UNRESOLVED; mounting holes are project-defined, not Quectel holes",
+      "score": 153
+    },
+    {
+      "placement": "left_bay",
+      "collision_pairs": [
+        {
+          "new": "lte_carrier",
+          "existing": "mic",
+          "mm3": 0.602
+        },
+        {
+          "new": "lte_carrier",
+          "existing": "amp",
+          "mm3": 42.72
+        },
+        {
+          "new": "lte_carrier",
+          "existing": "charger",
+          "mm3": 224.0
+        },
+        {
+          "new": "lte_carrier",
+          "existing": "boost",
+          "mm3": 5.085
+        },
+        {
+          "new": "lte_carrier",
+          "existing": "touch",
+          "mm3": 31.52
+        },
+        {
+          "new": "ec200u",
+          "existing": "mic",
+          "mm3": 0.8
+        },
+        {
+          "new": "ec200u",
+          "existing": "charger",
+          "mm3": 182.4
+        },
+        {
+          "new": "ec200u",
+          "existing": "frame",
+          "mm3": 6.217
+        },
+        {
+          "new": "nano_sim_holder",
+          "existing": "mic",
+          "mm3": 1.125
+        },
+        {
+          "new": "nano_sim_holder",
+          "existing": "amp",
+          "mm3": 64.877
+        },
+        {
+          "new": "lte_power_parts",
+          "existing": "gauge",
+          "mm3": 157.94
+        },
+        {
+          "new": "lte_level_shifters",
+          "existing": "touch",
+          "mm3": 2.048
+        },
+        {
+          "new": "lte_service_connector",
+          "existing": "charger",
+          "mm3": 112.0
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "amp",
+          "mm3": 14.118
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "charger",
+          "mm3": 112.0
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "boost",
+          "mm3": 44.583
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "gauge",
+          "mm3": 10.08
+        },
+        {
+          "new": "lte_bracket",
+          "existing": "touch",
+          "mm3": 9.2
+        }
+      ],
+      "internal_overlap_pairs": [],
+      "outside_inner_cavity": [
+        {
+          "part": "lte_carrier",
+          "mm3": 83.852
+        },
+        {
+          "part": "lte_bracket",
+          "mm3": 96.655
+        }
+      ],
+      "esp32_antenna_intrusions": [],
+      "lte_assumed_keepout_conductors": [
+        {
+          "part": "mic",
+          "mm3": 12.8
+        },
+        {
+          "part": "charger",
+          "mm3": 696.0
+        }
+      ],
+      "coax_corridor_blockers": [
+        {
+          "part": "mic",
+          "mm3": 338.669
+        },
+        {
+          "part": "amp",
+          "mm3": 501.475
+        },
+        {
+          "part": "touch",
+          "mm3": 147.773
+        },
+        {
+          "part": "lte_carrier",
+          "mm3": 1144.762
+        },
+        {
+          "part": "ec200u",
+          "mm3": 424.8
+        },
+        {
+          "part": "nano_sim_holder",
+          "mm3": 474.375
+        },
+        {
+          "part": "lte_level_shifters",
+          "mm3": 288.0
+        }
+      ],
+      "extraction_blockers_after_listed_removals": [
+        {
+          "part": "mic",
+          "mm3": 32.083
+        },
+        {
+          "part": "amp",
+          "mm3": 567.725
+        },
+        {
+          "part": "charger",
+          "mm3": 3120.0
+        },
+        {
+          "part": "boost",
+          "mm3": 171.18
+        },
+        {
+          "part": "gauge",
+          "mm3": 484.848
+        },
+        {
+          "part": "touch",
+          "mm3": 227.573
+        },
+        {
+          "part": "frame",
+          "mm3": 862.367
+        }
+      ],
+      "remove_before_service": [],
+      "driver_path_blockers_after_removals": [
+        {
+          "hole_local": [
+            -20.5,
+            19.5
+          ],
+          "part": "boost",
+          "mm3": 19.839
+        }
+      ],
+      "sim_access_blockers_on_removed_carrier": [
+        {
+          "part": "lte_bracket",
+          "mm3": 16.829
+        }
+      ],
+      "electromagnetic_validation": "NOT_PERFORMED; LTE keepout is an assumed screening volume",
+      "mount_to_main_frame": "UNRESOLVED; mounting holes are project-defined, not Quectel holes",
+      "score": 204
+    }
+  ],
+  "conclusion": "NOT_RELEASED: reserved architecture, not proof of RF/thermal/power feasibility"
+}

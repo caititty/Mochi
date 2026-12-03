@@ -1,0 +1,173 @@
+{
+  "scope": "B2.3 evidence integrity only; no safety approval",
+  "files": [
+    {
+      "file": "electronics/power_network_B23.json",
+      "sha256": "e49abf37412e1fdf07fed946b91b83ada1eb89c7faea85076f85dd5986ca4451"
+    },
+    {
+      "file": "research/b23/pin_audit.json",
+      "sha256": "106335e9777247ad2fe62dc41ecff56d35997877b1c218bf40af412d7a6990b8"
+    },
+    {
+      "file": "research/b23/download_manifest.json",
+      "sha256": "2f41ddc9b9a80870536323d514d04105347bf8ce3c7c02aae7d8a2acf7fddab8"
+    },
+    {
+      "file": "reports/b23/logic_checks.json",
+      "sha256": "aa3af35b443754f4b506b5ec2b8ab68679e843d0ca3b87d49b84e40615e03c74"
+    },
+    {
+      "file": "reports/b23/logic_trace.csv",
+      "sha256": "945cbc34ab2c4742dc6f3523345072d5d5a82622ffff886a3ed14a846419a46a"
+    },
+    {
+      "file": "reports/b23/candidate_instances.csv",
+      "sha256": "74ea50d3d90a0b3a9cd3ee6f2b06a862556d9d76b0fe558dfbae6db970e5d56e"
+    },
+    {
+      "file": "reports/b23/kicad_verification.json",
+      "sha256": "22001dc8cd5480bd0f7cdc54f1c0cfbe77d5593ea929efc1051101fed2215952"
+    },
+    {
+      "file": "reports/b23/kicad_erc.json",
+      "sha256": "3e8f96a80ee39da96e15bcb54845bcb29a5663dc933c4df3a0b51af13f4ddf6b"
+    },
+    {
+      "file": "output/electronics/kicad_B23/actual_netlist.xml",
+      "sha256": "b7aeeeffe55a5398a40aacbd00fe399b9bd2ffb1c591478cc464d7a3f6b7b576"
+    },
+    {
+      "file": "scripts/build_power_network_B23.py",
+      "sha256": "3e21ef94530fba56ccd63b10fb28d619c47c11a2520ff514f7f1f06c665ee5e8"
+    },
+    {
+      "file": "scripts/build_kicad_power_B23.py",
+      "sha256": "4d95b9169a1d1d9426d3ad3155d038684ebd2677d6e4f7c0e365e80c92e52467"
+    },
+    {
+      "file": "scripts/check_power_logic_B23.py",
+      "sha256": "f84f37f65a322152fd908d65049a13dc628c11a905b44edb655c066dddc65d06"
+    },
+    {
+      "file": "scripts/run_kicad_power_checks_B23.py",
+      "sha256": "8a1f633bafd5c04336a4d9651160b62b5423316c2066b346b0f873dba1d9c95d"
+    },
+    {
+      "file": "reports/B23_power_design_review.md",
+      "sha256": "a9cc4b1d6fad081b876902c2bd9c414b9d2e0242a50b4b1a6477f09b88d9dd91"
+    },
+    {
+      "file": "output/B23_POWER_REVIEW.html",
+      "sha256": "7cfeff4f2c7b14a3d8e1debd8d08ff9b632218213031036cc1cbaadba2b8702c"
+    },
+    {
+      "file": "electronics/kicad_B23/sym-lib-table",
+      "sha256": "acd7e46d57cbc574f4ab3599431339e63c7d1ae224a8f37f3649b361d934f384"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Charger - charge logic OPEN.svg",
+      "sha256": "60a8cc2daee27db4531067ff01e4bdd6155f2b45b6609e334748462ea717cbfd"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Local arm, raw USB veto, release link.svg",
+      "sha256": "e21d30111b8c240d71d98be7eaf5f15688d2cacc6134759a1fbccfd9d849ac6e"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Ports and CC shunt candidate.svg",
+      "sha256": "30cb3e49efbb15a5d6f5a3865183ab62234a4ac016178c30906f77397af32df5"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Run cutoff and corrected sensor pins.svg",
+      "sha256": "a69ed53e920847303cb360c9e1d957d21f0e676c84847adf999f52f0199e55ea"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Run health and OFF-seen latch.svg",
+      "sha256": "0bd1f59813eaa216494cfd07eface78607621e38d501a14e84118dcac8ad3f21"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-SPDT NAND switch debounce.svg",
+      "sha256": "8c641db00f4c14d9c97cb3c184575b4898f2e5e7a78904d0d6f3c28c08c79472"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-USB input - qualification OPEN.svg",
+      "sha256": "cbce15fcd15f84aa5595d73bc23f08165e45a12b825204da3578fb6fbb9813c4"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23.svg",
+      "sha256": "1127f305fd56e586f31a0d2c4d41777a771e5a68186d477f0dec38fb99359e6c"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Charger - charge logic OPEN.png",
+      "sha256": "caf1dd9282dcb8705a4bb16c887901bfd456bb2969c2dd56daeb933c179d2d13"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Local arm, raw USB veto, release link.png",
+      "sha256": "cee11a11a51dd679a4c11fd908ff2a11ae405a59367e4519b97681208a710639"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Ports and CC shunt candidate.png",
+      "sha256": "fd46c885c90bf9e6a4a7aa7ad1c41f4e80314550ada4eb384966a150b7ba0a6a"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Run cutoff and corrected sensor pins.png",
+      "sha256": "89c69b75c06fe33bc921a0da94eed172916791d8a4fdaeba715535b161011e06"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-Run health and OFF-seen latch.png",
+      "sha256": "fecb49ea81cdb78a1b8f4eb73d2d4ab28c702570db2b375d459eb5ff3495822b"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-SPDT NAND switch debounce.png",
+      "sha256": "f44ff71e3a768024788bca3a2d23107f10faf18611bb5191eeb3a024dde3b795"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23-USB input - qualification OPEN.png",
+      "sha256": "7cf4736637f1087b4bdfa088fc18fef5e5196238dd8be19c2be891c710e7a4e3"
+    },
+    {
+      "file": "output/electronics/kicad_B23/mochi_power_B23.png",
+      "sha256": "ed93b75a45d2fc584dc226e169954af583f5c5f97d122ce829a65a368aa2e607"
+    },
+    {
+      "file": "electronics/kicad_B23/01_charger.kicad_sch",
+      "sha256": "b8e25473a09b6ee8ab082fd57a50a4900f53753142e5b5d89a76f8544ccf00d6"
+    },
+    {
+      "file": "electronics/kicad_B23/02_input.kicad_sch",
+      "sha256": "e51b773c3424f3e57744559332c53675795c187ac2b26839a15a24d0006a034f"
+    },
+    {
+      "file": "electronics/kicad_B23/03_safety.kicad_sch",
+      "sha256": "70f6b9d6e515241b26dbe562e2c50c97cc8930f44646d2790a31eb80564c659b"
+    },
+    {
+      "file": "electronics/kicad_B23/04_ports.kicad_sch",
+      "sha256": "a5210e6cb9037c513221d8e8396a95ab670435babec09052279fa095a4e4c47c"
+    },
+    {
+      "file": "electronics/kicad_B23/05_switch.kicad_sch",
+      "sha256": "6d81b56687a761010962bb0dadc379c159cee20a31cb9b0de076cb7f8497f285"
+    },
+    {
+      "file": "electronics/kicad_B23/06_health.kicad_sch",
+      "sha256": "047fd2f0c57d6bece4c64472e1055ce9d8f1c4a82704459f978312e1b954f9a9"
+    },
+    {
+      "file": "electronics/kicad_B23/07_run.kicad_sch",
+      "sha256": "e2cafaa998986a43b7907f02b90e52bb62384c1d1ade9600aa9d63b4a95b3a88"
+    },
+    {
+      "file": "electronics/kicad_B23/Mochi_B23.kicad_sym",
+      "sha256": "ff2250639af6bd4e9370ba93c149eb12da1735e302689f4d5659c63907a2a04e"
+    },
+    {
+      "file": "electronics/kicad_B23/mochi_power_B23.kicad_pro",
+      "sha256": "5430dd7344c3db1810449610e30ef2cc459c15caaf1e42d4d17317bef1432d52"
+    },
+    {
+      "file": "electronics/kicad_B23/mochi_power_B23.kicad_sch",
+      "sha256": "6f5b2e9461dead0160791c4f247339e5d1eb5f9529c2c7bebb8e9d66f8dbba3f"
+    }
+  ]
+}
