@@ -1,0 +1,15 @@
+{
+  "outer_shell_mm": [
+    130.0,
+    130.0,
+    108.0
+  ],
+  "wall_mm": 2.6,
+  "pcb_mount_pitch_mm": [
+    71.0,
+    55.0
+  ],
+  "part_collisions": [],
+  "shell_protrusions": [],
+  "status": "PASS"
+}
