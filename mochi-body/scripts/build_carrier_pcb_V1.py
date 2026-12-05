@@ -326,15 +326,15 @@ def build_components() -> List[Component]:
 
     comps.append(make_header_v(
         "J_AMP", "MAX98357_7P", 53.34, 33.02, [
-            ("+5V_SW", "VIN"),
-            ("GND", "GND"),
-            ("", "SD"),
-            ("", "GAIN"),
-            ("AMP_DIN", "DIN"),
-            ("AMP_BCLK", "BCLK"),
             ("AMP_LRC", "LRC"),
+            ("AMP_BCLK", "BCLK"),
+            ("AMP_DIN", "DIN"),
+            ("", "GAIN"),
+            ("", "SD"),
+            ("GND", "GND"),
+            ("+5V_SW", "VIN"),
         ],
-        "2.54mm 1x7P 母排座", "直插 telesky MAX98357 (满血5V供电, 模块朝右)",
+        "2.54mm 1x7P 母排座", "直插 telesky MAX98357 (正面朝上、绿端子朝右: 上LRC下VIN)",
         silk_label="MAX98357",
     ))
 

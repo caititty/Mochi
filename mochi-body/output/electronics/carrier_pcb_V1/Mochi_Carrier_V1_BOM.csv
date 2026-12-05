@@ -12,7 +12,7 @@ F1,PTC_1.5A,Fuse_Radial_P5.08mm,1.5A 自恢复保险丝 (直插 6V/16V 5mm脚距
 SW_PWR,SS12D00G3,PinHeader_1x03_P2.54mm_Vertical,SS-12D00G3 三脚拨动开关 (2.54mm脚距),整机5V总开关 (拨通后同时供ESP32+舵机+功放)
 C1,470uF_10V,CP_Radial_D6.3mm_P2.54mm,470uF 10V 电解电容 (已有! telesky 20个装),"方焊盘为长脚(+), 紧贴舵机5V防重启"
 J_IMU,GY521_MPU6050,PinHeader_1x08_P2.54mm_Vertical,2.54mm 1x8P 母排座,"直插 telesky GY-521 MPU6050 (丝印原序, 模块朝右)"
-J_AMP,MAX98357_7P,PinHeader_1x07_P2.54mm_Vertical,2.54mm 1x7P 母排座,"直插 telesky MAX98357 (满血5V供电, 模块朝右)"
+J_AMP,MAX98357_7P,PinHeader_1x07_P2.54mm_Vertical,2.54mm 1x7P 母排座,直插 telesky MAX98357 (正面朝上、绿端子朝右: 上LRC下VIN)
 J_I2C_EXT,I2C_EXT_V2,PinHeader_1x04_P2.54mm_Vertical,2.54mm 1x4P 排针/XH2.54-4P,V2.0 扩展口: 激光避障 VL53L0X / 电量计 MAX17048
 J_TOUCH2,TTP223_BELLY,PinHeader_1x03_P2.54mm_Vertical,2.54mm 1x3P 排针/XH2.54-3P,摸肚子 TTP223 #2 (GND-VCC-SIG 原序)
 J_DOCK,DOCK_UART_V2,PinHeader_1x04_P2.54mm_Vertical,2.54mm 1x4P 排针/XH2.54-4P,V2.0 轮子底座扩展口 (5V/GND/IO7/IO8)
