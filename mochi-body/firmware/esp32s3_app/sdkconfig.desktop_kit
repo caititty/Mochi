@@ -2,6 +2,8 @@
 # Usage:
 #   idf.py -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.desktop_kit" build flash monitor
 CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=460800
+CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG=y
 CONFIG_MOCHI_WOKWI_SIM_HARNESS=n
 CONFIG_MOCHI_DESKTOP_KIT_MODE=y
 # Optional: replace with your home Wi-Fi SSID/password before flashing

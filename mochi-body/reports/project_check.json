@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T11:58:43.307692+08:00",
+  "checked_at": "2026-12-05T14:11:25.672927+08:00",
   "project_root": "/Users/kkie/toyPrograms/Mochi/mochi-body",
   "status": "PASS",
   "scope": "organization, isolation and links only",
@@ -48,7 +48,7 @@
       "check": "Current Markdown and review links resolve",
       "status": "PASS",
       "detail": {
-        "checked_local_links": 1434,
+        "checked_local_links": 1435,
         "broken": [],
         "excluded": "historical snapshots and upstream source archives keep original paths"
       }

@@ -13,6 +13,7 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 
+#include "mochi_face_renderer.hpp"
 #include "mochi_pins.hpp"
 #include "peripheral_hal.hpp"
 
@@ -92,7 +93,10 @@ enum class DesktopMood : uint8_t {
     Tickled,
     Dizzy,
     Surprised,
-    Sleepy
+    Sleepy,
+    Listening,
+    Thinking,
+    Speaking
 };
 
 inline const char* desktop_mood_name(DesktopMood m) {
@@ -103,6 +107,9 @@ inline const char* desktop_mood_name(DesktopMood m) {
     case DesktopMood::Dizzy: return "Dizzy";
     case DesktopMood::Surprised: return "Surprised";
     case DesktopMood::Sleepy: return "Sleepy";
+    case DesktopMood::Listening: return "Listening";
+    case DesktopMood::Thinking: return "Thinking";
+    case DesktopMood::Speaking: return "Speaking";
     }
     return "Unknown";
 }
@@ -147,7 +154,7 @@ public:
         ESP_ERROR_CHECK(spi_bus_initialize(pins::kDisplaySpiHost, &buscfg, SPI_DMA_CH_AUTO));
 
         spi_device_interface_config_t devcfg{};
-        devcfg.clock_speed_hz = 20 * 1000 * 1000;
+        devcfg.clock_speed_hz = 26 * 1000 * 1000;
         devcfg.mode = 0;
         devcfg.spics_io_num = pins::kDisplayCs;
         devcfg.queue_size = 4;
@@ -166,11 +173,26 @@ public:
     }
 
     void set_desktop_mood(DesktopMood mood, bool blink = false) {
-        if (mood == current_mood_ && blink == last_blink_ && rendered_desktop_once_) return;
-        current_mood_ = mood;
-        last_blink_ = blink;
+        mochi::face::FrameParams fp{};
+        fp.mood = static_cast<mochi::face::Mood>(static_cast<uint8_t>(mood));
+        fp.blink_amt = blink ? 1.0f : 0.0f;
+        render_desktop_frame(fp);
+    }
+
+    void render_desktop_frame(const mochi::face::FrameParams& fp) {
+        current_mood_ = static_cast<DesktopMood>(static_cast<uint8_t>(fp.mood));
         rendered_desktop_once_ = true;
-        if (ready_) render_desktop_face(mood, blink);
+        if (!ready_) return;
+        const uint8_t col[4] = {0x00, 0x00, 0x01, 0x3F};  // 0..319
+        const uint8_t row[4] = {0x00, 0x00, 0x00, 0xEF};  // 0..239
+        send_cmd(0x2A); send_data(col, 4);
+        send_cmd(0x2B); send_data(row, 4);
+        send_cmd(0x2C);
+        static uint16_t strip[320 * 16];
+        for (int y = 0; y < 240; y += 16) {
+            mochi::face::render_strip(strip, y, 16, fp);
+            send_data(reinterpret_cast<const uint8_t*>(strip), sizeof(strip));
+        }
     }
 
     void set_brightness(int pct) override {
@@ -277,129 +299,10 @@ private:
         fill_rect(160 - mw / 2, 162, mw, 18, mouth_color);
     }
 
-    void draw_cheek_blush(uint16_t blush_color) {
-        fill_rect(34, 146, 36, 14, blush_color);
-        fill_rect(250, 146, 36, 14, blush_color);
-    }
-
-    void draw_cat_mouth(uint16_t color, bool wide) {
-        // Cute pixel-art "w" cat mouth centered at x=160, y=166
-        if (wide) {
-            fill_rect(134, 162, 52, 22, color);
-            fill_rect(142, 162, 36, 8, rgb565_be(0x17, 0x14, 0x1D));
-        } else {
-            fill_rect(140, 168, 16, 8, color);
-            fill_rect(156, 162, 8, 10, color);
-            fill_rect(164, 168, 16, 8, color);
-        }
-    }
-
-    void render_desktop_face(DesktopMood mood, bool blink) {
-        const uint16_t bg       = rgb565_be(0x17, 0x14, 0x1D);
-        const uint16_t purple   = rgb565_be(0x9A, 0x66, 0xF0);
-        const uint16_t lavender = rgb565_be(0xD8, 0xBA, 0xFF);
-        const uint16_t white    = rgb565_be(0xFF, 0xFF, 0xFF);
-        const uint16_t blush    = rgb565_be(0xF5, 0x7A, 0xA8);
-        const uint16_t amber    = rgb565_be(0xF5, 0xB8, 0x45);
-        const uint16_t dim_purp = rgb565_be(0x5A, 0x46, 0x82);
-
-        fill_rect(0, 0, 320, 240, bg);
-
-        if (mood == DesktopMood::Sleepy) {
-            // Soft closed eyes "- -" + floating Zzz
-            fill_rect(64, 110, 56, 10, dim_purp);
-            fill_rect(200, 110, 56, 10, dim_purp);
-            fill_rect(148, 166, 24, 8, dim_purp);
-            // Tiny Zzz sparkle top-right
-            fill_rect(254, 34, 24, 6, lavender);
-            fill_rect(262, 40, 8, 8, lavender);
-            fill_rect(254, 48, 24, 6, lavender);
-            return;
-        }
-
-        if (mood == DesktopMood::HappyPet) {
-            // Happy "^ ^" curved smiling eyes + bright pink blush + sparkles
-            const uint16_t lx[2] = {60, 196};
-            for (uint16_t x : lx) {
-                fill_rect(x + 12, 74, 40, 12, lavender);
-                fill_rect(x + 4, 86, 16, 14, lavender);
-                fill_rect(x + 44, 86, 16, 14, lavender);
-                fill_rect(x, 100, 14, 12, purple);
-                fill_rect(x + 50, 100, 14, 12, purple);
-            }
-            // Sparkle star top-right
-            fill_rect(268, 44, 6, 22, white);
-            fill_rect(260, 52, 22, 6, white);
-            draw_cheek_blush(blush);
-            draw_cat_mouth(lavender, false);
-            return;
-        }
-
-        if (mood == DesktopMood::Tickled) {
-            // Playful "> <" giggling eyes + wide happy mouth
-            fill_rect(64, 78, 36, 12, lavender);
-            fill_rect(88, 90, 24, 12, lavender);
-            fill_rect(64, 102, 36, 12, lavender);
-
-            fill_rect(220, 78, 36, 12, lavender);
-            fill_rect(208, 90, 24, 12, lavender);
-            fill_rect(220, 102, 36, 12, lavender);
-
-            draw_cheek_blush(blush);
-            draw_cat_mouth(blush, true);
-            return;
-        }
-
-        if (mood == DesktopMood::Dizzy) {
-            // Concentric "@_@" dizzy eyes in amber/lavender + wavy mouth
-            const uint16_t lx[2] = {62, 198};
-            for (uint16_t x : lx) {
-                fill_rect(x, 66, 60, 60, amber);
-                fill_rect(x + 10, 76, 40, 40, bg);
-                fill_rect(x + 18, 84, 24, 24, lavender);
-                fill_rect(x + 26, 92, 8, 8, bg);
-            }
-            fill_rect(134, 166, 16, 8, amber);
-            fill_rect(150, 158, 20, 8, amber);
-            fill_rect(170, 166, 16, 8, amber);
-            return;
-        }
-
-        if (mood == DesktopMood::Surprised) {
-            // Wide "O_O" surprised eyes + tiny "o" mouth
-            const uint16_t lx[2] = {60, 196};
-            for (uint16_t x : lx) {
-                fill_rect(x, 62, 64, 72, lavender);
-                fill_rect(x + 14, 76, 36, 44, bg);
-                fill_rect(x + 22, 84, 20, 28, white);
-            }
-            fill_rect(150, 158, 20, 22, blush);
-            fill_rect(155, 163, 10, 12, bg);
-            return;
-        }
-
-        // Default IdleCalm (with natural periodic blink)
-        if (blink) {
-            fill_rect(64, 102, 58, 10, lavender);
-            fill_rect(198, 102, 58, 10, lavender);
-        } else {
-            const uint16_t lx[2] = {64, 198};
-            for (uint16_t x : lx) {
-                fill_rect(x, 68, 58, 66, purple);
-                fill_rect(x + 10, 80, 38, 42, lavender);
-                fill_rect(x + 8, 76, 14, 14, white);
-                fill_rect(x + 36, 108, 8, 8, white);
-            }
-        }
-        draw_cheek_blush(blush);
-        draw_cat_mouth(lavender, false);
-    }
-
     spi_device_handle_t spi_ = nullptr;
     bool ready_ = false;
     bool rendered_once_ = false;
     bool rendered_desktop_once_ = false;
-    bool last_blink_ = false;
     Expression current_expr_ = Expression::BootNeutral;
     DesktopMood current_mood_ = DesktopMood::IdleCalm;
     int brightness_pct_ = 70;

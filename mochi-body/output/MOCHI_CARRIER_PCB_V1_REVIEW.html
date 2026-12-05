@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"/>
+<title>Mochi 2层模块化插接底板 V1.0 — 嘉立创打样评审</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; background:#faf5ec; color:#2b2338; max-width:1100px; margin:24px auto; padding:0 18px; }
+  h1 { color:#452c73; }
+  .badge { display:inline-block; background:#2e8b57; color:#fff; padding:4px 10px; border-radius:999px; font-size:13px; font-weight:600; }
+  .card { background:#fff; border:1px solid #e6dac8; border-radius:12px; padding:16px 20px; margin:16px 0; }
+  img { width:100%; border-radius:8px; border:1px solid #e0d4c2; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { border-bottom:1px solid #eee5d8; padding:7px 8px; text-align:left; }
+  th { background:#f5eee3; color:#3d2966; }
+</style></head><body>
+<h1>Mochi Body 2层插接底板 V1.0（80 × 64 × 1.6 mm）</h1>
+<p><span class="badge">KiCad 10.0.8 原生 DRC: 0 错误 / 0 警告 / 0 未连接</span></p>
+<div class="card">
+  <h2>顶层 &amp; 底层铜皮布线预览</h2>
+  <img src="electronics/carrier_pcb_V1/mochi_carrier_pcb_V1_preview.png" alt="PCB Preview"/>
+</div>
+<div class="card">
+  <h2>嘉立创免费/¥20打样参数</h2>
+  <ul>
+    <li><b>上传文件</b>：<code>output/electronics/carrier_pcb_V1/jlcpcb_gerber_Mochi_Carrier_V1_2L_80x64mm.zip</code></li>
+    <li><b>层数 / 尺寸 / 板厚</b>：2 层 / 80 × 64 mm（&lt;100×100mm 享嘉立创每月免费券或 ¥20 打 5 片！）/ 1.6 mm</li>
+    <li><b>阻焊颜色推荐</b>：紫色（与 Mochi 主题绝配！）或绿色，喷锡（有铅/无铅均可）</li>
+    <li><b>焊接工艺</b>：100% 2.54mm 直插大焊盘，无需 SMT 贴片，一把普通电烙铁 20 分钟焊完！</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>完整 BOM 清单（含你已买好的模块与少量直插配件）</h2>
+  <table><thead><tr><th>位号</th><th>名称</th><th>采购规格</th><th>说明</th></tr></thead><tbody>
+  <tr><td><code>J_S3_L</code></td><td>ESP32-S3_L_22P</td><td>2.54mm 1x22P 母排座 (1根)</td><td>插 ESP32-S3-N16R8 左排针 (Pin1靠天线)</td></tr>
+<tr><td><code>J_S3_R22</code></td><td>ESP32-S3_R_22.86mm</td><td>(兼容备用孔位，无需多买)</td><td>窄版 22.86mm 右排兼容孔 (与25.4mm孔位二选一焊接)</td></tr>
+<tr><td><code>J_S3_R</code></td><td>ESP32-S3_R_25.40mm</td><td>2.54mm 1x22P 母排座 (1根)</td><td>标准 25.4mm 右排兼容孔 (把S3放上去对准哪排焊哪排!)</td></tr>
+<tr><td><code>J_DISP</code></td><td>ILI9341_8P</td><td>2.54mm 1x8P 排针/XH2.54-8P</td><td>1对1直连 DZQJ 2.4寸红板屏 1~8脚 (无需交叉线)</td></tr>
+<tr><td><code>J_MIC</code></td><td>INMP441_6P</td><td>2.54mm 1x6P 排针/XH2.54-6P</td><td>直连 INMP441 (L/R已在底板接地设为左声道)</td></tr>
+<tr><td><code>J_TOUCH1</code></td><td>TTP223_HEAD</td><td>2.54mm 1x3P 排针/XH2.54-3P</td><td>摸头 TTP223 #1 (GND-VCC-SIG 原序)</td></tr>
+<tr><td><code>J_SERVO1</code></td><td>MG90S_TAIL</td><td>2.54mm 1x3P 排针</td><td>MG90S 尾巴舵机直插 (棕GND-红5V-橙IO5)</td></tr>
+<tr><td><code>J_SERVO2</code></td><td>SERVO2_V2</td><td>2.54mm 1x3P 排针</td><td>V2.0 预留第2路舵机 (耳朵/摇头 IO6)</td></tr>
+<tr><td><code>J_PWR_IN</code></td><td>5V_USB_IN</td><td>XH2.54-2P / 2.54mm 2P排针</td><td>接5V Type-C供电小板或5000mAh迷你充电宝</td></tr>
+<tr><td><code>F1</code></td><td>PTC_1.5A</td><td>1.5A 自恢复保险丝 (直插 6V/16V 5mm脚距)</td><td>短路/舵机堵转自动断开保护</td></tr>
+<tr><td><code>SW_PWR</code></td><td>SS12D00G3</td><td>SS-12D00G3 三脚拨动开关 (2.54mm脚距)</td><td>整机5V总开关 (拨通后同时供ESP32+舵机+功放)</td></tr>
+<tr><td><code>C1</code></td><td>470uF_10V</td><td>470uF 10V 电解电容 (已有! telesky 20个装)</td><td>方焊盘为长脚(+), 紧贴舵机5V防重启</td></tr>
+<tr><td><code>J_IMU</code></td><td>GY521_MPU6050</td><td>2.54mm 1x8P 母排座</td><td>直插 telesky GY-521 MPU6050 (丝印原序, 模块朝右)</td></tr>
+<tr><td><code>J_AMP</code></td><td>MAX98357_7P</td><td>2.54mm 1x7P 母排座</td><td>直插 telesky MAX98357 (满血5V供电, 模块朝右)</td></tr>
+<tr><td><code>J_I2C_EXT</code></td><td>I2C_EXT_V2</td><td>2.54mm 1x4P 排针/XH2.54-4P</td><td>V2.0 扩展口: 激光避障 VL53L0X / 电量计 MAX17048</td></tr>
+<tr><td><code>J_TOUCH2</code></td><td>TTP223_BELLY</td><td>2.54mm 1x3P 排针/XH2.54-3P</td><td>摸肚子 TTP223 #2 (GND-VCC-SIG 原序)</td></tr>
+<tr><td><code>J_DOCK</code></td><td>DOCK_UART_V2</td><td>2.54mm 1x4P 排针/XH2.54-4P</td><td>V2.0 轮子底座扩展口 (5V/GND/IO7/IO8)</td></tr>
+<tr><td><code>C2</code></td><td>470uF_10V</td><td>470uF 10V 电解电容 (已有! telesky 20个装)</td><td>方焊盘为长脚(+), 紧贴MAX98357功放防爆音</td></tr>
+<tr><td><code>C3</code></td><td>100nF</td><td>100nF (104) 独石/瓷片电容 (2.54mm脚距)</td><td>3.3V高频去耦电容</td></tr>
+<tr><td><code>R1</code></td><td>1k</td><td>1kΩ 1/4W 色环电阻 (直插)</td><td>电源指示灯限流电阻</td></tr>
+<tr><td><code>D1</code></td><td>LED_PWR</td><td>3mm 绿色/紫色发光二极管 LED (直插)</td><td>方焊盘为长脚(+), 通电常亮</td></tr>
+  </tbody></table>
+</div>
+</body></html>

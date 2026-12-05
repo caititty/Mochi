@@ -1,0 +1,22 @@
+﻿位号,数值/型号,封装,采购件名称(全直插免贴片),焊接/使用说明
+J_S3_L,ESP32-S3_L_22P,PinHeader_1x22_P2.54mm_Vertical,2.54mm 1x22P 母排座 (1根),插 ESP32-S3-N16R8 左排针 (Pin1靠天线)
+J_S3_R22,ESP32-S3_R_22.86mm,PinHeader_1x22_P2.54mm_Vertical,(兼容备用孔位，无需多买),窄版 22.86mm 右排兼容孔 (与25.4mm孔位二选一焊接)
+J_S3_R,ESP32-S3_R_25.40mm,PinHeader_1x22_P2.54mm_Vertical,2.54mm 1x22P 母排座 (1根),标准 25.4mm 右排兼容孔 (把S3放上去对准哪排焊哪排!)
+J_DISP,ILI9341_8P,PinHeader_1x08_P2.54mm_Vertical,2.54mm 1x8P 排针/XH2.54-8P,1对1直连 DZQJ 2.4寸红板屏 1~8脚 (无需交叉线)
+J_MIC,INMP441_6P,PinHeader_1x06_P2.54mm_Vertical,2.54mm 1x6P 排针/XH2.54-6P,直连 INMP441 (L/R已在底板接地设为左声道)
+J_TOUCH1,TTP223_HEAD,PinHeader_1x03_P2.54mm_Vertical,2.54mm 1x3P 排针/XH2.54-3P,摸头 TTP223 #1 (GND-VCC-SIG 原序)
+J_SERVO1,MG90S_TAIL,PinHeader_1x03_P2.54mm_Vertical,2.54mm 1x3P 排针,MG90S 尾巴舵机直插 (棕GND-红5V-橙IO5)
+J_SERVO2,SERVO2_V2,PinHeader_1x03_P2.54mm_Vertical,2.54mm 1x3P 排针,V2.0 预留第2路舵机 (耳朵/摇头 IO6)
+J_PWR_IN,5V_USB_IN,PinHeader_1x02_P2.54mm_Horizontal,XH2.54-2P / 2.54mm 2P排针,接5V Type-C供电小板或5000mAh迷你充电宝
+F1,PTC_1.5A,Fuse_Radial_P5.08mm,1.5A 自恢复保险丝 (直插 6V/16V 5mm脚距),短路/舵机堵转自动断开保护
+SW_PWR,SS12D00G3,PinHeader_1x03_P2.54mm_Vertical,SS-12D00G3 三脚拨动开关 (2.54mm脚距),整机5V总开关 (拨通后同时供ESP32+舵机+功放)
+C1,470uF_10V,CP_Radial_D6.3mm_P2.54mm,470uF 10V 电解电容 (已有! telesky 20个装),"方焊盘为长脚(+), 紧贴舵机5V防重启"
+J_IMU,GY521_MPU6050,PinHeader_1x08_P2.54mm_Vertical,2.54mm 1x8P 母排座,"直插 telesky GY-521 MPU6050 (丝印原序, 模块朝右)"
+J_AMP,MAX98357_7P,PinHeader_1x07_P2.54mm_Vertical,2.54mm 1x7P 母排座,"直插 telesky MAX98357 (满血5V供电, 模块朝右)"
+J_I2C_EXT,I2C_EXT_V2,PinHeader_1x04_P2.54mm_Vertical,2.54mm 1x4P 排针/XH2.54-4P,V2.0 扩展口: 激光避障 VL53L0X / 电量计 MAX17048
+J_TOUCH2,TTP223_BELLY,PinHeader_1x03_P2.54mm_Vertical,2.54mm 1x3P 排针/XH2.54-3P,摸肚子 TTP223 #2 (GND-VCC-SIG 原序)
+J_DOCK,DOCK_UART_V2,PinHeader_1x04_P2.54mm_Vertical,2.54mm 1x4P 排针/XH2.54-4P,V2.0 轮子底座扩展口 (5V/GND/IO7/IO8)
+C2,470uF_10V,CP_Radial_D6.3mm_P2.54mm,470uF 10V 电解电容 (已有! telesky 20个装),"方焊盘为长脚(+), 紧贴MAX98357功放防爆音"
+C3,100nF,C_Disc_P2.54mm,100nF (104) 独石/瓷片电容 (2.54mm脚距),3.3V高频去耦电容
+R1,1k,R_Axial_P5.08mm,1kΩ 1/4W 色环电阻 (直插),电源指示灯限流电阻
+D1,LED_PWR,LED_D3.0mm_P2.54mm,3mm 绿色/紫色发光二极管 LED (直插),"方焊盘为长脚(+), 通电常亮"

@@ -15,9 +15,11 @@
 
 #include "ble_framing_codec.hpp"
 #include "body_state_machine.hpp"
+#include "esp_audio_synth.hpp"
 #include "esp_brain_wss.hpp"
 #include "esp_mpu6050.hpp"
 #include "esp_peripherals.hpp"
+#include "esp_usb_bridge.hpp"
 #include "esp_wireless.hpp"
 #include "network_manager.hpp"
 
@@ -416,13 +418,72 @@ extern "C" void app_main(void) {
     } else {
         ESP_LOGW(TAG, "DESKTOP_KIT_MODE: MPU6050 not detected yet (optional during step-by-step bring-up)");
     }
-    ESP_LOGI(TAG,
-             "DESKTOP_KIT_MODE active: HeadTouch=GPIO%d BellyTouch=GPIO%d Servo=GPIO%d(clamped +/-25deg) I2C=GPIO%d/%d",
-             static_cast<int>(mochi::pins::kTouchInput),
-             static_cast<int>(mochi::pins::kTouchBellyInput),
-             static_cast<int>(mochi::pins::kServoPwm),
-             static_cast<int>(mochi::pins::kI2cSda),
-             static_cast<int>(mochi::pins::kI2cScl));
+    static mochi::audio::DesktopAudioEngine desk_audio;
+    (void)desk_audio.init();
+    desk_audio.play(mochi::audio::SoundEffect::BootChime);
+
+    // USB Brain Bridge state shared between UART RX callback and main loop
+    struct BridgeShared {
+        mochi::audio::DesktopAudioEngine* audio = nullptr;
+        mochi::bridge::UsbSerialBridge* bridge = nullptr;
+        std::atomic<int> remote_mood{-1};
+        std::atomic<uint64_t> remote_mood_until_ms{0};
+        std::atomic<bool> ping_chirp{false};
+    };
+    static mochi::bridge::UsbSerialBridge usb_bridge;
+    static BridgeShared bshared{};
+    bshared.audio = &desk_audio;
+    bshared.bridge = &usb_bridge;
+
+    // Stream live INMP441 16kHz PCM chunks over USB bridge while Push-To-Talk is held
+    desk_audio.set_mic_callback(
+        [](const int16_t* pcm, size_t samples, void* ctx) {
+            auto* bs = static_cast<BridgeShared*>(ctx);
+            if (!bs || !bs->bridge || !pcm || samples == 0) return;
+            const uint16_t bytes = static_cast<uint16_t>(std::min<size_t>(samples * 2, mochi::bridge::kMaxPayload));
+            bs->bridge->send_packet(mochi::bridge::PktType::AudioUpPcm,
+                                    reinterpret_cast<const uint8_t*>(pcm), bytes);
+        },
+        &bshared);
+
+    // Silence text logs on UART0 once binary bridge starts so PCM frames stay 100% clean
+    esp_log_level_set("*", ESP_LOG_NONE);
+    ESP_ERROR_CHECK(usb_bridge.init(
+        [](mochi::bridge::PktType type, const uint8_t* payload, uint16_t len, void* ctx) {
+            auto* bs = static_cast<BridgeShared*>(ctx);
+            if (!bs || !bs->audio) return;
+            const uint64_t now_ms = static_cast<uint64_t>(esp_timer_get_time() / 1000ULL);
+            switch (type) {
+            case mochi::bridge::PktType::CmdPing:
+                bs->ping_chirp.store(true, std::memory_order_release);
+                break;
+            case mochi::bridge::PktType::CmdSetMood:
+                if (len >= 1) {
+                    const int m = static_cast<int>(payload[0]);
+                    if (m >= 0 && m <= static_cast<int>(mochi::hw::DesktopMood::Speaking)) {
+                        bs->remote_mood.store(m, std::memory_order_release);
+                        bs->remote_mood_until_ms.store(now_ms + 4500ULL, std::memory_order_release);
+                    }
+                }
+                break;
+            case mochi::bridge::PktType::AudioDownStart:
+                bs->audio->begin_tts_stream();
+                bs->remote_mood.store(static_cast<int>(mochi::hw::DesktopMood::Speaking), std::memory_order_release);
+                bs->remote_mood_until_ms.store(now_ms + 30000ULL, std::memory_order_release);
+                break;
+            case mochi::bridge::PktType::AudioDownPcm:
+                bs->audio->push_tts_pcm(payload, len);
+                break;
+            case mochi::bridge::PktType::AudioDownStop:
+                bs->audio->end_tts_stream();
+                bs->remote_mood.store(static_cast<int>(mochi::hw::DesktopMood::HappyPet), std::memory_order_release);
+                bs->remote_mood_until_ms.store(now_ms + 1600ULL, std::memory_order_release);
+                break;
+            default:
+                break;
+            }
+        },
+        &bshared));
 
     display.set_brightness(85);
     display.set_desktop_mood(mochi::hw::DesktopMood::IdleCalm, false);
@@ -431,67 +492,137 @@ extern "C" void app_main(void) {
     uint64_t mood_until_ms = 0;
     uint64_t servo_until_ms = 0;
     uint64_t servo_cooldown_until_ms = 0;
+    uint64_t head_press_start_ms = 0;
     double servo_amp_deg = 0.0;
     bool prev_head = false;
     bool prev_belly = false;
+    bool prev_upside_down = false;
+    bool ptt_active = false;
     mochi::hw::DesktopMood active_mood = mochi::hw::DesktopMood::IdleCalm;
+    mochi::hw::DesktopMood last_rendered_mood = mochi::hw::DesktopMood::Sleepy;
+    uint64_t last_frame_ms = 0;
+    uint64_t last_imu_retry_ms = 0;
+    uint32_t anim_tick = 0;
     uint32_t kit_loop = 0;
 
     while (true) {
         esp_task_wdt_reset();
         const uint64_t now_ms = static_cast<uint64_t>(esp_timer_get_time() / 1000ULL);
-        const bool head = touch.read_raw_pressed();
-        const bool belly = touch.read_belly_pressed();
-        const mochi::hw::ImuSample s = imu.read(now_ms);
-
-        // Priority 1: Shake detected -> Dizzy (immediately cut servo PWM for safety)
-        if (s.valid && s.shaken) {
-            active_mood = mochi::hw::DesktopMood::Dizzy;
-            mood_until_ms = now_ms + 2500ULL;
-            last_interaction_ms = now_ms;
-            servo_until_ms = 0;
-            servo.disable_pwm();
-            display.set_brightness(85);
-            ESP_LOGI(TAG, "[MOCHI_KIT] Event: SHAKE_DIZZY (mag=%.2fg)", s.mag_g);
-        } else if (s.valid && s.upside_down) {
-            active_mood = mochi::hw::DesktopMood::Surprised;
-            mood_until_ms = now_ms + 800ULL;
-            last_interaction_ms = now_ms;
-            servo_until_ms = 0;
-            servo.disable_pwm();
-            display.set_brightness(85);
-        } else if (head && !prev_head) {
-            active_mood = mochi::hw::DesktopMood::HappyPet;
-            mood_until_ms = now_ms + 2200ULL;
-            last_interaction_ms = now_ms;
-            display.set_brightness(85);
-            if (now_ms >= servo_cooldown_until_ms) {
-                servo_amp_deg = 20.0;  // Clamped safely inside +/-25 deg
-                servo_until_ms = now_ms + 1200ULL;
-                servo_cooldown_until_ms = now_ms + 3700ULL;
-            }
-            ESP_LOGI(TAG, "[MOCHI_KIT] Event: HEAD_PET (GPIO%d)", static_cast<int>(mochi::pins::kTouchInput));
-        } else if (belly && !prev_belly) {
-            active_mood = mochi::hw::DesktopMood::Tickled;
-            mood_until_ms = now_ms + 1800ULL;
-            last_interaction_ms = now_ms;
-            display.set_brightness(85);
-            if (now_ms >= servo_cooldown_until_ms) {
-                servo_amp_deg = 15.0;
-                servo_until_ms = now_ms + 700ULL;
-                servo_cooldown_until_ms = now_ms + 3000ULL;
-            }
-            ESP_LOGI(TAG, "[MOCHI_KIT] Event: BELLY_TICKLE (GPIO%d)", static_cast<int>(mochi::pins::kTouchBellyInput));
-        } else if (s.valid && s.moved) {
-            if (active_mood == mochi::hw::DesktopMood::Sleepy) {
-                ESP_LOGI(TAG, "[MOCHI_KIT] Event: WAKE_UP (IMU motion)");
-            }
+        // Auto-retry MPU6050 hot-plug every 2s if not yet detected
+        if (!imu.present() && (now_ms - last_imu_retry_ms) >= 2000ULL) {
+            last_imu_retry_ms = now_ms;
+            (void)imu.init(telemetry.i2c_bus());
+        }
+        if (bshared.ping_chirp.exchange(false, std::memory_order_acq_rel)) {
+            desk_audio.play(mochi::audio::SoundEffect::WakeChirp);
             last_interaction_ms = now_ms;
             display.set_brightness(85);
         }
 
+        const bool head = touch.read_raw_pressed();
+        const bool belly = touch.read_belly_pressed();
+        const mochi::hw::ImuSample s = imu.read(now_ms);
+
+        // Head touch supports BOTH:
+        //   - Short tap (<320ms): cute local HappyPet + tail wag + notifies Brain
+        //   - Hold (>=320ms): Push-To-Talk! Records INMP441 -> Mac Brain Bridge -> release to reply!
+        if (head && !prev_head) {
+            head_press_start_ms = now_ms;
+            last_interaction_ms = now_ms;
+            display.set_brightness(85);
+        } else if (head && prev_head && !ptt_active && (now_ms - head_press_start_ms) >= 320ULL) {
+            ptt_active = true;
+            active_mood = mochi::hw::DesktopMood::Listening;
+            mood_until_ms = now_ms + 15000ULL;
+            last_interaction_ms = now_ms;
+            desk_audio.play(mochi::audio::SoundEffect::WakeChirp);
+            desk_audio.set_recording(true);
+            usb_bridge.send_packet(mochi::bridge::PktType::EvtPttStart, nullptr, 0);
+        } else if (!head && prev_head) {
+            if (ptt_active) {
+                ptt_active = false;
+                desk_audio.set_recording(false);
+                active_mood = mochi::hw::DesktopMood::Thinking;
+                mood_until_ms = now_ms + 15000ULL;
+                last_interaction_ms = now_ms;
+                usb_bridge.send_packet(mochi::bridge::PktType::EvtPttStop, nullptr, 0);
+            } else {
+                // Short tap -> HappyPet!
+                active_mood = mochi::hw::DesktopMood::HappyPet;
+                mood_until_ms = now_ms + 2200ULL;
+                last_interaction_ms = now_ms;
+                display.set_brightness(85);
+                desk_audio.play(mochi::audio::SoundEffect::HappyChirp);
+                const uint8_t area = 0;  // 0 = head
+                usb_bridge.send_packet(mochi::bridge::PktType::EvtTouchShort, &area, 1);
+                if (now_ms >= servo_cooldown_until_ms) {
+                    servo_amp_deg = 20.0;
+                    servo_until_ms = now_ms + 1200ULL;
+                    servo_cooldown_until_ms = now_ms + 3700ULL;
+                }
+            }
+        }
+
+        // Priority reactions when not holding PTT
+        if (!ptt_active) {
+            if (s.valid && s.shaken) {
+                active_mood = mochi::hw::DesktopMood::Dizzy;
+                mood_until_ms = now_ms + 2500ULL;
+                last_interaction_ms = now_ms;
+                servo_until_ms = 0;
+                servo.disable_pwm();
+                display.set_brightness(85);
+                desk_audio.play(mochi::audio::SoundEffect::DizzyWarble);
+            } else if (s.valid && s.upside_down) {
+                active_mood = mochi::hw::DesktopMood::Surprised;
+                mood_until_ms = now_ms + 800ULL;
+                last_interaction_ms = now_ms;
+                servo_until_ms = 0;
+                servo.disable_pwm();
+                display.set_brightness(85);
+                if (!prev_upside_down) {
+                    desk_audio.play(mochi::audio::SoundEffect::SurprisedPop);
+                }
+            } else if (belly && !prev_belly) {
+                active_mood = mochi::hw::DesktopMood::Tickled;
+                mood_until_ms = now_ms + 1800ULL;
+                last_interaction_ms = now_ms;
+                display.set_brightness(85);
+                desk_audio.play(mochi::audio::SoundEffect::TickleGiggle);
+                const uint8_t area = 1;  // 1 = belly
+                usb_bridge.send_packet(mochi::bridge::PktType::EvtTouchShort, &area, 1);
+                if (now_ms >= servo_cooldown_until_ms) {
+                    servo_amp_deg = 15.0;
+                    servo_until_ms = now_ms + 700ULL;
+                    servo_cooldown_until_ms = now_ms + 3000ULL;
+                }
+            } else if ((s.valid && s.moved) ||
+                       (active_mood == mochi::hw::DesktopMood::Sleepy && desk_audio.latest_mic_rms() > 650)) {
+                if (active_mood == mochi::hw::DesktopMood::Sleepy) {
+                    desk_audio.play(mochi::audio::SoundEffect::WakeChirp);
+                }
+                last_interaction_ms = now_ms;
+                display.set_brightness(85);
+            }
+        }
+
+        // Apply remote mood from Mac Brain Bridge (Thinking / Speaking / Brain Emotion)
+        const int rm = bshared.remote_mood.exchange(-1, std::memory_order_acq_rel);
+        if (rm >= 0 && !ptt_active) {
+            active_mood = static_cast<mochi::hw::DesktopMood>(rm);
+            mood_until_ms = bshared.remote_mood_until_ms.load(std::memory_order_relaxed);
+            last_interaction_ms = now_ms;
+            display.set_brightness(85);
+        }
+        if (desk_audio.is_speaking() && !ptt_active) {
+            active_mood = mochi::hw::DesktopMood::Speaking;
+            mood_until_ms = now_ms + 500ULL;
+            last_interaction_ms = now_ms;
+        }
+
         prev_head = head;
         prev_belly = belly;
+        prev_upside_down = (s.valid && s.upside_down);
 
         // Servo bounded wiggle execution + guaranteed PWM cut-off after duration
         if (servo_until_ms > now_ms) {
@@ -502,7 +633,7 @@ extern "C" void app_main(void) {
         }
 
         // Mood expiration / Idle sleep transition
-        if (now_ms >= mood_until_ms) {
+        if (!ptt_active && !desk_audio.is_speaking() && now_ms >= mood_until_ms) {
             if ((now_ms - last_interaction_ms) >= 45000ULL) {
                 active_mood = mochi::hw::DesktopMood::Sleepy;
                 display.set_brightness(35);
@@ -512,20 +643,52 @@ extern "C" void app_main(void) {
             }
         }
 
-        const bool blink = (active_mood == mochi::hw::DesktopMood::IdleCalm) && ((now_ms % 3600ULL) < 160ULL);
-        display.set_desktop_mood(active_mood, blink);
+        // Smooth anti-aliased animated face rendering
+        const bool mood_changed = (active_mood != last_rendered_mood);
+        const uint64_t frame_interval_ms =
+            (active_mood == mochi::hw::DesktopMood::Dizzy ||
+             active_mood == mochi::hw::DesktopMood::Tickled ||
+             active_mood == mochi::hw::DesktopMood::Speaking)
+                ? 85ULL
+                : 140ULL;
+        if (mood_changed || (now_ms - last_frame_ms) >= frame_interval_ms) {
+            last_frame_ms = now_ms;
+            last_rendered_mood = active_mood;
+            ++anim_tick;
 
-        if ((kit_loop++ % 40) == 0) {
-            ESP_LOGI(TAG,
-                     "[MOCHI_KIT] t=%llums mood=%s head=%d belly=%d imu=%d(%.2f,%.2f,%.2f) pwm=%d wifi=%d",
-                     static_cast<unsigned long long>(now_ms),
-                     mochi::hw::desktop_mood_name(active_mood),
-                     head ? 1 : 0, belly ? 1 : 0,
-                     s.valid ? 1 : 0, s.ax_g, s.ay_g, s.az_g,
-                     servo.pwm_enabled() ? 1 : 0,
-                     mochi::wireless::g_wireless.wifi_has_ip ? 1 : 0);
+            mochi::face::FrameParams fp{};
+            fp.mood = static_cast<mochi::face::Mood>(static_cast<uint8_t>(active_mood));
+            fp.anim_tick = anim_tick;
+
+            if (active_mood == mochi::hw::DesktopMood::IdleCalm) {
+                const uint64_t cyc = now_ms % 3800ULL;
+                if (cyc < 90ULL) fp.blink_amt = 0.55f;
+                else if (cyc < 200ULL) fp.blink_amt = 1.0f;
+                else if (cyc < 290ULL) fp.blink_amt = 0.45f;
+                else fp.blink_amt = 0.0f;
+
+                const uint64_t g_slot = (now_ms / 5000ULL) % 4ULL;
+                if (g_slot == 1ULL) { fp.look_x = -0.85f; fp.look_y = -0.15f; }
+                else if (g_slot == 2ULL) { fp.look_x = 0.85f; fp.look_y = -0.10f; }
+                else if (g_slot == 3ULL) { fp.look_x = 0.0f; fp.look_y = -0.55f; }
+            }
+            display.render_desktop_frame(fp);
         }
-        vTaskDelay(pdMS_TO_TICKS(50));
+
+        if ((kit_loop++ % 60) == 0 && !ptt_active) {
+            char hb[128]{};
+            const int n = std::snprintf(
+                hb, sizeof(hb), "mood=%s imu=%d mic=%ld",
+                mochi::hw::desktop_mood_name(active_mood),
+                s.valid ? 1 : 0,
+                static_cast<long>(desk_audio.latest_mic_rms()));
+            if (n > 0) {
+                usb_bridge.send_packet(mochi::bridge::PktType::EvtHeartbeat,
+                                       reinterpret_cast<const uint8_t*>(hb),
+                                       static_cast<uint16_t>(n));
+            }
+        }
+        vTaskDelay(pdMS_TO_TICKS(35));
     }
 #else
     // Enter interactive local supervision loop (100ms period; real hardware defaults to reviewed=false!)

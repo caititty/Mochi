@@ -7,6 +7,8 @@ tools/kicad/
 tools/esp-idf/
 tools/espressif/
 tools/wokwi/
+tools/whisper/
+tools/tts_venv/
 firmware/esp32s3_app/build/
 firmware/esp32s3_app/build_desktop_kit/
 firmware/esp32s3_app/sdkconfig.desktop_kit.generated
