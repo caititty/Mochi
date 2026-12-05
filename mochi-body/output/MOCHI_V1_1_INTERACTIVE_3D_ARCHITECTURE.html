@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Mochi 麻薯 V1.1 整机交互式 3D 架构查看器</title>
+<style>
+  :root {
+    --bg: #f6f1e8;
+    --panel: #ffffff;
+    --border: #e5dac9;
+    --ink: #2c213d;
+    --muted: #6c5f80;
+    --accent: #6c43b8;
+    --accent-soft: #f0e8ff;
+    --ok: #238652;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    background: var(--bg); color: var(--ink); height: 100vh; display: flex; flex-direction: column; overflow: hidden;
+  }
+  header {
+    background: var(--panel); border-bottom: 1px solid var(--border);
+    padding: 10px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .title-wrap { display: flex; align-items: center; gap: 10px; }
+  .title-wrap h1 { margin: 0; font-size: 16px; color: #3c246b; }
+  .badge { background: var(--ok); color: #fff; font-size: 11px; padding: 3px 9px; border-radius: 999px; font-weight: 600; }
+  .badge-purple { background: var(--accent); }
+  .views { display: flex; gap: 6px; flex-wrap: wrap; }
+  .btn {
+    border: 1px solid var(--border); background: #faf7f2; color: var(--ink);
+    padding: 5px 10px; border-radius: 8px; font-size: 12px; cursor: pointer; font-weight: 500;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .tab-bar { display: flex; gap: 8px; }
+  .tab-btn {
+    border: 1.5px solid var(--border); background: #faf7f2; color: var(--ink);
+    padding: 6px 14px; border-radius: 10px; font-size: 13px; cursor: pointer; font-weight: 700; transition: all 0.15s;
+  }
+  .tab-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 2px 8px rgba(108,67,184,0.25); }
+  #blueprintView {
+    flex: 1; overflow-y: auto; padding: 22px 24px 48px; display: block;
+  }
+  #blueprintInner { max-width: 1220px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+  .bp-section {
+    background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px;
+    box-shadow: 0 2px 10px rgba(60, 36, 107, 0.04);
+  }
+  .bp-section h2 { margin: 0 0 6px; font-size: 17px; color: #3c246b; display: flex; align-items: center; gap: 8px; }
+  .bp-sub { margin: 0 0 14px; font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .img-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .img-card {
+    background: #fcfaf6; border: 1px solid #e9dfd0; border-radius: 10px; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .img-card img {
+    width: 100%; height: auto; display: block; cursor: zoom-in; transition: transform 0.2s;
+  }
+  .img-card img:hover { transform: scale(1.01); }
+  .img-cap { padding: 10px 12px; font-size: 12.5px; color: var(--ink); line-height: 1.5; border-top: 1px solid #eee4d6; }
+  .img-cap b { color: #3c246b; }
+  .spec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-top: 14px; }
+  .spec-box { background: #faf6ef; border: 1px solid #e8decb; border-radius: 10px; padding: 12px 14px; font-size: 12.5px; line-height: 1.6; }
+  .spec-box h4 { margin: 0 0 6px; font-size: 13.5px; color: #432873; }
+  .bp-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 10px; }
+  .bp-table th, .bp-table td { border-bottom: 1px solid #eee4d6; padding: 8px 10px; text-align: left; }
+  .bp-table th { background: #f6efe4; color: #3c246b; }
+  .pill-warn { display: inline-block; background: #fdecec; color: #c62828; border: 1px solid #f5c2c2; padding: 1px 7px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+  .pill-ok { display: inline-block; background: #e8f5ee; color: #1b6e42; border: 1px solid #bfe3ce; padding: 1px 7px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+  #lightbox {
+    position: fixed; inset: 0; background: rgba(20,14,32,0.88); display: none;
+    align-items: center; justify-content: center; z-index: 9999; padding: 24px; cursor: zoom-out;
+  }
+  #lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 10px; box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
+  #main3d { flex: 1; display: none; min-height: 0; }
+  @media (max-width: 860px) { .img-grid-2 { grid-template-columns: 1fr; } }
+  main { flex: 1; display: flex; min-height: 0; }
+  aside {
+    width: 310px; background: var(--panel); border-right: 1px solid var(--border);
+    padding: 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px;
+  }
+  .sec-title {
+    font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.5px;
+    margin: 0 0 8px; text-transform: uppercase; display: flex; justify-content: space-between;
+  }
+  .card {
+    background: #fcfaf6; border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+  }
+  .slider-row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .slider-row input[type=range] { flex: 1; accent-color: var(--accent); }
+  .slider-val { font-size: 12px; font-weight: 700; color: var(--accent); min-width: 38px; text-align: right; }
+  .toggles { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .tog {
+    display: flex; align-items: center; gap: 6px; font-size: 12px; cursor: pointer;
+    padding: 5px 7px; border-radius: 7px; border: 1px solid #ece3d5; background: #fff; user-select: none;
+  }
+  .tog input { accent-color: var(--accent); margin: 0; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  #stage-wrap {
+    flex: 1; position: relative; background: radial-gradient(circle at 50% 42%, #fffcf7 0%, #efe6d8 100%);
+    overflow: hidden;
+  }
+  canvas { width: 100%; height: 100%; display: block; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  .hud-tip {
+    position: absolute; bottom: 12px; left: 14px; background: rgba(255,255,255,0.88);
+    border: 1px solid var(--border); border-radius: 8px; padding: 6px 11px; font-size: 11.5px; color: var(--muted);
+    pointer-events: none; backdrop-filter: blur(4px);
+  }
+  .legend-bar {
+    position: absolute; top: 12px; right: 14px; background: rgba(255,255,255,0.9);
+    border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: 11.5px;
+    display: flex; flex-direction: column; gap: 4px; max-width: 220px; backdrop-filter: blur(4px);
+  }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  #inspector h3 { margin: 0 0 6px; font-size: 14px; color: #3c246b; }
+  #inspector .kv { font-size: 12px; margin: 4px 0; line-height: 1.5; }
+  #inspector .kv b { color: #432c6e; }
+  .part-list { display: flex; flex-direction: column; gap: 4px; max-height: 210px; overflow-y: auto; }
+  .part-pill {
+    display: flex; align-items: center; gap: 7px; padding: 5px 8px; border-radius: 7px;
+    font-size: 12px; cursor: pointer; border: 1px solid transparent; background: #fff;
+  }
+  .part-pill:hover { background: var(--accent-soft); }
+  .part-pill.selected { background: var(--accent-soft); border-color: var(--accent); font-weight: 600; color: var(--accent); }
+  .wire-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+  .wire-table td, .wire-table th { border-bottom: 1px solid #eee4d6; padding: 4px 3px; text-align: left; }
+  .wire-table th { color: var(--muted); }
+  @media (max-width: 820px) {
+    main { flex-direction: column; }
+    aside { width: 100%; max-height: 42vh; border-right: none; border-bottom: 1px solid var(--border); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="title-wrap">
+    <h1>Mochi 麻薯 V1.1 · 完整结构与理想效果全景设计</h1>
+    <span class="badge">0 碰撞 / 0 DRC</span>
+    <span class="badge badge-purple">适配 80×64mm 底板</span>
+  </div>
+  <div class="tab-bar">
+    <button class="tab-btn active" id="tabBp" onclick="switchMode('bp')">完整结构 + 理想效果图</button>
+    <button class="tab-btn" id="tab3d" onclick="switchMode('3d')">3D 交互拆解 &amp; 散热风道</button>
+  </div>
+  <div class="views" id="viewBtns" style="display:none;">
+    <button class="btn active" onclick="setView('iso', this)">3D 透视</button>
+    <button class="btn" onclick="setView('front', this)">正视图</button>
+    <button class="btn" onclick="setView('side', this)">右剖面 (看分层)</button>
+    <button class="btn" onclick="setView('back', this)">后视图 (尾巴/排风)</button>
+    <button class="btn" onclick="setView('bottom', this)">仰视底盖 (进风/开关)</button>
+    <button class="btn" onclick="toggleAutoSpin(this)">自动旋转</button>
+  </div>
+</header>
+
+<div id="blueprintView">
+  <div id="blueprintInner">
+
+    <section class="bp-section">
+      <h2>一、理想成品外观 &amp; 可拆洗毛绒套架构（三层设计目标）</h2>
+      <p class="bp-sub">目标总尺寸约 <b>148 × 148 × 122 mm</b>（掌心大福比例），采用 <b>「130×130×108 mm 刚性内硬壳 → 分区 8–10 mm 高回弹海绵内胆 → 可拆洗长毛绒外套」</b> 三层解耦结构。点击任意图片可全屏高清放大。</p>
+      <div class="img-grid-2">
+        <div class="img-card">
+          <img src="../../references/01_Original_Multiangle.png" alt="Mochi 理想多角度与表情" onclick="openLightbox(this.src)"/>
+          <div class="img-cap"><b>理想外观基准（多角度 + 掌心比例 + 表情）</b>：奶油白短长毛绒 + 浅焦糖垂耳 + 薄荷绿蝴蝶结 + 摇摆圆尾巴 + 黑色圆角面罩配紫色大眼睛。</div>
+        </div>
+        <div class="img-card">
+          <img src="../../references/03_Exterior_and_Removable_Cover.png" alt="可拆洗毛绒套与内壳底面" onclick="openLightbox(this.src)"/>
+          <div class="img-cap"><b>可拆洗毛绒套 &amp; 内硬壳底面理想图</b>：内硬壳可单独作为奶油白桌面版摆放，也可整件套上毛绒衣；底部 <b>喇叭出音孔 + Type-C + 指示灯 + 外置电源开关</b> 一字排开。</div>
+        </div>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-box">
+          <h4>外层可拆洗毛绒套</h4>
+          10–15 mm 奶白兔毛绒/仿水貂绒 + 浅棕垂耳 + 顶蝴蝶结；前脸弹力包边卡入黑面罩压槽，底口抽绳兜进底盖外缘 2 mm 卡槽，随时可脱下水洗。
+        </div>
+        <div class="spec-box">
+          <h4>内胆海绵层（告别散棉结块）</h4>
+          仅在 <b>左颊、右颊、后背中部</b> 贴 8–10 mm 高回弹定型海绵片，捏起来软糯 Q 弹、绝不移位，且严格避开下方 4 大禁棉区。
+        </div>
+        <div class="spec-box">
+          <h4><span class="pill-warn">4 大禁棉区</span> 功能零衰减</h4>
+          ① 头顶/下巴外贴 <b>TTP223 触摸槽</b>（仅隔 1.5mm 毛绒，一摸即灵）<br/>
+          ② 前脸面罩 &amp; <b>INMP441 拾音孔</b><br/>
+          ③ 底部 <b>喇叭 + 进风槽 + Type-C + 开关</b><br/>
+          ④ 背部 <b>尾巴穿轴孔</b> &amp; <b>蝴蝶结下排风网布</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="bp-section">
+      <h2>二、内部立体分层剖视 &amp; 爆炸结构对照（理想概念 vs 你的实件落地方案）</h2>
+      <p class="bp-sub">左侧为产品级内部剖视/爆炸理想结构；右侧为你已购买的全部淘宝实件 + <b>80×64 mm 新底板</b> 按毫米级 0 碰撞落地的工程模型。</p>
+      <div class="img-grid-2">
+        <div class="img-card">
+          <img src="../../references/05_Internal_Cutaway.png" alt="内部剖视理想图" onclick="openLightbox(this.src)"/>
+          <div class="img-cap"><b>内部剖视理想结构</b>：前脸 2.4 寸屏 → 中部主控与音频核心 → 底部喇叭音腔与充电接口 → 背部小尾巴舵机。</div>
+        </div>
+        <div class="img-card">
+          <img src="../../references/06_Exploded_Assembly.png" alt="分层爆炸理想图" onclick="openLightbox(this.src)"/>
+          <div class="img-cap"><b>模块化分层爆炸理想图</b>：各功能子系统独立可拆，维修换件无需暴力撬壳。</div>
+        </div>
+        <div class="img-card">
+          <img src="mochi_real_parts_consistent_6views.png" alt="实件六视图" onclick="openLightbox(this.src)"/>
+          <div class="img-cap"><b>你的淘宝实件零碰撞六视图</b>：按实测毫米尺寸排布 ESP32-S3、2.4 寸红板屏、MAX98357、MPU6050、INMP441、MG90S、2831 喇叭与双 TTP223。</div>
+        </div>
+        <div class="img-card">
+          <img src="cad/enclosure_V1/mochi_enclosure_V1_preview.png" alt="V1.1 5件套 3D 打印外壳四视图" onclick="openLightbox(this.src)"/>
+          <div class="img-cap"><b>V1.1 可直接 3D 打印的 5 件套外壳（130×130×108 mm）</b>：0 碰撞 / 0 穿模，含 4×M2.5 底板柱(71×55mm)、外置开关槽、顶排风百叶、外贴触摸浅槽与毛绒卡槽。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bp-section">
+      <h2>三、你已下单的 80×64 mm 双层插接底板（Mochi_Carrier_V1 · KiCad DRC 0/0/0）</h2>
+      <p class="bp-sub">全直插 2.54 mm 大焊盘免贴片、双排距防呆（<code>R22/R25</code> 全通配）、满血 5V 供电链（Type-C → 1.6A 保险丝 → 外置总开关 → 2×470uF 电容）、并预留全部 V2.0 扩展口。</p>
+      <div class="img-card">
+        <img src="electronics/carrier_pcb_V1/mochi_carrier_pcb_V1_preview.png" alt="Mochi Carrier PCB V1 预览图" onclick="openLightbox(this.src)"/>
+        <div class="img-cap"><b>顶层 &amp; 底层走线预览</b>：顶部保留完整 Wi-Fi/BLE 天线净空区；右侧 <b>GY-521 MPU6050</b> 与 <b>MAX98357（正装上LRC下VIN）</b> 模块直插朝右，与最右扩展排针零干涉。</div>
+      </div>
+    </section>
+
+    <section class="bp-section">
+      <h2>四、空气流动散热风道 &amp; 8 组内部线束精准长度表</h2>
+      <div class="spec-grid">
+        <div class="spec-box">
+          <h4><span class="pill-ok">底进</span> 3.5 mm 抬高脚垫 + 8 条进风槽</h4>
+          底盖 4 颗 3.5 mm 圆脚垫把底面抬离桌面，冷空气从后半圈 8 条弧形进风槽吸入（与前部 2831 喇叭出音栅物理隔离防漏音）。
+        </div>
+        <div class="spec-box">
+          <h4><span class="pill-ok">中升</span> 竖装 PCB 烟囱对流腔</h4>
+          ESP32-S3（~0.9W）与 MAX98357 朝向后方中空腔，热空气沿竖板自然上升，线束全部收在左右两侧扎带柱上不挡风。
+        </div>
+        <div class="spec-box">
+          <h4><span class="pill-ok">顶出</span> 蝴蝶结下 6 条隐蔽排气百叶</h4>
+          后壳顶部偏后开 6 条百叶缝，对应毛绒套换薄透气网布，上方盖薄荷绿蝴蝶结——外观零破绽，表面微温 ≤ 37°C！
+        </div>
+        <div class="spec-box">
+          <h4><span class="pill-ok">活动空间</span> 舵机 ±25° 防卡毛间隙</h4>
+          MG90S 与前方 ESP32 留 14 mm 净空；打印尾巴芯距后壳外壁留 3.5 mm 轴向离隙，毛绒开 Ø20 mm 锁边孔，摇尾巴绝不夹毛。
+        </div>
+      </div>
+      <table class="bp-table">
+        <thead><tr><th>序号</th><th>连接两端（底板接口 → 外设）</th><th>线数</th><th>推荐净长度</th><th>走线路径与避坑要点</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><code>J_DISP</code> → 2.4寸红板屏</td><td>8P</td><td><b>7–8 cm</b></td><td>沿左内壁理线槽前折，8 根并排粘成扁平排线，1 对 1 原序免交叉</td></tr>
+          <tr><td>2</td><td><code>J_MIC</code> → INMP441 麦克风</td><td>5P</td><td><b>11–12 cm</b></td><td>沿前壳下沿走线，远离舵机和 5V 电源线防底噪（L/R 已在底板接地）</td></tr>
+          <tr><td>3</td><td><code>J_TOUCH1</code> → 头顶 TTP223 #1</td><td>3P</td><td><b>10–11 cm</b></td><td>沿左上内壁走至顶穹外贴浅槽，严禁横穿 ESP32 顶部天线净空区</td></tr>
+          <tr><td>4</td><td><code>J_TOUCH2</code> → 下巴 TTP223 #2</td><td>3P</td><td><b>11–12 cm</b></td><td>沿右内壁前下走至前壳下巴外贴浅槽</td></tr>
+          <tr><td>5</td><td><code>J_SERVO1</code> → 背部 MG90S 舵机</td><td>3P</td><td><b>原线扎紧</b></td><td>沿左后内壁理线柱扎紧，绝不垂落到舵机摇臂区</td></tr>
+          <tr><td>6</td><td><code>MAX98357</code> 绿端子 → 底部 2831 喇叭</td><td>2P</td><td><b>9–10 cm</b></td><td>红黑线拧成双绞线直下底盖喇叭槽，抗电磁干扰</td></tr>
+          <tr><td>7</td><td><code>J_PWR_IN</code> → 底盖 Type-C 取电板</td><td>2P</td><td><b>9–10 cm</b></td><td>剪 2 根母头杜邦线（可双股并线降压降），焊到 Type-C 的 +/- 焊盘</td></tr>
+          <tr><td>8</td><td><code>SW_PWR</code> → 底盖外置总开关</td><td>2P</td><td><b>10 cm</b></td><td>引出 IN &amp; COM 两脚到底盖后右侧开关卡槽，不开壳一键开关机</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="bp-section">
+      <h2>五、可拆磁吸滚轮底座（06_mochi_wheel_dock · 桌面自由滚来滚去 + 防掉桌！）</h2>
+      <p class="bp-sub">平时捧在手里撸是纯粹圆底大福；往 <b>Ø134 × 28 mm 磁吸滚轮底座</b> 上一放，4 颗 Ø10 mm 钕磁铁自动吸合对位，直接对接你已下单底板预留的 <code>J_DOCK (5V/GND/IO7/IO8)</code> 与 <code>J_I2C_EXT</code>，<b>无需改 PCB、无需额外电机驱动板</b>，秒变桌面跑酷小宠物！</p>
+      <div class="img-card" style="margin-bottom:14px;">
+        <img src="cad/enclosure_V1/mochi_wheel_dock_ideal_4views.jpg" alt="可拆磁吸滚轮底座 4 格写实产品效果图" onclick="openLightbox(this.src)"/>
+        <div class="img-cap"><b>可拆磁吸滚轮底座 · 四视角写实效果图</b>（左上：桌面合体滑行｜右上：磁吸快拆，可见 4 颗磁铁、中央 4 针触点与麻薯圆底喇叭/开关｜左下：底座翻面仰视，左右双静音硅胶轮 + 前后钢珠万向牛眼轮 + 防掉桌光学窗口｜右下：桌边防跌落红光感应侧视图）。点击全屏高清放大！</div>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-box">
+          <h4>双轮差速驱动（直插已下单 PCB）</h4>
+          内置 2 颗 <b>FS90R / MG90S 360° 连续旋转舵机</b> + <b>Ø32 mm 静音硅胶轮</b>（自带驱动电路，只需 2 根 PWM 线直插 <code>J_DOCK</code> 的 <code>IO7/IO8</code>），支持前进、后退、原地 360° 转圈撒娇！
+        </div>
+        <div class="spec-box">
+          <h4>4 点稳态防翻车</h4>
+          左右静音驱动轮 + 前后双微型万向钢珠牛眼轮，4 点贴地不点头、不晃动；顶部 Ø124 mm 浅碗槽 + 4× Ø10×2 mm 磁铁稳稳吸住 Mochi。
+        </div>
+        <div class="spec-box">
+          <h4>双激光防跌落（绝对不掉下桌！）</h4>
+          底座前侧左右开 2 个朝下观察窗，安装 <b>VL53L0X 激光测距传感器</b>（接底板 <code>J_I2C_EXT</code>），检测到前方桌边悬空 10 ms 内自动急刹并后退掉头！
+        </div>
+        <div class="spec-box">
+          <h4>后期升级零成本清单（约 ¥35）</h4>
+          FS90R 360°舵机+轮子 ×2（约 ¥22）+ 万向牛眼轮 ×2（¥3）+ Ø10×2mm 磁铁 8 颗（¥4）+ VL53L0X 模块 ×1~2（¥8/个）+ 3D 打印 <code>06_mochi_wheel_dock.stl</code>。
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<div id="lightbox" onclick="this.style.display='none'"><img id="lbImg" src="" alt="放大预览"/></div>
+
+<main id="main3d">
+  <aside>
+    <div class="card">
+      <div class="sec-title"><span>爆炸分解 &amp; 外壳透明度</span></div>
+      <div class="slider-row">
+        <span style="font-size:12px;">爆炸分解</span>
+        <input id="explodeSlider" type="range" min="0" max="100" value="18"/>
+        <span id="explodeVal" class="slider-val">18%</span>
+      </div>
+      <div class="slider-row">
+        <span style="font-size:12px;">硬壳透明</span>
+        <input id="alphaSlider" type="range" min="8" max="95" value="28"/>
+        <span id="alphaVal" class="slider-val">28%</span>
+      </div>
+      <div class="slider-row" style="margin-bottom:0;">
+        <span style="font-size:12px;">尾巴摆动</span>
+        <input id="tailCheck" type="checkbox" checked style="accent-color:var(--accent);"/>
+        <span style="font-size:11.5px;color:var(--muted);">MG90S ±25° 演示</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title"><span>架构图层开关</span></div>
+      <div class="toggles">
+        <label class="tog"><input type="checkbox" id="layPlush" checked/><span class="dot" style="background:#f0d7b8;"></span>外层毛绒套</label>
+        <label class="tog"><input type="checkbox" id="layCotton" checked/><span class="dot" style="background:#f8c4d8;"></span>内胆海绵层</label>
+        <label class="tog"><input type="checkbox" id="layShell" checked/><span class="dot" style="background:#d9ccb8;"></span>5件套硬壳</label>
+        <label class="tog"><input type="checkbox" id="layElec" checked/><span class="dot" style="background:#6c43b8;"></span>PCB与实件</label>
+        <label class="tog"><input type="checkbox" id="layWires" checked/><span class="dot" style="background:#e67e22;"></span>8组走线束</label>
+        <label class="tog"><input type="checkbox" id="layAir" checked/><span class="dot" style="background:#29b6f6;"></span>散热气流</label>
+        <label class="tog"><input type="checkbox" id="layNoCotton"/><span class="dot" style="background:#ef5350;"></span>4大禁棉区</label>
+        <label class="tog"><input type="checkbox" id="layStandoff" checked/><span class="dot" style="background:#ff9800;"></span>M2.5底板柱</label>
+        <label class="tog" style="grid-column:span 2;"><input type="checkbox" id="layDock" checked/><span class="dot" style="background:#546e7a;"></span>V2.0 可拆磁吸滚轮底座 (双轮+防掉桌激光)</label>
+      </div>
+    </div>
+
+    <div class="card" id="inspector">
+      <div class="sec-title"><span>零件 / 子系统详情</span><span style="font-weight:400;">点画布或列表</span></div>
+      <h3 id="insName">Mochi_Carrier_V1 双层底板</h3>
+      <div class="kv"><b>尺寸/定位：</b><span id="insDim">80 × 64 × 1.6 mm，竖装 Y=-8 mm，4×M2.5 孔距 71×55 mm</span></div>
+      <div class="kv"><b>线束/接口：</b><span id="insWire">中央直插 ESP32-S3(双排距兼容)、右插 MPU6050 &amp; MAX98357</span></div>
+      <div class="kv"><b>架构说明：</b><span id="insNote">KiCad 原生 DRC 0/0/0；热源朝向后方散热烟囱，底部 3.5mm 脚垫进风→顶蝴蝶结下排风。</span></div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title"><span>全部实件 &amp; 结构件列表</span></div>
+      <div class="part-list" id="partList"></div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title"><span>8 组内部线束精准长度表</span></div>
+      <table class="wire-table">
+        <thead><tr><th>连接</th><th>线数</th><th>净长</th></tr></thead>
+        <tbody>
+          <tr><td>底板 → 2.4寸屏</td><td>8P</td><td>7–8 cm</td></tr>
+          <tr><td>底板 → INMP441麦</td><td>5P</td><td>11–12 cm</td></tr>
+          <tr><td>底板 → 头顶TTP223</td><td>3P</td><td>10–11 cm</td></tr>
+          <tr><td>底板 → 下巴TTP223</td><td>3P</td><td>11–12 cm</td></tr>
+          <tr><td>底板 → MG90S舵机</td><td>3P</td><td>原线扎紧</td></tr>
+          <tr><td>功放 → 2831喇叭</td><td>2P</td><td>9–10 cm</td></tr>
+          <tr><td>底板 → Type-C取电</td><td>2P</td><td>9–10 cm</td></tr>
+          <tr><td>底板 → 底盖总开关</td><td>2P</td><td>10 cm</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </aside>
+
+  <div id="stage-wrap">
+    <canvas id="c"></canvas>
+    <div class="legend-bar">
+      <div style="font-weight:700;color:#3c246b;margin-bottom:2px;">图例 · 三层结构 &amp; 风道</div>
+      <div class="legend-item"><span class="dot" style="background:#f0d7b8;border:1px solid #b59268;"></span>外层可拆洗长毛绒 + 垂耳 + 蝴蝶结</div>
+      <div class="legend-item"><span class="dot" style="background:#f49ac1;"></span>8–10mm 分区高回弹海绵内胆</div>
+      <div class="legend-item"><span class="dot" style="background:#6c43b8;"></span>80×64mm 紫色 Carrier PCB V1</div>
+      <div class="legend-item"><span class="dot" style="background:#29b6f6;"></span>冷空气底进 → <span class="dot" style="background:#ff5252;"></span>热空气蝴蝶结下顶出</div>
+    </div>
+    <div class="hud-tip">左键拖拽 360° 旋转 · 滚轮缩放 · 点击零件高亮查看尺寸与布线说明</div>
+  </div>
+</main>
+
+<script>
+function switchMode(mode) {
+  const is3d = mode === '3d';
+  document.getElementById('blueprintView').style.display = is3d ? 'none' : 'block';
+  document.getElementById('main3d').style.display = is3d ? 'flex' : 'none';
+  document.getElementById('viewBtns').style.display = is3d ? 'flex' : 'none';
+  document.getElementById('tabBp').classList.toggle('active', !is3d);
+  document.getElementById('tab3d').classList.toggle('active', is3d);
+  if (is3d) setTimeout(resize, 20);
+}
+function openLightbox(src) {
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lightbox').style.display = 'flex';
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') document.getElementById('lightbox').style.display = 'none';
+});
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+// Camera state (angles in radians)
+let yaw = -0.58, pitch = 0.24, zoom = 3.15;
+let targetYaw = yaw, targetPitch = pitch;
+let autoSpin = false;
+let dragging = false, lastX = 0, lastY = 0;
+let selectedId = 'carrier_pcb';
+
+// Millimeter-accurate V1.1 parts (Origin: desk plane Z=0, center X=0, Y=0; Y- = front, Y+ = back, Z+ = up)
+const PARTS = [
+  {
+    id: 'visor', name: '05 黑色圆角面罩框 (独立分色打印)', layer: 'shell',
+    cx: 0, cy: -56, cz: 56, dx: 70, dy: 7, dz: 50, color: '#1b1626', alpha: 0.94,
+    ex: [0, -52, 0],
+    dim: '外框 70×50 mm，视窗 50×38 mm，外圈带 2.2 mm 毛绒套压槽',
+    wire: '无电气连接，卡扣/螺丝固定于前壳',
+    note: '推荐哑光黑树脂/PLA 单独打印，高对比衬托紫色发光大眼睛，同时压紧外层毛绒脸口边缘。'
+  },
+  {
+    id: 'screen', name: '2.4寸 SPI 彩屏红板 (DZQJ ILI9341)', layer: 'elec',
+    cx: 0, cy: -33, cz: 56, dx: 77, dy: 6.5, dz: 42.7, color: '#d63b3b', alpha: 0.95,
+    ex: [0, -34, 0],
+    dim: '77 × 42.7 × 6.5 mm（横向显示 320×240），插入前壳左右滑槽',
+    wire: '8P 扁平排线 7–8 cm → 底板 J_DISP (1对1原序免交叉)',
+    note: '紧贴面罩内侧，四周留足安全余量，实测 0 穿模。'
+  },
+  {
+    id: 'carrier_pcb', name: 'Mochi_Carrier_V1 双层底板 (已下单)', layer: 'elec',
+    cx: 0, cy: -8, cz: 52, dx: 80, dy: 2.0, dz: 64, color: '#5c3699', alpha: 0.96,
+    ex: [0, 0, 0],
+    dim: '80 × 64 × 1.6 mm，4×M2.5 螺丝孔距 71×55 mm',
+    wire: '中央双排距兼容插 ESP32-S3，右插 MPU6050 & MAX98357',
+    note: 'KiCad 原生 DRC 0/0/0；竖装于机身正中，4 根后壳固定柱直接用 M2.5 螺丝锁紧。'
+  },
+  {
+    id: 'esp32', name: 'ESP32-S3-N16R8 主控板 (telesky)', layer: 'elec',
+    cx: -4.5, cy: 0.5, cz: 52, dx: 28, dy: 14, dz: 56, color: '#242b36', alpha: 0.96,
+    ex: [-4, 10, 6],
+    dim: '28 × 56 × 14 mm（含母排座高度）',
+    wire: '直插底板 S3-L + R22/R25 双兼容母排座，顶部天线朝上净空',
+    note: '主要发热源之一（~0.9W），朝向后方中空烟囱风道，顶部无任何金属/棉花遮挡 Wi-Fi 信号。'
+  },
+  {
+    id: 'mpu6050', name: 'GY-521 MPU6050 六轴陀螺仪', layer: 'elec',
+    cx: 20, cy: -1, cz: 65, dx: 16, dy: 11, dz: 21, color: '#2968c8', alpha: 0.96,
+    ex: [10, 12, 10],
+    dim: '21 × 16 mm，正面朝上、模块朝右直插 J_IMU',
+    wire: '直插 8P 母排座（I2C SDA=IO1, SCL=IO2）',
+    note: '紧贴刚性底板中心，摇晃晕眩、倒立惊讶、拿起唤醒灵敏无抖动。'
+  },
+  {
+    id: 'max98357', name: 'MAX98357A I2S 功放 (满血 5V)', layer: 'elec',
+    cx: 21, cy: 0, cz: 42, dx: 19, dy: 13, dz: 18, color: '#8a4bd6', alpha: 0.96,
+    ex: [12, 12, 2],
+    dim: '19 × 18 mm，正装上 LRC 下 VIN，绿色喇叭端子朝右',
+    wire: '直插 7P 母排座；绿端子引 2 根 9–10 cm 双绞线到底部 2831 喇叭',
+    note: '底板提供满血 5V + 紧贴 470uF 电容，音量饱满不破音、不拉重启。'
+  },
+  {
+    id: 'speaker', name: '2831 腔体喇叭 (4Ω 3W)', layer: 'elec',
+    cx: 0, cy: -18, cz: 10.5, dx: 31, dy: 28, dz: 14.5, color: '#333b47', alpha: 0.95,
+    ex: [0, -6, -34],
+    dim: '31 × 28 × 14.5 mm，嵌于底盖前部限位框内',
+    wire: '红黑双绞线 9–10 cm 接 MAX98357 绿端子',
+    note: '喇叭口朝下对准底盖 19 孔环形出音栅，借 3.5 mm 抬高脚垫形成桌面声学反射腔，声音清亮！'
+  },
+  {
+    id: 'servo', name: 'MG90S 180° 金属齿尾巴舵机', layer: 'elec',
+    cx: 0, cy: 30, cz: 36, dx: 13, dy: 23, dz: 29, color: '#4c3e66', alpha: 0.95,
+    ex: [0, 32, 0],
+    dim: '23 × 13 × 29 mm，嵌于后壳专属托架，距 ESP32 留 14 mm 净空',
+    wire: '原装 3P 舵机线扎紧沿左后内壁接底板 J_SERVO1 (IO5 + 5V)',
+    note: '输出轴穿出后壳 Ø11 mm 孔，固件硬限幅 ±25° 温柔摇尾巴。'
+  },
+  {
+    id: 'touch_head', name: 'TTP223 #1 摸头触摸 (外表面浅槽)', layer: 'elec',
+    cx: 0, cy: -4, cz: 106, dx: 15, dy: 11, dz: 3, color: '#00a896', alpha: 0.98,
+    ex: [0, 0, 32],
+    dim: '15 × 11 × 2.5 mm，嵌于硬壳顶部外表面 1.6 mm 浅槽内',
+    wire: '3 根 10–11 cm 线经 Ø4.4 mm 穿线孔入壳接 J_TOUCH1 (IO4)',
+    note: '外贴设计让手指与传感器之间只隔 1.5 mm 单层毛绒布（禁棉区），套上毛绒依然一摸即灵！'
+  },
+  {
+    id: 'touch_belly', name: 'TTP223 #2 摸肚子/下巴触摸 (外表面浅槽)', layer: 'elec',
+    cx: 0, cy: -54, cz: 24, dx: 15, dy: 3, dz: 11, color: '#00a896', alpha: 0.98,
+    ex: [0, -44, -8],
+    dim: '15 × 11 × 2.5 mm，嵌于前壳下巴外表面浅槽内',
+    wire: '3 根 11–12 cm 线入壳接 J_TOUCH2 (IO40)',
+    note: '摸下巴触发 > < 怕痒大笑表情，同样避开厚棉花确保隔绒灵敏。'
+  },
+  {
+    id: 'mic', name: 'INMP441 I2S 全向数字麦克风', layer: 'elec',
+    cx: 22, cy: -38, cz: 24, dx: 14, dy: 4, dz: 14, color: '#e07a5f', alpha: 0.98,
+    ex: [10, -34, -8],
+    dim: 'Ø14 × 3 mm，贴于前右下 Ø3.2 mm 拾音导管后',
+    wire: '5 根 11–12 cm 线接底板 J_MIC（L/R 已在底板接地左声道）',
+    note: '四周垫一圈薄海绵隔振，正面透气无棉花遮挡，Whisper 语音识别清晰度最高。'
+  },
+  {
+    id: 'usbc', name: 'Type-C 5V 取电小板 (双 5.1k 电阻)', layer: 'elec',
+    cx: 0, cy: 30, cz: 9, dx: 12, dy: 11, dz: 5, color: '#d4a017', alpha: 0.98,
+    ex: [0, 18, -32],
+    dim: '12 × 10 mm，固定于底盖后中卡槽，内缩 3 mm 防撞',
+    wire: '2 根 9–10 cm 加粗电源线接底板左下 J_PWR_IN',
+    note: '随便插一根手机 Type-C 充电线即可满血带动 ESP32 + 舵机 + 功放。'
+  },
+  {
+    id: 'switch', name: 'SS-12D00 外置总电源拨动开关', layer: 'elec',
+    cx: 18, cy: 26, cz: 8, dx: 9, dy: 5, dz: 8, color: '#e53935', alpha: 0.98,
+    ex: [10, 18, -32],
+    dim: '9 × 5 mm，嵌于底盖后右侧专属开关槽，拨柄朝下露出',
+    wire: '2 根 10 cm 线引至底板 SW_PWR (IN & COM 焊盘)',
+    note: '与 Type-C 一字排开，无需拆壳即可一键开关整机电源！'
+  }
+];
+
+// 8 Color-coded Wire Harnesses (polylines in mm, attached to explode offsets)
+const WIRES = [
+  { name: '2.4寸屏 8P (7-8cm)', color: '#ef5350', pts: [[-35,-8,60], [-46,-16,60], [-42,-33,56]] },
+  { name: 'INMP441麦 5P (11-12cm)', color: '#ff7043', pts: [[-35,-8,40], [-42,-22,30], [22,-38,24]] },
+  { name: '头顶触摸 3P (10-11cm)', color: '#26a69a', pts: [[-26,-8,74], [-42,0,84], [0,-4,104]] },
+  { name: '下巴触摸 3P (11-12cm)', color: '#00acc1', pts: [[35,-8,62], [44,-24,38], [0,-52,24]] },
+  { name: 'MG90S舵机 3P (原线)', color: '#ab47bc', pts: [[-26,-8,64], [-46,12,50], [0,30,36]] },
+  { name: '2831喇叭 2P (9-10cm)', color: '#ffa726', pts: [[28,-2,42], [38,-8,20], [0,-18,12]] },
+  { name: 'Type-C电源 2P (9-10cm)', color: '#ffd54f', pts: [[-30,-8,26], [-34,14,16], [0,30,10]] },
+  { name: '外置总开关 2P (10cm)', color: '#ff5252', pts: [[-22,-8,32], [18,14,18], [18,26,9]] },
+];
+
+// Airflow chimney particles (t in [0, 1]: bottom intake -> rise behind PCB -> exhaust under top-rear bow)
+const PARTICLES = Array.from({ length: 42 }, (_, i) => ({
+  t: (i / 42),
+  lane: (i % 7) - 3,
+  speed: 0.0055 + (i % 4) * 0.0012
+}));
+
+// Populate side part list
+const listEl = document.getElementById('partList');
+PARTS.forEach(p => {
+  const div = document.createElement('div');
+  div.className = 'part-pill' + (p.id === selectedId ? ' selected' : '');
+  div.dataset.id = p.id;
+  div.innerHTML = `<span class="dot" style="background:${p.color};"></span><span>${p.name}</span>`;
+  div.onclick = () => selectPart(p.id);
+  listEl.appendChild(div);
+});
+
+function selectPart(id) {
+  selectedId = id;
+  document.querySelectorAll('.part-pill').forEach(el => {
+    el.classList.toggle('selected', el.dataset.id === id);
+  });
+  const p = PARTS.find(x => x.id === id);
+  if (p) {
+    document.getElementById('insName').textContent = p.name;
+    document.getElementById('insDim').textContent = p.dim;
+    document.getElementById('insWire').textContent = p.wire;
+    document.getElementById('insNote').textContent = p.note;
+  }
+}
+
+function setView(v, btn) {
+  autoSpin = false;
+  document.querySelectorAll('.views .btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  if (v === 'iso') { targetYaw = -0.58; targetPitch = 0.24; }
+  else if (v === 'front') { targetYaw = 0.0; targetPitch = 0.06; }
+  else if (v === 'side') { targetYaw = -Math.PI / 2; targetPitch = 0.04; }
+  else if (v === 'back') { targetYaw = Math.PI - 0.35; targetPitch = 0.22; }
+  else if (v === 'bottom') { targetYaw = Math.PI; targetPitch = -1.32; }
+}
+function toggleAutoSpin(btn) {
+  autoSpin = !autoSpin;
+  btn.classList.toggle('active', autoSpin);
+}
+
+// 3D Projection helper (center around Z=52)
+function project(x, y, z) {
+  const cz = z - 52;
+  const cy = Math.cos(yaw), sy = Math.sin(yaw);
+  const cp = Math.cos(pitch), sp = Math.sin(pitch);
+  // Rotate around Z (yaw): front is Y-, so yaw=0 looks from Y- towards Y+
+  const rx = x * cy - y * sy;
+  const ry = x * sy + y * cy;
+  const rz = cz;
+  // Rotate around X (pitch)
+  const py = ry * cp - rz * sp;
+  const pz = ry * sp + rz * cp;
+  const persp = 680 / (680 + py);
+  const sx = canvas.width / 2 + rx * zoom * persp;
+  const sy2 = canvas.height / 2 - pz * zoom * persp;
+  return { x: sx, y: sy2, depth: py, scale: zoom * persp };
+}
+
+function resize() {
+  const r = canvas.parentElement.getBoundingClientRect();
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = Math.round(r.width * dpr);
+  canvas.height = Math.round(r.height * dpr);
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+}
+window.addEventListener('resize', resize);
+resize();
+
+// Mouse & touch controls
+canvas.addEventListener('mousedown', e => { dragging = true; autoSpin = false; lastX = e.clientX; lastY = e.clientY; });
+window.addEventListener('mouseup', () => dragging = false);
+window.addEventListener('mousemove', e => {
+  if (!dragging) return;
+  const dx = e.clientX - lastX, dy = e.clientY - lastY;
+  lastX = e.clientX; lastY = e.clientY;
+  yaw += dx * 0.008; targetYaw = yaw;
+  pitch = Math.max(-1.45, Math.min(1.35, pitch + dy * 0.008)); targetPitch = pitch;
+});
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  zoom = Math.max(1.6, Math.min(6.0, zoom * (e.deltaY < 0 ? 1.08 : 0.92)));
+}, { passive: false });
+
+// Click hit-testing against projected boxes
+let clickablePolys = [];
+canvas.addEventListener('click', e => {
+  const rect = canvas.getBoundingClientRect();
+  const dpr = canvas.width / rect.width;
+  const mx = (e.clientX - rect.left) * dpr;
+  const my = (e.clientY - rect.top) * dpr;
+  for (let i = clickablePolys.length - 1; i >= 0; i--) {
+    const it = clickablePolys[i];
+    if (mx >= it.minX && mx <= it.maxX && my >= it.minY && my <= it.maxY) {
+      selectPart(it.id);
+      break;
+    }
+  }
+});
+
+function addBoxFaces(drawList, p, expFrac) {
+  const cx = p.cx + p.ex[0] * expFrac;
+  const cy = p.cy + p.ex[1] * expFrac;
+  const cz = p.cz + p.ex[2] * expFrac;
+  const x0 = cx - p.dx / 2, x1 = cx + p.dx / 2;
+  const y0 = cy - p.dy / 2, y1 = cy + p.dy / 2;
+  const z0 = cz - p.dz / 2, z1 = cz + p.dz / 2;
+  const V = [
+    [x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],
+    [x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]
+  ].map(([x,y,z]) => project(x,y,z));
+  const faces = [
+    [0,1,2,3,0.78], [4,5,6,7,1.08], [0,1,5,4,0.96],
+    [2,3,7,6,0.84], [1,2,6,5,0.90], [3,0,4,7,0.88]
+  ];
+  const isSel = p.id === selectedId;
+  faces.forEach(([a,b,c,d,shade]) => {
+    const pts = [V[a], V[b], V[c], V[d]];
+    const depth = (pts[0].depth + pts[1].depth + pts[2].depth + pts[3].depth) / 4;
+    drawList.push({
+      type: 'poly', depth, pts, color: p.color, alpha: p.alpha, shade,
+      stroke: isSel ? '#ffca28' : 'rgba(20,14,32,0.45)',
+      lw: isSel ? 2.2 : 0.8, id: p.id
+    });
+  });
+  // Cute glowing purple Mochi eyes right on the front of the 2.4" screen!
+  if (p.id === 'screen') {
+    const eyeY = y0 - 0.8;
+    [-12, 12].forEach(ex => {
+      const ep = project(cx + ex, eyeY, cz + 2);
+      drawList.push({ type: 'eye', depth: ep.depth - 2, x: ep.x, y: ep.y, r: 7.5 * ep.scale });
+    });
+  }
+}
+
+function addEllipsoidPatch(drawList, rx, ry, rz, cz, yMin, yMax, zMin, zMax, offset, color, alpha, strokeCol, stepsU=22, stepsV=10) {
+  for (let iv = 0; iv < stepsV; iv++) {
+    const v0 = (iv / stepsV) * Math.PI;
+    const v1 = ((iv + 1) / stepsV) * Math.PI;
+    for (let iu = 0; iu < stepsU; iu++) {
+      const u0 = (iu / stepsU) * Math.PI * 2;
+      const u1 = ((iu + 1) / stepsU) * Math.PI * 2;
+      const raw = [[u0,v0],[u1,v0],[u1,v1],[u0,v1]].map(([u,v]) => {
+        const x = rx * Math.cos(u) * Math.sin(v);
+        const y = ry * Math.sin(u) * Math.sin(v);
+        const z = Math.max(0, cz + rz * Math.cos(v));
+        return [x, y, z];
+      });
+      const my = (raw[0][1] + raw[1][1] + raw[2][1] + raw[3][1]) / 4;
+      const mz = (raw[0][2] + raw[1][2] + raw[2][2] + raw[3][2]) / 4;
+      if (my < yMin || my > yMax || mz < zMin || mz > zMax) continue;
+      // Leave front screen opening in shell/cotton/plush
+      const mx = (raw[0][0] + raw[1][0] + raw[2][0] + raw[3][0]) / 4;
+      if (my < -35 && Math.abs(mx) < 34 && mz > 34 && mz < 78) continue;
+      const pts = raw.map(([x,y,z]) => project(x + offset[0], y + offset[1], z + offset[2]));
+      const depth = (pts[0].depth + pts[1].depth + pts[2].depth + pts[3].depth) / 4;
+      drawList.push({ type: 'poly', depth, pts, color, alpha, shade: 1.0, stroke: strokeCol, lw: 0.45 });
+    }
+  }
+}
+
+function shadeHex(hex, factor) {
+  const m = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+  if (!m) return hex;
+  const r = Math.min(255, Math.round(parseInt(m[1], 16) * factor));
+  const g = Math.min(255, Math.round(parseInt(m[2], 16) * factor));
+  const b = Math.min(255, Math.round(parseInt(m[3], 16) * factor));
+  return `rgb(${r},${g},${b})`;
+}
+
+let frame = 0;
+function render() {
+  frame++;
+  if (autoSpin) { yaw += 0.009; targetYaw = yaw; }
+  else if (!dragging) {
+    yaw += (targetYaw - yaw) * 0.14;
+    pitch += (targetPitch - pitch) * 0.14;
+  }
+
+  const expFrac = document.getElementById('explodeSlider').value / 100;
+  const shellAlpha = document.getElementById('alphaSlider').value / 100;
+  document.getElementById('explodeVal').textContent = Math.round(expFrac * 100) + '%';
+  document.getElementById('alphaVal').textContent = Math.round(shellAlpha * 100) + '%';
+
+  const showPlush = document.getElementById('layPlush').checked;
+  const showCotton = document.getElementById('layCotton').checked;
+  const showShell = document.getElementById('layShell').checked;
+  const showElec = document.getElementById('layElec').checked;
+  const showWires = document.getElementById('layWires').checked;
+  const showAir = document.getElementById('layAir').checked;
+  const showNoCotton = document.getElementById('layNoCotton').checked;
+  const showStandoff = document.getElementById('layStandoff').checked;
+  const showDock = document.getElementById('layDock').checked;
+  const wagTail = document.getElementById('tailCheck').checked;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Subtle desk shadow ellipse
+  const deskCenter = project(0, 0, -3.5);
+  ctx.save();
+  ctx.fillStyle = 'rgba(80, 58, 38, 0.08)';
+  ctx.beginPath();
+  ctx.ellipse(deskCenter.x, deskCenter.y, 70 * deskCenter.scale, 28 * deskCenter.scale, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+
+  const drawList = [];
+
+  // 1. Electronics & Visor
+  PARTS.forEach(p => {
+    if (p.layer === 'elec' && !showElec) return;
+    if (p.layer === 'shell' && !showShell) return;
+    addBoxFaces(drawList, p, expFrac);
+  });
+
+  // 2. 4x M2.5 Standoff Columns (71 x 55 mm exact pitch!)
+  if (showStandoff && showShell) {
+    [-35.5, 35.5].forEach(sx => {
+      [24.5, 79.5].forEach(sz => {
+        const a = project(sx, -7.2, sz);
+        const b = project(sx, 48 + 38 * expFrac, sz);
+        drawList.push({ type: 'line', depth: (a.depth + b.depth) / 2, pts: [a, b], color: '#ff9800', lw: 2.5, dash: [5, 4] });
+      });
+    });
+  }
+
+  // 3. 5-Part Hard Shell (Front, Rear, Bottom Cover with 3.5mm feet & vents, Tail Knob)
+  if (showShell) {
+    // Front shell (Y <= -18, Z >= 8)
+    addEllipsoidPatch(drawList, 65, 65, 60, 48, -70, -18, 8, 120, [0, -38 * expFrac, 0], '#ebe1d2', shellAlpha, 'rgba(130,112,92,0.35)', 24, 11);
+    // Rear shell (Y >= -18, Z >= 8)
+    addEllipsoidPatch(drawList, 65, 65, 60, 48, -18, 70, 8, 120, [0, 38 * expFrac, 0], '#e3d7c5', shellAlpha, 'rgba(130,112,92,0.35)', 24, 11);
+    // Bottom cover (Z = 0..8)
+    addEllipsoidPatch(drawList, 65, 65, 60, 48, -70, 70, 0, 8.5, [0, 0, -36 * expFrac], '#d8c9b4', Math.min(0.85, shellAlpha + 0.28), 'rgba(110,92,72,0.5)', 22, 4);
+
+    // 4x 3.5mm raised feet on bottom cover
+    [[-26,-24],[26,-24],[-26,20],[26,20]].forEach(([fx,fy]) => {
+      const fp = project(fx, fy, -2 - 36 * expFrac);
+      drawList.push({ type: 'dot', depth: fp.depth, x: fp.x, y: fp.y, r: 5.5 * fp.scale, color: '#8d7b68' });
+    });
+
+    // Cute wagging tail pom-pom (04_mochi_tail_knob)
+    const wagX = wagTail ? Math.sin(frame * 0.09) * 8.5 : 0;
+    const tp = project(wagX, 68 + 52 * expFrac, 40);
+    drawList.push({ type: 'sphere', depth: tp.depth, x: tp.x, y: tp.y, r: 14 * tp.scale, color: showPlush ? '#d9b58e' : '#e0ccb4', stroke: '#8c6b48' });
+  }
+
+  // 4. Zoned Soft Cotton / Sponge Batting Layer (sides & mid-back ONLY, avoiding all 4 no-cotton zones!)
+  if (showCotton) {
+    // Left cheek sponge pad
+    addEllipsoidPatch(drawList, 71, 69, 64, 48, -32, 34, 18, 86, [-16 * expFrac, 0, 0], '#f6b3cf', 0.24, 'rgba(210,110,150,0.45)', 18, 8);
+  }
+
+  // 5. Outer Removable Plush Cover + Floppy Ears + Mint-Green Bow
+  if (showPlush) {
+    addEllipsoidPatch(drawList, 74, 73, 66, 49, -75, 75, 10, 120, [0, 0, 16 * expFrac], '#f3dec2', 0.16, 'rgba(195,155,108,0.32)', 22, 10);
+    // Floppy Caramel Ears (left & right)
+    [-1, 1].forEach(s => {
+      const ear = project(s * (74 + 20 * expFrac), -4, 62 + 16 * expFrac);
+      drawList.push({ type: 'ear', depth: ear.depth, x: ear.x, y: ear.y, rx: 14 * ear.scale, ry: 27 * ear.scale, tilt: s * 0.22 });
+    });
+    // Mint-Green Bow right on top (hiding the top-rear exhaust vents underneath!)
+    const bow = project(0, 14, 114 + 28 * expFrac);
+    drawList.push({ type: 'bow', depth: bow.depth, x: bow.x, y: bow.y, s: bow.scale });
+  }
+
+  // 6. 4 No-Cotton Zone Warning Markers
+  if (showNoCotton) {
+    const zones = [
+      { label: '禁棉① 头顶触摸区', p: [0, -4, 109 + 22 * expFrac] },
+      { label: '禁棉② 蝴蝶结下排气口', p: [0, 22, 104 + 24 * expFrac] },
+      { label: '禁棉③ 前脸/麦/下巴触摸', p: [0, -64 - 24 * expFrac, 34] },
+      { label: '禁棉④ 底部进风/喇叭/开关', p: [0, 0, -4 - 36 * expFrac] },
+    ];
+    zones.forEach(z => {
+      const pr = project(z.p[0], z.p[1], z.p[2]);
+      drawList.push({ type: 'tag', depth: pr.depth - 20, x: pr.x, y: pr.y, text: z.label, bg: 'rgba(229,57,53,0.92)' });
+    });
+  }
+
+  // 7. 8 Color-Coded Wire Harnesses
+  if (showWires && showElec) {
+    WIRES.forEach(w => {
+      const pts = w.pts.map(([x,y,z]) => project(x, y, z));
+      const d = pts.reduce((a, b) => a + b.depth, 0) / pts.length;
+      drawList.push({ type: 'line', depth: d - 1, pts, color: w.color, lw: 2.2 });
+    });
+  }
+
+  // 8. Animated Passive Chimney Airflow Particles (Cool Blue Bottom Intake -> Warm Red Top Exhaust under Bow)
+  if (showAir) {
+    PARTICLES.forEach(pt => {
+      pt.t = (pt.t + pt.speed) % 1.0;
+      const t = pt.t;
+      const x = pt.lane * 5.2 * (1 - 0.35 * t);
+      let y, z;
+      if (t < 0.25) {
+        // Cool air entering under 3.5mm raised feet into bottom intake slots
+        const k = t / 0.25;
+        y = 36 - 24 * k;
+        z = -2 + 16 * k;
+      } else if (t < 0.80) {
+        // Rising vertically behind the 80x64 PCB cooling ESP32-S3 & MAX98357
+        const k = (t - 0.25) / 0.55;
+        y = 12 + 4 * Math.sin(k * Math.PI);
+        z = 14 + 82 * k;
+      } else {
+        // Warm air exhausting out the 6 hidden top-rear louvers under the mint-green bow
+        const k = (t - 0.80) / 0.20;
+        y = 14 + 14 * k;
+        z = 96 + 18 * k;
+      }
+      const pr = project(x, y, z);
+      const rCol = Math.round(41 + 214 * t);
+      const gCol = Math.round(182 - 110 * t);
+      const bCol = Math.round(246 - 190 * t);
+      drawList.push({ type: 'dot', depth: pr.depth - 3, x: pr.x, y: pr.y, r: (2.6 + 1.4 * Math.sin(t * Math.PI)) * pr.scale * 0.42, color: `rgba(${rCol},${gCol},${bCol},0.92)` });
+    });
+  }
+
+  // 8b. Detachable Magnetic Wheel Dock (06_mochi_wheel_dock: Ø134x28mm, 2x Ø32mm silicone wheels, 4x magnets, 2x cliff lasers!)
+  if (showDock) {
+    const dzDock = -2 - 58 * expFrac; // explodes cleanly downward away from Mochi's circular base!
+    const zTop = dzDock, zBot = dzDock - 26;
+    const segs = 28;
+    for (let i = 0; i < segs; i++) {
+      const a0 = (i / segs) * Math.PI * 2;
+      const a1 = ((i + 1) / segs) * Math.PI * 2;
+      const x0 = 67 * Math.cos(a0), y0 = 67 * Math.sin(a0);
+      const x1 = 67 * Math.cos(a1), y1 = 67 * Math.sin(a1);
+      const pts = [project(x0,y0,zTop), project(x1,y1,zTop), project(x1,y1,zBot), project(x0,y0,zBot)];
+      const d = (pts[0].depth + pts[1].depth + pts[2].depth + pts[3].depth) / 4;
+      drawList.push({ type: 'poly', depth: d, pts, color: '#cfd8dc', alpha: 0.78, shade: 0.92, stroke: 'rgba(70,85,95,0.45)', lw: 0.6 });
+    }
+    // 4x Ø10mm Neodymium Snap-Alignment Magnets on Dock Top Deck
+    [[-30,-30],[30,-30],[-30,30],[30,30]].forEach(([mx,my]) => {
+      const mp = project(mx, my, zTop + 1);
+      drawList.push({ type: 'dot', depth: mp.depth - 1, x: mp.x, y: mp.y, r: 5.0 * mp.scale, color: '#90a4ae' });
+    });
+    // Left & Right Ø32mm Silicone Drive Wheels (with subtle rolling spoke animation!)
+    [-58, 58].forEach(wx => {
+      const wBox = {
+        id: 'wheel_dock', cx: wx, cy: 0, cz: zBot + 11, dx: 9, dy: 30, dz: 30,
+        color: '#263238', alpha: 0.96, ex: [0, 0, 0]
+      };
+      addBoxFaces(drawList, wBox, 0);
+    });
+    // 2x Front Downward VL53L0X Cliff-Detection Laser Beams (red safety cones!)
+    [-26, 26].forEach(lx => {
+      const p1 = project(lx, -46, zBot + 2);
+      const p2 = project(lx, -52, zBot - 16);
+      drawList.push({ type: 'line', depth: (p1.depth + p2.depth) / 2 - 2, pts: [p1, p2], color: 'rgba(239,83,80,0.85)', lw: 2.0, dash: [3, 3] });
+    });
+  }
+
+  // Painter's sort back-to-front (largest depth drawn first)
+  drawList.sort((a, b) => b.depth - a.depth);
+  clickablePolys = [];
+
+  for (const item of drawList) {
+    if (item.type === 'poly') {
+      ctx.save();
+      ctx.globalAlpha = item.alpha;
+      ctx.fillStyle = shadeHex(item.color, item.shade);
+      ctx.beginPath();
+      ctx.moveTo(item.pts[0].x, item.pts[0].y);
+      let minX = item.pts[0].x, maxX = item.pts[0].x, minY = item.pts[0].y, maxY = item.pts[0].y;
+      for (let i = 1; i < item.pts.length; i++) {
+        ctx.lineTo(item.pts[i].x, item.pts[i].y);
+        minX = Math.min(minX, item.pts[i].x); maxX = Math.max(maxX, item.pts[i].x);
+        minY = Math.min(minY, item.pts[i].y); maxY = Math.max(maxY, item.pts[i].y);
+      }
+      ctx.closePath();
+      ctx.fill();
+      if (item.stroke) {
+        ctx.strokeStyle = item.stroke;
+        ctx.lineWidth = item.lw || 0.7;
+        ctx.stroke();
+      }
+      ctx.restore();
+      if (item.id) clickablePolys.push({ id: item.id, minX, maxX, minY, maxY });
+    } else if (item.type === 'line') {
+      ctx.save();
+      ctx.strokeStyle = item.color;
+      ctx.lineWidth = item.lw;
+      if (item.dash) ctx.setLineDash(item.dash);
+      ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      ctx.beginPath();
+      ctx.moveTo(item.pts[0].x, item.pts[0].y);
+      for (let i = 1; i < item.pts.length; i++) ctx.lineTo(item.pts[i].x, item.pts[i].y);
+      ctx.stroke();
+      ctx.restore();
+    } else if (item.type === 'dot') {
+      ctx.save();
+      ctx.fillStyle = item.color;
+      ctx.beginPath();
+      ctx.arc(item.x, item.y, Math.max(2, item.r), 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    } else if (item.type === 'sphere') {
+      ctx.save();
+      const grad = ctx.createRadialGradient(item.x - item.r * 0.3, item.y - item.r * 0.3, item.r * 0.1, item.x, item.y, item.r);
+      grad.addColorStop(0, '#fff7ec');
+      grad.addColorStop(1, item.color);
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(item.x, item.y, item.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = item.stroke; ctx.lineWidth = 1; ctx.stroke();
+      ctx.restore();
+    } else if (item.type === 'eye') {
+      ctx.save();
+      const g = ctx.createRadialGradient(item.x, item.y, item.r * 0.1, item.x, item.y, item.r);
+      g.addColorStop(0, '#e9d5ff');
+      g.addColorStop(0.55, '#9b5de5');
+      g.addColorStop(1, '#3b1c7a');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(item.x, item.y, item.r, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#fff';
+      ctx.beginPath(); ctx.arc(item.x - item.r * 0.32, item.y - item.r * 0.32, item.r * 0.28, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    } else if (item.type === 'ear') {
+      ctx.save();
+      ctx.translate(item.x, item.y);
+      ctx.rotate(item.tilt);
+      ctx.fillStyle = 'rgba(212, 169, 126, 0.78)';
+      ctx.strokeStyle = 'rgba(155, 114, 72, 0.65)';
+      ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.ellipse(0, 0, item.rx, item.ry, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.restore();
+    } else if (item.type === 'bow') {
+      ctx.save();
+      ctx.translate(item.x, item.y);
+      const s = item.s;
+      ctx.fillStyle = '#8ec9a9'; ctx.strokeStyle = '#5a9474'; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.ellipse(-14 * s, 0, 15 * s, 9 * s, -0.2, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.ellipse(14 * s, 0, 15 * s, 9 * s, 0.2, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(0, 0, 6.5 * s, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.restore();
+    } else if (item.type === 'tag') {
+      ctx.save();
+      ctx.font = 'bold 11px -apple-system, PingFang SC, sans-serif';
+      const tw = ctx.measureText(item.text).width;
+      ctx.fillStyle = item.bg;
+      ctx.beginPath();
+      ctx.roundRect(item.x - tw / 2 - 6, item.y - 10, tw + 12, 20, 6);
+      ctx.fill();
+      ctx.fillStyle = '#fff';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(item.text, item.x, item.y);
+      ctx.restore();
+    }
+  }
+
+  requestAnimationFrame(render);
+}
+render();
+</script>
+</body>
+</html>

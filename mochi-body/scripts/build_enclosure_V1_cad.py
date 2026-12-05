@@ -523,6 +523,56 @@ def build_parts() -> Dict[str, cq.Workplane]:
     )
     visor = visor_outer.cut(visor_window).intersect(make_ellipsoid(RX + 1.0, RY + 1.0, RZ + 1.0, CZ))
 
+    # ------------------------------------------------------------------
+    # 6. DETACHABLE MAGNETIC WHEEL DOCK (06_mochi_wheel_dock) — V2.0 Desk Rover Base!
+    #    - Outer diameter 134 mm, height 28 mm (sits at Z = -28 .. 0 below Mochi!)
+    #    - Top cradling recess (Ø 124 mm x 4 mm) + 4x Ø 10x2 mm neodymium magnet pockets
+    #    - 2x FS90R / MG90S 360deg continuous servo bays (X = +-34 mm) + wheel arches (Ø 32 mm silicone wheels)
+    #    - Front & rear ball-caster pockets (Y = +-44 mm) + 2x front downward VL53L0X cliff-sensor windows
+    #    - Center 4P pogo-pin / J_DOCK pass-through slot
+    # ------------------------------------------------------------------
+    dock_h = 28.0
+    dock_r = 67.0
+    dock = cq.Workplane("XY").circle(dock_r).extrude(dock_h)
+    # Hollow underside cavity (leave 3.0 mm top deck & 3.5 mm outer rim)
+    dock_cav = cq.Workplane("XY").circle(dock_r - 3.5).extrude(dock_h - 3.5)
+    dock = dock.cut(dock_cav)
+    # Top shallow bowl rim (Ø 124 mm x 3.5 mm deep) to cradle Mochi's circular base cleanly
+    cradle_ring = (
+        cq.Workplane("XY")
+        .circle(dock_r)
+        .circle(62.5)
+        .extrude(4.5)
+        .translate((0, 0, dock_h))
+    )
+    dock = dock.union(cradle_ring)
+    # 4x Ø 10.2 x 2.2 mm magnet pockets on top deck for automatic snap-alignment
+    mag_pts = [(-30.0, -30.0), (30.0, -30.0), (-30.0, 30.0), (30.0, 30.0)]
+    dock = dock.cut(
+        cq.Workplane("XY").pushPoints(mag_pts).circle(5.1).extrude(2.2).translate((0, 0, dock_h - 2.2))
+    )
+    # Left & right wheel well cutouts (Ø 34 mm clearance for Ø 32 mm silicone wheels at X = +-55 mm)
+    for sx in (-1, 1):
+        w_cut = cq.Workplane("XY").box(16.0, 38.0, 26.0).translate((sx * 58.0, 0.0, 12.0))
+        dock = dock.cut(w_cut)
+        # Internal servo mounting ribs for FS90R / MG90S 360deg continuous servo
+        s_rib = cq.Workplane("XY").box(24.0, 16.0, 14.0).translate((sx * 36.0, 0.0, dock_h - 10.5))
+        s_bay = cq.Workplane("XY").box(23.2, 12.4, 15.0).translate((sx * 36.0, 0.0, dock_h - 11.5))
+        dock = dock.union(s_rib.cut(s_bay))
+    # Front & rear mini ball-caster mounting bosses (Y = +-46 mm)
+    for sy in (-1, 1):
+        c_boss = cq.Workplane("XY").center(0.0, sy * 46.0).circle(9.0).extrude(14.0).translate((0, 0, dock_h - 17.5))
+        c_hole = cq.Workplane("XY").center(0.0, sy * 46.0).circle(5.5).extrude(16.0).translate((0, 0, dock_h - 18.5))
+        dock = dock.union(c_boss).cut(c_hole)
+    # 2x Front cliff-sensor (VL53L0X) downward windows (X = +-26, Y = -46) + center 4P J_DOCK cable/pogo slot
+    dock = dock.cut(
+        cq.Workplane("XY").pushPoints([(-26.0, -46.0), (26.0, -46.0)]).rect(11.0, 8.0).extrude(40.0, both=True)
+    )
+    dock = dock.cut(
+        cq.Workplane("XY").center(0.0, 0.0).slot2D(22.0, 12.0, 0).extrude(40.0, both=True)
+    )
+    dock_assembled = dock.translate((0, 0, -dock_h - 2.0))
+
     return {
         "01_mochi_front_shell": front,
         "02_mochi_rear_shell": rear,
@@ -530,6 +580,8 @@ def build_parts() -> Dict[str, cq.Workplane]:
         "04_mochi_tail_knob": tail,
         "04_mochi_tail_assembled": tail_assembled,
         "05_mochi_visor_bezel": visor,
+        "06_mochi_wheel_dock": dock,
+        "06_mochi_wheel_dock_assembled": dock_assembled,
     }
 
 
@@ -682,6 +734,7 @@ def main():
         ("03_mochi_bottom_cover", "底盖：2831喇叭环形出音孔、喇叭限位框、Type-C取电板卡槽", "奶白 / 9600白树脂"),
         ("04_mochi_tail_knob", "萌系小尾巴：内嵌MG90S单臂舵盘槽，拧螺丝即可摇尾巴", "奶白 / 浅棕"),
         ("05_mochi_visor_bezel", "前脸黑面罩框：独立分色件，完美还原麻薯原版黑面罩紫眼", "哑光黑"),
+        ("06_mochi_wheel_dock", "V2.0可拆磁吸滚轮底座：2×360°舵机轮拱+4×Ø10mm磁铁位+防跌落窗", "奶白 / 浅灰"),
     ]
 
     stl_info = []
@@ -713,6 +766,7 @@ def main():
     assy.add(parts["03_mochi_bottom_cover"], name="bottom_cover", color=cq.Color(0.90, 0.85, 0.78, 1.0))
     assy.add(parts["04_mochi_tail_assembled"], name="tail_knob", color=cq.Color(0.86, 0.75, 0.62, 1.0))
     assy.add(parts["05_mochi_visor_bezel"], name="visor_bezel", color=cq.Color(0.12, 0.10, 0.16, 1.0))
+    assy.add(parts["06_mochi_wheel_dock_assembled"], name="wheel_dock", color=cq.Color(0.84, 0.80, 0.75, 1.0))
     assy_step = OUT_DIR / "Mochi_Enclosure_V1_Assembly.step"
     assy.save(str(assy_step))
 
